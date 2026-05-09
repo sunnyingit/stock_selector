@@ -12,14 +12,22 @@
 import pandas as pd
 import numpy as np
 from scipy import stats
-import yfinance as yf
-from datetime import datetime
+from datetime import datetime, timedelta
 import warnings
 import time
 import json
 import argparse
 import os
+import tushare as ts
 warnings.filterwarnings('ignore')
+
+ts.set_token('474912a1549b5d7e04acd729ba06cb5880a9e3624e1eaea0f301ecee')
+_pro = ts.pro_api()
+
+_PERIOD_DAYS = {
+    '1mo': 30, '3mo': 90, '6mo': 180,
+    '1y': 365, '2y': 730, '5y': 1825,
+}
 
 
 class StockScanner:
@@ -159,15 +167,6 @@ class StockScanner:
             '688185.SS', '600004.SS', '600005.SS', '600006.SS', '600007.SS', '600008.SS',
             '600010.SS', '600012.SS', '600013.SS', '600014.SS', '600020.SS', '600022.SS',
             '600024.SS', '600032.SS', '600035.SS', '600037.SS', '600038.SS', '600039.SS',
-        ],
-        'hk_stock_top50': [
-            '0700.HK', '9988.HK', '1211.HK', '0941.HK', '1810.HK', '2382.HK', '0388.HK',
-            '0939.HK', '2331.HK', '1398.HK', '3690.HK', '1299.HK', '0883.HK', '9618.HK',
-            '2318.HK', '1024.HK', '0003.HK', '0016.HK', '0001.HK', '2628.HK',
-        ],
-        'us_tech': [
-            'AAPL', 'MSFT', 'GOOGL', 'AMZN', 'NVDA', 'META', 'TSLA', 'AVGO', 'ORCL', 'CSCO',
-            'ADBE', 'CRM', 'AMD', 'INTC', 'QCOM', 'TXN', 'AMAT', 'INTU', 'NFLX', 'MU'
         ]
     }
 
@@ -480,27 +479,152 @@ class StockScanner:
             # 就像找最近1个月小明在平台上站得最高的位置
         }
 
+        # 从 a_stock_list_basic.json 动态加载 a_stock_top100
+        _pool_symbols, self.stock_info_map = self._load_a_stock_pool()
+        if _pool_symbols:
+            self.STOCK_POOLS = dict(self.STOCK_POOLS)
+            self.STOCK_POOLS['a_stock_top100'] = _pool_symbols
 
+    def _load_a_stock_pool(self):
+        """
+        从 a_stock_list_basic.json 加载股票池和股票信息映射表。
+        返回 (symbols_list, info_map)，其中 info_map 的 key 是 Yahoo Finance 格式代码。
+        """
+        json_path = os.path.join(os.path.dirname(__file__), 'a_stock_list_basic.json')
+        if not os.path.exists(json_path):
+            print(f"⚠️  未找到 {json_path}，a_stock_top100 保持原硬编码列表")
+            return [], {}
 
-    def fetch_stock_data(self, symbol, period='6mo'):
-        """获取股票数据"""
+        with open(json_path, 'r', encoding='utf-8') as f:
+            stocks = json.load(f)
+
+        exchange_suffix = {'SSE': '.SS', 'SZSE': '.SZ'}
+        symbols = []
+        info_map = {}
+        for s in stocks:
+            if s.get('status', {}).get('is_st'):
+                continue
+            code = s.get('stock_code', '')
+            suffix = exchange_suffix.get(s.get('exchange', ''), '')
+            if not code or not suffix:
+                continue
+            symbol = f"{code}{suffix}"
+            symbols.append(symbol)
+            md = s.get('market_data') or {}
+            info_map[symbol] = {
+                'stock_name':   s.get('stock_name', ''),
+                'industry':     s.get('industry', ''),
+                'market':       s.get('market', ''),
+                'area':         s.get('area', ''),
+                'total_mv_yi':  md.get('total_mv_yi'),
+                'circ_mv_yi':   md.get('circ_mv_yi'),
+                'pe_ttm':       md.get('pe_ttm'),
+                'pb':           md.get('pb'),
+            }
+
+        print(f"✅ 从 a_stock_list_basic.json 加载 {len(symbols)} 只股票")
+        return symbols, info_map
+
+    def fetch_stock_data_akshare(self, symbol, period='6mo'):
+        """获取股票数据（A股）"""
         try:
-            ticker = yf.Ticker(symbol)
-            df = ticker.history(period=period)
+            import akshare as ak
+            from datetime import datetime, timedelta
+            import pandas as pd
+            # period映射为天数
+            period_days = {
+                '1d': 1,
+                '5d': 5,
+                '1mo': 30,
+                '3mo': 90,
+                '6mo': 180,
+                '1y': 365,
+                '2y': 730,
+                '5y': 1825,
+                'max': 3650
+            }
+
+            end_date = datetime.now()
+
+            # 处理ytd（年初至今）
+            if period == 'ytd':
+                start_date = datetime(end_date.year, 1, 1)
+            else:
+                days = period_days.get(period, 180)  # 默认6个月
+                start_date = end_date - timedelta(days=days)
+
+            # 获取A股历史数据
+            df = ak.stock_zh_a_hist(
+                symbol=symbol,
+                period="daily",
+                start_date=start_date.strftime('%Y%m%d'),
+                end_date=end_date.strftime('%Y%m%d'),
+                adjust="qfq"  # 前复权
+            )
 
             if df.empty:
                 return None
 
-            df.columns = df.columns.str.lower()
-            df.index.name = 'date'
-            df = df.reset_index()
+            # 列名映射为小写英文
+            df = df.rename(columns={
+                '日期': 'date',
+                '开盘': 'open',
+                '最高': 'high',
+                '最低': 'low',
+                '收盘': 'close',
+                '成交量': 'volume'
+            })
+
+            # 转换日期格式
+            df['date'] = pd.to_datetime(df['date'])
+
+
+            # 检查必需列是否存在
+            required_cols = ['date', 'open', 'high', 'low', 'close', 'volume']
+            if not all(col in df.columns for col in required_cols):
+                return None
+
+            # 只保留必需列
+            df = df[required_cols].copy()
+
+            # 添加symbol列
+            df['symbol'] = symbol
+
+            return df
+
+        except Exception:
+            return None
+
+    def fetch_stock_data(self, symbol, period='6mo'):
+        """获取股票数据（tushare，前复权，兼容原 yfinance 返回格式）"""
+        try:
+            # Yahoo Finance 格式转 tushare 格式：600519.SS → 600519.SH
+            ts_code = symbol.replace('.SS', '.SH')
+
+            days = _PERIOD_DAYS.get(period, 180)
+            end_date = datetime.now().strftime('%Y%m%d')
+            start_date = (datetime.now() - timedelta(days=days)).strftime('%Y%m%d')
+
+            df = _pro.daily(
+                ts_code=ts_code,
+                start_date=start_date,
+                end_date=end_date,
+                fields='trade_date,open,high,low,close,vol'
+            )
+
+            if df is None or df.empty:
+                return None
+
+            df = df.rename(columns={'trade_date': 'date', 'vol': 'volume'})
+            df['date'] = pd.to_datetime(df['date'])
+            df = df.sort_values('date').reset_index(drop=True)
 
             required_cols = ['date', 'open', 'high', 'low', 'close', 'volume']
             if not all(col in df.columns for col in required_cols):
                 return None
 
             df['symbol'] = symbol
-            return df
+            return df[required_cols + ['symbol']]
 
         except Exception:
             return None
@@ -1444,8 +1568,24 @@ class StockScanner:
             return pd.DataFrame()
 
         df = pd.DataFrame(results)
-        key_cols = ['symbol', 'strategy', 'signal_price', 'latest_price',
-                   'stop_loss', 'take_profit', 'signal_strength', 'conditions_detail']
+        # 注入股票名称、行业等基本信息
+        if self.stock_info_map:
+            for col, key in [
+                ('stock_name',  'stock_name'),
+                ('industry',    'industry'),
+                ('market',      'market'),
+                ('area',        'area'),
+                ('total_mv_yi', 'total_mv_yi'),
+                ('circ_mv_yi',  'circ_mv_yi'),
+                ('pe_ttm',      'pe_ttm'),
+                ('pb',          'pb'),
+            ]:
+                df[col] = df['symbol'].map(
+                    lambda s, k=key: self.stock_info_map.get(s, {}).get(k))
+        key_cols = ['symbol', 'stock_name', 'industry', 'market', 'area',
+                    'total_mv_yi', 'circ_mv_yi', 'pe_ttm', 'pb',
+                    'strategy', 'signal_price', 'latest_price',
+                    'stop_loss', 'take_profit', 'signal_strength', 'conditions_detail']
         available_cols = [col for col in key_cols if col in df.columns]
         df = df[available_cols]
         df = df.round(4)
@@ -1502,15 +1642,19 @@ def main():
     timestamp = datetime.now().strftime('%Y%m%d')
     pool_name = '_'.join(pools)
     strategy_name = args.strategy
-    filename = f"{pool_name}_{strategy_name}_{timestamp}.csv"
-    output_path = os.path.join(args.output_dir, filename)
+    filename_csv = f"{pool_name}_{strategy_name}_{timestamp}.csv"
+    filename_json = f"{pool_name}_{strategy_name}_{timestamp}.json"
+    output_path_csv = os.path.join(args.output_dir, filename_csv)
+    output_path_json = os.path.join(args.output_dir, filename_json)
 
-    results.to_csv(output_path, index=False, encoding='utf-8-sig')
-    print(f"📁 结果已保存: {output_path}")
+    results.to_csv(output_path_csv, index=False, encoding='utf-8-sig')
+    results.to_json(output_path_json, orient='records', force_ascii=False, indent=2)
+
+    print(f"📁 结果已保存: {output_path_csv}")
 
     # 复制到outputs
     os.makedirs('/tmp/stock/outputs', exist_ok=True)
-    output_copy = f'/tmp/stock/outputs/{filename}'
+    output_copy = f'/tmp/stock/outputs/{filename_csv}'
     results.to_csv(output_copy, index=False, encoding='utf-8-sig')
     print(f"📁 结果已复制到: {output_copy}")
 

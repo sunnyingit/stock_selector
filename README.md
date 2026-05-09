@@ -15,7 +15,8 @@ pip install pandas numpy scipy yfinance --break-system-packages
 扫描A股市场，查找V型反转机会：
 ```bash
 cd /mnt/skills/user/stock-selector-skill
-python3 scripts/stock_scanner.py --pool a_stock_top100 --strategy reversal
+python scripts/stock_scanner.py --strategy all  --max-stocks  1000 --pool a_stock_top100
+
 ```
 
 扫描美股科技股，查找强势突破：

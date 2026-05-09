@@ -1,0 +1,19 @@
+{
+  "scans": [
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "pool": "a_stock_top100",
+      "strategy": "all",
+      "total_signals": 17,
+      "verified": true,
+      "fully_verified": false,
+      "completed_count": 0,
+      "tracking_count": 17,
+      "win_rate": 0,
+      "last_update": "2026-05-09",
+      "json_file": "a_stock_top100_all_20260509_165905.json",
+      "pending_count": 17
+    }
+  ]
+}

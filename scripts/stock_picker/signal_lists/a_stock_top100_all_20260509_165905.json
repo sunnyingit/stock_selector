@@ -1,0 +1,966 @@
+{
+  "meta": {
+    "scan_id": "a_stock_top100_all_20260509_165905",
+    "scan_date": "2026-05-09",
+    "pool": "a_stock_top100",
+    "strategy": "all",
+    "total_signals": 17,
+    "verified": true,
+    "fully_verified": false,
+    "completed_count": 0,
+    "tracking_count": 17,
+    "win_count": 0,
+    "loss_count": 0,
+    "win_rate": 0,
+    "last_update": "2026-05-09"
+  },
+  "signals": [
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "688545.SS",
+      "stock_name": "兴福电子",
+      "industry": "元器件",
+      "market": "科创板",
+      "area": "湖北",
+      "total_mv_yi": 226.8,
+      "circ_mv_yi": 114.82,
+      "pe_ttm": 104.2345,
+      "pb": 7.5148,
+      "strategy": "强势突破",
+      "entry_price": 63.0,
+      "scan_price": 63.0,
+      "stop_loss": 54.9161,
+      "take_profit": 79.1679,
+      "signal_strength": 1.1643,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.4327652947719687,
+          "要求斜率": 0.002
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.05490549054905486,
+          "要求范围": "2% - 10%"
+        },
+        "条件3_突破新高": {
+          "是否满足": true,
+          "是否创新高": true
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.777638354993783,
+          "要求倍数": 1.6
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.6400000000000001
+        },
+        "条件6_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 5,
+          "要求次数": 3
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "601208.SS",
+      "stock_name": "东材科技",
+      "industry": "化工原料",
+      "market": "主板",
+      "area": "四川",
+      "total_mv_yi": 465.69,
+      "circ_mv_yi": 465.69,
+      "pe_ttm": 122.424,
+      "pb": 7.6496,
+      "strategy": "强势突破",
+      "entry_price": 46.1,
+      "scan_price": 46.1,
+      "stop_loss": 40.2589,
+      "take_profit": 57.7821,
+      "signal_strength": 0.9784,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.4430255839822024,
+          "要求斜率": 0.002
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.03415042949926662,
+          "要求范围": "2% - 10%"
+        },
+        "条件3_突破新高": {
+          "是否满足": true,
+          "是否创新高": true
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6280212520693267,
+          "要求倍数": 1.6
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "5天流入占比": 1.0,
+          "价量一致性": 1.0
+        },
+        "条件6_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 6,
+          "要求次数": 3
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "600076.SS",
+      "stock_name": "康欣新材",
+      "industry": "广告包装",
+      "market": "主板",
+      "area": "山东",
+      "total_mv_yi": 48.4,
+      "circ_mv_yi": 48.4,
+      "pe_ttm": NaN,
+      "pb": 1.3597,
+      "strategy": "V型反转",
+      "entry_price": 3.6,
+      "scan_price": 3.6,
+      "stop_loss": 3.2914,
+      "take_profit": 4.0629,
+      "signal_strength": 0.7773,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.014834586466165409,
+          "要求阈值": -0.005
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 2,
+          "要求天数": 2
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 3.6,
+          "均线价格": 3.414
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5911418504279216,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 279697.91000000027,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 217166.9300000002,
+              "一致性": 0.36
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 491670.5899999996,
+              "一致性": 0.5102040816326531
+            }
+          }
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "603409.SS",
+      "stock_name": "汇通控股",
+      "industry": "汽车配件",
+      "market": "主板",
+      "area": "安徽",
+      "total_mv_yi": 57.09,
+      "circ_mv_yi": 16.38,
+      "pe_ttm": 35.6992,
+      "pb": 3.6786,
+      "strategy": "突破平台",
+      "entry_price": 45.3,
+      "scan_price": 45.3,
+      "stop_loss": 44.5909,
+      "take_profit": 54.1843,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.22432432432432425,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": true,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 45.97
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4599727982271764,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "301066.SZ",
+      "stock_name": "万事利",
+      "industry": "纺织",
+      "market": "创业板",
+      "area": "浙江",
+      "total_mv_yi": 38.32,
+      "circ_mv_yi": 38.02,
+      "pe_ttm": 103.9749,
+      "pb": 2.9737,
+      "strategy": "突破平台",
+      "entry_price": 16.31,
+      "scan_price": 16.31,
+      "stop_loss": 16.2281,
+      "take_profit": 19.6914,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.24980842911877377,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 16.73
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.3434664441219395,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "601799.SS",
+      "stock_name": "星宇股份",
+      "industry": "汽车配件",
+      "market": "主板",
+      "area": "江苏",
+      "total_mv_yi": 394.12,
+      "circ_mv_yi": 394.12,
+      "pe_ttm": 23.7835,
+      "pb": 3.4064,
+      "strategy": "突破平台",
+      "entry_price": 137.96,
+      "scan_price": 137.96,
+      "stop_loss": 136.091,
+      "take_profit": 167.72,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.1740277423198026,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": true,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 140.3
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.291326105981407,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "603010.SS",
+      "stock_name": "万盛股份",
+      "industry": "化工原料",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 87.75,
+      "circ_mv_yi": 85.62,
+      "pe_ttm": NaN,
+      "pb": 3.454,
+      "strategy": "突破平台",
+      "entry_price": 15.0,
+      "scan_price": 15.0,
+      "stop_loss": 14.7537,
+      "take_profit": 18.6171,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.503006012024048,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 15.21
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.118555860227765,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "603848.SS",
+      "stock_name": "好太太",
+      "industry": "家居用品",
+      "market": "主板",
+      "area": "广东",
+      "total_mv_yi": 68.01,
+      "circ_mv_yi": 68.01,
+      "pe_ttm": 32.3261,
+      "pb": 2.6107,
+      "strategy": "突破平台",
+      "entry_price": 16.9,
+      "scan_price": 16.9,
+      "stop_loss": 16.49,
+      "take_profit": 19.1714,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.14189189189189175,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": true,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 17.0
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.1413743280573203,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "300676.SZ",
+      "stock_name": "华大基因",
+      "industry": "医疗保健",
+      "market": "创业板",
+      "area": "深圳",
+      "total_mv_yi": 180.21,
+      "circ_mv_yi": 179.23,
+      "pe_ttm": NaN,
+      "pb": 2.1384,
+      "strategy": "突破平台",
+      "entry_price": 43.08,
+      "scan_price": 43.08,
+      "stop_loss": 43.1165,
+      "take_profit": 50.2886,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.12598013591217982,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": true,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 44.45
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.71483210725335,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "002976.SZ",
+      "stock_name": "瑞玛精密",
+      "industry": "汽车配件",
+      "market": "主板",
+      "area": "江苏",
+      "total_mv_yi": 48.95,
+      "circ_mv_yi": 21.8,
+      "pe_ttm": NaN,
+      "pb": 3.4007,
+      "strategy": "突破平台",
+      "entry_price": 32.7,
+      "scan_price": 32.7,
+      "stop_loss": 32.1361,
+      "take_profit": 38.5714,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.33687653311529037,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 33.13
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.164997023899786,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "688061.SS",
+      "stock_name": "灿瑞科技",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "上海",
+      "total_mv_yi": 44.98,
+      "circ_mv_yi": 44.98,
+      "pe_ttm": NaN,
+      "pb": 1.9589,
+      "strategy": "突破平台",
+      "entry_price": 39.15,
+      "scan_price": 39.15,
+      "stop_loss": 38.4023,
+      "take_profit": 47.8329,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.362687086668987,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 39.59
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.4570627521577073,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "300828.SZ",
+      "stock_name": "锐新科技",
+      "industry": "机械基件",
+      "market": "创业板",
+      "area": "天津",
+      "total_mv_yi": 41.27,
+      "circ_mv_yi": 20.92,
+      "pe_ttm": 150.4283,
+      "pb": 5.2274,
+      "strategy": "突破平台",
+      "entry_price": 24.8,
+      "scan_price": 24.8,
+      "stop_loss": 24.2112,
+      "take_profit": 30.4529,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.2816537467700258,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 24.96
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.792668514388409,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "603051.SS",
+      "stock_name": "鹿山新材",
+      "industry": "塑料",
+      "market": "主板",
+      "area": "广东",
+      "total_mv_yi": 40.04,
+      "circ_mv_yi": 40.04,
+      "pe_ttm": NaN,
+      "pb": 2.352,
+      "strategy": "突破平台",
+      "entry_price": 24.77,
+      "scan_price": 24.77,
+      "stop_loss": 24.1724,
+      "take_profit": 29.1029,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.22563087580405733,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 24.92
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6595178242382156,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "301323.SZ",
+      "stock_name": "新莱福",
+      "industry": "橡胶",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 76.91,
+      "circ_mv_yi": 49.22,
+      "pe_ttm": 51.7699,
+      "pb": 3.4175,
+      "strategy": "突破平台",
+      "entry_price": 72.84,
+      "scan_price": 72.84,
+      "stop_loss": 72.6045,
+      "take_profit": 91.9243,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.5406091370558376,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": true,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 74.85
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4644325169771266,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "300007.SZ",
+      "stock_name": "汉威科技",
+      "industry": "电器仪表",
+      "market": "创业板",
+      "area": "河南",
+      "total_mv_yi": 154.88,
+      "circ_mv_yi": 133.83,
+      "pe_ttm": 92.9551,
+      "pb": 5.2421,
+      "strategy": "突破平台",
+      "entry_price": 47.3,
+      "scan_price": 47.3,
+      "stop_loss": 46.4436,
+      "take_profit": 56.6043,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.16073619631901834,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 47.88
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.4812372050412774,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "300680.SZ",
+      "stock_name": "隆盛科技",
+      "industry": "汽车配件",
+      "market": "创业板",
+      "area": "江苏",
+      "total_mv_yi": 99.15,
+      "circ_mv_yi": 76.56,
+      "pe_ttm": 41.3498,
+      "pb": 4.777,
+      "strategy": "突破平台",
+      "entry_price": 43.54,
+      "scan_price": 43.54,
+      "stop_loss": 43.1068,
+      "take_profit": 52.8614,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.2001102535832414,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 44.44
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.7494040553894155,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260509_165905",
+      "scan_date": "2026-05-09",
+      "scan_timestamp": "20260509_165905",
+      "symbol": "600724.SS",
+      "stock_name": "宁波富达",
+      "industry": "综合类",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 116.92,
+      "circ_mv_yi": 116.9,
+      "pe_ttm": 63.0466,
+      "pb": 4.1368,
+      "strategy": "突破平台",
+      "entry_price": 8.09,
+      "scan_price": 8.09,
+      "stop_loss": 7.8473,
+      "take_profit": 9.7057,
+      "signal_strength": NaN,
+      "conditions_detail": {
+        "条件1_前期上涨": {
+          "是否满足": true,
+          "前期涨幅": 0.4655797101449276,
+          "要求涨幅": 0.12
+        },
+        "条件2_横盘平台": {
+          "是否满足": false,
+          "平台波动要求": 0.12
+        },
+        "条件3_突破平台": {
+          "是否满足": true,
+          "平台高点": 8.09
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4648383109954417,
+          "要求倍数": 1.4
+        },
+        "条件5_资金流入": {
+          "是否满足": true,
+          "3天流入占比": 1.0,
+          "一致性": 1.0
+        }
+      },
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false
+    }
+  ]
+}
