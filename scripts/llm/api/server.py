@@ -1,0 +1,386 @@
+"""
+股票看板 + AI 资金流分析一体化服务
+
+启动:
+    python scripts/llm/api/server.py
+
+访问:
+    http://localhost:8080/               → report_dashboard.html 看板
+    http://localhost:8080/ai             → ai.html 诊断页
+    http://localhost:8080/api/moneyflow?q=宁德时代
+    http://localhost:8080/api/moneyflow?q=300750
+    http://localhost:8080/api/moneyflow?q=300750.SZ
+    POST /api/moneyflow  {"q": "600519.SH"}
+"""
+
+import glob
+import json
+import os
+import re
+import sys
+from flask import Flask, jsonify, request, send_file, send_from_directory
+
+# ── 路径：scripts/llm/api/ → scripts/ ────────────────────────────────────────
+_SCRIPTS_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, _SCRIPTS_DIR)
+
+from llm.stock.money_flow_analysis import RESULTS_DIR, analyze_moneyflow_ai          # noqa: E402
+from llm.stock.financial_analysis import RESULTS_DIR as FIN_RESULTS_DIR, analyze_financial_ai  # noqa: E402
+from llm.stock.news_analysis import RESULTS_DIR as NEWS_RESULTS_DIR, analyze_news_ai           # noqa: E402
+from llm.stock.industry_analysis import RESULTS_DIR as IND_RESULTS_DIR, analyze_industry_ai    # noqa: E402
+
+_STOCK_LIST_PATH = os.path.join(_SCRIPTS_DIR, "stock_picker", "a_stock_list_basic.json")
+_APP_DIR = os.path.join(_SCRIPTS_DIR, "app")
+
+# 缓存股票列表（进程级别，避免每次请求都读文件）
+_stock_map: dict[str, str] = {}   # stock_name / stock_code → ts_code
+_name_map:  dict[str, str] = {}   # ts_code → stock_name
+
+
+def _load_stock_map() -> None:
+    global _stock_map, _name_map
+    if _stock_map or not os.path.exists(_STOCK_LIST_PATH):
+        return
+    with open(_STOCK_LIST_PATH, "r", encoding="utf-8") as f:
+        stocks = json.load(f)
+    for s in stocks:
+        ts = s.get("ts_code", "")
+        name = s.get("stock_name", "")
+        if name:
+            _stock_map[name] = ts
+            if ts:
+                _name_map[ts] = name
+        if s.get("stock_code"):
+            _stock_map[s["stock_code"]] = ts
+
+
+def _resolve(query: str) -> str | None:
+    """将股票名称 / 6位代码 / ts_code 统一转为 ts_code，找不到返回 None"""
+    query = query.strip()
+
+    # 已经是标准 ts_code：600519.SH / 000001.SZ
+    if re.fullmatch(r"\d{6}\.[A-Z]{2}", query):
+        return query
+
+    # 6 位纯数字代码 → 判断交易所
+    if re.fullmatch(r"\d{6}", query):
+        if query[:2] in ("60", "68"):
+            return f"{query}.SH"
+        return f"{query}.SZ"
+
+    # 名称 / 简称 → 查本地股票列表
+    _load_stock_map()
+    return _stock_map.get(query)
+
+
+def _latest_cache(ts_code: str) -> tuple[dict, str] | None:
+    """读取该股票最新的本地缓存分析文件，返回 (ai_analysis, cache_file_name)"""
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(RESULTS_DIR, f"{code}_ai_moneyflow_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    with open(files[0], "r", encoding="utf-8") as f:
+        data = json.load(f)
+    ai_result = data.get("ai_analysis", data)
+    return ai_result, os.path.basename(files[0])
+
+
+# ── Flask app ─────────────────────────────────────────────────────────────────
+app = Flask(__name__)
+
+
+@app.after_request
+def _cors(response):
+    response.headers["Access-Control-Allow-Origin"] = "*"
+    response.headers["Access-Control-Allow-Headers"] = "Content-Type"
+    return response
+
+
+# ── 页面路由 ──────────────────────────────────────────────────────────────────
+
+@app.route("/", methods=["GET"])
+def dashboard():
+    """主看板页面"""
+    return send_file(os.path.join(_APP_DIR, "report_dashboard.html"))
+
+
+@app.route("/ai", methods=["GET"])
+def ai_page():
+    """AI 诊断页面"""
+    return send_file(os.path.join(_APP_DIR, "ai.html"))
+
+
+@app.route("/<path:filename>", methods=["GET"])
+def static_files(filename):
+    """
+    通用静态文件路由，从 scripts/ 根目录提供文件。
+    report_dashboard.html 中的相对路径 ../stock_picker/verify_reports/
+    在浏览器解析为 /stock_picker/verify_reports/，由此路由处理。
+    """
+    return send_from_directory(_SCRIPTS_DIR, filename)
+
+
+# ── API 路由 ──────────────────────────────────────────────────────────────────
+
+@app.route("/api/moneyflow", methods=["GET", "POST"])
+def moneyflow():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    try:
+        result = analyze_moneyflow_ai(ts_code)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "data": result,
+        })
+    except Exception as exc:
+        cache = _latest_cache(ts_code)
+        if cache:
+            ai_result, cache_file = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "live_error": str(exc),
+                "data": ai_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+@app.route("/api/moneyflow/cache", methods=["GET"])
+def list_cache():
+    """列出所有已缓存的分析文件"""
+    query = (request.args.get("q") or request.args.get("code") or "").strip()
+    if query:
+        ts_code = _resolve(query)
+        pattern = os.path.join(RESULTS_DIR, f"{ts_code.replace('.','')}_ai_moneyflow_*.json") if ts_code else None
+    else:
+        pattern = os.path.join(RESULTS_DIR, "*_ai_moneyflow_*.json")
+
+    files = sorted(glob.glob(pattern or ""), reverse=True) if pattern else []
+    items = []
+    for f in files:
+        name = os.path.basename(f)
+        m = re.match(r"(.+)_ai_moneyflow_(\d{8}_\d{6})\.json", name)
+        items.append({
+            "file": name,
+            "code": m.group(1) if m else name,
+            "time": m.group(2) if m else "",
+        })
+    return jsonify({"count": len(items), "files": items})
+
+
+def _latest_financial_cache(ts_code: str) -> tuple[dict, str] | None:
+    """读取该股票最新的财务分析缓存文件，返回 (ai_analysis, cache_file_name)"""
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(FIN_RESULTS_DIR, f"{code}_ai_financial_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    with open(files[0], "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data.get("ai_analysis", data), os.path.basename(files[0])
+
+
+@app.route("/api/financial", methods=["GET", "POST"])
+def financial():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+        price = body.get("price") or body.get("current_price")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+        price = request.args.get("price") or request.args.get("current_price")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    current_price = float(price) if price else None
+
+    try:
+        result = analyze_financial_ai(ts_code, current_price=current_price, print_report=False)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "data": result,
+        })
+    except Exception as exc:
+        cache = _latest_financial_cache(ts_code)
+        if cache:
+            ai_result, cache_file = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "live_error": str(exc),
+                "data": ai_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+def _latest_news_cache(ts_code: str, stock_name: str) -> tuple[dict, str] | None:
+    """读取该股票最新的新闻分析缓存文件，返回 (ai_analysis, cache_file_name)"""
+    code = ts_code.replace(".", "") if ts_code else stock_name
+    files = sorted(
+        glob.glob(os.path.join(NEWS_RESULTS_DIR, f"{code}_news_analysis_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    with open(files[0], "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data.get("ai_analysis", data), os.path.basename(files[0])
+
+
+@app.route("/api/news", methods=["GET", "POST"])
+def news():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    _load_stock_map()
+    stock_name = _name_map.get(ts_code) or ts_code.split(".")[0]
+
+    try:
+        result = analyze_news_ai(ts_code=ts_code, stock_name=stock_name)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "stock_name": stock_name,
+            "data": result,
+        })
+    except Exception as exc:
+        cache = _latest_news_cache(ts_code, stock_name)
+        if cache:
+            ai_result, cache_file = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "stock_name": stock_name,
+                "cache_file": cache_file,
+                "live_error": str(exc),
+                "data": ai_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+def _latest_industry_cache(ts_code: str) -> tuple[dict, str] | None:
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(IND_RESULTS_DIR, f"{code}_industry_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    with open(files[0], "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data.get("ai_analysis", data), os.path.basename(files[0])
+
+
+@app.route("/api/industry", methods=["GET", "POST"])
+def industry():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+        price = body.get("price") or body.get("current_price")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+        price = request.args.get("price") or request.args.get("current_price")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    current_price = float(price) if price else None
+
+    try:
+        result = analyze_industry_ai(ts_code, current_price=current_price)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "data": result,
+        })
+    except Exception as exc:
+        cache = _latest_industry_cache(ts_code)
+        if cache:
+            ai_result, cache_file = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "live_error": str(exc),
+                "data": ai_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+if __name__ == "__main__":
+    print("✅ 股票看板服务启动中...")
+    print(f"   看板页面:   http://localhost:8080/")
+    print(f"   AI 诊断:    http://localhost:8080/ai")
+    print(f"   资金流接口: http://localhost:8080/api/moneyflow?q=宁德时代")
+    print(f"   财务分析:   http://localhost:8080/api/financial?q=宁德时代")
+    print(f"   新闻分析:   http://localhost:8080/api/news?q=宁德时代")
+    print(f"   行业分析:   http://localhost:8080/api/industry?q=宁德时代")
+    print(f"   缓存目录:   {RESULTS_DIR}")
+    app.run(host="0.0.0.0", port=8080, debug=False)

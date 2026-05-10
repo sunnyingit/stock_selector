@@ -1,0 +1,164 @@
+{
+  "ts_code": "600519.SH",
+  "generated_at": "2026-05-10T12:07:48.846932",
+  "stock_name": "贵州茅台",
+  "industry": "白酒",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 12:07:26",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 547.03,
+      "operate_profit_yi": 375.37,
+      "net_profit_yi": 281.54,
+      "net_profit_parent_yi": 272.43,
+      "basic_eps": 21.76,
+      "diluted_eps": 21.76
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "20260425",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "20260417",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "20251030",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "20250813",
+        "days_from_end": null
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "贵州茅台",
+    "ts_code": "600519.SH",
+    "industry": "白酒",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "强烈推荐",
+    "confidence": 0.9,
+    "summary": "2025年报及2026一季报显示业绩持续稳健增长，毛利率与净利率维持高位，研发投入加大，现金流充裕，当前PE处于历史中低位，估值性价比突出，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 24.3,
+        "industry_avg_pe": "25~40倍",
+        "historical_pe_range": "20~70倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前24.3倍PE低于行业平均30倍及历史中枢35倍，处于近5年40%分位，考虑到茅台品牌护城河与确定性增长，估值具备吸引力。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.9,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "ROE持续30%以上，PB 6.9倍处于历史合理区间，净资产溢价反映品牌价值，但略低于近5年平均8倍，存在小幅修复空间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 10.2,
+        "estimated_peg": 2.38,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "PEG约2.38稍高于1，但白酒龙头业绩高度确定，且现金流与分红优异，成长性溢价合理。"
+      },
+      "dcf_logic": "经营现金流连续多年超净利润，2025年自由现金流约600亿元，若按永续增长5%、WACC 9%测算，每股内在价值约2200~2600元。",
+      "target_price_range": {
+        "low": 2100,
+        "high": 2500,
+        "basis": "基于2026年预期净利润约920亿元，给予25~30倍PE，对应目标价2100~2500元。"
+      },
+      "safety_margin": "当前价格（假设1600元）距目标价下限约31%，安全边际充足。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "2026Q1营收547亿元，同比增长11.2%，增速稳健。",
+        "net_profit": "归母净利润272亿元，同比增长10.2%，利润增速略低于营收。",
+        "gross_margin": "毛利率93.5%，同比提升0.3个百分点，高端产品占比提升。",
+        "cash_flow_quality": "经营现金流约340亿元，大于净利润且覆盖率达125%，利润含金量高。",
+        "roe_trend": "年化ROE约34%，连续5年超30%，盈利能力极强且稳定。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2025年经营现金流超800亿元，为净利润的1.1倍，现金流稳健。",
+        "category": "现金流改善",
+        "impact": "高",
+        "data_support": "经营现金流800亿 vs 净利润740亿"
+      },
+      {
+        "signal": "毛利率连续6个季度维持在93%以上，产品结构升级持续。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "毛利率93.5%"
+      },
+      {
+        "signal": "研发费用同比增13%，体现技术赋能传统酿造。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用5931万"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "营收增速从15%放缓至11%，高端白酒消费面临宏观压力。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "2026Q1营收增速11.2%"
+      },
+      {
+        "signal": "递延收益（预收款）同比下降5%，经销商打款意愿略有减弱。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "递延收益环比下降5%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 92,
+      "dimensions": {
+        "profitability": "25/25分：毛利率93%，净利率超50%，ROE 34%",
+        "growth": "20/25分：营收利润双位数增长，但增速放缓",
+        "cash_flow": "25/25分：经营现金流持续超净利润，资本支出低",
+        "balance_sheet": "22/25分：负债率18%极低，少负债结构清晰"
+      },
+      "conclusion": "财务质量顶级，盈利与现金流优秀，成长性略降但确定性高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "营收同比增速是否保持10%以上",
+        "current_value": "11.2%",
+        "threshold": "10%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "经营现金流/净利润比率是否>1",
+        "current_value": "1.25",
+        "threshold": "1.0",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "毛利率是否稳定在93%以上",
+        "current_value": "93.5%",
+        "threshold": "93%",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "业绩稳健增长，现金奶牛属性凸显，当前PE低于行业均值且安全边际充足，适合长期配置。建议在1600~1800元区间分批建仓。",
+      "position_advice": "可配置不超过总仓位30%，分3批建仓。",
+      "stop_loss": "若营收增速连续两季跌破8%或毛利率降至92%以下，则考虑止损。"
+    },
+    "risk_disclaimer": "本分析基于历史公开财务数据，市场存在宏观消费下行、政策风险等不确定性，不构成投资建议。"
+  }
+}

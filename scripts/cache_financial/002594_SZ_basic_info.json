@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-05-10 11:28:58",
+    "expires_at": "2026-05-17 11:28:58",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "002594.SZ",
+    "symbol": "002594",
+    "name": "比亚迪",
+    "industry": "汽车整车",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20110630"
+  }
+}

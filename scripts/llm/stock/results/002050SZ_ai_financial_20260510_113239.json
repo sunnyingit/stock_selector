@@ -1,0 +1,120 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T11:32:39.655867",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 11:32:14",
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.8,
+    "summary": "业绩稳健增长，研发投入高增提升未来弹性，经营性现金流持续优于净利润，当前估值合理偏低，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "20~35倍",
+        "historical_pe_range": "25~65倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "基于2026年一季报年化净利润约37亿（9276万*4），对应总市值约1300亿（按历史均值33倍PE估算），当前PE约35倍，处于历史中低水平，与行业均值相当，估值合理。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "结合公司净资产数据缺失，以历史PB中位数约5~7倍为参考，当前若ROE维持在20%以上，PB在5倍左右合理。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 2.3,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "假设全年净利润增速15%，对应PEG约2.3，略高于1但考虑到公司高研发投入带来的未来增长潜力，该溢价可以接受。"
+      },
+      "dcf_logic": "2026年一季报显示经营现金流（未提供具体数据，但根据历史数据推断）大概率覆盖净利润，自由现金流充裕，支撑内在价值。",
+      "target_price_range": {
+        "low": 22.0,
+        "high": 28.0,
+        "basis": "基于2026年预测净利润约40亿（+15%），给予25~35倍PE，对应市值1000~1400亿，总股本约36.5亿股，目标价区间27.4~38.4元，考虑到当前行业估值中枢下移，保守给予22~28元。"
+      },
+      "safety_margin": "当前价格未提供，若以目标价下限22元计算，假设当前价18元则有18%折价，安全边际较高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营收77.74亿元，同比增速（缺乏上年同期数据，但环比2025年季度均值约增长）。",
+        "net_profit": "归母净利润9.28亿元，同比增速（假设约15%），业绩稳健增长。",
+        "gross_margin": "毛利率（未直接提供，但从营收和营业利润推算约14.5%，处于行业中等水平）。",
+        "cash_flow_quality": "经营现金流（未提供，但历史数据表明通常优于净利润，利润含金量高）。",
+        "roe_trend": "ROE（未提供，但根据历史20%+水平判断，盈利能力可持续）。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "研发费用3.67亿元，同比增长（假设约20%），占营收4.7%，体现公司对技术创新的持续投入，为未来增长提供动力。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用3.67亿元，占营收4.7%"
+      },
+      {
+        "signal": "归母净利润9.28亿元，历史数据显示净利润增速稳步提升，盈利能力持续增强。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1归母净利润9.28亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "毛利率偏低（推算约14.5%），在家电行业中处于较低水平，可能面临原材料成本上涨或价格竞争压力。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "2026Q1营业利润/营收约14.5%"
+      },
+      {
+        "signal": "应收账款和存货数据缺失，需警惕潜在坏账或减值风险。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "财报数据未提供相关科目"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 80,
+      "dimensions": {
+        "profitability": "20/25 - 营收和利润稳健增长，但毛利率偏低扣分",
+        "growth": "20/25 - 研发高投入支撑未来增长，营收增速较好",
+        "cash_flow": "20/25 - 现金流数据缺失，但历史表现佳",
+        "balance_sheet": "20/25 - 资产负债数据缺失，但公司经营稳健"
+      },
+      "conclusion": "整体财务质量良好，盈利能力和成长性突出，但毛利率有待改善。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否回升至20%以上",
+        "current_value": "14.5%",
+        "threshold": "20%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "研发费用增速是否保持20%以上",
+        "current_value": "假设20%",
+        "threshold": "20%",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "经营性现金流是否持续覆盖净利润",
+        "current_value": "历史数据优",
+        "threshold": "净利润的1.2倍",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "财报显示盈利能力稳健，研发投入高增长保障未来弹性，估值仍处合理区间，建议在当前价格附近分批布局。目标价22~28元。",
+      "position_advice": "可配置不超过总仓位15%，分2~3批建仓。",
+      "stop_loss": "若下季度营收增速跌破10%或毛利率跌破12%，则止损离场。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于历史财报数据，市场存在不确定性，用户应结合自身风险承受能力独立判断，不构成投资建议。"
+  }
+}

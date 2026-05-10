@@ -479,11 +479,32 @@ class StockScanner:
             # 就像找最近1个月小明在平台上站得最高的位置
         }
 
+        # 从配置文件覆盖策略参数
+        self.reversal_params = self._load_params('reversal', self.reversal_params)
+        self.breakout_params = self._load_params('breakout', self.breakout_params)
+        self.pullback_params = self._load_params('pullback', self.pullback_params)
+        self.platform_params = self._load_params('platform', self.platform_params)
+
         # 从 a_stock_list_basic.json 动态加载 a_stock_top100
         _pool_symbols, self.stock_info_map = self._load_a_stock_pool()
         if _pool_symbols:
             self.STOCK_POOLS = dict(self.STOCK_POOLS)
             self.STOCK_POOLS['a_stock_top100'] = _pool_symbols
+
+    def _load_params(self, strategy: str, defaults: dict) -> dict:
+        config_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), f'{strategy}_config.json')
+        if not os.path.exists(config_path):
+            return defaults
+        try:
+            with open(config_path, 'r', encoding='utf-8') as f:
+                overrides = json.load(f)
+            params = defaults.copy()
+            params.update(overrides)
+            print(f"✅ 已加载 {strategy}_config.json")
+            return params
+        except Exception as e:
+            print(f"⚠️  读取 {strategy}_config.json 失败: {e}，使用默认参数")
+            return defaults
 
     def _load_a_stock_pool(self):
         """

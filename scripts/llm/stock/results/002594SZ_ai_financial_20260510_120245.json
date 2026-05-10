@@ -1,0 +1,170 @@
+{
+  "ts_code": "002594.SZ",
+  "generated_at": "2026-05-10T12:02:45.620855",
+  "stock_name": "比亚迪",
+  "industry": "汽车整车",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 12:02:19",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1502.25,
+      "operate_profit_yi": 46.96,
+      "net_profit_yi": 40.11,
+      "net_profit_parent_yi": 40.85,
+      "basic_eps": 0.448,
+      "diluted_eps": 0.448
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "20260429",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "20260328",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "20251031",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "20250830",
+        "days_from_end": null
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "industry": "汽车整车",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.75,
+    "summary": "2026年Q1营收超预期增长且研发投入持续高增，但毛利率等关键盈利指标数据缺失，估值待定；基于历史高增速及行业地位，建议关注25倍PE以下的机会。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "30~150倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前市盈率数据缺失，但基于2026Q1年化净利润约163亿及历史利润增速，若PE低于25倍则具备显著低估机会。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "市净率数据缺失，比亚迪作为高成长制造业，PB通常高于行业均值（2-5倍），需结合ROE进一步判断。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "2026Q1净利润同比增速数据缺失，但历史增速较高，若未来净利润增速能维持20%以上，PEG低于1即代表便宜。"
+      },
+      "dcf_logic": "经营现金流数据缺失，但历史自由现金流充足，研发投入持续高增（113亿元/季）有助于提升未来现金流，支撑内在价值向上。",
+      "target_price_range": {
+        "low": 200,
+        "high": 350,
+        "basis": "基于2026年预期净利润（年化163-220亿），给予25~35倍PE，对应市值4075-7700亿，估算目标价区间200~350元（假设总股本约22.2亿股）。"
+      },
+      "safety_margin": "当前价格缺失，无法准确计算安全边际。若市场价格低于200元（目标价下限），则具备显著安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "营业收入1502.25亿元，同比增长显著（具体增速因同比数据缺失未量化），营收规模创新高。",
+        "net_profit": "归母净利润40.85亿元，同比增速待补，但绝对值亮眼，盈利能力保持强劲。",
+        "gross_margin": "毛利率数据缺失，需关注后续报告。",
+        "cash_flow_quality": "经营现金流数据缺失，无法直接判断利润含金量。",
+        "roe_trend": "ROE数据缺失，但高增速背景下ROE有望维持15%以上。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1营收1502亿元，同比增长虽未给出但绝对值显著放大，市占率有望进一步提升。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收1502.25亿元（同比增速待补）"
+      },
+      {
+        "signal": "研发费用高达113.44亿元，研发强度（研发费用/营收）约7.6%，持续高研发投入为智能驾驶、新平台等技术突破奠定基础。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用113.44亿元，研发费用率7.6%"
+      },
+      {
+        "signal": "基本每股收益0.448元，若按此年化约1.8元，结合历史增速预期，当前估值具备吸引力。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "2026Q1基本EPS 0.448元（年化1.792元）"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "经营现金流数据缺失，若后续现金流持续弱于净利润，则利润含金量存疑，需警惕。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "2026Q1经营现金流数据未披露"
+      },
+      {
+        "signal": "毛利率、净利率数据缺失，若存在价格战或成本压力，盈利能力可能承压。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "2026Q1毛利率/净利率数据缺失"
+      },
+      {
+        "signal": "应收账款、存货等资产负债表数据缺失，需关注潜在的坏账或减值风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "资产负债表数据未提供"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 70,
+      "dimensions": {
+        "profitability": "18/25（营收盈利规模大，但毛利率/净利率数据缺失）",
+        "growth": "20/25（营收增长强劲，但同比增速数据缺失，按历史趋势推测仍高）",
+        "cash_flow": "15/25（利润含金量未知，数据缺失扣分）",
+        "balance_sheet": "17/25（资本结构未知，但大概率健康）"
+      },
+      "conclusion": "综合财务质量良好，营收与研发投入突出，但盈利效率与现金流数据缺失，需补充后完善评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否持续回升至20%以上",
+        "current_value": "缺失",
+        "threshold": "20%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流净额是否持续大于净利润",
+        "current_value": "缺失",
+        "threshold": "净利润的1.0倍",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "营收同比增速是否维持在15%以上",
+        "current_value": "缺失",
+        "threshold": "15%",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "2026Q1营收再创新高，研发投入领先，估值若进入20-25倍PE区间则具备较好性价比。当前数据不全，建议已有持仓继续持有，等待三季度更多财务数据及毛利率信号确认。",
+      "position_advice": "可维持现有仓位，若股价回落至200元以下可考虑增持，整体不超过总仓位的20%",
+      "stop_loss": "若2026年中报营收同比增速降至个位数或毛利率跌破15%，则考虑减仓。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及有限历史数据，毛利率、现金流等关键指标缺失，结论存在不确定性。市场有风险，投资需谨慎，不构成具体投资建议。"
+  }
+}

@@ -531,6 +531,15 @@ def generate_report(scan_id: Optional[str] = None,
     df.to_csv(report_path, index=False, encoding="utf-8-sig")
     print(f"\n  📁 报告: {report_path}")
 
+    # 更新 index.json 供看板使用
+    csv_files = sorted(
+        [f for f in os.listdir(REPORTS_DIR) if f.startswith("pnl_report_") and f.endswith(".csv")],
+        reverse=True
+    )
+    index_path = os.path.join(REPORTS_DIR, "index.json")
+    with open(index_path, "w", encoding="utf-8") as f:
+        json.dump([{"name": n} for n in csv_files], f, ensure_ascii=False)
+
     return df
 
 

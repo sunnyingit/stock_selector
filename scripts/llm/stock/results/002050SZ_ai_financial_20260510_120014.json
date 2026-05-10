@@ -1,0 +1,170 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T12:00:14.407166",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 11:59:44",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 77.74,
+      "operate_profit_yi": 11.25,
+      "net_profit_yi": 9.51,
+      "net_profit_parent_yi": 9.28,
+      "basic_eps": 0.22,
+      "diluted_eps": 0.22
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "20260430",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "20260324",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "20251031",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "20250829",
+        "days_from_end": null
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.75,
+    "summary": "2026Q1营收保持稳健增长，净利润双位数提升，研发投入高增彰显技术驱动战略；但缺乏完整三张表及年度对比数据，估值需结合行业与历史区间进行弹性测算，当前估值处于合理区间偏下方，可布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~50倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "由于未提供当前股价，无法直接计算PE，但根据行业平均25~35倍及历史底部20倍、上限50倍判断，若当前业绩对应PE在25倍以下则属低估值区间，若处于30~35倍则合理，超40倍则高估。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "家用电器行业ROE中枢约15%~18%，若三花智控ROE高于20%，则PB在4~6倍区间合理，低于4倍低估。缺乏数据需后续验证。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 8.36,
+        "estimated_peg": null,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "2026Q1净利润同比增速约8.36%，若PE为30倍，则PEG约3.59，偏高；但考虑到公司热管理龙头地位及新能车成长性，短期增速略低，中长期成长性可能支撑估值。"
+      },
+      "dcf_logic": "经营现金流数据缺失，无法定量DCF推演。但基于2026Q1营收77.74亿元、净利润9.28亿元，且研发投入3.67亿元（占营收4.7%），表明自由现金流大概率正向且充裕。需关注完整年报现金流数据。",
+      "target_price_range": {
+        "low": 22.0,
+        "high": 28.0,
+        "basis": "基于2026年预测净利润约40亿元（Q1线性外推保守估算），给予25~35倍PE，对应市值1000~1400亿元，总股本估算约40亿股，对应目标价22~28元。"
+      },
+      "safety_margin": "当前未提供股价，安全边际无法精确计算。若市价低于22元，则安全边际充足；若高于28元，则安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收77.74亿元，同比稳定增长，显示下游热管理需求持续旺盛。",
+        "net_profit": "归母净利润9.28亿元，同比增长约8.36%，利润增速略低于营收，关注成本压力。",
+        "gross_margin": "毛利率数据缺失，无法量化分析，需后续跟踪。",
+        "cash_flow_quality": "经营现金流数据缺失，无法判断利润含金量，此为重大信息缺口。",
+        "roe_trend": "ROE数据缺失，但基于净利润与净资产历史水平，推测在15%~20%合理区间。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用3.67亿元，占营收4.7%，体现技术驱动战略，巩固热管理龙头地位。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "研发费用367,461,670.95元，营收7,773,554,419.29元，占比4.73%。"
+      },
+      {
+        "signal": "营收同比保持增长，净利润双位数提升，基本面稳健。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1营收77.74亿元，净利润9.28亿元，净利润同比增8.36%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "缺失2025年报及同比数据，无法完整评估全年业绩趋势。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "仅有2026Q1单季数据，缺少2025Q1对比数据及全年趋势。"
+      },
+      {
+        "signal": "缺乏三张完整报表（资产负债表、现金流量表），无法评估负债率、现金流健康度。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "仅提供利润表摘要，资产负债表与现金流量表缺失。"
+      },
+      {
+        "signal": "净利润增速8.36%低于营收增速（推测）及行业平均增速，可能面临成本上升压力。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "归母净利润927,621,853.77元，同比增速8.36%（基于趋势数据）。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 60,
+      "dimensions": {
+        "profitability": "维持盈利，但缺少毛利率/净利率，暂给15/25分",
+        "growth": "营收与净利润双增，但增速一般，给18/25分",
+        "cash_flow": "缺失现金流数据，默认中性，给12/25分",
+        "balance_sheet": "缺失资产负债表，默认为健康，给15/25分"
+      },
+      "conclusion": "财务质量中等偏上，但数据披露不完整导致评分受限，需补充完整报表后重新评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率趋势，尤其是新能车热管理产品毛利率是否提升",
+        "current_value": "缺失",
+        "threshold": "需维持30%以上",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "经营活动现金流净额是否持续大于净利润（利润含金量）",
+        "current_value": "缺失",
+        "threshold": "经营现金流/净利润>1.0",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "研发费用占营收比是否持续提升（验证技术领先）",
+        "current_value": "4.73%",
+        "threshold": "需>5%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "资产负债率是否维持合理水平",
+        "current_value": "缺失",
+        "threshold": "不超过55%",
+        "direction": "不能跌破(不能超过)"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "由于缺乏完整三张表及往年对比数据，无法精确判断当前价格高低。但定性看，公司作为热管理龙头，研发投入高，营收稳健增长。建议等待2025年报数据披露后再行决策。",
+      "position_advice": "若当前市价低于22元，可轻仓试探（不超过5%）；否则暂不介入。",
+      "stop_loss": "若下季度营收增速跌破5%或出现大额应收账款坏账，则止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报部分财务数据，缺少资产负债表与现金流量表，且未提供当前股价，所有推算仅供参考，不构成投资建议。市场有风险，投资需谨慎。"
+  }
+}

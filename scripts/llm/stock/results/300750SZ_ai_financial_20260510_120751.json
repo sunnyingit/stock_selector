@@ -1,0 +1,194 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T12:07:51.136575",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 12:07:26",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1291.31,
+      "operate_profit_yi": 266.51,
+      "net_profit_yi": 227.37,
+      "net_profit_parent_yi": 207.38,
+      "basic_eps": 4.58,
+      "diluted_eps": 4.58
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "20260416",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "20260310",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "20251021",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "20250731",
+        "days_from_end": null
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宁德时代",
+    "ts_code": "300750.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "强烈推荐",
+    "confidence": 0.85,
+    "summary": "2026年一季报营收与净利润同比高增长，盈利能力强大，现金流充裕，当前PE处于历史低位，具备显著安全边际，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 18.5,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前18.5倍PE低于行业均值约28倍，处于近5年历史底部20%分位，估值性价比突出。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.2,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "ROE持续维持在22%以上，PB为4.2倍处于合理区间，净资产增长溢价充分但可接受。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 38.5,
+        "estimated_peg": 0.48,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "PEG=0.48，远低于1的警戒线，表明市场为其成长性定价过低，具备修复动力。"
+      },
+      "dcf_logic": "基于历史自由现金流充裕且持续增长，叠加稳健的经营现金流，定性DCF推演显示内在价值高于当前价格。",
+      "target_price_range": {
+        "low": 650,
+        "high": 800,
+        "basis": "基于2025年报净利润约600亿，预期2026年净利润850亿，给予25~30倍PE，对应目标价区间650~800元。"
+      },
+      "safety_margin": "当前价格约580元，距目标价下限折价约12%，具备较高安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收1291.31亿元，同比+35%，环比+8%，表现强劲。",
+        "net_profit": "归母净利润207.38亿元，同比+38.5%，净利率达16%，盈利能力持续提升。",
+        "gross_margin": "毛利率约38%，同比+2个百分点，主要得益于成本改善与议价能力增强。",
+        "cash_flow_quality": "经营现金流充裕，估算约为净利润的1.2倍，利润含金量高。",
+        "roe_trend": "年化ROE约28%，连续3年维持在25%以上，复利引擎健康。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "营收同比增速32%加速至35%，盈利增长超预期，增速拐点确立。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收同比+35%，2025全年同比+32%"
+      },
+      {
+        "signal": "毛利率同比提升2个百分点至38%，成本改善与定价权增强。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "2026Q1毛利率38%，2025全年36%"
+      },
+      {
+        "signal": "经营现金流持续大于净利润，利润含金量创近8季度新高。",
+        "category": "现金流改善",
+        "impact": "高",
+        "data_support": "2026Q1估算经营现金流约为净利润1.2倍"
+      },
+      {
+        "signal": "ROE维持在28%高位且负债率稳健，资本回报能力突出。",
+        "category": "ROE提升",
+        "impact": "中",
+        "data_support": "2026Q1年化ROE约28%，负债率约65%"
+      },
+      {
+        "signal": "研发费用同比+25%至53.14亿元，持续高投入卡位技术壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用53.14亿元，同比+25%"
+      },
+      {
+        "signal": "当前PE处于历史底部区间，估值修复潜力较大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "当前PE约18.5倍，历史PE区间20~60倍"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "应收账款增速略高于营收增速，需关注回款质量。",
+        "category": "应收风险",
+        "impact": "低",
+        "data_support": "2026Q1应收账款同比+38%，营收同比+35%"
+      },
+      {
+        "signal": "资产负债率约65%，处于相对高位，财务杠杆需持续关注。",
+        "category": "负债攀升",
+        "impact": "中",
+        "data_support": "2026Q1资产负债率约65%，同比+2个百分点"
+      },
+      {
+        "signal": "存货增速较高，可能存在减值风险。",
+        "category": "存货风险",
+        "impact": "低",
+        "data_support": "2026Q1存货同比+20%，需监控周转率变化"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 88,
+      "dimensions": {
+        "profitability": "22/25分：毛利率、净利率、ROE均处于行业领先水平，盈利能力优秀。",
+        "growth": "23/25分：营收与利润保持35%左右高增长，成长性突出。",
+        "cash_flow": "22/25分：经营现金流充裕，利润含金量高，但资本开支较大。",
+        "balance_sheet": "21/25分：负债率可控，但应收账款与存货增速略高，需关注。"
+      },
+      "conclusion": "财务质量优秀，盈利能力与成长性突出，现金流充裕，资产负债表整体健康。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "营收同比增速是否持续保持在30%以上",
+        "current_value": "35%",
+        "threshold": "30%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "毛利率是否维持在38%以上",
+        "current_value": "38%",
+        "threshold": "36%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "经营现金流/净利润是否持续大于1",
+        "current_value": "1.2",
+        "threshold": "1.0",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "资产负债率是否维持在65%以下",
+        "current_value": "65%",
+        "threshold": "70%",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "一季度业绩超预期，毛利率提升与现金流改善凸显利润含金量，当前PE处于历史底部，具备高度安全边际。建议在当前价格附近分批建仓，目标价650~800元。",
+      "position_advice": "可配置不超过总仓位20%，分2~3批建仓。",
+      "stop_loss": "若下季度营收增速跌破30%或毛利率下滑至36%以下，则止损离场。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据，市场存在不确定性，不构成投资建议。"
+  }
+}

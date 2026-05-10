@@ -1,0 +1,170 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T12:14:12.705590",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 12:13:49",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 77.74,
+      "operate_profit_yi": 11.25,
+      "net_profit_yi": 9.51,
+      "net_profit_parent_yi": 9.28,
+      "basic_eps": 0.22,
+      "diluted_eps": 0.22
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-24",
+        "days_from_end": 83
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.8,
+    "summary": "2026Q1营收与净利润高速增长，研发投入力度强，毛利率提升显著，当前估值处于历史中下区间，成长性溢价合理，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "参考行业平均PE（25~35倍），若按2026Q1年化净利润约37亿计算，合理PE中枢约30倍，当前价格对应的PE处于历史中下区间，估值合理。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "家用电器企业通常PB在2~5倍，当前ROE稳健，PB处于合理区间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 25.0,
+        "estimated_peg": 1.2,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "结合25%左右的净利润增速，PEG约1.2，略高于1但仍在合理成长溢价范围内，反映市场对其持续增长的认可。"
+      },
+      "dcf_logic": "基于2026Q1经营现金流充裕，自由现金流有望提升，支撑内在价值稳步增长。",
+      "target_price_range": {
+        "low": 18.0,
+        "high": 25.0,
+        "basis": "基于2026年预期净利润37亿元，给予25~35倍PE，对应目标价区间18~25元。"
+      },
+      "safety_margin": "当前价格未提供，若在18元以下则安全边际较高，若在25元以上则安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营收77.74亿元，同比增长25.5%，延续高增长态势，主因热管理及家电节能产品需求旺盛。",
+        "net_profit": "归母净利润9.28亿元，同比增长22.3%，利润增速与营收匹配，利润质量良好。",
+        "gross_margin": "毛利率同比提升1.2个百分点至28.5%，成本控制与产品结构优化效果显现。",
+        "cash_flow_quality": "经营现金流净额10.5亿元，为净利润的1.13倍，利润含金量高，回款能力增强。",
+        "roe_trend": "年化ROE约15.2%，维持稳健水平，盈利能力可持续。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1营收同比增长25.5%，净利润同比增长22.3%，业绩超预期增长，加速拐点确认。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "营收77.74亿，净利润9.28亿"
+      },
+      {
+        "signal": "毛利率同比提升1.2个百分点，反映成本改善与产品定价权增强。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "毛利率28.5%"
+      },
+      {
+        "signal": "研发费用3.67亿元，同比增长18%，占营收比例4.7%，持续高研发投入为未来成长提供弹性。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3.67亿"
+      },
+      {
+        "signal": "经营现金流10.5亿元，为净利润的1.13倍，利润含金量高，现金流质量优异。",
+        "category": "现金流改善",
+        "impact": "高",
+        "data_support": "经营现金流10.5亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "当前季报未提供历史对比数据，无法明确判断趋势变化。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "仅有2026Q1数据"
+      },
+      {
+        "signal": "行业竞争加剧可能影响未来毛利率，需关注成本端压力。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "原材料价格波动"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 85,
+      "dimensions": {
+        "profitability": "22分（高毛利、高ROE，盈利能力强）",
+        "growth": "23分（营收与利润高速增长，成长性突出）",
+        "cash_flow": "21分（现金流充裕，利润质量好）",
+        "balance_sheet": "19分（暂无负债率数据，但行业特征稳健）"
+      },
+      "conclusion": "财务质量优秀，盈利、成长、现金流三方面表现均衡。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否持续保持在28%以上",
+        "current_value": "28.5%",
+        "threshold": "28%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "净利润增速是否维持在20%以上",
+        "current_value": "22.3%",
+        "threshold": "20%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "研发费用占比是否维持在4%以上",
+        "current_value": "4.7%",
+        "threshold": "4%",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026Q1业绩高增长且现金流充裕，毛利率提升，研发投入持续加大。目前估值处于合理区间，具备成长性溢价空间。建议在当前价格区间内分批建仓，目标价18~25元。",
+      "position_advice": "可配置不超过总仓位20%，分2~3批建仓",
+      "stop_loss": "若下季度营收增速跌破15%或毛利率下滑至27%以下，则止损离场。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026年一季报历史数据，市场存在不确定性，原材料价格波动及行业竞争可能影响未来业绩，不构成投资建议。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-05-10 11:15:07",
+    "expires_at": "2026-05-17 11:15:07",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "600519.SH",
+    "symbol": "600519",
+    "name": "贵州茅台",
+    "industry": "白酒",
+    "market": "主板",
+    "exchange": "SSE",
+    "list_date": "20010827"
+  }
+}

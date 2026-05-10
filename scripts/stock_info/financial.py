@@ -623,6 +623,8 @@ if __name__ == "__main__":
     print("="*70)
     result2 = get_complete_financial_report('601318.SH', use_cache=True, cache_days=7)
 
+    print(result2)
+
     # 查看缓存信息
     print("\n" + "="*70)
     print("示例3：查看缓存信息")

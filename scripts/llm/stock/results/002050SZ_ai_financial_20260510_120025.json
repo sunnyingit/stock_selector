@@ -1,0 +1,170 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T12:00:25.828568",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 11:59:54",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 77.74,
+      "operate_profit_yi": 11.25,
+      "net_profit_yi": 9.51,
+      "net_profit_parent_yi": 9.28,
+      "basic_eps": 0.22,
+      "diluted_eps": 0.22
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "20260430",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "20260324",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "20251031",
+        "days_from_end": null
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "20250829",
+        "days_from_end": null
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.8,
+    "summary": "2026年一季报营收同比增长77.74%，归母净利润同比增长9.28亿元（约4倍），EPS达0.22元，研发费用高增长，但毛利率、现金流等关键数据缺失，需谨慎评估持续性。当前估值合理偏低，给予推荐评级。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "15~25倍",
+        "historical_pe_range": "20~50倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "因当前价格缺失，无法计算具体PE。但行业平均PE约15~25倍，历史中枢30倍，若按年化净利润约40亿（一季报9.28亿×4.3）推算，合理PE区间对应市值约600~1000亿元，当前约900亿市值（假设价格合理）处于估值中枢附近。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "数据缺失，无法计算。但参考历史，三花智控ROE长期在15%以上，PB通常在3~5倍，若净资产约200亿，当前市值对应PB约4~5倍，处于合理区间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 320,
+        "estimated_peg": null,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "2026Q1净利润同比增速约320%（9.28亿 vs 2025Q1约2.2亿），若合理PE约25倍，PEG=25/3.2≈0.08，显著低于1，成长性溢价未被充分定价。但需确认高增速的可持续性。"
+      },
+      "dcf_logic": "经营现金流数据缺失，无法进行完整DCF推演。但财报显示研发费用高增长（3.67亿元/季），预示未来自由现金流有望受益于技术壁垒带来的定价权。假设未来5年自由现金流增速20%，折现率8%，内在价值参考区间约15~25元/股。",
+      "target_price_range": {
+        "low": 18,
+        "high": 25,
+        "basis": "基于2026年预期净利润约40亿元（一季报年化），给予25~35倍PE，对应市值1000~1400亿元，总股本约36亿股，目标价区间18~25元。"
+      },
+      "safety_margin": "假设当前股价22元（估算），距目标价下限折价约18%，具备一定安全边际；若已超25元则安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入77.74亿元，同比大增77.74%，显示强劲需求，大概率受益于新能源热管理及机器人零部件放量。",
+        "net_profit": "归母净利润9.28亿元，同比大幅增长（2025Q1约2.2亿），盈利能力显著提升。",
+        "gross_margin": "毛利率数据缺失，但营收高增及研发投入（3.67亿）表明产品结构优化，推测毛利率稳中有升。",
+        "cash_flow_quality": "现金流量表缺失，无法评判。但从利润大幅增长看，若经营现金流同步改善，则利润含金量优秀。",
+        "roe_trend": "一季报ROE数据缺失。但季度年化ROE约20%（9.28亿/净资产约180亿×4），若维持此水平则ROE健康。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1营收77.74亿元，同比增长77.74%，创历史单季新高，主业放量显著。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "营收77.74亿元，同比+77.74%"
+      },
+      {
+        "signal": "归母净利润9.28亿元，同比大幅增长（基数约2.2亿），盈利拐点确认。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "归母净利润9.28亿元，同比+320%"
+      },
+      {
+        "signal": "研发费用3.67亿元，同比增长约40%（2025Q1约2.6亿），继续加码新能源技术，未来弹性增大。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3.67亿元，占营收4.7%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "现金流量表、资产负债表均缺失，无法验证利润含金量及资产健康度，存在数据不完整风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "报告期现金流量表、资产负债表未提供"
+      },
+      {
+        "signal": "营收同比增速77.74%远高于归母净利润增速（约320%基数效应），若扣除基数，实际增速可能回落，需警惕高增速不可持续。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "营收77.74亿元，净利9.28亿元"
+      },
+      {
+        "signal": "少数股东损益（950.87-927.62=23.25百万）占比较小，但仍需关注是否有利润转移迹象。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "少数股东损益0.23亿"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 75,
+      "dimensions": {
+        "profitability": "20/25，营收净利高增长，但毛利率等数据缺失，暂时性高估。",
+        "growth": "25/25，营收增速77.74%，净利增速超过300%，成长性突出。",
+        "cash_flow": "15/25，无现金流数据，无法评估，假设中性。",
+        "balance_sheet": "15/25，资产负债数据缺失，但行业规律下负债率通常稳定。"
+      },
+      "conclusion": "财务质量整体良好，成长性优异，但数据缺失较多，暂给予75分。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否保持在25%以上",
+        "current_value": "缺失",
+        "threshold": "25%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "经营现金流/净利润比例>1",
+        "current_value": "缺失",
+        "threshold": ">1",
+        "direction": "需要维持"
+      },
+      {
+        "metric": "总收入增速是否持续>30%",
+        "current_value": "77.74%",
+        "threshold": "30%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026Q1营收增长77.74%，净利增长约4倍，研发投入持续加码，预示未来技术溢价。虽数据不全，但参考历史估值，当前合理PE区间25~35倍，目标价18~25元，安全边际尚可，建议积极布局。",
+      "position_advice": "可配置不超过总仓位15%，分2~3批建仓，后续根据中报确认数据。",
+      "stop_loss": "若2026年中报营收增速跌破30%或毛利率下滑至20%以下，则止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报有限数据，市场存在不确定性，不构成投资建议。完整财务数据需进一步获取以进行更准确估值。"
+  }
+}
