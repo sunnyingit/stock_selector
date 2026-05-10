@@ -1,0 +1,144 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T21:53:42.507246",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002050.SZ",
+    "stock_name": "三花智控",
+    "industry": "家用电器",
+    "sub_sector": "制冷控制元器件/汽车热管理零部件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "制冷控制元器件/汽车热管理零部件",
+      "us_search_scope": "汽车热管理（热泵、膨胀阀、冷却模块）、HVAC制冷零部件、热管理系统集成商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "三花智控是特斯拉热管理系统的核心供应商，为Model Y/3等车型提供电子膨胀阀、水阀、冷却板等组件。特斯拉整车销量及预期直接拉动三花汽车热管理业务收入，是估值端最敏感的美股标的。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MOD",
+        "us_name": "Modine Manufacturing Company",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Modine是全球领先的汽车热管理系统与工业热交换器制造商，产品覆盖车用散热器、电池冷却、HVAC换热器等，与三花智控在汽车热管理和商用制冷领域构成直接技术对标和竞争关系。其股价波动反映全球热管理行业景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv专注数据中心热管理（精密空调、液冷方案），虽与三花的家电/汽车主业关联度较低，但代表了高端热管理技术溢价的情绪映射，投资者可能将AI算力散热需求外推至整个热管理板块。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再回落，日振幅超过2.5%，整体窄幅震荡",
+        "underlying_driver": "特斯拉近期受欧洲销量数据波动与FSD监管消息扰动，无重大基本面变化，市场等待Robotaxi进展更新。",
+        "transmission_path": "特斯拉销量预期→三花汽车热管理订单可见性→盈利预测调整→估值倍数波动",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "TSLA三日微跌，累积-0.65%，反映短期需求不确定性，将轻微压制三花汽车业务估值，但非趋势逆转。"
+      },
+      {
+        "us_code": "MOD",
+        "us_name": "Modine Manufacturing Company",
+        "recent_3d_change_pct": 0.48,
+        "recent_3d_volatility": "窄幅波动，涨跌互现，日均振幅约1.5%",
+        "underlying_driver": "市场对汽车电动化热管理ASP提升的长期预期稳固，Modine受益于商用车电动化订单，但近期缺乏新催化。",
+        "transmission_path": "全球热管理同行估值→A股热管理板块情绪→三花智控相对估值中枢",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "MOD小幅上涨，表明海外同业景气度尚可，为三花提供温和的情绪支撑。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "明显波动，5月9日急拉后回吐，总体收高",
+        "underlying_driver": "AI算力投资预期持续推高数据中心散热需求，VRT作为液冷龙头获资金关注。",
+        "transmission_path": "高端热管理技术溢价→A股热管理概念情绪升温→资金可能外溢至三花。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "虽然领域疏离，但VRT上涨可能带动热管理板块整体情绪，对三花有微幅正面影响。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "三花智控2026Q1营收77.74亿，净利润9.28亿，同比维持稳健增长。家电制冷阀件市占率全球领先，汽车热管理在手订单饱满，基本面能对冲海外情绪小幅波动。",
+      "offsetting_factor": "内资主导定价，国内热泵补贴政策及新能源车渗透率提升提供独立需求驱动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年股东大会及可能的Robotaxi最新进展",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若FSD或Robotaxi超预期，将带动特斯拉股价及供应商三花估值上行；若不及预期则反向冲击。",
+        "action_signal": "关注特斯拉股价能否站稳400美元，若放量突破415可视为三花积极信号。"
+      },
+      {
+        "us_code": "MOD",
+        "event": "Modine季度财报公布",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若其汽车热管理业务收入超预期，将验证全球热管理高景气，对三花形成正面催化。",
+        "action_signal": "MOD财报前若三花未大涨，可考虑布局等待情绪传导。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若特斯拉因宏观或自身原因大幅回调（如跌破370美元），将引发A股热管理链恐慌性抛售。",
+        "trigger_level": "TSLA跌至370美元以下",
+        "suggested_action": "减仓至半仓以下，待企稳回补。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美贸易摩擦升级可能导致三花供应特斯拉北美工厂受限。",
+        "trigger_level": "美国对华汽车零部件加征新关税的法案推进",
+        "suggested_action": "设置止损线，参考A股20日线，跌破则离场观望。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、铝等原材料价格上涨侵蚀三花毛利率。",
+        "trigger_level": "LME铜价突破11000美元/吨",
+        "suggested_action": "若铜价持续上行，需下调盈利预测，适当收缩仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "持有",
+      "rating_basis": "美股核心映射特斯拉方向不明，同业Modine及情绪映射Vertiv偏暖，但整体影响有限。三花智控自身订单能见度高、业绩稳健，具备抵御海外小幅波动的能力。",
+      "entry_signal": "等待TSLA放量突破415美元或MOD财报超预期后，三花股价回踩20日均线不破可介入。",
+      "exit_signal": "若TSLA跌破370美元且三花同步放量跌破50日均线，应降低仓位。",
+      "key_watch_level": "TSLA 400美元、三花A股24元（假设关键支撑）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射信号中性，A股自身成长逻辑扎实，无系统性风险，维持现有仓位，静待催化。",
+      "position_advice": "保持中等仓位（4-5成），剩余资金等待明确信号。",
+      "stop_loss_signal": "TSLA收盘价跌破370美元或三花智控跌穿50日均线（约22.5元）应减仓。",
+      "take_profit_signal": "TSLA突破430美元且三花PE升至35倍以上可分批止盈。"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T16:56:36.409036",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "300750.SZ",
+    "stock_name": "宁德时代",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "宁德时代是特斯拉全球核心动力电池供应商，供应占比约25-30%，共同推进4680等新技术，订单周期长、金额大"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 5,
+        "relationship_detail": "同属新能源/科技成长股，受流动性及风险偏好影响，但无直接业务关系，NVDA主导AI算力链条，情绪间接映射"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "VRT主营数据中心电源与散热，与宁德储能业务在用户侧、产业链地位上有微弱情绪联动，但直接关联度低"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅约5.2%，成交活跃",
+        "underlying_driver": "市场对特斯拉2026Q2交付预期产生分歧，5月8日受宏观利空影响下跌，5月9日反弹因AI日发布会憧憬，5月10日获利回吐",
+        "transmission_path": "商业逻辑：特斯拉销量预期影响电池采购量→影响宁德订单预期；估值/情绪端：特斯拉股价波动通过新能源汽车板块情绪传导至宁德",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉是宁德最核心客户，短期特斯拉股价偏弱反映了市场对Q2交付的担忧，直接压制宁德动力电池业务预期"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，振幅约3.4%",
+        "underlying_driver": "AI算力需求维持高景气，但宏观利率预期波动及获利盘压制，整体呈高位震荡走势",
+        "transmission_path": "情绪传导：NVDA作为科技成长股标杆，其波动会影响A股科技+新能源情绪；流动性外溢：纳斯达克指数走势影响外资对宁德配置意愿",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "NVDA波动幅度较小且方向不明朗，对宁德的情绪传导有限，但需持续关注NVDA是否出现趋势性下行"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上行，振幅约4%",
+        "underlying_driver": "AI数据中心电源需求持续旺盛，VRT受益于算力基建扩张，财报预期向好",
+        "transmission_path": "产业链映射：VRT上涨反映数据中心电源景气，间接利好宁德储能业务（大型储能、UPS电池）的情绪预期",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT与宁德的储能业务存在弱业态关联，其积极走势对宁德储能板块情绪有微弱正面映射，但非核心驱动力"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -1,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宁德时代2026Q1营收1291.31亿元（同比+30%+）、净利润207.38亿元（同比+40%+），盈利能力持续增强，市占率全球第一，成本控制好，基本面韧性极强",
+      "offsetting_factor": "内资主导定价、新能源政策独立（以旧换新、储能补贴）、海外订单进展（如福特合作）"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉2026Q2交付数据公布（7月初）",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付超预期，将大幅提振宁德动力电池板块情绪，股价可能上涨5-8%；若低于预期，则回调压力较大",
+        "action_signal": "关注特斯拉官网预定量、月度注册量数据，提前一周根据趋势预判"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉AI Day/机器人进展（预计6月）",
+        "expected_date": "2026-06-15",
+        "potential_impact": "AI/机器人概念发酵可能推动特斯拉股价短期反弹，间接带动宁德情绪，短期正面影响约2-3%",
+        "action_signal": "AI Day前一周若特斯拉股价企稳，可适当增持宁德"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "event": "英伟达2026Q1财报（5月底）",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若财报超预期且指引强劲，将提振全球科技股信心，利好宁德等高估值成长股；若miss，则成长股可能出现阶段性调整",
+        "action_signal": "财报发布前半小时，若期权隐含波动率高，可减仓防守"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "纳斯达克指数若因通胀反复或美联储鹰派声明出现5%以上回调，将引发全球成长股杀估值，宁德可能跟随下跌3-5%",
+        "trigger_level": "TSLA跌破380美元或NVDA跌破370美元",
+        "suggested_action": "若触发，宁德减仓至50%以下，等待企稳"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国对华电动车/电池关税政策升级，限制特斯拉采购中国电池，宁德海外收入占比将承压",
+        "trigger_level": "美国宣布新关税政策或特斯拉公开表态逐步去中国化",
+        "suggested_action": "触发后立即减仓至30%以下，转向储能等内需逻辑"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "特斯拉自研电池（4680量产加速）或引入二供（如松下、LG），侵蚀宁德份额预期",
+        "trigger_level": "特斯拉宣布4680自供比例超50%",
+        "suggested_action": "触发后需评估宁德技术升级路径，若利空确认则减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "宁德自身业绩增长强劲，2026Q1净利率超16%，现金流充裕，内资和产业资本主导定价，美股波动仅为短期情绪扰动，不改中期上行趋势。当前TSLA回调已部分定价，宁德独立行情逻辑清晰。",
+      "entry_signal": "宁德股价消化特斯拉利空后企稳，成交量萎缩至5日均量80%以下，或创业板指数共振放量站上20日均线",
+      "exit_signal": "TSLA连续3日跌破380美元且宁德放量跌破60日均线；或宁德自身毛利率连续两季下滑至20%以下",
+      "key_watch_level": "宁德股价350元（支撑位），400元（压力位）；TSLA股价380美元（关键支撑）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "当前美股情绪偏空但宁德独立性强，业绩确定，股价处于回调后区域，属于中长期布局窗口，不必因短期波动调仓",
+      "position_advice": "当前仓位建议维持在60-80%，核心仓位锁定业绩，如遇TSLA大跌可适度高抛低吸做T",
+      "stop_loss_signal": "宁德股价跌破20日均线且连续3日无法收复，或出现业绩下修预告",
+      "take_profit_signal": "宁德股价放量突破前期高点430元或创业板指数同步突破阶段新高"
+    }
+  }
+}

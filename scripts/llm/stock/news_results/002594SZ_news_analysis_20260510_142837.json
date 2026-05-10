@@ -1,0 +1,220 @@
+{
+  "ts_code": "002594.SZ",
+  "stock_name": "比亚迪",
+  "generated_at": "2026-05-10T14:28:37.723465",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "06:30:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "confidence": 0.75,
+    "bullish_count": 5,
+    "bearish_count": 2,
+    "neutral_count": 13,
+    "sentiment_score": {
+      "bullish_weighted_score": 17,
+      "bearish_weighted_score": 5,
+      "net_score": 12,
+      "bull_bear_ratio": "3.4:1"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "expected_range_pct": "+3%~+8%",
+      "max_upside_pct": 8,
+      "max_downside_pct": 3,
+      "risk_reward_ratio": "1:2.7",
+      "time_window": "T+1~T+3短线冲击为主，中线需关注销量持续性和承压的账本",
+      "limit_up_probability_pct": 10,
+      "limit_down_probability_pct": 5
+    },
+    "summary": "偏多：领汇e9新车上市+闪充技术亮点+神州租车10万台大单构成密集利好，海外销量创历史新高亦增强信心，但行业竞争加剧、财务阶段性承压及辟谣扰动形成一定对冲。预期短线股价温和上涨3%~8%，但需警惕获利了结压力。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "被国内最大租车平台看中！比亚迪再获10万台大单",
+        "source": "手机新浪网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 04:11:39 GMT",
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+3%~+8%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "神州租车10万台采购框架协议是战略级大单，按平均单价15万元估算，合同总价值约150亿元，对应比亚迪2025年营收约7000亿的2%左右，虽非暴增但锁定未来1-2年销量，强化市场对销售增长的信心，短线提振明显。"
+      },
+      {
+        "rank": 2,
+        "title": "比亚迪4月销量32.11万辆，海外销量创历史新高",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 02:29:39 GMT",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "月度销量小幅增长，亮点是海外销量创新高，表明全球化战略持续见效。但数据已在官方公告后逐步消化，短期脉冲有限。"
+      },
+      {
+        "rank": 3,
+        "title": "闪充技术加持9分钟满血 比亚迪领汇e9上市：15.08万元起",
+        "source": "驱动之家",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 01:45:00 GMT",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "新车搭载闪充技术+第二代刀片电池，产品力提升，但属于常规产品迭代，市场已有预期。"
+      },
+      {
+        "rank": 4,
+        "title": "比亚迪、小鹏、广汽埃安、蔚来、特斯拉、极氪、零跑、理想，集体发声！",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 05:56:09 GMT",
+        "event_type": "监管",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "0%~-1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "AI模型误点名导致辟谣事件，属于虚惊一场，对股价基本无影响，但若持续发酵可能引发短期信心波动。"
+      },
+      {
+        "rank": 5,
+        "title": "一场豪赌！比亚迪账本阶段性承压",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Thu, 07 May 2026 10:12:00 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-1%~-3%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "分析指出公司为抢市场份额加大资本开支与补贴，财务压力阶段性上升，可能在后续季报中体现，对中线估值形成压制。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "神州租车10万台大订单，锁定未来销量约150亿元营收，增厚业绩确定性",
+        "领汇e9上市搭载闪充技术，提升产品竞争力和单车毛利",
+        "4月海外销量创历史新高，验证全球化扩张逻辑",
+        "比亚迪辟谣约谈传闻，短期消除不确定性"
+      ],
+      "negative_factors": [
+        "行业竞争加剧，华为鸿蒙等对手重回榜单，比亚迪优势缩水",
+        "账本阶段性承压，资本开支和补贴侵蚀利润，中线财务压力值得关注"
+      ],
+      "neutral_factors": [
+        "AI模型误点名辟谣事件对基本面无实质影响"
+      ],
+      "geopolitical_factors": [
+        "BBC报道‘没有美国市场亦能蓬勃发展’表明公司对国际业务有韧性，但美国关税等贸易摩擦仍为长期隐忧"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "神州租车10万台采购框架协议",
+          "领汇e9新车上市+闪充技术",
+          "4月销量创历史新高"
+        ],
+        "expected_price_move": "+3%~+8%，可能触及涨停但概率较低"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "账面承压的分析报告发酵",
+          "行业竞争格局变化"
+        ],
+        "expected_price_move": "0%~-5%，获利了结叠加利空消化，震荡偏弱"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "海外市场拓展持续",
+          "新能源汽车渗透率提升"
+        ],
+        "expected_price_move": "中长期仍看好，但需观察财务数据与竞争态势"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "财务压力超预期，成本端（补贴、研发、渠道）持续侵蚀利润",
+          "probability": "中",
+          "potential_impact_pct": 10,
+          "trigger_condition": "若二季度财报毛利率明显下滑"
+        },
+        {
+          "risk": "行业价格战加剧，单车利润进一步压缩",
+          "probability": "中",
+          "potential_impact_pct": 8,
+          "trigger_condition": "其他车企大幅降价促销"
+        }
+      ],
+      "tail_risk": "极端情况下，若全球经济衰退导致汽车需求骤降，股价可能回调20%以上，但概率较低"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急（可择机）",
+      "reason": "短期受10万大单、新车上市及销量数据利好推动，股价有上行动能；但账面承压与竞争加剧构成压制，建议已有仓位继续持有，未入场者不追高，等待回调支撑位介入。",
+      "entry_strategy": "未入场者建议在回调至5日均线附近（约前收盘价-3%）分批介入，止损设于-5%，目标+8%",
+      "position_size": "不超过总仓位15%，新能源板块中等配置",
+      "key_watch_points": [
+        "关注后续是否披露订单实际交付量",
+        "关注二季度季报发布时点及毛利率数据",
+        "关注行业价格竞争动态"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 14:27:56",
+      "news_time_range": "Fri, 10 Ap 至 Wed, 06 Ma"
+    }
+  }
+}

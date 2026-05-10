@@ -1,0 +1,302 @@
+{
+  "ts_code": "002385.SZ",
+  "stock_name": "大北农",
+  "generated_at": "2026-05-10T17:11:10.132211",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "大北农",
+    "ts_code": "002385.SZ",
+    "analysis_date": "2026-05-08",
+    "analysis_time": "12:00:00",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": true,
+      "event_type": "创始人、董事长邵根伙因病逝世",
+      "severity": "极端",
+      "expected_price_impact": "连续3~5个跌停，下跌30%~50%",
+      "detail": "邵根伙是公司灵魂人物、最大股东（持股约40%），其逝世触发控制权、治理及遗产继承重大不确定性。历史类似案例（如福耀玻璃曹德旺突发健康危机、恒瑞医药孙飘扬健康问题）均在消息公布后引发恐慌性抛售，多个跌停。",
+      "emergency_action": "持仓者次日开盘集合竞价无条件止损；未持仓者禁止抄底，等待股权与治理方案明朗。"
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "强烈看空",
+    "confidence": 0.95,
+    "bullish_count": 2,
+    "bearish_count": 10,
+    "neutral_count": 8,
+    "sentiment_score": {
+      "bullish_weighted_score": 6,
+      "bearish_weighted_score": 35,
+      "net_score": -29,
+      "bull_bear_ratio": "0.17:1"
+    },
+    "price_impact_forecast": {
+      "direction": "下跌",
+      "expected_range_pct": "-30%~-50%",
+      "max_upside_pct": 5,
+      "max_downside_pct": 50,
+      "risk_reward_ratio": "1:10（极端不利）",
+      "time_window": "T+1~T+3短线连续跌停，T+5~T+20中线取决于股权继承与治理方案，长期看基本面承压",
+      "limit_up_probability_pct": 0,
+      "limit_down_probability_pct": 90
+    },
+    "summary": "强烈看空：创始人邵根伙病逝是极端黑天鹅事件，叠加公司2025年亏损6.42亿、2026年Q1再亏1.75亿，基本面与治理双重恶化，预计连续3~5个跌停，下跌30%~50%，应立即止损。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "突发！大北农创始人、董事长逝世！",
+        "source": "证券时报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-02-04 08:00:00",
+        "event_type": "黑天鹅",
+        "sentiment": "利空",
+        "impact_level": "极端",
+        "impact_stars": "★★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-30%~-50%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "预计连续3~5个跌停",
+        "reason": "邵根伙是公司创始人、实控人及第一大股东（约40%股权），其逝世导致控制权悬空、遗产继承和战略延续性成谜。参考恒瑞医药孙飘扬2019年健康风波（股价3天跌15%）及福耀玻璃2015年曹德旺健康传闻（单日跌停），此类核心人物突发变故往往触发恐慌抛售，且公司近期业绩连续亏损，放大了负面冲击。"
+      },
+      {
+        "rank": 2,
+        "title": "大北农将易主莫云，原实控人巨额遗产分配方案确定",
+        "source": "中国基金报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-03-20 07:00:00",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-10%~-20%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险（但可能导致后续阴跌）",
+        "reason": "实控人遗产分配方案确定，公司未来控制权将移交给职业经理人莫云。管理层稳定性存疑，且遗产税、股权分散可能引发减持压力（参考康美药业马兴田事件后控制权真空导致市值腰斩）。"
+      },
+      {
+        "rank": 3,
+        "title": "大北农：2026年一季度亏损1.75亿元",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-01 10:08:14",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-5%~-10%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "连续亏损表明猪周期低位与存货减值压力，加重投资者对基本面恶化的担忧，尤其联合创始人逝世后，改善预期更弱。"
+      },
+      {
+        "rank": 4,
+        "title": "大北农(002385.SZ)2025年净利润为-6.42亿元，由盈转亏",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-24 07:00:00",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-5%~-10%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "由盈转亏确认行业周期底部，叠加公司成本控制与生物资产减值问题，进一步打击市场信心。"
+      },
+      {
+        "rank": 5,
+        "title": "大北农：融资净偿还96.37万元，融资余额7.21亿元",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-08 09:06:06",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "融资余额小幅波动，对股价无实质性影响。"
+      },
+      {
+        "rank": 6,
+        "title": "大北农启用飞书，“农”墨重彩绘数智新篇",
+        "source": "新华报业网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-07 06:55:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "日常数字化管理工具应用，对主业无实质影响。"
+      },
+      {
+        "rank": 7,
+        "title": "薪火相传！大北农励志奖学金、奖教金颁奖典礼举行",
+        "source": "华声在线",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-29 14:48:40",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "企业社会责任活动，不涉及核心业务。"
+      },
+      {
+        "rank": 8,
+        "title": "大北农集团总裁宋维平一行来校交流",
+        "source": "湖南大学新闻网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-03-09 07:00:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "产学研交流，无实质性落地订单或合作。"
+      },
+      {
+        "rank": 9,
+        "title": "【调研快报】大北农接待线上参与公司2025年度业绩说明会的投资者调研",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-08 04:04:55",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "常规投资者交流，无增量信息。"
+      },
+      {
+        "rank": 10,
+        "title": "大北农一周新播报",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-25 07:00:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "公司日常宣传，无实质性影响。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [],
+      "negative_factors": [
+        "创始人邵根伙逝世，控制权与治理面临重大不确定性，遗产分配与股权继承或导致减持压力",
+        "2025年由盈转亏，净亏损6.42亿元",
+        "2026年Q1继续亏损1.75亿元，猪价低迷与存货减值拖累",
+        "实控人遗产方案确定，易主莫云，管理层稳定性存疑"
+      ],
+      "neutral_factors": [
+        "启用飞书系统、奖学金颁发、校企交流等日常运营活动，对股价无实质影响"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "创始人逝世黑天鹅（2026-02-04）及后续易主公告（2026-03-20）仍未消化"
+        ],
+        "expected_price_move": "连续跌停，预计跌幅20%~30%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "遗产分配与公司控制权过渡细节公开"
+        ],
+        "expected_price_move": "继续下跌10%~20%，因股权不确定性"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "新管理层战略与业绩恢复情况"
+        ],
+        "expected_price_move": "若无实质改善，股价在低位震荡，猪周期上行或提供一定支撑"
+      }
+    },
+    "risk_assessment": {
+      "level": "极高",
+      "main_risks": [
+        {
+          "risk": "创始人逝世导致控制权真空，遗产继承引发股权纠纷或减持潮",
+          "probability": "高",
+          "potential_impact_pct": 40,
+          "trigger_condition": "遗产分配方案与表决权安排不透明"
+        },
+        {
+          "risk": "公司业绩持续亏损，猪价低迷时间超预期",
+          "probability": "中",
+          "potential_impact_pct": 20,
+          "trigger_condition": "猪价延续低位至2026下半年"
+        },
+        {
+          "risk": "新管理层（莫云）经营能力与战略方向不达预期",
+          "probability": "中",
+          "potential_impact_pct": 25,
+          "trigger_condition": "莫云上任后连续两个季度亏损或重大战略失误"
+        }
+      ],
+      "tail_risk": "极端情况下，若遗产纠纷导致实控权争夺，公司治理崩坏，股价可能腰斩以上；若大股东质押爆仓，进一步加剧下跌。"
+    },
+    "investment_suggestion": {
+      "action": "立即止损",
+      "urgency": "紧急（今日必须操作）",
+      "reason": "创始人逝世黑天鹅叠加连续亏损，存在连续跌停风险，持仓者应第一时间挂跌停价出逃；未持仓者切勿抄底，等待控制权方案及基本面明朗。",
+      "entry_strategy": "不介入",
+      "position_size": "0%",
+      "key_watch_points": [
+        "关注遗产继承与表决权安排公告",
+        "关注管理层对公司战略与亏损的回应",
+        "关注猪周期拐点信号（猪价企稳）"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 17:10:12",
+      "news_time_range": "Fri, 01 Ma 至 Wed, 29 Ap"
+    }
+  }
+}

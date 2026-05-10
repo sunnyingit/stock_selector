@@ -1,0 +1,318 @@
+{
+  "ts_code": "601689.SH",
+  "stock_name": "拓普集团",
+  "generated_at": "2026-05-10T13:56:34.935912",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "拓普集团",
+    "ts_code": "601689.SH",
+    "analysis_date": "2026-05-09",
+    "analysis_time": "15:00:00",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "confidence": 0.75,
+    "bullish_count": 4,
+    "bearish_count": 8,
+    "neutral_count": 8,
+    "sentiment_score": {
+      "bullish_weighted_score": 10,
+      "bearish_weighted_score": 18,
+      "net_score": -8,
+      "bull_bear_ratio": "1:1.8"
+    },
+    "price_impact_forecast": {
+      "direction": "下跌",
+      "expected_range_pct": "-5%~-12%",
+      "max_upside_pct": 8,
+      "max_downside_pct": 12,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+1~T+3短线承压，中线受业绩制约",
+      "limit_up_probability_pct": 5,
+      "limit_down_probability_pct": 10
+    },
+    "summary": "偏空：拓普集团绑定特斯拉但增收不增利，一季度净利润同比下滑2.42%，全年净利润下降7.38%，毛利率承压，股价近三个月跌幅不小；主力资金短期虽有净买入但持续性存疑。港股IPO虽提供融资预期但稀释风险，A+H上市及机器人/液冷概念给予一定支撑，但整体基本面疲弱，预期短线下跌5%~12%，建议观望或分批减持。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "图解财报：拓普集团全年归母净利润27.79亿元，同比减少7.38%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-5%~-10%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "2025年全年净利润同比下滑7.38%，反映公司盈利能力恶化。增收不增利趋势延续，压制估值中枢。类似情况如2024年部分汽车零部件股，业绩下滑后股价调整幅度在10%~20%之间。"
+      },
+      {
+        "rank": 2,
+        "title": "拓普集团：一季度归母净利润5.52亿元，同比下滑2.42%",
+        "source": "Jiemian.com",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Tue, 28 Apr 2026 16:52:00 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-3%~-8%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "一季度净利润同比下滑，与全年下滑趋势一致，显示公司业绩短期难有改善。市场对Q1财报敏感，利空公布后通常引发2~5个交易日调整。"
+      },
+      {
+        "rank": 3,
+        "title": "绑定特斯拉，增收不增利，拓普集团港股IPO靠什么撑估值？",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sat, 09 May 2026 06:23:43 GMT",
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-2%~-5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "文章质疑公司长期增长逻辑，增收不增利现象明显，港股IPO估值承压。此类质疑性报道在弱势行情中易引发抛压，短期市场情绪偏负面。"
+      },
+      {
+        "rank": 4,
+        "title": "拓普集团：第一季度净利润同比下降2.42%",
+        "source": "财联社",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Wed, 29 Apr 2026 07:46:44 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-2%~-5%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "与前述Q1财报新闻一致，重复确认，利空情绪叠加。"
+      },
+      {
+        "rank": 5,
+        "title": "拓普集团A+H：净利润毛利率承压明显，股价近三个月跌幅不小",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Thu, 23 Apr 2026 07:00:00 GMT",
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-2%~-5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "媒体对公司基本面的负面总结，强调毛利率和利润承压，股价已经先行下跌，进一步加固悲观预期。"
+      },
+      {
+        "rank": 6,
+        "title": "拓普集团（601689）4月28日主力资金净卖出2.17亿元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Wed, 29 Apr 2026 00:40:46 GMT",
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-1%~-3%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "主力资金大幅净卖出，短期市场资金面显示机构减仓意愿较强，与业绩下滑逻辑一致。"
+      },
+      {
+        "rank": 7,
+        "title": "“宁波首富”携拓普集团又又要IPO了！",
+        "source": "财富号",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Mon, 13 Apr 2026 07:00:00 GMT",
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-1%~-3%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "港股IPO可能稀释A股股东权益，且市场对公司高估值融资存疑，情绪面偏负面。"
+      },
+      {
+        "rank": 8,
+        "title": "拓普集团获得实用新型专利授权：“一种提高定子槽满率的结构”",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Thu, 07 May 2026 19:12:52 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "实用新型专利授权，技术储备正常更新，对短期基本面和股价影响有限。"
+      },
+      {
+        "rank": 9,
+        "title": "拓普集团（601689）5月8日主力资金净买入4.82亿元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 00:18:36 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+3%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "单日主力净买入较大，可能与超跌反弹或机构调仓有关，但持续性存疑，难以扭转基本面弱势。"
+      },
+      {
+        "rank": 10,
+        "title": "拓普集团新研发大楼全面启用",
+        "source": "盖世汽车社区",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Wed, 06 May 2026 01:25:40 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "研发大楼启用是长期战略投资，短期对业绩和股价无直接刺激。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "5月8日主力资金净买入4.82亿元，显示部分资金抄底意愿。",
+        "公司推进A+H两地上市，港股IPO有望拓宽融资渠道，提升国际影响力。",
+        "机器人+液冷概念接力车端成长，为公司未来增长提供想象空间。",
+        "新研发大楼全面启用，彰显公司对长期技术研发的投入决心。"
+      ],
+      "negative_factors": [
+        "2025全年净利润同比下降7.38%，2026一季度净利润同比下降2.42%，业绩持续下滑。",
+        "绑定特斯拉但增收不增利，毛利率承压，盈利能力恶化。",
+        "股价近三个月跌幅不小，媒体质疑港股IPO估值支撑不足。",
+        "4月28日主力资金净卖出2.17亿元，显示部分机构已减仓。"
+      ],
+      "neutral_factors": [
+        "公司无逾期担保，财务风险较低。",
+        "新研发大楼启用、专利授权等常规利好，实质性影响有限。",
+        "营业收入同比仍有增长（全年+11.21%，一季度+14.92%），但利润拖累估值。"
+      ],
+      "geopolitical_factors": [
+        "当前无直接关联地缘政治事件，但若中美贸易摩擦升级，特斯拉供应链可能受冲击，对公司业务构成间接风险。"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "媒体质疑文章（增收不增利）",
+          "Q1净利润下滑",
+          "主力资金净买入与净卖出并存"
+        ],
+        "expected_price_move": "-3%~-8%，止跌需依赖大盘或概念炒作"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "港股IPO进展",
+          "年报/季报后续市场消化",
+          "机器人/液冷催化"
+        ],
+        "expected_price_move": "-5%~-12%，若概念发酵可能反弹"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "特斯拉订单变化",
+          "公司新业务放量",
+          "港股IPO定价"
+        ],
+        "expected_price_move": "震荡偏弱，取决于业绩拐点"
+      }
+    },
+    "risk_assessment": {
+      "level": "高",
+      "main_risks": [
+        {
+          "risk": "业绩持续下滑风险：全年及一季度净利润同比下降，若趋势延续，估值将进一步下移。",
+          "probability": "高",
+          "potential_impact_pct": 15,
+          "trigger_condition": "后续季度财报继续走弱"
+        },
+        {
+          "risk": "港股IPO稀释风险：若港股发行价低于A股现价，可能引发A股估值下修。",
+          "probability": "中",
+          "potential_impact_pct": 10,
+          "trigger_condition": "港股IPO定价落地"
+        },
+        {
+          "risk": "特斯拉依赖风险：公司营收高度依赖特斯拉，若订单或价格调整，将直接冲击业绩。",
+          "probability": "中",
+          "potential_impact_pct": 20,
+          "trigger_condition": "特斯拉宣布降价或减少采购"
+        }
+      ],
+      "tail_risk": "若中美地缘冲突导致特斯拉在华业务受限，公司营收可能骤降，叠加利润下滑，股价存在再跌20%以上的风险。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前基本面疲弱（全年及一季度净利润同比下滑）、媒体质疑情绪浓厚，但概念（机器人/液冷）及A+H IPO仍提供一定支撑，建议持币观望，等待业绩拐点或明显催化信号。",
+      "entry_strategy": "若股价回调至前期低点附近且出现放量止跌，可轻仓试探，止损设在下方5%。",
+      "position_size": "不超过总仓位5%，高风险品种",
+      "key_watch_points": [
+        "关注后续财报能否出现净利润同比转正",
+        "关注港股IPO定价及市场反应",
+        "关注特斯拉订单动态以及机器人业务进展",
+        "关注主力资金流向变化"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 13:55:32",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 29 Ap"
+    }
+  }
+}

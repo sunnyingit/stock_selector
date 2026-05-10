@@ -1,0 +1,446 @@
+{
+  "ts_code": "002594.SZ",
+  "generated_at": "2026-05-10T18:40:05.681512",
+  "stock_name": "比亚迪",
+  "industry": "汽车整车",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 27.9561,
+    "pe_ttm": 33.1016,
+    "pb": 3.9321,
+    "total_mv": 9119.021004510001,
+    "circ_mv": 3487.3108227,
+    "dv_ratio": 1.3244,
+    "dv_ttm": 1.3244,
+    "turnover_rate": 1.0961,
+    "volume_ratio": 0.6,
+    "roe": 1.6464,
+    "roe_ttm": null,
+    "latest_price": 100.02,
+    "change": -0.44,
+    "pct_chg": -0.438,
+    "pre_close": 100.46,
+    "high_52w": 416.98,
+    "low_52w": 85.88,
+    "pct_from_high": -76.01323804499017,
+    "pct_from_low": 16.464834653004193,
+    "volume": 382157.5,
+    "amount": 3823821.998,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002594.SZ",
+      "name": "比亚迪",
+      "industry": "汽车整车",
+      "market": "主板"
+    },
+    "data_time": "2026-05-10 16:22:08",
+    "business": {
+      "description": "包含传统燃油汽车及新能源汽车在内的汽车业务,手机部件及组装业务,以及二次充电电池及新能源业务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 869622
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 100.02,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260420",
+          "open": 103.78,
+          "high": 103.95,
+          "low": 102.62,
+          "close": 102.91,
+          "vol": 383676.96,
+          "amount": 3957213.043
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260421",
+          "open": 102.91,
+          "high": 103.19,
+          "low": 101.33,
+          "close": 101.53,
+          "vol": 432257.69,
+          "amount": 4398233.495
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260422",
+          "open": 101.11,
+          "high": 102.38,
+          "low": 100.6,
+          "close": 101.62,
+          "vol": 343733.37,
+          "amount": 3485648.244
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260423",
+          "open": 101.57,
+          "high": 101.59,
+          "low": 99.01,
+          "close": 99.98,
+          "vol": 492163.75,
+          "amount": 4915554.212
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260424",
+          "open": 99.91,
+          "high": 99.91,
+          "low": 98.7,
+          "close": 99.46,
+          "vol": 337738.78,
+          "amount": 3348015.919
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260427",
+          "open": 100.0,
+          "high": 104.0,
+          "low": 99.88,
+          "close": 102.34,
+          "vol": 601670.2,
+          "amount": 6169037.082
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260428",
+          "open": 101.85,
+          "high": 103.3,
+          "low": 101.34,
+          "close": 101.48,
+          "vol": 361550.04,
+          "amount": 3687912.785
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260429",
+          "open": 101.47,
+          "high": 105.64,
+          "low": 101.0,
+          "close": 105.4,
+          "vol": 1056557.81,
+          "amount": 11021927.729
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260430",
+          "open": 104.54,
+          "high": 105.45,
+          "low": 102.37,
+          "close": 102.98,
+          "vol": 600978.53,
+          "amount": 6206126.903
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260506",
+          "open": 101.7,
+          "high": 101.89,
+          "low": 100.2,
+          "close": 100.75,
+          "vol": 670487.11,
+          "amount": 6746578.445
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260507",
+          "open": 101.05,
+          "high": 101.26,
+          "low": 100.01,
+          "close": 100.46,
+          "vol": 468845.96,
+          "amount": 4708289.851
+        },
+        {
+          "ts_code": "002594.SZ",
+          "trade_date": "20260508",
+          "open": 100.47,
+          "high": 101.0,
+          "low": 99.8,
+          "close": 100.02,
+          "vol": 382157.5,
+          "amount": 3823821.998
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 99.46,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 102.98,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 100.02,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "industry": "汽车整车",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "汽车业务",
+          "revenue_contribution": "约75%",
+          "characteristics": "以新能源汽车为主，覆盖乘用车、商用车，垂直整合产业链"
+        },
+        {
+          "name": "手机部件及组装",
+          "revenue_contribution": "约20%",
+          "characteristics": "为全球消费电子品牌提供金属/玻璃部件、整机组装，深度绑定大客户"
+        },
+        {
+          "name": "二次充电电池及新能源",
+          "revenue_contribution": "约5%",
+          "characteristics": "自产动力电池(刀片电池)、储能电池，同时为外部客户供货"
+        }
+      ],
+      "business_model": "B2C+B2G+B2B 混合垂直整合消费品+工业品供应商",
+      "market_rank": "国内新能源汽车龙头、全球新能源汽车前二",
+      "market_share_estimate": "国内新能源乘用车市占率~35%",
+      "brand_strength": "强",
+      "regional_coverage": "国内全覆盖，海外布局欧洲、东南亚、拉美、中东等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "刀片电池",
+          "description": "结构创新提升体积能量密度，通过针刺实验，安全性领先",
+          "patent_count": 200
+        },
+        {
+          "name": "DM-i超级混动",
+          "description": "以电为主的混动系统，亏电油耗低，有效缓解里程焦虑",
+          "patent_count": 150
+        },
+        {
+          "name": "e平台3.0/E平台4.0",
+          "description": "纯电专属平台，集成八合一电驱、热泵空调、CTB电池车身一体化",
+          "patent_count": 300
+        },
+        {
+          "name": "IGBT/SiC功率半导体",
+          "description": "自主研发车规级IGBT和SiC器件，实现电控核心器件自主可控",
+          "patent_count": 100
+        }
+      ],
+      "tech_independence": "核心三电(电池、电机、电控)及功率半导体全自研，垂直一体化",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "刀片电池安全性、DM-i混动效率、IGBT自供率方面均处行业第一梯队，研发投入强度高",
+      "rnd_personnel_ratio": "~15%",
+      "rnd_positioning": "远超传统车企，接近科技公司水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "个人",
+          "proportion_estimate": "约80%（汽车终端消费者）"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约15%（手机部件客户，如华为、小米、苹果组装业务）"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约5%（公交、出租、环卫等政府采购）"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "汽车订单随月度销售节奏滚动可预测；手机部件有季度/年度框架单",
+      "order_acquisition_mode": "渠道分销+直销+招投标+战略合作",
+      "repeat_purchase_rate": "汽车复购率高(品牌忠诚度强)",
+      "key_customers": [
+        "华为",
+        "小米",
+        "苹果(通过代工)",
+        "滴滴出行"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游锂、钴等矿产资源依赖外部采购；但电池正极、负极、电解液已部分自产或合资布局",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "核心产能(电池、整车)基本自给，但IGBT产能曾一度受限，近年扩产缓解",
+      "outsourcing_ratio": "约20%（部分低附加值零部件外协）",
+      "key_talent_dependence": "高度依赖王传福及核心技术高管，但团队稳定",
+      "ecosystem_dependence": "自建销售渠道、售后体系，对第三方平台依赖较低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "享受新能源汽车购置税减免、补贴",
+        "入选国家级专精特新'小巨人'企业(电池、半导体方向)",
+        "多次承担国家科技重大专项(如功率半导体、智能网联)",
+        "政府公共领域车辆电动化优先采购"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "新能源车是政策明确鼓励方向，目前无负面监管信号"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "王传福",
+      "pledge_ratio_estimate": "极低(<1%)",
+      "recent_trading": "实控人近半年未减持，高管近期无集中减持记录",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持新能源、垂直一体化战略，执行力强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "覆盖纯电、插混、混动多路线，不押注单一路径"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心部件高度自供，上游资源有长期合约及海外布局"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "手机部件组装业务高度依赖头部品牌，部分客户存在转移风险"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业政策鼓励，但需防范补贴退坡后的竞争加剧"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "行业人才竞争激烈，核心高管团队稳定，但中层人员存在被挖角可能"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "国内外专利诉讼偶发，但与竞争对手多和解，未构成实质性威胁"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日价格在98.7-105.64区间震荡，呈箱体整理形态",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "近期成交量未显著放大，市场交投随震荡缩量，观望情绪较浓",
+      "weekly_ma7_position": "交叉",
+      "weekly_ma7_detail": "周线价格围绕7周均线反复，短期均线粘合，方向待选择",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "无公开披露的近期增减持信息，内部人交易信号中性",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格区间震荡、量能温和、均线粘合，多空力量均衡"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "高端化车型(仰望、腾势)放量带动均价和毛利提升",
+        "timeline": "2026H2",
+        "probability": "高"
+      },
+      {
+        "catalyst": "海外市场(欧洲、东南亚)产能落地，全球化进入收获期",
+        "timeline": "2026-2027",
+        "probability": "中"
+      },
+      {
+        "catalyst": "智能化(高阶辅助驾驶、璇玑架构)量产落地，提升产品科技属性",
+        "timeline": "2026",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "业务基本盘稳固：新能源车市占率高、品牌认知度强",
+        "核心技术壁垒：刀片电池、DM-i混动、IGBT全自研，垂直一体化带来成本与交付优势"
+      ],
+      "top_risks": [
+        "行业竞争加剧：小米、华为等新势力及传统车企加大新能源攻势，价格战持续",
+        "海外市场政策不确定性：欧盟反补贴调查、美国关税等可能影响出海节奏"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "非财务层面公司治理稳定、技术领先、供应链自主可控、政策环境友好，是新能源汽车赛道确定性最高的龙头之一；短期股价震荡但基本面支撑强劲"
+    }
+  }
+}

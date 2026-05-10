@@ -1,0 +1,312 @@
+{
+  "ts_code": "000813.SZ",
+  "stock_name": "德展健康",
+  "generated_at": "2026-05-10T18:18:44.864921",
+  "raw_news_count": 27,
+  "ai_analysis": {
+    "stock_name": "德展健康",
+    "ts_code": "000813.SZ",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "10:00:00",
+    "total_news_count": 27,
+    "analyzed_news_count": 20,
+    "valid_news_count": 6,
+    "expired_news_count": 14,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "无当前时效内的黑天鹅事件。过去财务亏损和集采打击已被市场消化，且时效已过。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "当前时效内无重大白天鹅事件。研发投入增长为中长期趋势，非突发催化。",
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "基于T1~T2有效新闻：最新季报亏损扩大、主力资金持续净流出、融资净买入显示杠杆资金抄底但持续性存疑，综合信号偏空。已排除14条过期/重复新闻。",
+    "confidence": 0.65,
+    "bullish_count": 1,
+    "bearish_count": 3,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 2,
+      "bearish_weighted_score": 7,
+      "net_score": -5,
+      "bull_bear_ratio": "1:3.5",
+      "score_note": "仅计入T1~T2新闻（6条）。积极因素：融资净买入（★★） -1档后为轻微利好。消极因素：2026Q1亏损扩大（★★★）、资金净流出（★★×2）、2025年报亏损（★★★，已过期降级为不计）。"
+    },
+    "price_impact_forecast": {
+      "direction": "下跌",
+      "signal_strength": "偏空",
+      "reference_range_pct": "-2%~-6%（若大盘震荡或走弱，且无新增利好）",
+      "upside_condition": "消息面真空+大盘反弹+资金回流，或有大额增持/订单等未被报道的利好，则可能小幅反弹+1%~+3%",
+      "downside_condition": "持续亏损压制+主力撤离+存量博弈环境恶化，触发前提：大盘下行或医药板块整体走弱",
+      "max_upside_pct": 3,
+      "max_downside_pct": 6,
+      "risk_reward_ratio": "1:2~1:3",
+      "time_window": "T+0~T+3短线",
+      "limit_up_signal": "弱，概率极低。需突发事件如重组/大额订单且市场情绪逆转才可能触发，当前无此催化。",
+      "limit_down_signal": "弱，持续亏损是利空但已被预期，除非季报再暴雷或大盘暴跌，否则不易跌停。",
+      "key_uncertainty_factors": [
+        "大盘整体情绪及医药板块走势",
+        "主力资金流向反转可能性",
+        "公司是否发布利好对冲公告（如回购、增持）",
+        "融资资金是否持续增加并带动股价"
+      ]
+    },
+    "summary": "偏空（中等信号）：2026Q1亏损扩大（时效内）叠加主力资金持续净流出，短线承压信号较强，参考幅度-2%~-6%。若大盘走强或公司出利好，有弱反弹可能，但整体性价比不佳。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "德展健康一季度亏损扩大至3442万元 营收降0.7%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-25 07:00",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已15天，市场或已部分消化，但对基本面预期仍有压制，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "市场或已部分消化，若再次成为焦点，参考-2%~-4%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "2026Q1归母净亏3442万元，亏损同比扩大，营收微降0.7%，显示经营困境持续。时效T2，但市场已消化部分利空，降级后仍为中等冲击，制约股价反弹。"
+      },
+      {
+        "rank": 2,
+        "title": "股票行情快报：德展健康（000813）5月7日主力资金净卖出1120.25万元",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-07 12:58",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间在48小时内，尚未充分反映在股价，按原冲击力计算",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "主力资金流出数据为日频，独立反映当日交易行为",
+        "event_type": "资金面",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "反映当日主力撤离，短线额外压力-1%~-2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "主力单日净流出超千万，显示机构短线离场，信号偏空。时效T1，直接计入冲击。"
+      },
+      {
+        "rank": 3,
+        "title": "德展健康：融资净买入1290.91万元，融资余额3.12亿元",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-28 07:02",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已12天，市场或已消化，但融资数据反映短线资金情绪，降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金面",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "杠杆资金进场提供支撑，但已部分反映，预期影响<+2%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "融资净买入近1300万，显示有杠杆资金看多，但股价未明显上涨，说明抛压较重。时效T2降1档后为轻微利好，不足以扭转空头格局。"
+      },
+      {
+        "rank": 4,
+        "title": "股票行情快报：德展健康（000813）4月24日主力资金净卖出814.29万元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-25 07:00",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布已15天，市场或已消化，短线参考价值有限",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金面",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "过期单日资金数据，不计入当前评分。"
+      },
+      {
+        "rank": 5,
+        "title": "股票行情快报：德展健康（000813）4月21日主力资金净卖出371.37万元",
+        "source": "中金在线",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-22 00:00",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布已18天，市场或已消化，短线参考价值有限",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金面",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "过期单日资金数据，不计入当前评分。"
+      },
+      {
+        "rank": 6,
+        "title": "德展健康：2025年度内部控制评价报告",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-24 18:48",
+        "fetched_at": "2026-05-10 08:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布已16天，市场或已消化，且属于常规事项，冲击力降2档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "公司治理",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "常规内部控制评价报告，无异常表述，时效已过，不计入评分。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "融资净买入1290.91万元（时效T2，轻微利好，表明杠杆资金抄底意愿）"
+      ],
+      "negative_factors": [
+        "2026Q1亏损扩大至3442万元（时效T2，中等利空，压制基本面预期）",
+        "主力资金持续净流出（时效T1，近两日净流出超千万，短线抛压）"
+      ],
+      "neutral_factors": [
+        "2019~2025年多次主力资金流出报道（时效已过）",
+        "内部控制评价报告（常规事项）"
+      ],
+      "expired_factors": [
+        "德展健康2025年年报净利润-3.45亿元（T4，已过期，已被市场消化）",
+        "原控股股东股份冻结（T4，已过期）",
+        "历史集采降价冲击报道（T4，已过期）",
+        "姜杨当选董事长等公司治理新闻（T4）",
+        "2025年全年业绩预告（T4）",
+        "研发费占比超22%及双轮驱动（T3，但属中长期趋势，短期降效）"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "2026Q1亏损扩大（T2，已部分消化）",
+          "5月7日主力资金净流出1120万（T1，新增利空）"
+        ],
+        "signal": "偏空信号，若大盘无支撑，参考-2%~-4%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "公司是否会发布回购/增持等维稳公告",
+          "大盘及医药板块走势"
+        ],
+        "signal": "中性偏空，取决于后续消息及资金面"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "研发投入转化效果（T3，背景参考）",
+          "公司转型进展及新药/订单落地"
+        ],
+        "signal": "不确定性高，需持续跟踪"
+      }
+    },
+    "risk_assessment": {
+      "level": "高",
+      "main_risks": [
+        {
+          "risk": "基本面持续恶化，2025年巨亏后2026Q1亏损扩大，若半年报继续亏损，可能引发估值下杀",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "2026半年报亏损超预期或营收加速下滑"
+        },
+        {
+          "risk": "主力资金持续净流出，若大盘走弱，可能引发恐慌性抛售",
+          "signal": "偏空",
+          "potential_impact_pct": 8,
+          "trigger_condition": "大盘连续下跌或医药板块系统性回调"
+        }
+      ],
+      "tail_risk": "极端情景：公司出现债务违约或重大诉讼（当前无直接证据），可能触发-15%~-20%急跌。前提：突发利空叠加流动性枯竭。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急",
+      "reason": "当前T1~T2有效新闻偏空：季报亏损扩大+主力资金撤离，但均在预期内，无新黑天鹅。大盘与基本面均无明确催化，建议观望，等待半年报或重大事项公告后再决策。",
+      "entry_strategy": "不推荐介入。若股价在无新增利空下急跌-10%以上，可博弈超跌反弹，但需设-5%止损。",
+      "position_size": "0%（空仓）或极低仓位（<5%）试多，风险较大",
+      "key_watch_points": [
+        "公司是否发布回购/增持公告",
+        "2026年半年报预告",
+        "主力资金流向是否转为净流入",
+        "大盘及医药板块整体走势"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 18:17:35",
+      "news_time_range": "Fri, 24 Ap 至 Wed, 22 Ap"
+    }
+  }
+}

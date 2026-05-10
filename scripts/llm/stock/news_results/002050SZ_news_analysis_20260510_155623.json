@@ -1,0 +1,308 @@
+{
+  "ts_code": "002050.SZ",
+  "stock_name": "三花智控",
+  "generated_at": "2026-05-10T15:56:23.795640",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "analysis_date": "2026-05-09",
+    "analysis_time": "12:00:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "confidence": 0.75,
+    "bullish_count": 6,
+    "bearish_count": 4,
+    "neutral_count": 10,
+    "sentiment_score": {
+      "bullish_weighted_score": 12,
+      "bearish_weighted_score": 9,
+      "net_score": 3,
+      "bull_bear_ratio": "1.33:1"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "expected_range_pct": "+3%~+10%",
+      "max_upside_pct": 15,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:2",
+      "time_window": "T+1~T+3短线冲击为主，中线仍需观察基本面",
+      "limit_up_probability_pct": 20,
+      "limit_down_probability_pct": 5
+    },
+    "summary": "偏多：Q1业绩恢复正增长、汽车零部件超预期、液冷概念持续催化，叠加主力资金积极介入，短期股价有望惯性上攻+3%~+10%；但收购传闻反复否认、小摩下调目标价形成扰动，注意高位兑现风险。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "三花智控2026年Q1收入恢复正增长，汽车零部件业务表现超预期",
+        "source": "虎嗅",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-05-07 02:01:06",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+3%~+8%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "Q1收入恢复正增长且汽车零部件超预期，显示公司基本面改善，盈利韧性凸显，短期提振市场信心，预期股价有3%~8%上行空间。"
+      },
+      {
+        "rank": 2,
+        "title": "三花智控逆势吸金3亿股价新高",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-09 00:27:24",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "逆势吸金3亿且股价新高表明市场资金积极介入，技术面强势，短期惯性上攻概率大，但需警惕追高风险。"
+      },
+      {
+        "rank": 3,
+        "title": "最强年报后一季报“急刹车”：三花智控盈利韧性仍存，液冷放量对冲汽零压力",
+        "source": "时代财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-05-06 12:56:00",
+        "event_type": "财报",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+4%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "标题虽是‘急刹车’，但内容强调盈利韧性和液冷放量，对汽零压力的对冲，整体改善预期，偏正面但非极端。"
+      },
+      {
+        "rank": 4,
+        "title": "三花智控否认收购传闻",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-05-09 04:48:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-2%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "收购传闻反复被否认，短期或压制题材炒作热情，但对基本面无实质影响，股价波动有限。"
+      },
+      {
+        "rank": 5,
+        "title": "三花智控:目前上市公司暂无收购特斯拉、英伟达的想法",
+        "source": "新浪新闻_手机新浪网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-08 12:00:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "公司已多次否认，市场对此已有预期，因此冲击程度有限。"
+      },
+      {
+        "rank": 6,
+        "title": "小摩：降三花智控目标价至42港元 维持“增持”评级",
+        "source": "新浪财经",
+        "source_credibility": "官方公告",
+        "credibility_pct": 95,
+        "published": "2026-05-08 03:41:45",
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-2%~-5%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "小摩下调目标价至42港元（约38元人民币），较当前A股约40元有约5%下调空间，可能引发外资/机构短期减持压力，但维持‘增持’显示长期信心未变，冲击为短期扰动。"
+      },
+      {
+        "rank": 7,
+        "title": "股票行情快报：三花智控（002050）5月7日主力资金净买入8.68亿元",
+        "source": "证券之星",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-05-07 13:36:08",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "主力单日净买入8.68亿元显示大资金积极建仓，短期做多动能充足，通常预示后续延续涨势。"
+      },
+      {
+        "rank": 8,
+        "title": "三花智控5月8日盘中涨幅达5%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-08 02:26:00",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "盘中涨幅达5%反映短期市场情绪亢奋，但仅为结果性信息，指导意义有限。"
+      },
+      {
+        "rank": 9,
+        "title": "三花智控：2025年净利润40.63亿元 同比增长31.1% 拟每股派息0.28元",
+        "source": "东方财富",
+        "source_credibility": "官方公告",
+        "credibility_pct": 95,
+        "published": "2026-04-30 04:14:25",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "年报业绩符合预期且分红平稳，但市场已充分消化，短期催化有限。"
+      },
+      {
+        "rank": 10,
+        "title": "三花智控：如何成为机器人关节核心供应商",
+        "source": "电子工程专辑",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-02-27 08:00:00",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "1个月以上长线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "机器人关节核心供应商身份是长期逻辑，当前情绪缓和，短期催化有限。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "Q1收入恢复正增长，汽车零部件超预期，盈利韧性凸显",
+        "5月7日主力资金净买入8.68亿元，资金积极看多",
+        "液冷概念持续放量，对冲汽零压力，第二成长曲线加速"
+      ],
+      "negative_factors": [
+        "小摩下调目标价至42港元，按A股溢价可能有-5%空间",
+        "收购特斯拉/英伟达传闻多次否认，题材炒作降温",
+        "前期涨幅较大，面临获利回吐压力"
+      ],
+      "neutral_factors": [
+        "Q1业绩符合市场预期，中金维持‘跑赢行业’评级",
+        "年报利润增长31.1%但已充分反应，短期缺乏新刺激"
+      ],
+      "geopolitical_factors": [
+        "暂无显著地缘政治关联"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "Q1业绩超预期",
+          "主力资金大额买入",
+          "小摩下调目标价"
+        ],
+        "expected_price_move": "+3%~+10%，可能盘中触及涨停，但需关注高位压力"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "后续订单/液冷业务进展",
+          "机构调研/评级调整",
+          "板块（机器人/液冷）轮动节奏"
+        ],
+        "expected_price_move": "冲高回落，区间+5%~+15%"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "机器人关节供应商长期逻辑",
+          "全球新能源车/储能需求变化",
+          "行业周期波动"
+        ],
+        "expected_price_move": "中长期维持震荡上行，中枢逐步抬高"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "前期涨幅过大，获利盘涌出",
+          "probability": "中",
+          "potential_impact_pct": 10,
+          "trigger_condition": "次日冲高后量能不足"
+        },
+        {
+          "risk": "小摩下调目标价引发外资减持",
+          "probability": "中",
+          "potential_impact_pct": 5,
+          "trigger_condition": "外资连续净卖出"
+        }
+      ],
+      "tail_risk": "若Q2业绩低于预期或液冷放量不及预期，估值可能面临双杀，回调幅度可达20%以上。"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急（可择机）",
+      "reason": "Q1业绩超预期且主力资金积极介入，短期仍有向上空间，但收购传闻消退及目标价下调带来不确定性，建议持股待涨，而非追高加仓。",
+      "entry_strategy": "已有仓位持有，未持仓者可在回调至5日线附近分步介入，止损设在10日均线下方。",
+      "position_size": "不超过总仓位15%，汽车零部件+液冷双主线配置",
+      "key_watch_points": [
+        "关注后续Q2业绩指引及液冷业务订单",
+        "收购传闻是否再度出现或实锤（低概率但需防范）",
+        "机构目标价是否进一步调整"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 15:55:21",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 15 Oc"
+    }
+  }
+}

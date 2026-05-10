@@ -1,0 +1,95 @@
+{
+  "ts_code": "601208.SH",
+  "generated_at": "2026-05-10T18:08:35.644153",
+  "stock_name": "东材科技",
+  "industry": "化工原料",
+  "ai_analysis": {
+    "stock_code": "601208.SH",
+    "stock_name": "东材科技",
+    "industry": "化工原料",
+    "sub_sector": "电工绝缘材料/光学膜/电子树脂",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电工绝缘材料、光学膜、电子树脂（特种化工材料）",
+      "us_search_scope": "美国特种化工材料、电子材料（电子树脂、聚酰亚胺、光学膜）、电力设备绝缘材料龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "Vertiv是数据中心电力及热管理设备龙头，是东材科技（主营电工绝缘材料、电子树脂）的核心下游客户之一。东材科技生产的绝缘树脂、层压制品直接应用于Vertiv的变压器、UPS、开关柜等电力电子设备中。数据中心建设景气度通过Vertiv订单传导至东材科技材料需求，属于强直接映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅上涨，波动温和，量能平稳",
+        "underlying_driver": "受数据中心资本开支预期乐观、AI算力投资持续增长的支撑，Vertiv作为电力基础设施龙头走势稳健。",
+        "transmission_path": "商业逻辑：东材科技→下游电力/电子设备制造商（含Vertiv）→数据中心/AI建设需求。VRT上涨反映下游景气度提升，利好东材科技订单展望。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT为东材科技核心客户，其稳健上涨支撑东材科技需求预期，但非直接同向涨幅联动，影响幅度中等。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "Vertiv (VRT)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "东材科技2026Q1营收14.44亿元、净利润1.87亿元，经营基本面良好，但环比趋势不明朗，自身独立行情能力中等。",
+      "offsetting_factor": "国内特高压、新能源车、国产替代政策可部分对冲外部波动；内资机构配置较为稳定。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "event": "Vertiv发布下一季度财报及订单指引",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若订单增长超预期，将正面提振东材科技股价；反之则负面。",
+        "action_signal": "关注Vertiv订单数据及管理层对数据中心建设的展望。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT因数据中心投资放缓而大幅回调，东材科技可能跟跌。",
+        "trigger_level": "VRT跌破120美元",
+        "suggested_action": "减仓东材科技，规避传导下跌。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "上游化工原料（如环氧树脂、双酚A）价格大幅上涨将侵蚀东材科技利润。",
+        "trigger_level": "环氧树脂价格月涨幅超过10%",
+        "suggested_action": "减仓或降低仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的VRT短期走势偏多，但涨幅温和，传导强度中等；东材科技自身基本面稳健但无明显上行催化，建议观望等待更明确信号。",
+      "entry_signal": "VRT持续站稳130美元上方，且东材科技成交量放大突破前期平台。",
+      "exit_signal": "VRT跌破120美元，或东材科技单日放量下跌超3%。",
+      "key_watch_level": "VRT 120~130美元区间；东材科技12~13元区间。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏正面但力度不强，A股自身无独立催化，不建议追涨。",
+      "position_advice": "轻仓持有（不超过总仓位10%）",
+      "stop_loss_signal": "东材科技收盘跌破11.5元",
+      "take_profit_signal": "东材科技放量突破14元"
+    }
+  }
+}

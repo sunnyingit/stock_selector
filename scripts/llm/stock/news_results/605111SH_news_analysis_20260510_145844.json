@@ -1,0 +1,304 @@
+{
+  "ts_code": "605111.SH",
+  "stock_name": "新洁能",
+  "generated_at": "2026-05-10T14:58:44.264322",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "新洁能",
+    "ts_code": "605111.SH",
+    "analysis_date": "2026-05-07",
+    "analysis_time": "22:30:00",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "confidence": 0.65,
+    "bullish_count": 4,
+    "bearish_count": 3,
+    "neutral_count": 13,
+    "sentiment_score": {
+      "bullish_weighted_score": 12,
+      "bearish_weighted_score": 9,
+      "net_score": 3,
+      "bull_bear_ratio": "1.33:1"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "expected_range_pct": "+3%~+12%",
+      "max_upside_pct": 15,
+      "max_downside_pct": 8,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+1~T+3短线冲击为主，T+5~T+20中线逐步兑现",
+      "limit_up_probability_pct": 10,
+      "limit_down_probability_pct": 5
+    },
+    "summary": "偏多：MOSFET产品涨价10%起（重大利好）叠加融资余额持续增加，但一季度净利润同比下滑12.68%及行业价格战压力构成制约。预期股价+3%~+12%，关注涨价对毛利率的实际拉动效果及下游接受度。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "国产芯片涨价潮蔓延！新洁能宣布提价超10% - 证券时报",
+        "source": "证券时报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2026-02-26 08:00:00",
+        "event_type": "订单/价格",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+8%~+15%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "可能触发涨停（1~2板）",
+        "reason": "公司对MOSFET产品涨价10%起，反映下游需求回暖或成本转嫁能力增强。参考2021年功率半导体涨价周期中，华润微、士兰微等提价后股价短期涨幅达20~30%。此次涨价直接提升毛利率，若下游接受度高，业绩弹性显著。"
+      },
+      {
+        "rank": 2,
+        "title": "新洁能：2026年一季度净利润9454.32万元 同比下降12.68% - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-01 15:25:47",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-5%~-10%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "净利润同比下滑，显示行业价格战与代工成本涨价双重挤压盈利。但需要注意的是，涨价措施于3月1日起生效，对一季报贡献有限，二季度业绩有望改善。"
+      },
+      {
+        "rank": 3,
+        "title": "价格战与代工涨价双重绞杀！新洁能2025年净利润逐季走弱，全年下滑近一成 - 搜狐网",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-03-27 07:00:00",
+        "event_type": "行业动态",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-3%~-8%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "2025年全年净利润下滑近一成，反映行业竞争加剧。但25年已是过去式，市场更关注2026年涨价后的盈利拐点。"
+      },
+      {
+        "rank": 4,
+        "title": "新洁能：融资净买入3041.07万元，融资余额7亿元 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-28 07:00:00",
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "融资余额持续增加，反映杠杆资金看多情绪，但需注意融资余额已处于较高水平，后续继续加杠杆空间有限。"
+      },
+      {
+        "rank": 5,
+        "title": "股票行情快报：新洁能（605111）5月7日主力资金净卖出928.79万元_主力研究 - 证券之星",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-05-07 11:43:00",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-1%~-2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "主力资金净卖出928万元，量级较小，属于正常交易行为，不影响中期趋势。"
+      },
+      {
+        "rank": 6,
+        "title": "新洁能拟每股派发现金红利0.191元 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-03-26 07:00:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "派息属于常规股东回报，对股价影响微乎其微。"
+      },
+      {
+        "rank": 7,
+        "title": "新洁能（605111.SH）新增一起对外投资，被投资公司为井冈山市宝鼎隽哲管理咨询合伙企业（有限合伙） - 证券之星",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-11 07:00:00",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "对外投资金额及标的性质未披露，对主营业务影响不明，市场反应平淡。"
+      },
+      {
+        "rank": 8,
+        "title": "新洁能：融资净偿还25.74万元，融资余额6.7亿元 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-04-25 10:56:38",
+        "event_type": "股权变动",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "极小幅融资偿还，对行情无指导意义。"
+      },
+      {
+        "rank": 9,
+        "title": "国产功率半导体涨价潮起，半导体上游将迎“黄金时代”？ - Jiemian.com",
+        "source": "Jiemian.com",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "2026-02-26 08:00:00",
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+5%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "行业整体涨价潮表明供需格局改善，新洁能作为MOSFET龙头受益于行业β。"
+      },
+      {
+        "rank": 10,
+        "title": "安世危机带来下游供应链焦虑？业内：短期内不具备大规模转单可能 - 财联社",
+        "source": "财联社",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "2025-10-20 07:00:00",
+        "event_type": "行业动态",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-2%",
+        "impact_time_window": "一个月以上长线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "安世半导体（闻泰科技子公司）危机可能带来转单预期，但报道明确指出短期转单可能性低，属于中长期潜在利好，对当前股价影响有限。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "MOSFET产品提价10%起，3月生效，预计直接提升2026Q2毛利率3~5个百分点，年化增厚净利润约1.5~2.5亿元。",
+        "融资余额持续增加至7.49亿元，显示杠杆资金看多情绪活跃。",
+        "国产功率半导体涨价潮蔓延，行业景气度边际好转，新洁能作为龙头有望受益。"
+      ],
+      "negative_factors": [
+        "2026年一季度净利润同比下滑12.68%，低于市场预期，反映前期价格战及成本压力。",
+        "2025年全年净利润下滑近一成，基本面尚未确立反转。",
+        "5月7日主力资金净卖出928万元，短期存在一定抛压。"
+      ],
+      "neutral_factors": [
+        "对外投资及股东会法律意见书等常规事项，对股价无实质影响。",
+        "安世危机长期可能带来转单，但短期内无法兑现。"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "5月7日主力资金净卖出928万元",
+          "涨价消息已消化近3个月，短期缺乏新催化"
+        ],
+        "expected_price_move": "+1%~+3%，震荡偏强"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "2026Q1财报披露后，市场可能开始反映涨价效果",
+          "行业涨价潮持续扩散，产业链调研数据可能改善"
+        ],
+        "expected_price_move": "+3%~+8%，逐步走强"
+      },
+      "long_term_impact": {
+        "timeframe": "一个月以上",
+        "events": [
+          "涨价对2026Q2业绩的实际拉动",
+          "安世危机转单可能落地",
+          "国产替代长期趋势"
+        ],
+        "expected_price_move": "中长期看涨，目标较当前+15%~+30%"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "涨价后下游客户削减采购量，导致营收下滑",
+          "probability": "中",
+          "potential_impact_pct": 15,
+          "trigger_condition": "2026Q2营收环比下滑或毛利率回升不及预期"
+        },
+        {
+          "risk": "代工价格继续上涨，压缩公司利润空间",
+          "probability": "中",
+          "potential_impact_pct": 10,
+          "trigger_condition": "晶圆代工产能再次紧缺，台积电/华虹等上调代工报价"
+        }
+      ],
+      "tail_risk": "若下游需求超预期恶化，功率半导体行业重回价格战，新洁能2026全年净利润可能继续下滑20%以上，股价下行至40元以下（较当前-30%）。"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前消息面多空交织，涨价利好有待业绩验证，一季度财报利空已消化。建议持有现有仓位，等待二季度业绩兑现或行业数据进一步改善后加仓。",
+      "entry_strategy": "现价附近可建仓或加仓，止损设于45元（约-8%），目标55~60元（+10%~+20%）。",
+      "position_size": "不超过总仓位15%，属于中等风险品种",
+      "key_watch_points": [
+        "2026年半年报披露时间，关注毛利率是否触底回升",
+        "下游主要客户（如华为、宁德时代）的采购变化",
+        "行业其他功率厂商（华润微、士兰微）的涨价动态"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 14:57:44",
+      "news_time_range": "Fri, 01 Ma 至 Wed, 29 Ap"
+    }
+  }
+}

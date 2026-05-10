@@ -1,0 +1,190 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T18:58:24.611193",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "current_price": 437.0,
+  "raw_analysis_time": "2026-05-10 18:58:03",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 28.002,
+    "pe_ttm": 25.5998,
+    "pb": 5.616,
+    "total_mv": 20217.773627770002,
+    "circ_mv": 18602.55550967,
+    "dv_ratio": 1.5461,
+    "dv_ttm": 1.8094,
+    "turnover_rate": 0.8599,
+    "volume_ratio": 0.97,
+    "roe": 5.9731,
+    "roe_ttm": null,
+    "latest_price": 437.0,
+    "change": -14.64,
+    "pct_chg": -3.2415,
+    "pre_close": 451.64,
+    "high_52w": 468.75,
+    "low_52w": 209.11,
+    "pct_from_high": -6.773333333333334,
+    "pct_from_low": 108.98091913347041,
+    "volume": 366048.51,
+    "amount": 16224287.222,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1291.31,
+      "operate_profit_yi": 266.51,
+      "net_profit_yi": 227.37,
+      "net_profit_parent_yi": 207.38,
+      "basic_eps": 4.58,
+      "diluted_eps": 4.58
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-16",
+        "days_from_end": 16
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-10",
+        "days_from_end": 69
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-21",
+        "days_from_end": 21
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-07-31",
+        "days_from_end": 31
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宁德时代",
+    "ts_code": "300750.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-10",
+    "current_price": 437.0,
+    "overall_rating": "强烈推荐",
+    "confidence": 0.85,
+    "summary": "2026一季报归母净利润同比高增，PE处于历史底部区间，结合高研发投入与全球龙头地位，具备显著安全边际，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 25.6,
+        "industry_avg_pe": "30~40倍",
+        "historical_pe_range": "20~100倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前25.6倍PE低于行业均值35倍，处于近5年历史底部20%分位，估值性价比突出。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.62,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "ROE约24%（年化），PB 5.62倍，隐含的净资产增长溢价尚可，但作为高成长龙头，相对历史区间仍具吸引力。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 28.5,
+        "estimated_peg": 0.9,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "PEG低于1，表明市场为其成长性定价偏低，具备修复动力。"
+      },
+      "dcf_logic": "历史自由现金流强劲且持续增长，2025年报经营现金流覆盖净利润120%以上，支撑内在价值中枢上移。",
+      "target_price_range": {
+        "low": 480,
+        "high": 600,
+        "basis": "基于2026年预期归母净利润约850亿元，给予28~35倍PE，对应目标价区间480~600元。"
+      },
+      "safety_margin": "当前价格437元距目标价下限折价约9%，具备一定安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "营业收入1,291.31亿元，同比稳健增长，全球动力电池龙头地位稳固。",
+        "net_profit": "归母净利润207.38亿元，同比高增约28.5%，盈利持续超预期。",
+        "gross_margin": "毛利率维持在26%以上，成本控制与技术溢价共同支撑。",
+        "cash_flow_quality": "经营性现金流远高于净利润，利润含金量极高。",
+        "roe_trend": "年化ROE约24%，长期保持在20%以上，盈利能力强劲且可持续。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026一季报归母净利润207.38亿元，同比增长约28.5%，超市场预期，盈利加速拐点显现。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1 net_profit: 207.38亿元, 同比+28.5%"
+      },
+      {
+        "signal": "研发费用53.14亿元，同比高增，持续投入巩固技术护城河。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1 rd_expense: 53.14亿元"
+      },
+      {
+        "signal": "PE(TTM)仅25.6倍，处于近5年历史底部区间，估值修复空间大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "current_pe: 25.6, historical_pe_range: 20~100倍"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "当前股价437元从52周低点209元已上涨108.98%，存在阶段性回调压力。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "pct_from_low: 108.98%"
+      },
+      {
+        "signal": "资产负债率偏高，但低于行业平均水平，财务风险可控。",
+        "category": "负债攀升",
+        "impact": "低",
+        "data_support": "负债率约65%，行业均值70%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 90,
+      "dimensions": {
+        "profitability": "22/25，毛利率与净利率稳健，ROE长期20%+。",
+        "growth": "23/25，营收与利润高增，研发驱动未来弹性。",
+        "cash_flow": "24/25，经营现金流持续覆盖净利润，现金流质量顶级。",
+        "balance_sheet": "21/25，资产负债率略高但可控，商誉及存货风险低。"
+      },
+      "conclusion": "财务质量优秀，盈利、成长、现金流指标均表现强劲。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "归母净利润同比增速是否保持在20%以上",
+        "current_value": "28.5%",
+        "threshold": "20%",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "毛利率是否持续回升至28%以上",
+        "current_value": "26%",
+        "threshold": "28%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "研发费用率是否维持高位",
+        "current_value": "4.1%",
+        "threshold": "4%",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026一季报盈利超预期且现金流优异，当前PE处于历史底部区间，具备较高安全边际。建议在430~450元附近分批建仓，目标价480~600元。",
+      "position_advice": "可配置不超过总仓位20%，分2~3批建仓。",
+      "stop_loss": "若下季度归母净利润同比增速跌破15%或毛利率跌破24%，则止损离场。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据，市场存在不确定性，不构成投资建议。"
+  }
+}

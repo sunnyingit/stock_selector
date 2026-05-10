@@ -1,0 +1,314 @@
+{
+  "ts_code": "002011.SZ",
+  "stock_name": "盾安环境",
+  "generated_at": "2026-05-10T14:32:42.905114",
+  "raw_news_count": 26,
+  "ai_analysis": {
+    "stock_name": "盾安环境",
+    "ts_code": "002011.SZ",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "15:30:00",
+    "total_news_count": 26,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "confidence": 0.7,
+    "bullish_count": 6,
+    "bearish_count": 2,
+    "neutral_count": 12,
+    "sentiment_score": {
+      "bullish_weighted_score": 14,
+      "bearish_weighted_score": 6,
+      "net_score": 8,
+      "bull_bear_ratio": "2.33:1"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "expected_range_pct": "+3%~+8%",
+      "max_upside_pct": 10,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:1.6",
+      "time_window": "T+1~T+3短线冲击为主，中线需观察一季报及液冷业务进展",
+      "limit_up_probability_pct": 15,
+      "limit_down_probability_pct": 5
+    },
+    "summary": "偏多：汽车热管理业务高增长（+52%）、获博世创新合作伙伴认证及智能智造总部开工等利好叠加，但2026Q1净利润同比下滑9.86%形成压制，综合预期+3%~+8%，关键风险在于一季报不及预期引发的获利了结。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "盾安环境2025年汽车热管理业务营收同比增长52%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Thu, 30 Apr 2026 06:11:53 GMT",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+3%~+8%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "汽车热管理业务同比增长52%，显示公司在新能源车热管理领域持续抢份额，该细分赛道景气度高，对估值有提振作用。但数据源自年报，市场已部分消化，震荡上行概率大。"
+      },
+      {
+        "rank": 2,
+        "title": "盾安环境荣膺博世Bosch「家居舒适首选创新合作伙伴」认证",
+        "source": "同花顺财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 02 May 2026 10:10:56 GMT",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+5%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "获得博世（全球知名企业）创新合作伙伴认证，体现公司技术实力和品牌认可度，可能带来后续订单或合作深化，但对当期业绩影响有限，情绪面偏多。"
+      },
+      {
+        "rank": 3,
+        "title": "盾安环境：2026年一季度净利润1.96亿元 同比下降9.86%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Fri, 01 May 2026 06:40:43 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-2%~-6%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "一季度净利润同比下滑9.86%，可能因原材料成本、费用增加或收入增速放缓。尽管2025年年报亮眼，但季度增速转负引发市场对持续性的担忧，构成短期压制。"
+      },
+      {
+        "rank": 4,
+        "title": "盾安环境智能智造总部基地项目在诸暨开工",
+        "source": "新蓝网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Thu, 09 Oct 2025 07:00:00 GMT",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "智能智造总部基地开工，长期看有助于提升生产效率和产能，但投资规模及投产时间未明，短期贡献有限，属于温和利好。"
+      },
+      {
+        "rank": 5,
+        "title": "去年实现营业收入逾130亿元 盾安环境积极推进数据中心液冷项目",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Thu, 30 Apr 2026 13:23:13 GMT",
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "液冷项目契合数据中心散热需求，但尚处推进阶段，收入贡献比例较低，对股价影响温和。"
+      },
+      {
+        "rank": 6,
+        "title": "盾安环境获评省级管理现代化企业！",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Fri, 14 Nov 2025 08:00:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "荣誉性质，不直接反映经营变化，市场反应平淡。"
+      },
+      {
+        "rank": 7,
+        "title": "格力电器：子公司盾安环境为盾安禾田提供1.1亿元担保",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Fri, 10 Apr 2026 07:00:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "子公司担保是常规内部支持，金额相对公司规模较小，无重大影响。"
+      },
+      {
+        "rank": 8,
+        "title": "江山易改股性难移...离半年报还有点距离就进了休赛期了。分",
+        "source": "东方财富",
+        "source_credibility": "社交媒体",
+        "credibility_pct": 30,
+        "published": "Wed, 06 May 2026 12:12:28 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "散户论坛情绪宣泄，缺乏事实依据，不构成有效信息。"
+      },
+      {
+        "rank": 9,
+        "title": "西南证券：给予盾安环境增持评级",
+        "source": "同花顺财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 06:11:09 GMT",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "券商研报增持评级，提供一定情绪支撑，但单一研报影响力有限。"
+      },
+      {
+        "rank": 10,
+        "title": "盾安环境：2025年拟向全体股东每10股派发现金红利1元（含税）",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Wed, 06 May 2026 11:46:10 GMT",
+        "event_type": "财报",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "-1%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "分红预案股息率约1.5%，属常规操作，对股价无显著催化。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "汽车热管理业务营收同比增长52%，新能源车热管理赛道景气。",
+        "获得博世创新合作伙伴认证，品牌与技术获国际认可。",
+        "智能智造总部基地开工，长期产能有望提升。",
+        "积极推进数据中心液冷项目，布局新增长点。",
+        "券商给予增持评级，情绪偏暖。"
+      ],
+      "negative_factors": [
+        "2026年一季度净利润同比下降9.86%，业绩增速放缓。",
+        "融资余额近期有所下降，显示部分杠杆资金离场。"
+      ],
+      "neutral_factors": [
+        "2025年分红预案，股息率1.5%左右。",
+        "子公司担保事项属于常规运作。",
+        "历史资金流向显示主力净流入，但单日数据参考性有限。"
+      ],
+      "geopolitical_factors": [
+        "无显著地缘政治关联。"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "年报及一季报数据消化、券商研报增持评级",
+          "汽车热管理高增长+博世认证利好持续发酵"
+        ],
+        "expected_price_move": "+2%~+5%，有冲高可能"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "液冷项目进展",
+          "一季报后机构调仓",
+          "智能智造基地建设动态"
+        ],
+        "expected_price_move": "+1%~+3%，震荡偏强"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "汽车热管理行业竞争加剧",
+          "宏观经济波动影响制冷业务"
+        ],
+        "expected_price_move": "中性，依赖行业景气度"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "一季报净利润同比下滑9.86%，若二季度继续恶化，市场将下调盈利预期。",
+          "probability": "中",
+          "potential_impact_pct": 10,
+          "trigger_condition": "上半年业绩预告低于预期"
+        },
+        {
+          "risk": "汽车热管理行业竞争加剧，新进入者价格战压缩利润率。",
+          "probability": "中",
+          "potential_impact_pct": 8,
+          "trigger_condition": "行业龙头企业大幅降价"
+        },
+        {
+          "risk": "原材料价格（铜、铝等）上涨导致毛利率承压。",
+          "probability": "中",
+          "potential_impact_pct": 5,
+          "trigger_condition": "LME铜价单月涨幅超5%"
+        }
+      ],
+      "tail_risk": "若宏观经济超预期下行，制冷设备需求萎缩，叠加新能源车销量放缓，公司营收与利润可能双降，股价下跌10%~15%。"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急（可择机）",
+      "reason": "汽车热管理业务高增长与博世认证构成中期利好，但一季报下滑表明短期有压力，当前估值合理，建议持有观察二季度数据。",
+      "entry_strategy": "已持有者继续持有，未介入者可待股价回调至10日均线附近分批低吸。",
+      "position_size": "不超过总仓位15%",
+      "key_watch_points": [
+        "关注二季度业绩预告，尤其汽车热管理业务增速能否维持",
+        "跟踪液冷项目订单签订情况",
+        "留意原材料价格走势"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 14:31:43",
+      "news_time_range": "Fri, 01 Ma 至 Wed, 29 Ap"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "ts_code": "688017.SH",
+  "generated_at": "2026-05-10T21:11:31.618868",
+  "stock_name": "绿的谐波",
+  "industry": "机械基件",
+  "current_price": 262.99,
+  "raw_analysis_time": "2026-05-10 21:09:49",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 387.6754,
+    "pe_ttm": 352.5635,
+    "pb": 13.5098,
+    "total_mv": 482.13989574,
+    "circ_mv": 482.13989574,
+    "dv_ratio": 0.038,
+    "dv_ttm": 0.038,
+    "turnover_rate": 8.9893,
+    "volume_ratio": 2.33,
+    "roe": 0.9185,
+    "roe_ttm": null,
+    "latest_price": 262.99,
+    "change": 32.51,
+    "pct_chg": 14.1053,
+    "pre_close": 230.48,
+    "high_52w": 270.99,
+    "low_52w": 111.0,
+    "pct_from_high": -2.9521384552935532,
+    "pct_from_low": 136.92792792792795,
+    "volume": 164801.05,
+    "amount": 4189243.596,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1.4,
+      "operate_profit_yi": 0.36,
+      "net_profit_yi": 0.33,
+      "net_profit_parent_yi": 0.33,
+      "basic_eps": 0.178,
+      "diluted_eps": 0.178
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-16",
+        "days_from_end": 47
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "绿的谐波",
+    "ts_code": "688017.SH",
+    "industry": "机械基件",
+    "analysis_date": "2026-05-10",
+    "current_price": 262.99,
+    "overall_rating": "回避",
+    "confidence": 0.72,
+    "summary": "谐波减速器龙头享受机器人赛道高估值溢价，但当前TTM PE超350倍、ROE不足1%，最新季报利润规模极小，基本面远不能匹配股价，建议回避高波动风险。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 352.56,
+        "industry_avg_pe": "35~65倍",
+        "historical_pe_range": "100~550倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前352倍PE远超机械基件行业均值，虽处于历史PE中枢附近，但考虑到公司TTM净利润仅约1.37亿元，如此高估值隐含年增长需连续翻倍以上，兑现难度极大，估值严重泡沫化。"
+      },
+      "pb_analysis": {
+        "current_pb": 13.51,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅0.92%，PB却高达13.5倍，意味着净资产收益率几乎可以忽略，市净率已脱离企业内生价值创造能力，完全由市场情绪和成长预期支撑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "因缺少历史可比数据，假设市场预期未来三年净利润复合增速高达150%，对应PEG仍大于1.5；而实际实现概率较低，若增速不及预期，将面临残酷的杀估值。"
+      },
+      "dcf_logic": "公司当前无现金流表数据，但基于微薄利润和极高资本开支需求，自由现金流大概率持续为负；即便未来规模放大，极高折现率下内在价值支撑有限，DCF模型难以为当前市值提供合理性。",
+      "target_price_range": {
+        "low": 120,
+        "high": 200,
+        "basis": "基于乐观情形下2027年净利润达到5亿元，给予40~50倍PE，对应市值200~250亿元，折合股价约120~160元；叠加市场情绪溢价后短期极限目标200元，当前262元已远超合理上限。"
+      },
+      "safety_margin": "当前价格较目标价上限溢价超30%，安全边际严重不足，甚至存在高位腰斩风险。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "2026Q1营收1.40亿元，规模偏小，同比数据缺失，但根据公告日股价大涨14%推断市场预期向好，需后续验证。",
+        "net_profit": "归母净利润3263万元，年化约1.31亿元，与TTM净利润1.37亿基本吻合，显示公司仍未脱离微利阶段。",
+        "gross_margin": "报表未提供营业成本，无法计算毛利率，需关注后续披露是否体现定价权提升。",
+        "cash_flow_quality": "现金流量表未提供，利润含金量未知，警惕纸面利润风险。",
+        "roe_trend": "ROE仅0.92%，反映出巨额净资产沉淀下盈利能力极弱，股东回报微乎其微，难以支撑长期复利。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用1387万元，占营收比例达9.9%，高研发投入彰显技术驱动属性，为未来产品迭代和市场份额扩张储备动能。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用1387万，营收1.40亿，研发费用率9.9%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "TTM PE高达352倍，而ROE仅0.92%，盈利规模与市值严重不匹配，任何业绩不达预期都将引发戴维斯双杀。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE 352.56, ROE 0.9185%, TTM净利润约1.37亿"
+      },
+      {
+        "signal": "2026Q1营收仅1.4亿，净利润3263万，绝对规模偏小，且无同比高增长数据支撑市场给予的极高估值溢价，若后续订单不及预期，估值崩塌风险极大。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1营收1.4亿，净利润3263万"
+      },
+      {
+        "signal": "缺乏资产负债表和现金流表，无法评估应收账款、存货、商誉等潜在减值风险，信息不对称加剧投资不确定性。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "数据缺失"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 32,
+      "dimensions": {
+        "profitability": "净利润绝对规模小，ROE不足1%，扣非盈利质量未知，盈利能力极弱（8/25分）",
+        "growth": "缺乏同比数据，无法判断成长性，但市值已隐含极高增长预期，短期验证难度大（10/25分）",
+        "cash_flow": "无现金流数据，利润含金量无法评估，默认风险较高（5/25分）",
+        "balance_sheet": "无资产负债表，负债率和资产质量未知，存在隐藏风险（9/25分）"
+      },
+      "conclusion": "财务质量综合得分低，主要受限于盈利规模微小、ROE极低及信息不完整，基本面薄弱。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营收能否突破3亿元",
+        "current_value": "1.4亿",
+        "threshold": "3亿",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否回升至40%以上",
+        "current_value": null,
+        "threshold": "40%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": null,
+        "threshold": "≥1",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "ROE能否快速提升至5%以上",
+        "current_value": "0.92%",
+        "threshold": "5%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "公司处于人形机器人风口，但一季度盈利仅三千余万，当前PE超过350倍已完全透支未来数年的乐观预期。缺乏资产负债表和现金流验证，安全边际极低。建议等待业绩实质兑现和估值消化后再评估。",
+      "position_advice": "现有持仓建议减仓锁定利润，无持仓者不建议新建仓位；若非要参与，仓位不宜超过总资产的5%，并做好大幅回撤准备。",
+      "stop_loss": "若下季报营收环比下滑或毛利率低于30%，或PE跌破250倍且无基本面改善，应果断离场。"
+    },
+    "risk_disclaimer": "本分析基于公开披露的2026年一季报及有限市场数据，缺少完整资产负债表和现金流表，存在信息不充分风险。估值极度依赖于市场情绪和未来成长假设，机器人行业竞争格局和技术路线存在重大不确定性，不构成任何投资建议。"
+  }
+}

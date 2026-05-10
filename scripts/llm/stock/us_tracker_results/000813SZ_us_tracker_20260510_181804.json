@@ -1,0 +1,123 @@
+{
+  "ts_code": "000813.SZ",
+  "generated_at": "2026-05-10T18:18:04.708819",
+  "stock_name": "德展健康",
+  "industry": "化学制药",
+  "ai_analysis": {
+    "stock_code": "000813.SZ",
+    "stock_name": "德展健康",
+    "industry": "化学制药",
+    "sub_sector": "仿制药/心血管药物",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "仿制药/心血管药物",
+      "us_search_scope": "美国仿制药、专科药、CDMO及药物研发服务商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TEVA",
+        "us_name": "Teva Pharmaceutical Industries",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Teva是全球最大的仿制药企业，与德展健康同属仿制药赛道。其业绩和股价走势能直接反映全球仿制药行业景气度、定价压力及政策环境变化，对国内仿制药企情绪传导强。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MYL",
+        "us_name": "Viatris (原Mylan)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Viatris是全球领先的仿制药和专科药公司，产品线与德展健康的心血管、精神类等仿制药领域高度重合。其财报和市场表现是重要的行业对标参考。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TEVA",
+        "us_name": "Teva Pharmaceutical Industries",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "窄幅震荡，波动率较低",
+        "underlying_driver": "市场等待新药审批进展及季度财报，短期缺乏催化剂，跟随大盘小幅波动",
+        "transmission_path": "行业情绪传导：Teva股价波动反映仿制药板块情绪，进而影响A股仿制药板块及德展健康的估值",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "Teva短期走势平淡，无明显利空或利多，对德展健康情绪影响中性偏弱。"
+      },
+      {
+        "us_code": "MYL",
+        "us_name": "Viatris",
+        "recent_3d_change_pct": -0.3,
+        "recent_3d_volatility": "窄幅震荡，走势平稳",
+        "underlying_driver": "行业整体平淡，个股缺乏消息刺激，随板块小幅波动",
+        "transmission_path": "行业情绪传导：Viatris作为对标企业，其稳健走势对A股仿制药板块起到稳定作用",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Viatris近3日波动极小，同步效应弱，传导影响有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TEVA",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "德展健康2026年Q1营收下滑（8862万），且净利润为负（-3442万），基本面疲软，缺乏独立行情的支撑。",
+      "offsetting_factor": "政策对冲：国内可能存在集采松绑或医保谈判利好预期，但当前未见明确信号。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TEVA",
+        "us_name": "Teva Pharmaceutical Industries",
+        "event": "2026年Q2财报发布",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若Teva业绩超预期，可能带动仿制药板块情绪修复，对德展健康形成短期正向催化；反之亦然。",
+        "action_signal": "关注Teva财报前一周的股价走势，若持续走强可短线参与A股仿制药修复行情。"
+      },
+      {
+        "us_code": "MYL",
+        "us_name": "Viatris",
+        "event": "重要仿制药获批或专利诉讼结果",
+        "expected_date": "不确定",
+        "potential_impact": "若Viatris在心血管等领域获得重大进展，可能强化国内对应品种的信心，间接利好德展健康。",
+        "action_signal": "跟踪Viatris的FDA批准公告，一旦有正面消息可视为短线事件驱动信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若TEVA或MYL因行业利空（如美国SEC对仿制药定价调查）大幅下跌，可能引发A股仿制药板块系统性回调。",
+        "trigger_level": "TEVA单日跌幅超过5%",
+        "suggested_action": "若触发，建议减持德展健康仓位，回避短期情绪冲击。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内集采降价压力持续，若TEVA/MYL财报显示国际仿制药市场利润率下滑，可能强化市场对国内集采压力的担忧。",
+        "trigger_level": "TEVA毛利率环比下降2个百分点",
+        "suggested_action": "若出现，逢反弹减仓，转仓至创新药或政策免疫标的。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的走势平稳，传导影响中性；但德展健康自身财务数据恶化，缺乏基本面支撑，只能跟随板块情绪波动。",
+      "entry_signal": "等待德展健康出现基本面拐点（如营收止跌回升、扭亏为盈），或美股仿制药板块因行业利好（如新药获批）出现趋势性上涨。",
+      "exit_signal": "若德展健康再次出现财报不及预期，或TEVA/MYL出现超预期利空，应果断止损。",
+      "key_watch_level": "关注德展健康股价能否站稳5日均线，以及前低（假设）的支撑位；同时留意TEVA的10日均线方向。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射中性，A股自身基本面疲软，缺乏明确的多空信号，建议保持现金等待更佳时机。",
+      "position_advice": "0%，空仓或极低仓位（不超过5%）。",
+      "stop_loss_signal": "无仓位，止损不适用；若短线参与，可设置6%止损。",
+      "take_profit_signal": "无仓位，止盈不适用；若短线参与，设置8%止盈。"
+    }
+  }
+}

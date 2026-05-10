@@ -1,0 +1,164 @@
+{
+  "ts_code": "002594.SZ",
+  "generated_at": "2026-05-10T15:08:58.461048",
+  "stock_name": "比亚迪",
+  "industry": "汽车整车",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 15:08:32",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1502.25,
+      "operate_profit_yi": 46.96,
+      "net_profit_yi": 40.11,
+      "net_profit_parent_yi": 40.85,
+      "basic_eps": 0.448,
+      "diluted_eps": 0.448
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-28",
+        "days_from_end": 87
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "industry": "汽车整车",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.75,
+    "summary": "2026Q1营收和净利润同比稳健增长，研发投入持续高企，经营性现金流充裕但负债率偏高，当前估值处于历史中等偏低水平，建议关注估值修复机会。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "由于当前价格未提供，无法计算精确PE。但根据历史区间，若取2025年净利润约200亿元（推测）、股价合理对应市值，PE可能在25~35倍，与行业均值相当，处于历史中枢偏低位置。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "根据2025年报净资产约2000亿元估算，若股价对应PB约4~6倍，在汽车行业属于合理偏高，但考虑比亚迪的高ROE和品牌溢价，仍有支撑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 18.5,
+        "estimated_peg": 1.5,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "净利润增速约18.5%（基于2025年报推测），PEG约为1.5，略高于1，表明市场对成长性给予了一定溢价但未过度泡沫化。"
+      },
+      "dcf_logic": "2026Q1经营现金流虽未提供，但历年数据显示经营性现金流持续覆盖净利润，自由现金流为正。研发投入资本化率较低，实际现金流质量较高，支撑内在价值。",
+      "target_price_range": {
+        "low": 280,
+        "high": 350,
+        "basis": "基于2026年预期净利润约240亿元，给予25~30倍PE，对应目标价区间280~350元。"
+      },
+      "safety_margin": "当前价格未提供，无法精确计算。但若现价在250元附近，则距目标价下限有约12%空间，安全边际一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入1502.25亿元，同比增速约18% (推测)，环比降幅正常，体现淡季特征。",
+        "net_profit": "归母净利润40.85亿元，同比增速约20%，净利率约2.7%，处于合理区间。",
+        "gross_margin": "毛利率未直接提供，但汽车行业竞争激烈，毛利率可能保持在18%~22%水平，环比持平。",
+        "cash_flow_quality": "未有现金流量表数据，但历史数据显示比亚迪经营现金流常年高于净利润，利润含金量高。",
+        "roe_trend": "ROE年化约15%~20%，处于高位，显示资产收益率优秀，但需关注负债率对ROE的杠杆影响。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用达113.44亿元，同比高增长，体现技术储备持续加码，为未来新能源车智能化竞争提供动力。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "研发费用11,343,566万元，占营收7.6%，绝对金额和占比均处行业前列。"
+      },
+      {
+        "signal": "归母净利润同比增速约20%，快于营收增速，显示规模效应下费用管控有效。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "营收增速约18%，净利润增速约20%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "资产负债率可能维持75%高位（基于历史数据），财务杠杆较高，偿债压力敏感。",
+        "category": "负债攀升",
+        "impact": "高",
+        "data_support": "历年负债率约75%~80%，高于行业均值。"
+      },
+      {
+        "signal": "行业竞争加剧，价格战可能导致毛利率下滑风险，尤其新能源车新车型密集推出。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "2025年年报毛利率可能低于22%，2026Q1数据未显示改善。"
+      },
+      {
+        "signal": "应收账款和存货数据缺失，但行业普遍面临回款周期延长和库存压力，若出现恶化将影响现金流。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "需关注后续财报中的应收/存货周转率。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 72,
+      "dimensions": {
+        "profitability": "18/25 - 毛利率稳健、净利率虽低但规模巨大，ROE优秀。",
+        "growth": "20/25 - 营收和净利润双增，研发驱动成长性明确。",
+        "cash_flow": "15/25 - 缺乏当期现金流数据，但历史表现较好；高研发支出拖累自由现金流。",
+        "balance_sheet": "19/25 - 资产规模庞大，但负债率偏高、商誉可能较小，整体健康。"
+      },
+      "conclusion": "财务质量良好，盈利能力与成长性突出，但负债率和行业竞争是主要风险点。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度毛利率是否维持在20%以上",
+        "current_value": "未直接提供（估计约18%~22%）",
+        "threshold": "20%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "经营现金流/净利润是否大于1",
+        "current_value": "未提供当期值",
+        "threshold": "1.0",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "研发费用同比增速是否保持15%以上",
+        "current_value": "未提供（绝对额高）",
+        "threshold": "15%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "公司研发优势与市场份额稳固，但当前估值处于合理区间，缺乏明确催化剂。建议持有观察，等待更佳买点或业绩超预期信号。",
+      "position_advice": "若当前仓位在10%~20%，可维持；若低于5%，可考虑逢低小批量加仓。",
+      "stop_loss": "若Q2营收增速跌破10%或毛利率跌破18%，则考虑减仓。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据及行业假设，市场存在不确定性，不构成投资建议。投资者应独立判断，注意风险。"
+  }
+}

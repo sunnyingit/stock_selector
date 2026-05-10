@@ -1,0 +1,309 @@
+{
+  "ts_code": "601100.SH",
+  "stock_name": "恒立液压",
+  "generated_at": "2026-05-10T17:59:11.560831",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "恒立液压",
+    "ts_code": "601100.SH",
+    "analysis_date": "2026-05-08",
+    "analysis_time": "23:59:59",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "valid_news_count": 6,
+    "expired_news_count": 14,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "初始黑天鹅事件（董事长被留置，2026-03-20）已过充分消化期（超30天），且实控人已恢复正常履职（2026-04-14），市场已充分反应，不作为当前操作依据。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "无符合白天鹅定义的事件。",
+      "opportunity_action": null
+    },
+    "sentiment": "中性",
+    "sentiment_basis": "基于有效新闻（T1~T3）综合判断：实控人恢复正常履职、营收破百亿、一季度净利润小幅增长属于利好，但机构持股减少、融资数据中性、昨日股价快速回调显示短线抛压，多空力量均衡。",
+    "confidence": 0.5,
+    "bullish_count": 3,
+    "bearish_count": 1,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 7,
+      "bearish_weighted_score": 5,
+      "net_score": 2,
+      "bull_bear_ratio": "1.4:1",
+      "score_note": "排除T4过期新闻（董事长被留置相关、早期减持等共14条）后加权。利好：营收破百亿(★★★)、实控人履职恢复(★★)、一季报增(★★)；利空：机构减持(★★★)、股价回调(★★)。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "中性",
+      "reference_range_pct": "参考区间-3%~+3%，若基本面持续改善且无新利空，温和偏多",
+      "upside_condition": "公司持续发布正面订单/业绩指引，大盘企稳回暖",
+      "downside_condition": "机构继续减仓，宏观经济下行压力增大",
+      "max_upside_pct": 5,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:1",
+      "time_window": "T+1~T+3",
+      "limit_up_signal": "弱，无明显涨停催化",
+      "limit_down_signal": "弱，无明显跌停催化",
+      "key_uncertainty_factors": [
+        "大盘整体情绪和资金面",
+        "机构后续调仓动向",
+        "行业景气度变化"
+      ]
+    },
+    "summary": "中性：实控人风险解除、营收创新高等利好已被市场消化，短线无新增强催化，多空均衡，参考幅度-3%~+3%。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "恒立液压营收首破百亿元大关",
+        "source": "thepaper.cn",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-04-22 07:00",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间16天，市场已部分消化，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若后续有持续增长预期，参考+2%~+5%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "营收破百亿标志公司进入新规模区间，属中线利好，但已过16天，市场已部分反应；当前不能作为短线强催化。"
+      },
+      {
+        "rank": 2,
+        "title": "恒立液压：融资净买入4081.5万元，融资余额6.68亿元",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 20:04",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "今日发布，尚未反映",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金动向",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "对股价影响有限，参考±1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "融资净买入显示杠杆资金看多，但金额相对公司市值较小，仅为短线情绪参考。"
+      },
+      {
+        "rank": 3,
+        "title": "机构风向标 | 恒立液压(601100)2026年一季度已披露持股减少机构超30家",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-01 02:11",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布7天，市场已部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "机构持仓",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "参考-2%~-5%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "机构减持超30家属明显利空信号，但已过7天，市场已部分消化；反映机构对公司的谨慎态度。"
+      },
+      {
+        "rank": 4,
+        "title": "恒立液压实际控制人、董事长汪立平被留置",
+        "source": "中国基金报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-03-20 07:00",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T4",
+        "timeliness_label": "已过期",
+        "timeliness_note": "该事件发生已超过充分消化期（>5个交易日），市场已有足够时间反应，当前股价大概率已包含此信息，不应作为新增冲击源分析",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "同一事件首次报道时间为2026-03-20",
+        "event_type": "黑天鹅",
+        "sentiment": "利空",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已充分反应，无新增冲击",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "实控人被留置属极端利空，但时效应已过，且已恢复正常履职，不应作为当前操作依据。"
+      },
+      {
+        "rank": 5,
+        "title": "恒立液压实控人汪立平恢复正常履职",
+        "source": "新华报业网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-04-14 07:00",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布24天，市场或已消化，短线参考价值有限",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "首次报道时间为2026-04-13",
+        "event_type": "治理",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "实控人恢复正常履职消除了部分治理风险，但已过24天，市场已充分反应。"
+      },
+      {
+        "rank": 6,
+        "title": "恒立液压：一季度净利润同比增长5.59%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-27 12:58",
+        "fetched_at": "2026-05-08 23:59",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布11天，市场已部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若后续季度增长加速，参考+2%~+5%",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "净利润增长5.59%显示公司仍保持增长但增速较慢，属中性偏利好，已过11天。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "营收首破百亿元，显示公司规模效应",
+        "实控人恢复正常履职，治理风险解除",
+        "一季度净利润同比增长5.59%"
+      ],
+      "negative_factors": [
+        "一季度机构持股减少超30家",
+        "昨日股价快速回调，短线抛压存在"
+      ],
+      "neutral_factors": [
+        "融资净买入4081.5万元，金额不大"
+      ],
+      "expired_factors": [
+        "董事长被留置系列报道（2026-03-20至03-23）",
+        "实控人方减持股29.3亿元（2025-12-01）",
+        "其他过期事件"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "融资数据（中性）",
+          "股价回调（短线情绪）"
+        ],
+        "signal": "中性震荡，参考-2%~+2%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "营收破百亿（已部分消化）",
+          "一季报（已部分消化）",
+          "机构减仓（利空压制）"
+        ],
+        "signal": "偏弱震荡，利空略占优"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "实控人风险解除（已充分消化）",
+          "营收创新高（趋势性利好）"
+        ],
+        "signal": "若宏观经济回暖，中线偏多"
+      }
+    },
+    "risk_assessment": {
+      "level": "低",
+      "main_risks": [
+        {
+          "risk": "机构持续减仓可能引发跟风抛售",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "若后续持仓数据继续显示机构撤退"
+        },
+        {
+          "risk": "宏观经济下行影响工程机械需求",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "地产/基建投资大幅下滑"
+        }
+      ],
+      "tail_risk": "极端情景：若公司曝出新重大利空（如业绩变脸、实控人再被调查），可能跌停；但当前概率极低。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急",
+      "reason": "当前时效内（48小时~7天）无足够新增强催化支撑明确操作。实控人风险已解除、营收创新高等利好已被市场消化，机构减仓形成压制，多空均衡。建议观望，等待公司后续订单或政策催化。",
+      "entry_strategy": "若股价回落至40元以下（支撑位），可考虑分批建仓，止损位设于38元（-5%）；若放量突破45元（压力位），可追涨。",
+      "position_size": "建议空仓或极轻仓位（<10%），等待信号确认。",
+      "key_watch_points": [
+        "公司能否持续获得大额订单",
+        "后续季度业绩增速是否改善",
+        "大盘能否企稳"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 17:58:06",
+      "news_time_range": "Fri, 01 Ma 至 Wed, 22 Ap"
+    }
+  }
+}

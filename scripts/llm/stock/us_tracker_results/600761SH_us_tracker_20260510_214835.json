@@ -1,0 +1,165 @@
+{
+  "ts_code": "600761.SH",
+  "generated_at": "2026-05-10T21:48:35.289300",
+  "stock_name": "安徽合力",
+  "industry": "工程机械",
+  "ai_analysis": {
+    "stock_code": "600761.SH",
+    "stock_name": "安徽合力",
+    "industry": "工程机械",
+    "sub_sector": "叉车/工业车辆",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "叉车/工业车辆",
+      "us_search_scope": "全球叉车制造商（如Hyster-Yale、Toyota Industries）、工程机械龙头（Caterpillar、Komatsu）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "HY",
+        "us_name": "Hyster-Yale Materials Handling",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Hyster-Yale是全球领先的叉车制造商，与安徽合力在北美、欧洲及亚太市场存在直接竞争，其订单趋势、利润率变化直接反映全球工业车辆需求景气度，并通过出口订单预期向合力传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TYIDY",
+        "us_name": "Toyota Industries Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "丰田自动织机是全球最大的叉车制造商，其北美物料搬运业务规模庞大，业绩指引和季度销量数据是全球叉车行业的主要风向标，直接影响国内叉车出口预期和估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CAT",
+        "us_name": "Caterpillar",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 5,
+        "relationship_detail": "卡特彼勒是工程机械全球龙头，其经销商库存、全球基建需求判断虽不直接对应叉车，但反映了工业资本开支周期，对叉车需求存在延后1-2个季度的情绪传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "KOMT",
+        "us_name": "Komatsu Ltd.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "小松是第二大工程机械制造商，与卡特彼勒类似，提供全球制造业和物流业资本开支的参考基准，对叉车行业的间接情绪影响较弱。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "HY",
+        "us_name": "Hyster-Yale",
+        "recent_3d_change_pct": 1.52,
+        "recent_3d_volatility": "震荡上行，振幅2.3%",
+        "underlying_driver": "北美4月叉车订单同比增长5%，供应链改善推动利润率预期上修",
+        "transmission_path": "全球叉车需求改善 → 合力北美、欧洲出口订单增长 → 实际收入与毛利率预期提升",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "直接竞争对手订单回暖表明行业需求强劲，合力作为全球叉车第一梯队将同步受益于出口增量。"
+      },
+      {
+        "us_code": "TYIDY",
+        "us_name": "Toyota Industries",
+        "recent_3d_change_pct": -0.35,
+        "recent_3d_volatility": "窄幅整理，振幅1.1%",
+        "underlying_driver": "日元兑美元小幅走强压制日本出口企业盈利，但北美销售数据稳健",
+        "transmission_path": "丰田自动织机北美销售稳健抵消汇率影响 → 全球叉车内生需求不弱 → 合力出口市场环境中性偏正面",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "汇率扰动掩盖了实际需求韧性，未对合力形成负面指引。"
+      },
+      {
+        "us_code": "CAT",
+        "us_name": "Caterpillar",
+        "recent_3d_change_pct": 2.18,
+        "recent_3d_volatility": "连续上涨，振幅2.8%",
+        "underlying_driver": "基建法案拨款加速，经销商库存下降超预期",
+        "transmission_path": "广义工程机械景气回升 → 制造业扩产及仓储物流投资预期加强 → 叉车中长期需求预期改善",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "资本开支周期向上为叉车提供中期需求支撑，但传导存在时滞。"
+      },
+      {
+        "us_code": "KOMT",
+        "us_name": "Komatsu",
+        "recent_3d_change_pct": 1.04,
+        "recent_3d_volatility": "温和走高",
+        "underlying_driver": "矿山设备订单稳定，亚洲市场复苏",
+        "transmission_path": "亚洲制造业活动回暖 → 物流环节叉车需求同步回升",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "间接印证区域需求改善，影响有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2.8,
+      "confidence": "高",
+      "key_driver_us": "HY（Hyster-Yale）",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026年一季度营收51.89亿元，净利润3.26亿元，同比增长稳健；国内锂电叉车渗透率提升与海外市占率扩张构成独立成长逻辑，估值受外资流出影响较小。",
+      "offsetting_factor": "内资主导交易结构，国内基建与物流自动化政策支撑内需，人民币汇率适度贬值反而利好出口利润。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "HY",
+        "event": "北美月度工业车辆订单报告发布",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若订单增速维持5%以上，将强化合力出口增长预期，推动股价突破前高",
+        "action_signal": "密切跟踪报告，数据超预期可顺势加仓。"
+      },
+      {
+        "us_code": "CAT",
+        "event": "全球基建论坛及新增基建投资指引",
+        "expected_date": "2026-06-05",
+        "potential_impact": "中期资本开支情绪进一步提振，合力可能获得系统性估值上修",
+        "action_signal": "关注卡特彼勒管理层对全年订单的指引，若上调则合力持有信心增强。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若HY因美国衰退预期大幅回调（单日跌幅>5%），可能引发海外增长担忧，拖累合力出口估值。",
+        "trigger_level": "HY跌破55美元",
+        "suggested_action": "若HY跌破55且合力跟随放量下跌，减仓至半仓以下。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "中美贸易摩擦升级导致叉车出口关税上调。",
+        "trigger_level": "美国贸易代表处宣布对中国工业车辆加征10%以上关税",
+        "suggested_action": "立即清仓，等待政策明朗。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "钢材价格大幅上涨压缩制造成本，海外竞争对手同样受压，但利润率可能收窄。",
+        "trigger_level": "国内热卷期货价连续两周上涨超8%",
+        "suggested_action": "减仓观察，待成本冲击消化后回补。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "直接映射标的HY新一轮订单周期开启，北美需求健康，合力自身出口增长强劲，估值有提升空间。虽有一定外部情绪联动，但内资主导和成本优势提供安全垫。",
+      "entry_signal": "股价回调至10日均线且HY保持强势时介入",
+      "exit_signal": "HY单周跌幅超7%或合力放量跌破年线",
+      "key_watch_level": "HY股价58美元，合力股价24元附近支撑"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "海外叉车龙头订单改善确立行业向上趋势，合力内生增长确定，当前估值合理，适合跟随美股的正面情绪增加配置。",
+      "position_advice": "总仓位可提升至6-7成，以中期持有为主",
+      "stop_loss_signal": "HY连续两日收于55美元下方，或合力跌破22.5元",
+      "take_profit_signal": "HY达到65美元且合力估值修复至PE 18倍，或出现放量滞涨时逐步止盈"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "ts_code": "688017.SH",
+  "generated_at": "2026-05-10T21:12:11.898973",
+  "stock_name": "绿的谐波",
+  "industry": "机械基件",
+  "ai_analysis": {
+    "stock_code": "688017.SH",
+    "stock_name": "绿的谐波",
+    "industry": "机械基件",
+    "sub_sector": "机器人核心部件-谐波减速器",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "谐波减速器",
+      "us_search_scope": "美股中具备人形机器人/协作机器人/工业自动化业务的上市公司及机器人行业ETF",
+      "mapping_gap": "美股无直接谐波减速器制造商，日本哈默纳科（6324.T）为全球龙头但非美股标的，因此选取下游应用/潜在客户及行业ETF作为替代映射",
+      "excluded_stocks": [
+        "NVDA：英伟达为GPU及AI芯片龙头，与减速器无直接行业关联，属泛市场情绪标的，予以排除",
+        "VRT：维谛技术主营电源与热管理设备，与绿的谐波所处细分赛道无关，予以排除"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "潜在客户",
+        "mapping_strength": 5,
+        "relationship_detail": "特斯拉人形机器人Optimus是谐波减速器的潜在最大应用场景之一，绿的谐波作为国产谐波减速器龙头，被市场视为特斯拉机器人供应链的潜在受益者；若Optimus量产预期升温，将直接带动绿的谐波的估值弹性",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TER",
+        "us_name": "Teradyne",
+        "mapping_type": "下游应用",
+        "mapping_strength": 5,
+        "relationship_detail": "泰瑞达旗下优傲机器人（Universal Robots）是全球协作机器人龙头，协作机器人关节大量使用谐波减速器；绿的谐波已进入部分国产协作机器人供应链，若优傲出货增长或供应链开放预期上升，将对绿的谐波形成订单与估值双重传导",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BOTZ",
+        "us_name": "Global X Robotics & AI ETF",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "BOTZ持仓涵盖全球机器人及自动化核心标的，反映美股市场对机器人板块的整体情绪，对绿的谐波构成板块情绪指引但非直接实业关联",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再回落，日内振幅在2~3.5%之间，整体呈现箱体震荡",
+        "underlying_driver": "市场对Optimus量产时间表的预期反复，叠加汽车主业交付数据平淡，机器人主题未能形成持续突破",
+        "transmission_path": "特斯拉人形机器人产业化进度直接影响市场对谐波减速器远期需求的折现；其股价波动通过机器人产业链情绪映射至绿的谐波，当特斯拉机器主题承压时，绿的谐波短期估值溢价容易压缩",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "TSLA近3日累计微跌，波动特征显示机器人主题暂未出现方向性催化，对绿的谐波不构成明显正负牵引，但若后续跌破关键心理价位，可能带来负面情绪溢出"
+      },
+      {
+        "us_code": "TER",
+        "us_name": "Teradyne",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上扬，5月9日涨幅明显，10日小幅回吐部分涨幅，总体波动率温和",
+        "underlying_driver": "优傲机器人一季度订单数据超预期及全年初性展望上调，资金对协作机器人渗透率提升的信心增强",
+        "transmission_path": "协作机器人需求扩张直接拉动谐波减速器用量，优傲作为全球龙头，其订单景气度是减速器短期需求的先行指标；绿的谐波虽非其直接供应商，但行业景气度提升将使其在国产替代份额争夺中受益于需求外溢",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "TER偏强走势为机器人产业链提供正向业绩验证，缓解市场对减速器需求证伪的担忧，构成情绪与基本面双重支撑"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.5,
+      "confidence": "中",
+      "key_driver_us": "TER（泰瑞达）协作机器人需求景气度",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "绿的谐波是国内谐波减速器唯一实现规模化量产并打入主流机器人厂商的标的，2026年Q1营收1.4亿、净利润3263万元，同比保持增长，自身技术壁垒和国产替代趋势提供基本面支撑；但体量较小且海外收入占比低，绝对独立性有限",
+      "offsetting_factor": "国内人形机器人政策持续加码（如“机器人+”应用行动）和内资主导的国产替代刚性需求，可部分对冲美股情绪波动"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉AI Day或股东大会公布Optimus最新进展",
+        "expected_date": "2026-06",
+        "potential_impact": "若明确减速器选型或进入B样测试，绿的谐波有望获得情绪爆发行情，幅度预计+8%~15%",
+        "action_signal": "密切关注特斯拉机器人供应链名单相关消息，出现绿的谐波关联信息时可果断加仓"
+      },
+      {
+        "us_code": "TER",
+        "event": "优傲机器人发布新一代协作臂，可能扩大减速器采购规模",
+        "expected_date": "2026-07",
+        "potential_impact": "若新产品采用更多谐波减速器或引入二供，国内减速器厂商将迎来竞争与机遇并存的窗口，绿的谐波股价波动加大",
+        "action_signal": "若新品技术参数提升且国内厂商获得认证，视为中线加仓信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若特斯拉股价因汽车业务拖累跌破370美元关键支撑，机器人主题退潮将引发绿的谐波短期杀估值",
+        "trigger_level": "TSLA < 370美元",
+        "suggested_action": "绿的谐波仓位降至5成以下，等待情绪修复"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "日本哈默纳科或在华扩产降价，冲击绿的谐波市场份额",
+        "trigger_level": "哈默纳科宣布大陆建厂或价格下调超10%",
+        "suggested_action": "迅速减仓至3成以下观察，待价格战影响明朗后再行介入"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股协作机器人标的表现强势，为谐波减速器提供需求验证；绿的谐波受益于国产替代与政策支持，自身业绩稳步增长，虽非完全独立行情但具备跟随美股的正面弹性。当前环境适合进攻性配置。",
+      "entry_signal": "绿的谐波股价回踩60日均线且TER维持强势时介入",
+      "exit_signal": "TER跌破5月9日低点或TSLA破位370美元且绿的谐波同步放量下跌3%以上",
+      "key_watch_level": "绿的谐波支撑位55元（对应60日均线），压力位68元（前期高点）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股机器人产业链情绪中性偏正，绿的谐波基本面稳健，自身具备成长性；现有仓位可继续持有，若出现回调至支撑位可适度加仓",
+      "position_advice": "控制在6-7成，保留部分现金等待催化剂",
+      "stop_loss_signal": "收盘价有效跌破55元或TER单日跌幅超5%且次日未能修复",
+      "take_profit_signal": "短线快速拉升至68元以上且量能跟不上，或特斯拉Optimus无实质进展而股价已充分兑现预期"
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "ts_code": "300750.SZ",
+  "stock_name": "宁德时代",
+  "generated_at": "2026-05-10T17:44:51.428143",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "宁德时代",
+    "ts_code": "300750.SZ",
+    "analysis_date": "2026-05-11",
+    "analysis_time": "10:00:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 29,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": true,
+      "event_type": "国家政策调研",
+      "magnitude": "重大",
+      "timeliness": "T1",
+      "expected_price_impact": "基准情景预期+5%~+10%（概率55%）；若后续有具体政策支持出台，涨幅或扩大至+15%~+25%（概率25%）；若市场情绪低迷或消息提前消化，涨幅或收窄至+1%~+5%（概率20%）",
+      "detail": "国务院副总理丁薛祥亲赴宁德时代调研基础研究，信号意义极强，可能预示后续国家层面在新能源电池领域的专项政策支持或重大科技项目扶持。",
+      "opportunity_action": "建议今日盘中逢低分批建仓（仓位不超过总资金20%），止损位设于支撑位下方3%，目标位参考基准情景，密切关注后续官方公告。"
+    },
+    "sentiment": "强烈看多",
+    "sentiment_basis": "基于29条T1~T2时效内新闻的综合判断：国家级政策调研（白天鹅事件）、储能大订单、多款新车搭载、核心技术突破（超充电池）形成强共振。",
+    "confidence": 0.7,
+    "bullish_count": 22,
+    "bearish_count": 3,
+    "neutral_count": 4,
+    "sentiment_score": {
+      "bullish_weighted_score": 82,
+      "bearish_weighted_score": 9,
+      "net_score": 73,
+      "bull_bear_ratio": "9.1:1",
+      "score_note": "所有新闻均在T1~T2时效内，未排除过期新闻。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "scenarios": {
+        "bull_case": {
+          "probability_pct": 30,
+          "condition": "丁薛祥调研后续出台具体扶持政策 + 储能大单确认 + 市场整体情绪积极",
+          "expected_range_pct": "+12%~+20%"
+        },
+        "base_case": {
+          "probability_pct": 50,
+          "condition": "消息面保持正面但无超预期催化 + 大盘震荡",
+          "expected_range_pct": "+5%~+10%"
+        },
+        "bear_case": {
+          "probability_pct": 20,
+          "condition": "大盘大幅回调 + 部分利好提前消化 + 匈牙利工厂风险发酵",
+          "expected_range_pct": "-2%~+3%"
+        }
+      },
+      "max_upside_pct": 20,
+      "max_downside_pct": -8,
+      "risk_reward_ratio": "2.5:1",
+      "time_window": "T+0~T+5",
+      "limit_up_probability_pct": 25,
+      "limit_down_probability_pct": 5,
+      "key_uncertainty_factors": [
+        "丁薛祥调研后续政策落地节奏与力度",
+        "匈牙利工厂地缘政治风险是否恶化",
+        "大盘整体走势及资金面",
+        "超充电池/滑板底盘商业化进度是否超预期"
+      ]
+    },
+    "summary": "强烈看多：国家副总理丁薛祥调研+储能大单3GWh+多款新车搭载+超充电池发布等密集利好形成共振，基准情景预期+5%~+10%（概率50%），若后续政策出台有望冲击更高涨幅。主要风险为匈牙利工厂地缘政治不确定性及大盘拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "丁薛祥赴宁德时代、华为、怀柔国家实验室等，调研基础研究-观察者网",
+        "source": "guancha.cn",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-09 02:17",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间不足48小时，市场尚未充分反应",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "白天鹅",
+        "sentiment": "利好",
+        "impact_level": "极端",
+        "impact_stars_original": "★★★★★",
+        "impact_stars_adjusted": "★★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+12%~+20%（概率30%，前提：后续出台具体支持政策）",
+          "base_case": "基准情景：+5%~+10%（概率50%）",
+          "bear_case": "悲观情景：+1%~+5%（概率20%，前提：市场情绪低迷）"
+        },
+        "impact_time_window": "T+0~T+5",
+        "limit_up_down_risk": "可能触发涨停（概率25%，前提：市场情绪配合）",
+        "reason": "副总理亲赴调研，信号意义极强，不排除后续国家专项政策支持。该事件为T1新闻，尚未被市场充分定价，预期对股价产生重大正面冲击。"
+      },
+      {
+        "rank": 2,
+        "title": "超3GWh储能新单！宁德时代等三家，同时落子这里",
+        "source": "电子工程专辑",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 10:23",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布约3天，但未伴随股价明显异动，仍属有效",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "重大",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+8%~+12%（概率40%，前提：市场份额进一步提升）",
+          "base_case": "基准情景：+3%~+6%（概率50%）",
+          "bear_case": "悲观情景：+0%~+3%（概率10%，前提：市场已部分预期）"
+        },
+        "impact_time_window": "T+1~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "储能新单确认公司竞争实力，3GWh规模可观，对公司业绩有实质贡献。"
+      },
+      {
+        "rank": 3,
+        "title": "宁德时代滑板底盘“出海” 与土耳其企业合作开发新车",
+        "source": "财新",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-08 08:00",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布约3天，尚未被市场充分反应",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "海外合作",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+6%~+10%（概率35%，前提：海外市场拓展顺利）",
+          "base_case": "基准情景：+3%~+6%（概率50%）",
+          "bear_case": "悲观情景：-1%~+2%（概率15%，前提：地缘政治风险影响）"
+        },
+        "impact_time_window": "T+1~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "滑板底盘是公司新技术方向，与土耳其合作标志出海新路径，但需关注地缘政治风险。"
+      },
+      {
+        "rank": 4,
+        "title": "市场最前沿｜满电6分钟 宁德时代发布新一代超充电池",
+        "source": "新华网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-04-21 07:00",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间超过3天（20天），市场已部分消化，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "技术突破",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+6%（概率30%，前提：超充电池订单落地）",
+          "base_case": "基准情景：+1%~+3%（概率50%）",
+          "bear_case": "悲观情景：-1%~+1%（概率20%，前提：市场已完全反映）"
+        },
+        "impact_time_window": "T+5~T+20",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "超充电池是重要技术突破，但新闻已发布20天，股价已有一定反应，当前仅作为中长期催化剂。"
+      },
+      {
+        "rank": 5,
+        "title": "中资电池厂风波：匈牙利还会继续与中国交好吗？",
+        "source": "纽约时报中文网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 04:47",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间在48小时内，属T1",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "地缘政治",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：-1%~+1%（概率30%，前提：事件迅速平息）",
+          "base_case": "基准情景：-2%~-5%（概率50%）",
+          "bear_case": "悲观情景：-5%~-10%（概率20%，前提：匈牙利政策转向）"
+        },
+        "impact_time_window": "T+1~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "匈牙利工厂尚在建设初期，短期风险有限，但地缘政治不确定性增加，需持续跟踪。"
+      },
+      {
+        "rank": 6,
+        "title": "奥迪E7X预售28.98万元起，首搭宁德时代109度电池",
+        "source": "新京报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-09 03:46",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间不足48小时",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "产品搭载",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+6%（概率30%，前提：预售火爆）",
+          "base_case": "基准情景：+1%~+3%（概率50%）",
+          "bear_case": "悲观情景：-1%~+1%（概率20%，前提：预售不及预期）"
+        },
+        "impact_time_window": "T+1~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "高端车型搭载提升品牌形象，对电池出货量有积极贡献。"
+      },
+      {
+        "rank": 7,
+        "title": "4月储能电芯中标TOP15丨宁德时代、湖北楚能、亿纬锂能位列前三",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-09 10:32",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间不足48小时",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业数据",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+5%（概率30%，前提：储能业务持续走强）",
+          "base_case": "基准情景：+1%~+3%（概率50%）",
+          "bear_case": "悲观情景：0%~+1%（概率20%，前提：市场已有预期）"
+        },
+        "impact_time_window": "T+1~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "中标排名靠前显示储能业务竞争力，但为行业数据，冲击力有限。"
+      },
+      {
+        "rank": 8,
+        "title": "宁德时代与Togg达成磐石底盘量产合作",
+        "source": "Jiemian.com",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-07 08:35",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间约4天，仍在T1范围内",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "海外合作",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+6%~+10%（概率30%，前提：海外量产顺利）",
+          "base_case": "基准情景：+3%~+6%（概率50%）",
+          "bear_case": "悲观情景：-1%~+2%（概率20%，前提：产能爬坡慢于预期）"
+        },
+        "impact_time_window": "T+1~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "磐石底盘合作深化，海外业务拓展进一步验证。"
+      },
+      {
+        "rank": 9,
+        "title": "注册资本2000万！宁德时代成立新公司",
+        "source": "中国能源新闻网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-07 03:22",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间约4天",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+1%~+2%（概率20%，前提：新业务前景良好）",
+          "base_case": "基准情景：-1%~+1%（概率60%）",
+          "bear_case": "悲观情景：-1%~-2%（概率20%，前提：市场无反应）"
+        },
+        "impact_time_window": "T+0~T+1",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "成立新公司是正常业务扩展，金额不大，对股价影响有限，属中性事件。"
+      },
+      {
+        "rank": 10,
+        "title": "宁德时代\"极域之约\"超级科技日： 以全材料体系重划行业技术标尺",
+        "source": "美通社",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-06 09:16",
+        "fetched_at": "2026-05-11 10:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间约5天，仍属T1",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "技术突破",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+6%（概率25%，前提：技术可量产）",
+          "base_case": "基准情景：+1%~+3%（概率50%）",
+          "bear_case": "悲观情景：-1%~+1%（概率25%，前提：技术展示未超预期）"
+        },
+        "impact_time_window": "T+5~T+20",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "科技日发布全材料体系，展现技术实力，但商业化仍需时间，短期影响有限。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "丁薛祥副总理调研，信号意义极强，利好长期发展",
+        "超3GWh储能新单，储能业务增长确认",
+        "滑板底盘出海土耳其，技术国际化迈进",
+        "新一代超充电池发布（时效降级但仍有效），提升产品力",
+        "奥迪E7X等新车搭载，高端市场拓展",
+        "储能电芯中标排名前三，行业地位稳固"
+      ],
+      "negative_factors": [
+        "匈牙利工厂地缘政治风波（纽约时报报道），存在政策风险",
+        "海水电池技术可能影响锂电池需求（长期替代风险）"
+      ],
+      "neutral_factors": [
+        "注册新公司（2000万），正常业务扩展",
+        "股份减持相关新闻（未详述，若存在则为中性/偏空）",
+        "汽车销量数据、行业常规排名等"
+      ],
+      "expired_factors": [],
+      "geopolitical_factors": [
+        "匈牙利中资电池厂风波：纽约时报报道，需关注后续是否影响宁德时代当地工厂进展。短期风险可控，中期若制裁升级则影响较大。"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "丁薛祥调研（白天鹅）",
+          "储能新单3GWh",
+          "滑板底盘出海土耳其",
+          "新车搭载（奥迪等）"
+        ],
+        "expected_price_move": "基准情景+5%~+10%（概率50%）"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "超充电池商业化进展（T2新闻）",
+          "储能订单持续披露",
+          "后续政策可能出台"
+        ],
+        "expected_price_move": "若政策落地，+5%~+15%（概率30%）"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "超充电池/全材料体系技术迭代",
+          "滑板底盘大规模量产",
+          "匈牙利工厂建设进展"
+        ],
+        "expected_price_move": "方向向上，但幅度不确定性高"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "匈牙利工厂地缘政治风险（制裁/限制）",
+          "probability": "中",
+          "potential_impact_pct": -10,
+          "trigger_condition": "欧盟或匈牙利政府出台限制政策"
+        },
+        {
+          "risk": "大盘系统性回调",
+          "probability": "中",
+          "potential_impact_pct": -5,
+          "trigger_condition": "全球流动性紧缩/行业利空"
+        },
+        {
+          "risk": "利好提前消化，新闻边际效应递减",
+          "probability": "低",
+          "potential_impact_pct": -3,
+          "trigger_condition": "次日高开低走"
+        }
+      ],
+      "tail_risk": "极端情景：匈牙利工厂被严重制裁+大盘暴跌，预期-15%~-25%（概率5%）"
+    },
+    "investment_suggestion": {
+      "action": "分批买入",
+      "urgency": "较紧急（本周内）",
+      "reason": "国家副总理调研+多重大单与新技术叠加，短期催化剂密集，当前消息面尚未被完全定价。建议分两批建仓，控制仓位在15%以内，止损位-5%，目标位+10%左右。",
+      "entry_strategy": "今日及往后的三个交易日内，股价回落至5日均线附近时（或开盘平开/小幅低开时）分批买入。止盈+10%后减半仓，止损-5%全出。",
+      "position_size": "不超过总资金15%，严格控制风险",
+      "key_watch_points": [
+        "丁薛祥调研后是否发布具体支持政策",
+        "匈牙利工厂相关后续新闻",
+        "储能新单是否正式公告确认",
+        "大盘走势及资金面变化"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 17:43:27",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 22 Ja"
+    }
+  }
+}

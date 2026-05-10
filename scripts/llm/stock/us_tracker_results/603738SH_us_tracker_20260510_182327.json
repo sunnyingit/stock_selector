@@ -1,0 +1,94 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-05-10T18:23:27.560600",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "石英晶体元器件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "石英晶体元器件（晶振）",
+      "us_search_scope": "在美股中搜索频率控制器件、无源电子元器件、通信基础设施、电子制造服务等细分领域的公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "mapping_type": "行业龙头/产业链下游",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv是全球领先的数字基础设施和关键数字基础设施解决方案提供商，产品包括精密空调、UPS电源、配电系统等，其客户涵盖数据中心、通信基站等领域。泰晶科技的晶振产品广泛应用于通信基站、数据中心等设备中的时钟与频率控制环节，双方处于同一电子信息产业链（元器件→电源与热管理设备→数据中心）。泰晶科技的晶振是Vertiv设备中不可或缺的基础频率器件之一，二者在产业链上存在一定的映射与需求联动关系。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅上涨后回落，波动幅度较小",
+        "underlying_driver": "主要受数据中心资本开支预期升温、以及宏观利率环境稳定的利好推动，叠加公司自身财报预期向好。",
+        "transmission_path": "Vertiv的商业景气度反映数据中心、通信基站建设需求→进一步传导至上游元器件供应商泰晶科技的订单预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT近3天累计上涨1.72%，显示下游需求预期转暖，有望带动泰晶科技晶振产品需求预期改善，传导偏正面但非直接强关联。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "泰晶科技最新一期营收2.49亿（2026Q1）同比有增长，净利润2304.45万，盈利改善中，但整体市值较小、业绩弹性大，易受行业景气周期影响，自身基本面有一定支持但独立性不强。",
+      "offsetting_factor": "无显著对冲因素，但A股元器件板块内资定价权较强"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "Vertiv 2026年第二季度财报发布",
+        "expected_date": "2026-07-22",
+        "potential_impact": "若Vertiv业绩超预期且上调全年指引，将正面强化泰晶科技需求预期；反之则可能引发调整",
+        "action_signal": "财报前若VRT股价走强，可提前布局泰晶科技；若财报不及预期，需防范回调风险"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "Vertiv本轮上涨后接近压力位，若美股市场因宏观经济数据或美联储鹰派表态而回调，可能带动VRT下跌，进而影响泰晶科技市场情绪",
+        "trigger_level": "VRT收盘跌破124美元",
+        "suggested_action": "若VRT跌破124美元，暂缓加仓泰晶科技，等待企稳信号"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "晶振上游原材料（如石英、银浆）价格波动可能侵蚀泰晶科技利润",
+        "trigger_level": "银价季度涨幅超过10%",
+        "suggested_action": "若银价大幅上涨，需关注毛利率变化，考虑减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "Verts短线走强提供正面情绪，但泰晶科技自身业绩尚未确认持续反转，且缺乏直接对标高频数据，建议等待更明确的需求信号再行介入。",
+      "entry_signal": "VRT站稳130美元且泰晶科技成交量放大至5日均量1.5倍以上",
+      "exit_signal": "VRT跌破124美元或泰晶科技出现放量滞涨",
+      "key_watch_level": "VRT 124-130美元区间；泰晶科技股价18元附近支撑"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射标的偏正面但传导力度有限，A股自身基本面中等，宜等待更佳买点或催化事件确认",
+      "position_advice": "当前持仓不超过总仓位10%，未持仓者暂不介入",
+      "stop_loss_signal": "泰晶科技收盘跌破17元或VRT跌破124美元",
+      "take_profit_signal": "泰晶科技放量突破20元且VRT持续走强"
+    }
+  }
+}

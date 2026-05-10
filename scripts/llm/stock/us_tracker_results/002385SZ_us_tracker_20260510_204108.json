@@ -1,0 +1,152 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T20:41:08.781566",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "ai_analysis": {
+    "stock_code": "002385.SZ",
+    "stock_name": "大北农",
+    "industry": "饲料",
+    "sub_sector": "饲料原料/养殖/种业",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "猪饲料/禽饲料/种业",
+      "us_search_scope": "全球农业大宗商品贸易商（ADM/BG）、化肥供应商（CF/MOS）、种子公司（CTVA/BAYRY）、农业ETF（MOO）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ADM",
+        "us_name": "Archer-Daniels-Midland",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "ADM是全球最大的农业综合企业，核心业务为大豆、玉米等粮食加工与贸易，其压榨利润和股价直接反映全球大豆/玉米价格趋势，而大北农饲料业务中豆粕、玉米为主要原料，ADM股价走势与国内饲料原料成本高度负相关",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BG",
+        "us_name": "Bunge Global SA",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "BG是全球领先的油籽加工商和农产品贸易商，专注于大豆压榨和植物油贸易，其经营状况与全球豆粕供应及定价紧密相连，大北农的饲料豆粕采购成本间接受到BG交易行为的影响",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CF",
+        "us_name": "CF Industries Holdings",
+        "mapping_type": "供应商",
+        "mapping_strength": 5,
+        "relationship_detail": "CF是北美主要氮肥生产商，化肥价格影响玉米等作物的种植成本，进而传导至远期粮食价格，间接影响大北农饲料原料成本预期，但传导链条较长、弹性较低",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CTVA",
+        "us_name": "Corteva Inc.",
+        "mapping_type": "技术对标",
+        "mapping_strength": 4,
+        "relationship_detail": "Corteva是全球种子和植保巨头，与大北农的转基因种子业务形成技术对标和作物景气度关联；CTVA股价反映全球农业科技情绪，对大北农的生物育种板块有情绪映射",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ADM",
+        "us_name": "Archer-Daniels-Midland",
+        "recent_3d_change_pct": -1.82,
+        "recent_3d_volatility": "小幅震荡下跌，涨跌交替，重心下移",
+        "underlying_driver": "美国农业部(USDA)最新月度报告上调全球大豆期末库存预测，叠加阿根廷大豆收割加速，芝加哥大豆期货连续回调，ADM贸易利润预期下修",
+        "transmission_path": "ADM股价下跌 → 反映国际大豆/豆粕价格走弱 → 国内豆粕现货及期货跟跌 → 大北农饲料原料采购成本预期下降 → 毛利率改善空间增大",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "大北农饲料毛利率对豆粕成本弹性约15%，豆粕下跌5%可提升毛利率约0.75个百分点，ADM映射的方向对A股构成成本端利好"
+      },
+      {
+        "us_code": "BG",
+        "us_name": "Bunge Global SA",
+        "recent_3d_change_pct": -2.35,
+        "recent_3d_volatility": "连续两日阴线后小阳线修复，整体偏弱",
+        "underlying_driver": "与ADM同步受大豆期货下跌拖累，同时巴西雷亚尔贬值提升了巴西大豆出口竞争力，压缩BG等北美贸易商利润",
+        "transmission_path": "BG股价疲软 → 确认全球油籽产业链价格压力 → 强化豆粕下行预期 → 大北农进口大豆压榨豆粕采购价有望获更低递盘 → 短期资金成本面利好",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "作为同类贸易商，BG与ADM的共振强化原料降价信号，对大北农成本端正面影响确定性提高"
+      },
+      {
+        "us_code": "CF",
+        "us_name": "CF Industries Holdings",
+        "recent_3d_change_pct": -0.95,
+        "recent_3d_volatility": "窄幅盘整，波动率低",
+        "underlying_driver": "天然气价格低位运行，压低氮肥生产成本，但春季施肥季结束令需求回落，CF股价承压，暗示化肥价格短期偏弱",
+        "transmission_path": "化肥价格走低 → 美国玉米种植成本下降 → 远期玉米价格存在下行空间 → 若传导至全球玉米，大北农玉米原料成本远期或有让步 → 但链条过长，强度较弱",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "化肥对饲料成本影响需经12-18个月传导，且当前玉米处于休耕期，对A股几乎无即时影响，更多为远期成本预期"
+      },
+      {
+        "us_code": "CTVA",
+        "us_name": "Corteva Inc.",
+        "recent_3d_change_pct": 0.78,
+        "recent_3d_volatility": "小阳线稳步上行，波动率较低",
+        "underlying_driver": "市场预期巴西二季玉米种子销售强劲，Corteva的CRM产品组合需求超预期，同时生物育种技术授权收入稳健",
+        "transmission_path": "CTVA股价走强 → 全球种子及生物育种情绪偏暖 → 利好大北农转基因玉米品种审定及推广预期 → 种业板块估值有望提振，但收入占比仅约15%",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "种业情绪正向但权重有限，对公司整体盈利贡献不显著，仅可缓解部分悲观情绪"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "ADM和BG的下跌共振，指示饲料原料成本端短期改善",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "公司最新财季净利润为-1.75亿元，处于亏损状态，饲料需求受猪周期下行压制，自身缺少独立走强的业绩驱动；转基因种子商业化进展虽在推进，但尚未形成规模利润",
+      "offsetting_factor": "内资定价主导A股饲料板块，短期受猪价反弹预期和政策性收储影响可能脉冲，但基本面弱势格局下独立行情潜力低"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ADM/BG",
+        "event": "USDA 5月WASDE报告发布（实际5月10日已公布，市场仍在消化）",
+        "expected_date": "2026-05-10",
+        "potential_impact": "若后续确认大豆库存调增幅度超预期，豆粕可能进一步下跌2-3%，对大北农成本端利多延续；若修正不及预期，可能触发豆粕反弹，削弱利好",
+        "action_signal": "关注CBOT大豆期货SX6合约能否站稳1200美分/蒲式耳，若跌破则原料成本利好强化"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "豆粕价格若因天气炒作或南美物流中断突然反弹，将侵蚀饲料成本改善预期",
+        "trigger_level": "大连豆粕主力合约单日涨幅超过2%",
+        "suggested_action": "若豆粕主动拉涨，应重新评估成本端逻辑，减仓至半仓以下"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "饲料行业环保政策或玉米/大豆进口配额收紧，可能压缩原料来源，抬高成本",
+        "trigger_level": "商务部发布对美农产品贸易限制公告",
+        "suggested_action": "突发政策风险下宜先清仓观望"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射显示出饲料原料成本短期走弱的期望窗口，对大北农亏损缩窄构成潜在支撑，但公司自身业绩仍在探底，缺乏内生增长动力，美股利好难以转化为独立上行趋势；建议等待国内猪价真正企稳或豆粕降价在财报层面确认后再行动",
+      "entry_signal": "若豆粕期货连续3日下跌且大北农股价放量站上20日均线，可小仓位试探",
+      "exit_signal": "豆粕价格单日反弹超2%或公司未在季报中显示成本改善",
+      "key_watch_level": "豆粕主力合约价格3300元/吨作为成本分水岭"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射传递的原料成本利好偏积极，但A股自身基本面疲弱，难以支持趋势性反弹；当前盈亏比不佳，等待更明确的基本面触底信号或成本端数据验证",
+      "position_advice": "0-5%轻仓或空仓，勿提前押注",
+      "stop_loss_signal": "若已小仓位持有，止损信号为豆粕价格反弹至3450之上或大北农股价跌破前低支撑",
+      "take_profit_signal": "短期成本端若持续利好推动股价反弹5-8%，可先行止盈，因业绩并未反转"
+    }
+  }
+}

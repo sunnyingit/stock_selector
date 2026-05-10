@@ -1,0 +1,190 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T20:40:09.038131",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "current_price": 3.85,
+  "raw_analysis_time": "2026-05-10 20:38:43",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 2.2319,
+    "total_mv": 165.55302475,
+    "circ_mv": 135.65922797000002,
+    "dv_ratio": 0.7756,
+    "dv_ttm": 0.7756,
+    "turnover_rate": 1.2512,
+    "volume_ratio": 0.76,
+    "roe": -2.3198,
+    "roe_ttm": null,
+    "latest_price": 3.85,
+    "change": 0.0,
+    "pct_chg": 0.0,
+    "pre_close": 3.85,
+    "high_52w": 5.2,
+    "low_52w": 3.78,
+    "pct_from_high": -25.961538461538463,
+    "pct_from_low": 1.8518518518518594,
+    "volume": 440859.16,
+    "amount": 169875.653,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 71.91,
+      "operate_profit_yi": -1.91,
+      "net_profit_yi": -2.05,
+      "net_profit_parent_yi": -1.75,
+      "basic_eps": -0.04,
+      "diluted_eps": -0.04
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-24",
+        "days_from_end": 114
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "大北农",
+    "ts_code": "002385.SZ",
+    "industry": "饲料",
+    "analysis_date": "2026-05-10",
+    "current_price": 3.85,
+    "overall_rating": "回避",
+    "confidence": 0.85,
+    "summary": "2026年一季报显示公司陷入增收不增利的亏损泥潭，ROE与净利润均为负值，在缺乏资产负债表与现金流数据验证的情况下，当前PB估值缺乏盈利支撑，安全边际严重不足，建议回避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "15~50倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "公司2026年一季度归母净利润为亏损1.75亿元，EPS为-0.04元，PE估值方法失效。市场给予的2.23倍PB实则是基于其净资产，但在持续亏损侵蚀净资产且无明确业绩拐点前，无法用PE衡量其投资价值，处于高度不确定状态。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.23,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB为2.23倍，但公司ROE已跌至-2.32%。对于一个持续亏损、净资产收益率大幅为负的企业而言，这种高于面值的估值缺乏基本面支撑，隐含了市场对周期反转的过度乐观预期，存在较大下修风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "公司净利润同比由盈转亏，无增长可循，PEG指标不适用。成长逻辑已遭到破坏，需等待业绩出现明确的V型反转信号。"
+      },
+      "dcf_logic": "2026年一季度公司总收入虽有71.9亿元，但营业利润为亏损1.9亿元，可见成本端侵蚀严重。在经营利润为负的背景下，产生的自由现金流大概率十分紧张，难以支撑其内在价值。DCF模型推演的内在价值中枢面临持续下移风险。",
+      "target_price_range": {
+        "low": 1.8,
+        "high": 3.2,
+        "basis": "基于悲观的重置成本及净资产折价（考虑亏损），给予0.8~1.4倍PB。若以最新净资产（估算约1.72元/股）为锚，目标价下探至1.8元（折价）至3.2元（微弱溢价）。当前3.85元已超出此保守区间。"
+      },
+      "safety_margin": "当前价格3.85元已高于测算目标价上限3.20元，完全不存在安全边际。在52周新低附近徘徊，属于典型的价值陷阱区，盲目抄底可能面临戴维斯双杀。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026年Q1实现总营收71.91亿元，经营体量庞大，但同比及环比数据缺失，仅从绝对值看规模效应未带来利润转化。",
+        "net_profit": "归母净利润为亏损1.75亿元，扣非后主业亏损达1.9亿元，主营养殖或饲料业务陷入严重亏损，业绩显著低于预期。",
+        "gross_margin": "综合损益表推算，营业利润亏损占营收比例为-2.65%，表明整体毛利率极其微薄甚至为负，成本端（原材料大豆、玉米等）压力巨大，定价权丧失。",
+        "cash_flow_quality": "由于未提供现金流量表，无法确认经营现金流与净利润的匹配关系。但基于实体行业特性，大额经营亏损通常伴随着经营现金流的大幅净流出，利润含金量极低。",
+        "roe_trend": "ROE跌至-2.32%，已转为负值，打破了过去几年仅存的微利平衡，盈利能力出现实质性恶化，是长期持有的危险信号。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "公司仍是饲料行业龙头，营收体量保持71.9亿高位，经营底盘庞大，若后续猪周期反转，营收规模有望转化为巨大弹性。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "2026Q1总营收71.91亿元"
+      },
+      {
+        "signal": "一季度研发费用达1.08亿元，在亏损状态下仍保持较高的研发投入，旨在转基因种子及生物育种等科技领域蓄力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用1.08亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026年Q1归母净利润巨亏1.75亿元，由盈转亏，且经营亏损高于归母亏损，主业造血能力断裂，属于重大基本面恶化。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "营业利润亏损1.9亿，归母净利润亏损1.75亿"
+      },
+      {
+        "signal": "ROE暴跌至-2.32%，不仅无法创造价值反而在毁灭股东财富，PB-ROE估值体系崩塌，需警惕后续净资产持续缩水。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "ROE为-2.3198"
+      },
+      {
+        "signal": "未披露资产负债表与现金流数据，在行业低谷期公司往往面临巨大的长短期偿债压力及存货减值风险（如生猪、原材料价格下跌），隐性风险极高。",
+        "category": "负债攀升",
+        "impact": "高",
+        "data_support": "缺乏现金与负债关键数据"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 21,
+      "dimensions": {
+        "profitability": "盈利能力极差（0分）：毛利率严重不足，净利润与ROE双负，主业处于实质性的财务亏损期。",
+        "growth": "成长性受挫（8分）：靠规模维持营收，但增收不增利，且趋势在恶化，需等待成本端出清。",
+        "cash_flow": "现金流质量存疑（3分）：由于无现流表数据，基于亏损推测造血能力极差，有潜在的资金链断裂风险。",
+        "balance_sheet": "资产负债存隐忧（10分）：基于PB与亏损情况，净资产面临被侵蚀风险，若叠加隐性负债，财务安全度很低。"
+      },
+      "conclusion": "财务质量极差，处于被市场出清的弱势阶段，核心指标全面预警。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "营业利润是否能单季度扭亏为盈",
+        "current_value": "-1.9亿",
+        "threshold": "大于0",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "ROE是否重回正值",
+        "current_value": "-2.32%",
+        "threshold": "大于0%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "长短期偿债指标及账面现金余额",
+        "current_value": "未披露",
+        "threshold": "需公开披露",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出（或勿买入）",
+      "reason": "公司2026年一季报表现极为惨淡，在经营巨亏且财务数据不透明的情况下，3.85元的股价不仅缺乏业绩支撑，且PB 2.23倍在负ROE情形下会造成严重估值陷阱。建议现持有者利用反弹减持，空仓者绝对回避。",
+      "position_advice": "零配置，不建议任何形式的趋势交易抄底。",
+      "stop_loss": "对于仍持有的参与者，若当季生猪期货持续暴跌或公司又爆出巨额存货减值，必须不计成本斩仓。无买入止损建议。"
+    },
+    "risk_disclaimer": "风险提示：此分析完全基于公开的有限过去财务数据，未考虑未公开信息、大股东解禁、政策利好等非量化因素。股票市场存在高度不确定性，本内容不构成投资建议，务请谨慎对待。"
+  }
+}

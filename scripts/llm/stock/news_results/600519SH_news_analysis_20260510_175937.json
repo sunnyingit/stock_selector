@@ -1,0 +1,315 @@
+{
+  "ts_code": "600519.SH",
+  "stock_name": "贵州茅台",
+  "generated_at": "2026-05-10T17:59:37.041803",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "贵州茅台",
+    "ts_code": "600519.SH",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "23:15:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 23,
+    "expired_news_count": 6,
+    "black_swan_alert": {
+      "triggered": true,
+      "event_type": "原董事长被公诉（受贿、洗钱）",
+      "severity": "严重",
+      "timeliness": "T1",
+      "signal_strength": "偏空",
+      "expected_price_impact": "偏空信号。因事件主体为茅台集团原董事长（非上市公司现任高管），且2019年前已离任，对上市公司当前经营影响十分有限。预计对股价冲击有限，参考幅度-1%~-3%。若市场情绪极差或连带引发对现任管理层的不信任，跌幅或放大至-3%~-5%",
+      "detail": "贵州茅台原董事长丁雄军（已于2019年离任）因涉嫌受贿、洗钱被提起公诉。事件性质恶劣，但由于是前高管，且茅台集团财务体系严格，市场普遍认为此事件与上市公司当前经营关联度低。东方财富、新浪财经等多家媒体于5月9日集中报道，为T1时效内的利空新闻。",
+      "emergency_action": "无需紧急操作。此事件市场预期已较充分，且与公司现管理层直接关联不大，不建议恐慌性抛售。以观望为主，关注后续是否有对现任管理层的调查延伸风险。"
+    },
+    "white_swan_alert": {
+      "triggered": true,
+      "event_type": "段永平（知名投资人）连续加仓",
+      "magnitude": "重大",
+      "timeliness": "T1",
+      "signal_strength": "偏多",
+      "expected_price_impact": "偏多信号。名人加仓对市场情绪有显著提振作用，尤其在消费低迷背景下。若市场情绪配合（大盘企稳、消费板块回暖），参考幅度+2%~+4%。但需警惕，名人效应短期性强，若无基本面支撑，涨幅或快速回吐",
+      "detail": "知名投资人段永平于5月10日连续发布加仓茅台的消息，引发市场广泛关注。段永平长期看好茅台，其加仓行为被市场解读为价值投资和底部信号，对激发市场对白酒板块的信心有积极作用。手机新浪网、新浪财经均有报道。",
+      "opportunity_action": "可关注其引发的短期情绪共振。若次日股价高开幅度不大（1%以内），可小仓位试多，但宜设置严格止盈止损。此事件更多是情绪催化剂，不应视为基本面反转标志。"
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "综合分析23条时效内有效新闻（T1~T3），偏多因素主要包括：段永平加仓（强情绪驱动）、公司'不追求短期指标'的表态（稳定预期）、回购持续进行（真金白银）；偏空因素主要是：原董事长被公诉（但影响有限）、'茅台会所'打假（品牌维护积极）。整体偏多信号中等强度，主要来自情绪面而非基本面重大利好。",
+    "confidence": 0.65,
+    "bullish_count": 7,
+    "bearish_count": 3,
+    "neutral_count": 13,
+    "sentiment_score": {
+      "bullish_weighted_score": 12,
+      "bearish_weighted_score": 5,
+      "net_score": 7,
+      "bull_bear_ratio": "2.4:1",
+      "score_note": "评分基于T1~T3新闻。段永平加仓（★4）、回购（★3）、酱香酒工作会（★3，中性偏积极）为多头发力点；原董事长被公诉（★4，但影响有限）为利空主源。6条T4过期新闻（如旧闻价格、旧闻简介等）已排除。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "reference_range_pct": "+1.5%~+3.5%（需大盘平稳，且消费板块无明显利空。若大盘震荡，涨幅或压缩至0~1%）",
+      "upside_condition": "段永平加仓情绪持续发酵，叠加回购效应，带动市场乐观预期",
+      "downside_condition": "原董事长公诉事件被放大解读，或大盘大幅下挫，消费数据不及预期",
+      "max_upside_pct": 4,
+      "max_downside_pct": 3,
+      "risk_reward_ratio": "1:1.3",
+      "time_window": "T+0~T+3",
+      "limit_up_signal": "弱（仅凭情绪面，基本面无重大突破，难以触发涨停）",
+      "limit_down_signal": "弱（重大利空有限，且公司基本面扎实，无量跌停基础）",
+      "key_uncertainty_factors": [
+        "大盘整体走势（市场风险偏好）",
+        "消费数据（白酒行业需求景气度）",
+        "原董事长公诉事件是否引发更广泛的市场担忧"
+      ]
+    },
+    "summary": "偏多（中等信号）：段永平加仓+公司持续回购构成短期情绪驱动，但基本面未有重大突破，原董事长被公诉的影响有限。若大盘配合，参考涨幅+1.5%~+3.5%。主要干扰变量：大盘风险偏好、消费景气度。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "段永平又加仓茅台了",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-10 05:16",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于分析当天，情绪尚未充分定价",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他（名人增持）",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若情绪持续发酵，参考+1%~+3%。情绪性驱动，持续性待考",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "段永平是知名价值投资人士，其公开加仓茅台行为对市场具有强大心理暗示作用，尤其是散户跟风效应显著。当前消费股承压，此消息可视为一个积极的情绪拐点信号。但需注意未被公司公告确认，且后续操作取决于段永平的个人行为。"
+      },
+      {
+        "rank": 2,
+        "title": "贵州茅台原董事长丁雄军，被提起公诉！涉嫌受贿、洗钱！",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-09 01:57",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于约1.5天前，T1时效内，但市场反应应已大部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新浪财经报道为重复事件",
+        "event_type": "黑天鹅/监管",
+        "sentiment": "利空",
+        "impact_level": "高（影响有限）",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "预计影响-1%~-2%。因丁雄军已离任多年，对上市公司现经营无直接影响",
+        "impact_time_window": "T+0~T+1",
+        "limit_up_down_risk": "无明显跌停风险",
+        "reason": "事件本身性质恶劣，但茅台集团治理结构完善，且丁雄军离任后茅台业绩未受负面影响。市场对其敏感度相对较低。对茅台股价的冲击应远小于在任高管同类事件。"
+      },
+      {
+        "rank": 3,
+        "title": "段永平又加仓茅台！反问投资者：“我今天还买了，你会凌乱吗？”",
+        "source": "手机新浪网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-10 09:26",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "同一天内多条报道，为同一事件的不同报道，不叠加冲击力",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "核心事件与新浪财经5:16报道相同，此为后续同事件报道",
+        "event_type": "其他（名人增持）",
+        "sentiment": "利好",
+        "impact_level": "低（重复报道）",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "与第1条相同事件，不额外增加冲击",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "此为段永平加仓事件的后续、跟风报道，核心信息已包含在首发新闻中。市场认知已充分，不提供新信息增量。"
+      },
+      {
+        "rank": 4,
+        "title": "贵州茅台酱香系列酒市场工作会：二、三季度要基于市场需求做好科学投放，不追求短期指标",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-09 12:26",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1时效内，但多条媒体同日报道，市场已消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻3、7、12为同事件报道",
+        "event_type": "其他（经营策略）",
+        "sentiment": "中性（偏积极）",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场基本无波动预期，参考±1%",
+        "impact_time_window": "中长期",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司表态‘不追求短期指标’，一方面稳定了经销商渠道预期，但另一方面也暗示管理层对短期需求持谨慎态度。对股价无直接催化作用，但有利于稳定预期。"
+      },
+      {
+        "rank": 5,
+        "title": "贵州茅台：4月公司累计回购股份28.91万股",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-07 10:52",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布于3天前，T2时效内，市场已部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "对股价有托底效果，但作用被部分消化，参考+0.5%~+1%",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "回购是公司用真金白银向市场传递信心，表明当前价格低于公司认为的合理价值。但过去3个交易日股价未显著上涨，说明市场将回购视为常规操作而非强大催化剂。"
+      },
+      {
+        "rank": 6,
+        "title": "贵州茅台打假“茅台会所”：已向市场监管部门举报！",
+        "source": "shobserver.com",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-06 22:38",
+        "fetched_at": "2026-05-10 23:15",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布于4天前，T2时效内，事件已被后续新闻（14、18）覆盖，属于重复事件",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻14、18为同事件报道",
+        "event_type": "其他（打假）",
+        "sentiment": "中性（偏多）",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "打假行为通常对品牌形象有正面维护作用，但对股价影响维度极小，参考±0.5%",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "这只是公司常规商标保护行为，属于正常经营范畴，对股价缺乏直接驱动力。但积极打假的行为长期有利于维护国酒品牌的稀缺性和信誉。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "知名投资人段永平连续加仓，释放强烈价值判断信号（T1，情绪驱动）",
+        "公司持续实施股份回购，5月7日披露已回购108万股/15.21亿元，体现管理层对当前估值的信心（T2，真金白银）",
+        "公司表态二、三季度不一味追求短期指标，优先稳定市场秩序，利于渠道健康（T1，定心丸）",
+        "代总经理王莉现身，澄清失联传闻，稳定人心（T2，消除不确定性）"
+      ],
+      "negative_factors": [
+        "原董事长丁雄军（已离任）被公诉，涉嫌受贿、洗钱，虽影响有限，但构成短期负面情绪压制（T1，外部性）",
+        "公司主动打假“茅台会所”，暴露出品牌被“碰瓷”的现象，虽处置得当，但侧面反映周边乱象（T2，间接影响）"
+      ],
+      "neutral_factors": [
+        "酱香系列酒工作会，管理层强调科学投放，不追求短期指标，体现战略定力，但无具体业绩指引（T1，中性）",
+        "茅台酒营销咨询委员会换届，常规人事变动（T2，中性）",
+        "公司发布抖音广告声明，未发现违规行为，消除潜在合规隐患（T2，中性偏积极）"
+      ],
+      "expired_factors": [
+        "2024年9月13日茅台股价大跌、2025年4月段永平加仓、2025年8月半年报业绩、2025年10月回购股份等6条新闻发布日期超过1个月，已充分消化，不计入当前评分"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "段永平公开加仓（T1，情绪驱动）",
+          "原董事长被公诉（T1，有限压制）"
+        ],
+        "signal": "偏多信号，若大盘平稳，参考涨幅+1.5%~+3.5%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "公司二季度投放策略执行情况（中性偏稳定）",
+          "回购计划持续执行（利好）"
+        ],
+        "signal": "中性偏多信号，无强催化剂，以震荡为主"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "茅台市场供需关系演变（取决于经济周期和消费数据）"
+        ],
+        "signal": "方向不明朗，需等年中消费数据验证"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "市场风险（大盘系统性下跌），导致即使有利好情绪，也难以独立上涨",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "上证/深成指单日跌幅超2%"
+        },
+        {
+          "risk": "消费数据持续低迷，白酒需求端压力加大，压制估值",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "社零或CPI数据连续2个月下滑"
+        },
+        {
+          "risk": "原董事长案件后续发酵，若调查延伸到现任管理层，冲击将放大",
+          "signal": "强烈看空",
+          "potential_impact_pct": 15,
+          "trigger_condition": "官方调查公告点名现任高管"
+        }
+      ],
+      "tail_risk": "原董事长案件调查范围扩大，市场恐慌性抛售，导致股价短期跌停。概率低，但一旦发生冲击巨大。"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急",
+      "reason": "当前消息面偏多，段永平加仓为情绪催化，但无基本面重大突破。原董事长被公诉的利空也被消化。建议现有仓位持有，观察大盘和消费板块走势，不急于追高或减仓。",
+      "entry_strategy": "若已持有，维持仓位。若空仓，在T+1日股价小幅高开（0~+1%）时，可考虑小仓位建仓（不超过总仓位5%），止损设在-3%。重点关注大盘成交量和消费股整体表现。",
+      "position_size": "当前处于情绪驱动、但基本面验证不足的阶段，建议中等仓位（总仓位40%~50%）。市场风险偏好未明显提升时不宜重仓",
+      "key_watch_points": [
+        "贵州茅台次日开盘价及盘中资金流向（北向资金、超大单净额）",
+        "大盘及消费板块（中证白酒指数）的走势",
+        "是否有更多权威媒体转发段永平加仓消息，是强化还是消退",
+        "公司是否有其他公告（如累计回购金额更新）"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 17:58:12",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 15 Ap"
+    }
+  }
+}

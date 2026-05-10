@@ -1,0 +1,190 @@
+{
+  "ts_code": "000813.SZ",
+  "generated_at": "2026-05-10T21:58:17.707863",
+  "stock_name": "德展健康",
+  "industry": "化学制药",
+  "current_price": 3.84,
+  "raw_analysis_time": "2026-05-10 21:56:43",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 1.7501,
+    "total_mv": 80.52885274,
+    "circ_mv": 80.51560474,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 2.8336,
+    "volume_ratio": 1.4,
+    "roe": -0.7453,
+    "roe_ttm": null,
+    "latest_price": 3.84,
+    "change": 0.08,
+    "pct_chg": 2.1277,
+    "pre_close": 3.76,
+    "high_52w": 5.26,
+    "low_52w": 2.79,
+    "pct_from_high": -26.996197718631176,
+    "pct_from_low": 37.63440860215053,
+    "volume": 594138.63,
+    "amount": 227051.199,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 0.89,
+      "operate_profit_yi": -0.41,
+      "net_profit_yi": -0.43,
+      "net_profit_parent_yi": -0.34,
+      "basic_eps": -0.0164,
+      "diluted_eps": -0.0164
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 115
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-23",
+        "days_from_end": 54
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "德展健康",
+    "ts_code": "000813.SZ",
+    "industry": "化学制药",
+    "analysis_date": "2026-05-10",
+    "current_price": 3.84,
+    "overall_rating": "强烈回避",
+    "confidence": 0.85,
+    "summary": "公司2026年Q1营收萎缩至不足1亿元且陷入亏损，ROE为负，基本面严重恶化。当前1.75倍PB因缺乏盈利能力支撑显得虚高，无安全边际。建议回避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍（基于主流化学制药企业盈利期估值）",
+        "historical_pe_range": "无法评估（当前净利润为负）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "公司持续亏损，PE估值法失效。一家净利润为负的企业在正常市场中不应享受正PE估值，当前市值仅体现壳价值或重组预期，风险极高。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.75,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "公司ROE为-0.75%，处于毁灭价值阶段。在ROE无法覆盖融资成本的情况下，1.75倍PB缺乏基本面支撑。若盈利无法改善，PB有向1倍以下（破净）回归的风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "公司处于亏损状态，无正增长，PEG估值法失效。PEG为负进一步印证了其成长性已基本丧失，市场给予的溢价纯属投机。"
+      },
+      "dcf_logic": "基于获得的财务数据，公司2026Q1营业利润巨亏4115万，且未提供现金流量表。推测其经营性现金流大概率也为净流出。没有稳定的正向自由现金流，DCF模型的内在价值趋于0，难以支撑当前80亿市值。",
+      "target_price_range": {
+        "low": 2.2,
+        "high": 3.0,
+        "basis": "基于清算价值及困境反转微利预期进行重置成本估值。考虑到其资产变现能力及持续亏损风险，给予净资产（约46亿）1.0~1.3倍PB估值，对应市值46亿~60亿，折算目标价。"
+      },
+      "safety_margin": "当前股价3.84元显著高于目标价上限3.00元，无安全边际。股价若向净资产价值回归，潜在下行空间巨大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026年Q1仅实现营业收入8862.36万元，同比大幅下降且处于极低水平，显示主业几乎停滞或产品已失去市场。",
+        "net_profit": "2026年Q1归母净利润为-3442.29万元，由盈转亏并呈放大趋势。EPS为-0.0164元，股东回报为负。",
+        "gross_margin": "经营利润亏损率高达-46.4%（-4115万/8862万），反映出产品毫无定价权且固定成本高企，毛利率可能已转负。",
+        "cash_flow_quality": "利润表显示严重亏损，结合极低的营收，大概率无正向经营性现金流。无现金流支持，利润含金量极差，企业经营处于失血状态。",
+        "roe_trend": "ROE已跌至-0.75%，属于“价值毁灭型”公司。净资产规模在持续缩水，即使负债率低，净资产的恶化也不可逆。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "公司当季研发费用1680.53万元，占营收比高达18.96%，表明在极度困难的经营环境下，管理层仍在投入研发试图突围。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "2026Q1研发费用1680.53万元，远超当期净利润亏损额。"
+      },
+      {
+        "signal": "股价相对52周低点2.79元有所反弹，显示有微弱的投机资金在博弈困境反转或重组预期。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "最新价3.84元，较52周低点反弹37.6%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026Q1营收仅8862万，同比大幅萎缩，经营利润巨亏4115万元。公司的药品主营已呈现断崖式下跌，收入无法覆盖基本运营费用，面临持续经营危机。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1营收8862.36万，营业利润-4114.65万。"
+      },
+      {
+        "signal": "在营收极低的情况下，ROE变为-0.74%，这是企业质地恶化的终极信号。净资产正在被快速消耗，当前1.75倍PB存在巨大的向下重估风险。",
+        "category": "其他（价值毁灭）",
+        "impact": "高",
+        "data_support": "ROE为-0.7453%，归母净利-3442万。"
+      },
+      {
+        "signal": "缺乏资产负债表和现金流量表数据印证，若伴随高应收或高负债，实际财务状况可能比利润表显示的更恶劣。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "数据缺失，需警惕隐形债务风险。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 8,
+      "dimensions": {
+        "profitability": "0/25分。核心产品失去盈利能力，毛利率极度承压，净利润为负，没有任何盈利质量可言。",
+        "growth": "2/25分。营收暴跌，高研发费用占比预示可能处于产品断档的转型真空期，但暂无成效，成长性近乎为零。",
+        "cash_flow": "0/25分。严重亏损叠加业务萎缩，几乎不可能产生正向经营现金流，现金缺口全靠举债或老本填补。",
+        "balance_sheet": "6/25分。唯一的遮羞布可能是尚未崩盘的净资产，但ROE为负导致净资产持续缩水，若有商誉或负债压力，将雪上加霜。"
+      },
+      "conclusion": "财务质量极差。公司已陷入亏损泥潭，缺乏造血能力，属于典型的“烟蒂”但还在燃烧价值。无论是盈利能力、成长性还是现金流，均处于恶化通道。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营收能否重回1亿元以上",
+        "current_value": "0.88亿",
+        "threshold": "1亿",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率及经营利润率是否转正",
+        "current_value": "经营利润率-46%",
+        "threshold": "0%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "若一季报发布后仍无正向经营现金流，警惕退市或破产风险",
+        "current_value": "大概率负",
+        "threshold": "正向",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "基本面极度恶化，主营萎缩且陷入亏损。当前毫无业绩支撑，1.75倍PB蕴藏极大的估值泡沫。除非有确凿的资产重组或重大新药获批，否则现价属于高风险博傻。建议清仓离场。",
+      "position_advice": "零配置。不应将资金暴露在价值毁灭且估值虚高的资产中。",
+      "stop_loss": "无需设置止损，应无条件卖出。若手中有持仓，现价即为止损价。仅当连续两季度营收确认恢复至2亿以上且实现盈利时，才可重新纳入观察。"
+    },
+    "risk_disclaimer": "风险提示：本分析仅基于提供的2026Q1极度简陋的财务数据及市场估值，缺失资产负债表和现金流量表可能隐藏更大雷区。市场存在不确定性，不构成投资建议。"
+  }
+}

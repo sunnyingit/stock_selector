@@ -1,0 +1,433 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T20:40:36.226787",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 2.2319,
+    "total_mv": 165.55302475,
+    "circ_mv": 135.65922797000002,
+    "dv_ratio": 0.7756,
+    "dv_ttm": 0.7756,
+    "turnover_rate": 1.2512,
+    "volume_ratio": 0.76,
+    "roe": -2.3198,
+    "roe_ttm": null,
+    "latest_price": 3.85,
+    "change": 0.0,
+    "pct_chg": 0.0,
+    "pre_close": 3.85,
+    "high_52w": 5.2,
+    "low_52w": 3.78,
+    "pct_from_high": -25.961538461538463,
+    "pct_from_low": 1.8518518518518594,
+    "volume": 440859.16,
+    "amount": 169875.653,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002385.SZ",
+      "name": "大北农",
+      "industry": "饲料",
+      "market": "主板"
+    },
+    "data_time": "2026-05-10 17:01:43",
+    "business": {
+      "description": "主要产品:分为两类,一类是饲料及动物保健产品.另一类是种子及植物保护产品主营业务:饲料,种子产品的研发,生产,销售.",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 16136
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 3.85,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260420",
+          "open": 4.01,
+          "high": 4.02,
+          "low": 3.97,
+          "close": 3.97,
+          "vol": 674411.0,
+          "amount": 268695.349
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260421",
+          "open": 3.97,
+          "high": 3.99,
+          "low": 3.94,
+          "close": 3.97,
+          "vol": 659550.5,
+          "amount": 261244.009
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260422",
+          "open": 3.95,
+          "high": 4.0,
+          "low": 3.93,
+          "close": 3.94,
+          "vol": 704122.97,
+          "amount": 278591.365
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260423",
+          "open": 3.94,
+          "high": 3.94,
+          "low": 3.88,
+          "close": 3.9,
+          "vol": 681520.03,
+          "amount": 266121.31
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260424",
+          "open": 3.87,
+          "high": 3.88,
+          "low": 3.85,
+          "close": 3.87,
+          "vol": 636207.38,
+          "amount": 245714.806
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260427",
+          "open": 3.85,
+          "high": 3.87,
+          "low": 3.82,
+          "close": 3.87,
+          "vol": 500777.26,
+          "amount": 192464.299
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260428",
+          "open": 3.86,
+          "high": 3.89,
+          "low": 3.85,
+          "close": 3.87,
+          "vol": 434294.76,
+          "amount": 168022.037
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260429",
+          "open": 3.85,
+          "high": 3.94,
+          "low": 3.84,
+          "close": 3.91,
+          "vol": 639212.63,
+          "amount": 249821.729
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260430",
+          "open": 3.9,
+          "high": 3.91,
+          "low": 3.87,
+          "close": 3.89,
+          "vol": 609797.05,
+          "amount": 237002.792
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260506",
+          "open": 3.89,
+          "high": 3.92,
+          "low": 3.88,
+          "close": 3.89,
+          "vol": 516733.34,
+          "amount": 201202.89
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260507",
+          "open": 3.88,
+          "high": 3.89,
+          "low": 3.84,
+          "close": 3.85,
+          "vol": 706381.43,
+          "amount": 272397.274
+        },
+        {
+          "ts_code": "002385.SZ",
+          "trade_date": "20260508",
+          "open": 3.85,
+          "high": 3.87,
+          "low": 3.84,
+          "close": 3.85,
+          "vol": 440859.16,
+          "amount": 169875.653
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 3.87,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 3.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 3.85,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "大北农",
+    "ts_code": "002385.SZ",
+    "industry": "饲料",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "饲料及动物保健产品",
+          "revenue_contribution": "约70%",
+          "characteristics": "猪饲料、禽饲料、反刍饲料等，以直销大客户+经销结合模式，受猪周期影响显著"
+        },
+        {
+          "name": "种子及植物保护产品",
+          "revenue_contribution": "约15%",
+          "characteristics": "转基因玉米、大豆种子处于领先地位，传统杂交水稻种子，植保产品协同销售，增长潜力大"
+        },
+        {
+          "name": "养殖及其他业务",
+          "revenue_contribution": "约15%",
+          "characteristics": "生猪养殖、肉制品、农业互联网等，板块波动大，公司持续优化出栏结构"
+        }
+      ],
+      "business_model": "B2B+B2C，以饲料为核心，提供种业、养殖、农业互联网综合解决方案的农业科技平台型企业",
+      "market_rank": "饲料行业前十，转基因种业上市公司领先梯队",
+      "market_share_estimate": "饲料市占率约3%-4%，转基因玉米性状市占率有望首批商业化后快速提升",
+      "brand_strength": "强",
+      "regional_coverage": "全国，重点覆盖华北、东北、华中、西南等生猪和种植主产区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "转基因玉米/大豆种子性状",
+          "description": "拥有耐草甘膦、抗虫等自主转基因性状及回交转育技术，转基因玉米品种已通过国家审定",
+          "patent_count": 200
+        },
+        {
+          "name": "饲料配方与生物发酵技术",
+          "description": "低蛋白日粮配方技术、生物发酵饲料技术，降低对进口豆粕的依赖",
+          "patent_count": 150
+        }
+      ],
+      "tech_independence": "转基因核心性状已实现自主研发，与国内外科研院所合作，基本不依赖进口种子",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内首批获得转基因玉米大豆安全证书和品种审定，商业化进度领跑行业，性状产品和技术储备优于多数竞争对手",
+      "rnd_personnel_ratio": "约15%-18%",
+      "rnd_positioning": "研发投入绝对额和研发人员占比在种业和饲料企业中均属高水平，持续布局数字农业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "中小企/个人",
+          "proportion_estimate": "饲料业务中经销商覆盖的中小养殖户及直销中型规模猪场约占50%；种子业务以个人农户和种植大户为主占种子收入的70%+"
+        },
+        {
+          "type": "国企/央企/大型民企",
+          "proportion_estimate": "饲料直接供应大型养殖集团约占30%；种子与农垦系统、大型合作社合作约占20%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "种子海外拓展，东南亚、非洲等，占比小于5%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "饲料以月度、季度订单为主，种业以季节性销售为主，转基因种子预收款模式逐步增加，可见度可到下一季种植期",
+      "order_acquisition_mode": "渠道分销+直销+战略合作，转基因种子采取预收款和区域代理模式",
+      "repeat_purchase_rate": "饲料复购率高但受猪价和存栏影响；种子复购受品种表现和品种更新周期影响，转基因种子有望通过性状锁定提高粘性",
+      "key_customers": [
+        "大型养殖集团如牧原、温氏等（饲料客户）",
+        "各省大型农垦集团和种粮大户（种子客户）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "饲料原料玉米、豆粕高度依赖国内外采购，受全球农产品价格和贸易政策影响大；种子生产需制种基地，依赖制种农户和土地",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "转基因玉米亲本种子供应和制种环节存在季节性产能限制，需精确规划制种面积；饲料产能布局较充分，无明显瓶颈",
+      "outsourcing_ratio": "饲料委外加工约10%-15%，种子制种几乎全部外包给基地农户",
+      "key_talent_dependence": "对首席科学家和核心育种团队依赖度高，骨干流失可能影响性状迭代速度",
+      "ecosystem_dependence": "依赖国家转基因商业化审批节奏和下游养殖行业存栏变化，数字农服平台（农信互联）依赖规模化用户生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代（种源安全）",
+        "数字经济（农业互联网）",
+        "专精特新（种业子公司）",
+        "设备更新（智慧农业）"
+      ],
+      "policy_support_signals": [
+        "首批获转基因玉米大豆安全证书及品种审定，实质性进入商业化",
+        "承担国家转基因重大专项，获得中央财政补贴和研发支持",
+        "享受种子种苗增值税优惠、饲料农产品初加工免税等",
+        "旗下子公司入选专精特新小巨人"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "转基因商业化推广进度受公众舆论和地方政府审批效率影响，可能存在推广面积不达预期风险；养殖环保政策趋严对自营养殖板块有约束"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "邵根伙",
+      "pledge_ratio_estimate": "约40%-50%",
+      "recent_trading": "近半年无公开增减持记录，但市场关注实控人质押比例偏高问题",
+      "governance_violations": [
+        "历史上有因信息披露不准确被采取监管措施",
+        "关联交易较为频繁，曾引发市场关注"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦作物种业和数字农业，但养殖板块盈利波动大，曾出现部分子板块亏损，整体战略意图清晰但执行受行业周期干扰"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "转基因性状需持续迭代以应对抗性，若长时间未推出新一代性状可能被竞争对手超越"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "饲料原料中外依赖度仍存，若地缘政治造成大豆供应短缺将推高成本"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户群体分散，但饲料板块若核心大客户大幅减少采购量，短期有冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "转基因商业化推广节奏存在不确定性，种业区域审批和舆论可能延缓放量"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "育种带头人及核心科学家如流失，可能影响持续研发优势"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "转基因性状专利侵权纠纷风险持续存在，若有不利判决可能影响性状推广"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "2023年曾因环保问题被当地责令整改",
+        "存在实控人高比例质押引发的治理隐患"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日从4.01元一路震荡下行至3.85元，期间虽有微弱反弹但受制于3.90-3.95区域压力，整体重心下移",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "近期成交量从日均6-7万手萎缩至5万手以下，市场交投清淡，资金关注度下降",
+      "weekly_ma7_position": "下方",
+      "weekly_ma7_detail": "最新收盘3.85元，7周均线位于约3.88-3.92元区间，股价处于均线下方，中期趋势偏弱",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无公开披露大股东增持或减持，未发现内部人明显信号，但关注实控人股权质押平仓风险对价格的压力",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价下跌趋势未改，量能萎缩，价格运行在中期均线下方，缺少增量资金介入迹象，整体筹码结构偏弱"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "转基因玉米大豆商业化推广面积扩大，种子业务量价齐升",
+        "timeline": "未来1-2个种植季",
+        "probability": "高"
+      },
+      {
+        "catalyst": "猪周期上行带动饲料和养殖业务盈利改善",
+        "timeline": "随周期波动",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "转基因种业绝对先发优势和政策支持，有望开启第二成长曲线",
+        "饲料与种业协同，产业链一体化能平滑周期波动"
+      ],
+      "top_risks": [
+        "实控人高比例质押及治理风险，若股价持续下跌可能触及预警线，压制估值",
+        "转基因商业化收益释放节奏不确定，短期内仍需依赖传统饲料业务，而饲料板块受猪周期下行影响明显"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "转基因长期成长逻辑清晰且确定性高，但当前价格趋势偏弱，叠加内部治理风险尚待消化，短期缺乏向上催化，宜等待放量站稳7周均线或关键政策落地后再做评估。"
+    }
+  }
+}

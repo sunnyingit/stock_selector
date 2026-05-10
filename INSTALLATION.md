@@ -1,270 +1,204 @@
-# 股票选股Skill - 安装和配置指南
-
-## 📋 系统要求
-
-- Python 3.6+
-- 网络连接（用于下载股票数据）
-- 足够的存储空间（约50MB）
-
-## 📥 安装步骤
-
-### 步骤1: 下载skill包
-
-skill包已经为你准备好了：
-- 位置: `/mnt/user-data/outputs/stock-selector-skill.tar.gz`
-- 大小: 约15KB
-
-### 步骤2: 解压到正确位置
-
-```bash
-# 进入user skills目录
-cd /mnt/skills/user
-
-# 解压skill包
-tar -xzf /mnt/user-data/outputs/stock-selector-skill.tar.gz
-
-# 重命名（如果需要）
-mv stock-selector-skill stock-selector
-```
-
-### 步骤3: 安装Python依赖
-
-```bash
-pip install pandas numpy scipy yfinance --break-system-packages
-```
-
-**预期输出**:
-```
-Successfully installed pandas-2.x.x numpy-1.x.x scipy-1.x.x yfinance-0.x.x
-```
-
-### 步骤4: 验证安装
-
-```bash
-cd /mnt/skills/user/stock-selector
-
-# 测试脚本是否可执行
-python3 scripts/stock_scanner.py --help
-
-# 应该看到帮助信息
-```
-
-## 🧪 测试功能
-
-### 快速测试
-
-扫描5只美股科技股（速度快）：
-```bash
-python3 scripts/stock_scanner.py \
-    --pool us_tech \
-    --strategy reversal \
-    --max-stocks 5
-```
-
-**预期结果**:
-- 显示扫描进度
-- 可能找到0-5只符合条件的股票
-- 结果保存在 `/mnt/user-data/outputs/`
-
-### 完整测试
-
-如果快速测试成功，可以进行完整扫描：
-```bash
-python3 scripts/stock_scanner.py \
-    --pool a_stock_top100 \
-    --strategy all \
-    --max-stocks 30
-```
-
-## 📁 目录结构说明
-
-安装后的目录结构：
-```
-/mnt/skills/user/stock-selector/
-├── SKILL.md                    # Skill配置（Claude会自动读取）
-├── README.md                   # 详细说明
-├── QUICKSTART.md               # 快速开始指南
-├── scripts/
-│   ├── stock_scanner.py        # 主扫描脚本 ⭐
-│   └── explain_strategy.py     # 策略说明脚本
-└── references/
-    └── parameter_tuning.md     # 参数调优指南
-```
-
-## 🔧 配置说明
-
-### 默认配置
-
-skill使用内置的默认参数，开箱即用。主要配置包括：
-
-**股票池**:
-- `a_stock_top100`: A股市值前100（约500只）
-- `hk_stock_top50`: 港股通前50
-- `us_tech`: 美股科技20只
-
-**策略参数**:
-- V型反转: 适度保守的参数
-- 强势突破: 平衡型参数
-
-### 自定义配置
-
-如需修改参数，编辑 `scripts/stock_scanner.py`:
-
-```python
-def __init__(self):
-    # 在这里修改参数
-    self.reversal_params = {
-        'slope_threshold': -0.005,  # 改为 -0.003 会更宽松
-        'volume_ratio': 1.4,        # 改为 1.2 会更宽松
-        # ...
-    }
-```
-
-详细的参数说明请查看：
-```bash
-view references/parameter_tuning.md
-```
-
-## 🌐 网络配置
-
-### 数据源
-
-skill使用 `yfinance` 从Yahoo Finance获取数据：
-- A股: 需要能访问Yahoo Finance
-- 港股: 需要能访问Yahoo Finance
-- 美股: 需要能访问Yahoo Finance
-
-### 代理设置（可选）
-
-如果需要使用代理：
-
-```python
-# 在 stock_scanner.py 顶部添加
-import os
-os.environ['HTTP_PROXY'] = 'http://your-proxy:port'
-os.environ['HTTPS_PROXY'] = 'http://your-proxy:port'
-```
-
-## 📊 输出配置
-
-### 默认输出位置
-
-扫描结果会保存在两个位置：
-
-1. **工作目录**: 
-   - 路径: `/home/claude/stock_scan_results/`
-   - 用途: 历史记录，方便回顾
-
-2. **输出目录**: 
-   - 路径: `/mnt/user-data/outputs/`
-   - 用途: 可下载，方便分享
-
-### 修改输出位置
-
-在命令中指定：
-```bash
-python3 scripts/stock_scanner.py \
-    --pool us_tech \
-    --strategy all \
-    --output-dir /your/custom/path
-```
-
-## ⚡ 性能优化
-
-### 扫描速度
-
-默认设置：
-- 每只股票间隔 0.5 秒
-- 防止请求过快被限制
-
-**加速方法**（谨慎使用）:
-```python
-# 修改 stock_scanner.py 中的 scan 方法
-results = scanner.scan(
-    pool_names=pools,
-    strategies=strategies,
-    delay=0.2  # 从 0.5 改为 0.2
-)
-```
-
-### 内存优化
-
-如果扫描大量股票遇到内存问题：
-- 使用 `--max-stocks` 限制数量
-- 分批扫描不同的股票池
-
-## 🔐 安全建议
-
-1. **数据隐私**: 扫描结果包含个人选股偏好，注意保护
-2. **定期清理**: 定期清理 `/home/claude/stock_scan_results/` 的历史文件
-3. **备份重要结果**: 将重要的扫描结果保存到安全位置
-
-## 🐛 常见问题解决
-
-### 问题1: ImportError: No module named 'pandas'
-
-**原因**: 依赖未安装
-**解决**:
-```bash
-pip install pandas numpy scipy yfinance --break-system-packages
-```
-
-### 问题2: Permission denied
-
-**原因**: 脚本无执行权限
-**解决**:
-```bash
-chmod +x /mnt/skills/user/stock-selector/scripts/*.py
-```
-
-### 问题3: 下载数据超时
-
-**原因**: 网络问题或股票代码无效
-**解决**:
-- 检查网络连接
-- 减少 `--max-stocks` 数量
-- 使用更短的周期 `--period 3mo`
-
-### 问题4: 没有找到任何股票
-
-**原因**: 参数过于严格或市场条件不符
-**解决**:
-- 查看 `references/parameter_tuning.md` 调整参数
-- 尝试不同的策略
-- 检查市场是否处于极端行情
-
-## 📞 获取帮助
-
-### 查看文档
-```bash
-# 查看README
-view README.md
-
-# 查看快速指南
-view QUICKSTART.md
-
-# 查看参数调优
-view references/parameter_tuning.md
-
-# 查看策略说明
-python3 scripts/explain_strategy.py reversal
-python3 scripts/explain_strategy.py breakout
-```
-
-### 命令行帮助
-```bash
-python3 scripts/stock_scanner.py --help
-```
-
-## 🎯 下一步
-
-安装完成后，建议：
-
-1. ✅ 阅读快速开始指南: `view QUICKSTART.md`
-2. ✅ 运行快速测试验证功能
-3. ✅ 查看策略说明了解逻辑
-4. ✅ 开始你的第一次扫描！
+# 安装与启动教程
+
+## 环境要求
+
+| 项目 | 要求 |
+|------|------|
+| Python | 3.10 及以上（推荐 3.12 / 3.13） |
+| 操作系统 | macOS / Linux / Windows |
+| 网络 | 需能访问 tushare.pro 和 api.deepseek.com |
 
 ---
 
-祝你使用愉快！📈
+## 第一步：克隆项目
+
+```bash
+git clone <your-repo-url> stock-selector-skill
+cd stock-selector-skill
+```
+
+---
+
+## 第二步：创建虚拟环境
+
+推荐使用 `uv`（项目已内置 `.venv`）：
+
+```bash
+# 安装 uv（若未安装）
+curl -Ls https://astral.sh/uv/install.sh | sh
+
+# 创建虚拟环境
+uv venv .venv --python 3.12
+
+# 激活虚拟环境
+# macOS / Linux
+source .venv/bin/activate
+# Windows
+.venv\Scripts\activate
+```
+
+也可以使用标准 `venv`：
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate   # macOS / Linux
+```
+
+---
+
+## 第三步：安装依赖
+
+```bash
+pip install flask tushare openai pandas numpy scipy feedparser
+```
+
+各包用途说明：
+
+| 包 | 用途 |
+|----|------|
+| `flask` | Web 服务器 |
+| `tushare` | A 股行情、财务数据接口 |
+| `openai` | DeepSeek API 客户端（兼容 OpenAI SDK） |
+| `pandas` | 数据处理 |
+| `numpy` / `scipy` | 量化计算 |
+| `feedparser` | 新闻 RSS 抓取 |
+
+---
+
+## 第四步：配置 API Key
+
+### 4.1 Tushare Token
+
+前往 [tushare.pro](https://tushare.pro) 注册并获取 Token，然后填入以下文件：
+
+```
+scripts/stock_info/market.py      # 第 5 行
+scripts/stock_info/financial.py   # 对应位置
+scripts/stock_info/base.py        # 对应位置
+```
+
+将 `pro = ts.pro_api('YOUR_TOKEN')` 中的 token 替换为你自己的。
+
+> 建议使用 5000 积分及以上账户，财务指标（ROE 等）需要 2000 积分接口权限。
+
+### 4.2 DeepSeek API Key
+
+前往 [platform.deepseek.com](https://platform.deepseek.com) 注册并获取 Key，然后：
+
+**方式一：环境变量（推荐）**
+
+```bash
+export DEEPSEEK_API_KEY="sk-xxxxxxxxxxxxxxxx"
+```
+
+持久化（写入 `~/.zshrc` 或 `~/.bashrc`）：
+
+```bash
+echo 'export DEEPSEEK_API_KEY="sk-xxxxxxxxxxxxxxxx"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+**方式二：直接修改代码**
+
+编辑 `scripts/llm/model/deepseek.py` 第 13 行，将默认 key 替换为你的。
+
+---
+
+## 第五步：启动服务
+
+```bash
+# 确保在项目根目录，且已激活虚拟环境
+cd stock-selector-skill
+source .venv/bin/activate
+
+python scripts/llm/api/server.py
+```
+
+启动成功后终端显示：
+
+```
+✅ 股票看板服务启动中...
+   看板页面:   http://localhost:8080/
+   AI 诊断:    http://localhost:8080/ai
+   资金流接口: http://localhost:8080/api/moneyflow?q=宁德时代
+   ...
+```
+
+打开浏览器访问 **http://localhost:8080** 即可使用。
+
+---
+
+## 功能入口
+
+| URL | 功能 |
+|-----|------|
+| `http://localhost:8080/` | 主看板（AI 诊断 + 每日扫描） |
+| `http://localhost:8080/api/fundamental?q=宁德时代` | 公司基本面分析 |
+| `http://localhost:8080/api/financial?q=贵州茅台` | 财务报表 AI 分析 |
+| `http://localhost:8080/api/moneyflow?q=比亚迪` | 资金流向分析 |
+| `http://localhost:8080/api/news?q=宁德时代` | 新闻舆情分析 |
+| `http://localhost:8080/api/industry?q=300750` | 板块产业链分析 |
+| `http://localhost:8080/api/ustracker?q=宁德时代` | 美股映射跟踪 |
+
+股票输入支持：中文名称（`宁德时代`）、6 位代码（`300750`）、完整代码（`300750.SZ`）。
+
+---
+
+## 缓存说明
+
+AI 分析结果自动缓存到本地，避免重复调用 LLM：
+
+| 接口 | 缓存时长 | 缓存目录 |
+|------|---------|---------|
+| 基本面分析 | 2 小时 | `scripts/llm/stock/results/` |
+| 财务报表分析 | 6 小时 | `scripts/llm/stock/financial_results/` |
+| 新闻舆情 | 5 分钟 | `scripts/llm/stock/news_results/` |
+| 板块产业链 | 1 小时 | `scripts/llm/stock/industry_results/` |
+| 美股跟踪 | 1 小时 | `scripts/llm/stock/us_tracker_results/` |
+
+---
+
+## 常见问题
+
+**Q: 启动报 `ModuleNotFoundError`**
+
+确保在项目根目录执行，且虚拟环境已激活：
+```bash
+cd stock-selector-skill
+source .venv/bin/activate
+python scripts/llm/api/server.py
+```
+
+**Q: tushare 接口返回空数据**
+
+非交易日或交易时间外部分接口返回空，属正常情况，系统会自动查找最近交易日数据。若持续为空，检查 Token 积分是否充足。
+
+**Q: DeepSeek 接口超时**
+
+AI 分析首次调用耗时 30~90 秒（LLM 推理），属正常情况。结果缓存后再次请求会立即返回。
+
+**Q: 端口 8080 被占用**
+
+修改 `scripts/llm/api/server.py` 最后一行的端口号：
+```python
+app.run(host="0.0.0.0", port=8081, debug=False)
+```
+
+---
+
+## 目录结构
+
+```
+stock-selector-skill/
+├── scripts/
+│   ├── app/                    # 前端页面
+│   │   └── report_dashboard.html
+│   ├── llm/
+│   │   ├── api/server.py       # Flask API 服务入口
+│   │   ├── model/deepseek.py   # DeepSeek 客户端
+│   │   └── stock/              # 各模块 AI 分析逻辑
+│   ├── stock_info/             # Tushare 数据获取
+│   └── stock_picker/           # 选股策略
+├── .venv/                      # Python 虚拟环境
+└── INSTALLATION.md             # 本文档
+```

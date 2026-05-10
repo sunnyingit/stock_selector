@@ -1,0 +1,196 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T21:54:01.755302",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": 51.69,
+  "raw_analysis_time": "2026-05-10 21:51:36",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 53.5363,
+    "pe_ttm": 53.2193,
+    "pb": 6.6665,
+    "total_mv": 2175.1224030000003,
+    "circ_mv": 1904.3617048099998,
+    "dv_ratio": 0.4834,
+    "dv_ttm": 0.7151,
+    "turnover_rate": 7.4244,
+    "volume_ratio": 2.03,
+    "roe": 2.8819,
+    "roe_ttm": null,
+    "latest_price": 51.69,
+    "change": 1.37,
+    "pct_chg": 2.7226,
+    "pre_close": 50.32,
+    "high_52w": 60.77,
+    "low_52w": 21.26,
+    "pct_from_high": -14.941583017936491,
+    "pct_from_low": 143.13264346190024,
+    "volume": 2735313.9,
+    "amount": 14198905.867,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 77.74,
+      "operate_profit_yi": 11.25,
+      "net_profit_yi": 9.51,
+      "net_profit_parent_yi": 9.28,
+      "basic_eps": 0.22,
+      "diluted_eps": 0.22
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-24",
+        "days_from_end": 83
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器",
+    "analysis_date": "2026-05-10",
+    "current_price": 51.69,
+    "overall_rating": "回避",
+    "confidence": 0.8,
+    "summary": "当前PE 53倍远超行业均值，ROE仅2.9%严重不匹配PB 6.7倍，一季度利润增长情况不明，安全边际极薄，建议回避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 53.22,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前53倍PE显著高于家用电器行业平均25-35倍，且已接近历史估值上沿，即便考虑新能源热管理业务的高成长性，当前估值也透支了未来数年业绩。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.67,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE(TTM)仅2.88%，但PB高达6.67倍，隐含的净资产回报率极低，说明市场对公司资产盈利能力存在严重高估，可能存在资产虚增或利润扭曲。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "缺少净利润同比增速无法精确计算PEG，但若假设公司维持20%增速，PEG仍高达2.66倍，远超1倍合理水平，成长性无法支撑当前估值。"
+      },
+      "dcf_logic": "缺少现金流量表与自由现金流数据，无法进行DCF估值。但从商业模式看，公司作为轻资产零部件企业，理应产生稳定现金流。鉴于一季报仅提供利润表，未来现金流趋势难以判断。",
+      "target_price_range": {
+        "low": 29,
+        "high": 38,
+        "basis": "基于TTM净利润40.88亿元，给予25~33倍PE估值（考虑其成长性溢价），对应目标价区间29~38元。"
+      },
+      "safety_margin": "当前价格51.69元远超目标价上限，安全边际严重不足，甚至存在回调风险。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "实现营业收入77.74亿元，但缺少同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润9.28亿元，净利率约11.9%，盈利能力中等，但需关注季节性因素。",
+        "gross_margin": "未披露，无法评价。",
+        "cash_flow_quality": "未提供现金流量表，无法判断利润含金量。",
+        "roe_trend": "ROE(TTM)仅2.88%，处于极低水平，可能因大量募资或资产规模扩张导致，需结合资产负债表分析。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用达3.67亿元，占营收比重4.73%，高研发投入有望增强未来产品竞争力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用367,461,670.95元"
+      },
+      {
+        "signal": "单季度营收77.74亿元，维持大规模经营，显示公司在全球热管理领域的市场份额稳固。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "营业收入7,773,555,419.29元"
+      },
+      {
+        "signal": "净利润9.28亿元，净利率超过10%，表明成本控制能力尚可。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "归母净利润9.28亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "当前PE(TTM)高达53.22倍，远超家电及零部件行业25-35倍的合理区间，估值泡沫显著。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "PE 53.22"
+      },
+      {
+        "signal": "ROE(TTM)仅2.88%，但PB高达6.67倍，净资产收益率无法覆盖估值溢价，资产回报效率极低。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "ROE 2.8819%"
+      },
+      {
+        "signal": "一季报缺乏资产负债表和历史对比数据，无法判断应收账款、存货等风险，信息不透明增加不确定性。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "缺失的财务数据"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "15分/25分：净利率11.9%处于中等水平，但ROE极低（2.88%）拖累盈利能力综合评分。",
+        "growth": "10分/25分：缺乏同比增速，无法确认成长性，暂给低分。",
+        "cash_flow": "10分/25分：无现金流量表，利润含金量无法评估，假定有风险。",
+        "balance_sheet": "10分/25分：无资产负债表，无法评估资产负债率及资产质量，隐含风险。"
+      },
+      "conclusion": "财务质量数据不全，整体评分偏低，尤其ROE极低是重大瑕疵。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE是否回升至10%以上",
+        "current_value": "2.88%",
+        "threshold": "10%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "季度营收同比增速是否恢复正增长",
+        "current_value": "未知",
+        "threshold": ">15%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否维持在25%以上",
+        "current_value": "未知",
+        "threshold": "25%",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前股价严重高估，PE/PB均处于历史高位，且ROE极低，缺乏基本面支撑。建议投资者规避，等待估值回归合理区间或基本面出现实质改善信号（如ROE回升、订单放量）。",
+      "position_advice": "不推荐配置，已有持仓应考虑减仓。",
+      "stop_loss": "若股价跌破40元且基本面未改善，可视为趋势转弱，进一步减仓。"
+    },
+    "risk_disclaimer": "本分析基于披露的有限财务数据（仅2026一季报利润表），可能无法全面反映公司财务状况。市场有风险，投资需谨慎。"
+  }
+}

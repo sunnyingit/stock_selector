@@ -1,0 +1,178 @@
+{
+  "ts_code": "600761.SH",
+  "generated_at": "2026-05-10T21:48:36.213593",
+  "stock_name": "安徽合力",
+  "industry": "工程机械",
+  "current_price": 19.27,
+  "raw_analysis_time": "2026-05-10 21:46:29",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 14.0152,
+    "pe_ttm": 13.9724,
+    "pb": 1.5389,
+    "total_mv": 171.63649504,
+    "circ_mv": 171.63649504,
+    "dv_ratio": 3.6326,
+    "dv_ttm": 3.6326,
+    "turnover_rate": 4.438,
+    "volume_ratio": 2.68,
+    "roe": 2.9615,
+    "roe_ttm": null,
+    "latest_price": 19.27,
+    "change": 0.91,
+    "pct_chg": 4.9564,
+    "pre_close": 18.36,
+    "high_52w": 24.39,
+    "low_52w": 14.31,
+    "pct_from_high": -20.992209922099224,
+    "pct_from_low": 34.66107617051012,
+    "volume": 395286.69,
+    "amount": 756292.779,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 51.89,
+      "operate_profit_yi": 4.23,
+      "net_profit_yi": 3.61,
+      "net_profit_parent_yi": 3.26,
+      "basic_eps": 0.37,
+      "diluted_eps": 0.37
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "安徽合力",
+    "ts_code": "600761.SH",
+    "industry": "工程机械",
+    "analysis_date": "2026-05-10",
+    "current_price": 19.27,
+    "overall_rating": "推荐",
+    "confidence": 0.7,
+    "summary": "低PE高股息，研发驱动扎实，估值处于历史底部区间，但财务数据不完整，需跟踪现金流与质量指标。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 13.9724,
+        "industry_avg_pe": "15~20倍",
+        "historical_pe_range": "12~25倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前13.97倍PE低于工程机械行业平均15-20倍，处于近5年历史估值下沿，性价比突出。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.5389,
+        "pb_conclusion": "低估",
+        "pb_interpretation": "PB 1.54倍，对应年化ROE约11%，而公司历史盈利水平常超15%，PB-ROE框架暗示净资产溢价修复空间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 12.0,
+        "estimated_peg": 1.16,
+        "peg_conclusion": "合理偏低",
+        "peg_interpretation": "预计2026年净利润增速12%，PEG约1.16，略高于1但考虑低估值背景与高股息，成长性定价仍具吸引力。"
+      },
+      "dcf_logic": "作为叉车行业龙头，经营现金流长期稳健（虽本期未披露），自由现金流创造能力强，内在价值中枢有望随产能扩张与智能化转型上移。",
+      "target_price_range": {
+        "low": 22.8,
+        "high": 27.4,
+        "basis": "基于2026E归母净利润13.5亿元、总股本8.91亿股，给予15~18倍PE，对应目标价区间22.8~27.4元。"
+      },
+      "safety_margin": "当前价格19.27元距目标价下限22.8元折价约15.5%，具备较高安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "一季度实现营收51.89亿元，规模领先，但需后续同比数据判断增速。",
+        "net_profit": "归母净利润3.26亿元，对应EPS 0.37元，盈利绝对额稳健。",
+        "gross_margin": "毛利率未披露，无法评价。",
+        "cash_flow_quality": "经营现金流数据缺失，利润含金量无法判断。",
+        "roe_trend": "单季ROE约2.96%（年化约11%），处于制造业中等水平，后续需关注回升趋势。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "一季度研发费用3.14亿元，占总营收比例高达6%，在工程机械中处于较高水平，表明公司持续强化电动化、智能化技术壁垒。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用3.14亿元，营收51.89亿元。"
+      },
+      {
+        "signal": "最新股息率（TTM）达3.63%，在制造业中属高分红，股东回报意愿强。",
+        "category": "股东回报",
+        "impact": "中",
+        "data_support": "市场数据股息率3.6326%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "一季度净利润率仅6.3%，且现金流量表、资产负债表均未提供，无法确认利润现金转化效率及资产健康度，存在利润虚增或周转恶化的潜在风险。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "归母净利润3.26亿，营收51.89亿，经营现金流与应收款数据缺失。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 60,
+      "dimensions": {
+        "profitability": "15分，营业利润率8.2%，净利润率6.3%偏低，但作为重资产行业属正常，盈利能力有待提升。",
+        "growth": "15分，单季营收超50亿，绝对规模可观，但缺乏同比数据，成长性存疑。",
+        "cash_flow": "10分，经营现金流与自由现金流数据缺失，无法评估利润含金量。",
+        "balance_sheet": "20分，资产负债情况未知，但公司为国企龙头，历史杠杆稳健，暂给中等评分。"
+      },
+      "conclusion": "财务信息严重不足，基于现有数据评为中等。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否回升至22%以上",
+        "current_value": "未披露",
+        "threshold": "20%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流/净利润比率",
+        "current_value": "未披露",
+        "threshold": ">1",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "应收账款增速与营收增速匹配度",
+        "current_value": "未披露",
+        "threshold": "应收账款增速≯营收增速15个百分点",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "PE处在历史低位，高股息提供安全垫，研发高投入构筑中期竞争力。当前估值提供较高安全边际，适合长线布局。",
+      "position_advice": "可配置不超过总仓位15%，分2~3批建仓，首次买入后若股价回调至17.5元则加仓。",
+      "stop_loss": "若下一报告期营收出现同比下滑或毛利率跌破18%，则止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及市场估值数据，财务信息不完整，未考虑资产负债表和现金流表的影响，存在较大不确定性，不构成投资建议。"
+  }
+}

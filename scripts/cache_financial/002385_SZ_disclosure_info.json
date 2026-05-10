@@ -1,0 +1,45 @@
+{
+  "cache_info": {
+    "created_at": "2026-05-10 17:01:44",
+    "expires_at": "2026-05-17 17:01:44",
+    "data_version": "1.0"
+  },
+  "data": [
+    {
+      "ts_code": "002385.SZ",
+      "report_period": "20260331",
+      "report_desc": "2026一季报",
+      "ann_date": "20260429",
+      "f_ann_date": "20260429",
+      "report_type": "1",
+      "source": "income"
+    },
+    {
+      "ts_code": "002385.SZ",
+      "report_period": "20251231",
+      "report_desc": "2025年报",
+      "ann_date": "20260424",
+      "f_ann_date": "20260424",
+      "report_type": "1",
+      "source": "income"
+    },
+    {
+      "ts_code": "002385.SZ",
+      "report_period": "20250930",
+      "report_desc": "2025三季报",
+      "ann_date": "20251023",
+      "f_ann_date": "20251023",
+      "report_type": "1",
+      "source": "income"
+    },
+    {
+      "ts_code": "002385.SZ",
+      "report_period": "20250630",
+      "report_desc": "2025半年报",
+      "ann_date": "20250828",
+      "f_ann_date": "20250828",
+      "report_type": "1",
+      "source": "income"
+    }
+  ]
+}

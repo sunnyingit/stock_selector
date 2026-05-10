@@ -1,0 +1,133 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T17:10:44.964414",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "ai_analysis": {
+    "stock_code": "002385.SZ",
+    "stock_name": "大北农",
+    "industry": "饲料",
+    "sub_sector": "饲料原料/种业/农化",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "饲料原料（豆粕、玉米等）及种业、农化",
+      "us_search_scope": "在美股中搜索农业综合、饲料原料、种业、农化相关标的，如ADM、BG、MOS、CF等",
+      "mapping_gap": "用户提供的映射标的(TSLA、NVDA、VRT)均与饲料/种业/农化行业无直接关联，属于无效映射。建议替换为ADM(农业大宗商品龙头)、BG(粮食贸易)、MOS/MOS(化肥)、CF(化肥)、或DEE(玉米种子)等。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ADM",
+        "us_name": "Archer-Daniels-Midland Company",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "ADM是全球农业大宗商品及饲料原料(豆粕、玉米、小麦)的加工与贸易龙头。大北农作为国内饲料企业，核心成本受豆粕、玉米等原料价格影响，ADM的经营及利润变化直接反映全球饲料原料供需及价格趋势，传导至国内豆粕现货价格，进而影响大北农的饲料原料成本及盈利水平。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BG",
+        "us_name": "Bunge Global SA",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Bunge是全球领先的油籽加工和谷物贸易商，与ADM类似，其大豆压榨和豆粕贸易业务是全球饲料原料供应链的关键环节。Bunge的财报和股价走势反映全球大豆、豆粕的供需格局，对国内豆粕价格有先行指标作用，直接关联大北农的饲料原料成本端。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MOS",
+        "us_name": "Mosaic Company",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "Mosaic是全球最大的磷肥和钾肥生产商之一。大北农旗下种业和农化业务涉及肥料使用，化肥价格波动影响农户种植意愿和种植成本，间接影响饲料原料(玉米、豆粕)的供给和价格。但关联度弱于ADM/BG。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "震荡走势，先跌后涨再跌，波动幅度较大",
+        "underlying_driver": "特斯拉股价受电动车交付预期、FSD进展、马斯克政治言论等自身因素驱动。",
+        "transmission_path": "无行业逻辑关联。饲料与电动车产业链无直接商业或供应链联系。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "无法建立有效传导路径，对饲料企业基本面无实质影响。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "震荡偏稳，涨跌交替",
+        "underlying_driver": "NVIDIA股价受AI芯片需求、数据中心支出、算力竞赛等自身行业因素影响。",
+        "transmission_path": "无行业逻辑关联。饲料与AI芯片产业链无直接商业或供应链联系。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "无法建立有效传导路径，对饲料企业基本面无实质影响。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "窄幅震荡上行",
+        "underlying_driver": "Vertiv股价受数据中心基础设施需求、电源/散热设备订单等自身行业因素驱动。",
+        "transmission_path": "无行业逻辑关联。饲料与数据中心基础设施产业链无直接商业或供应链联系。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "无法建立有效传导路径，对饲料企业基本面无实质影响。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "无（用户提供的三只美股均为无效映射）",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "2026年一季报营收71.91亿元(同比或承压)，净利润-1.75亿元(亏损)，基本面较弱，缺乏独立走强动力。饲料行业整体受下游养殖需求低迷、原料成本波动影响，自身缺乏显著业绩催化。",
+      "offsetting_factor": "无（无有效美股映射）"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ADM",
+        "event": "ADM季度财报发布/USDA月度供需报告(大豆、玉米)",
+        "expected_date": "每月中旬",
+        "potential_impact": "若USDA下调美豆单产/库存，推升豆粕价格，可能加剧大北农成本压力，利空股价；若报告偏空（丰产），则可能缓解成本压力，偏利好。",
+        "action_signal": "关注USDA报告公布前后国内豆粕期货走势，作为提前判断信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球大豆、玉米价格大幅上涨将直接提升大北农饲料原料成本，压缩毛利率，导致亏损扩大。",
+        "trigger_level": "CBOT大豆期货突破1200美分/蒲式耳（或连续3日涨幅超3%）",
+        "suggested_action": "若成本端压力显著增加，建议减仓或观望，避免抄底。"
+      },
+      {
+        "risk_type": "应收账款及坏账风险",
+        "description": "下游养殖户经营困难可能导致大北农应收账款回收风险增加，影响现金流。",
+        "trigger_level": "季度应收账款周转天数环比增加20%以上",
+        "suggested_action": "密切关注公司应收账款账龄结构，若风险显著上升，建议减仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性（因无有效映射标的）",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "用户提供的三只美股(TASLA/NVDA/VRT)对饲料行业无实质传导逻辑，属于无效映射。大北农自身基本面偏弱(营收承压+亏损)，缺乏独立行情催化剂，整体应以防守观望为主。",
+      "entry_signal": "无明确的右侧介入信号，需等待成本端改善（豆粕价格下跌）或公司盈利拐点出现。",
+      "exit_signal": "若豆粕价格连续快速上涨导致成本失控，或公司季报亏损进一步扩大，应坚决减仓/清仓。",
+      "key_watch_level": "CBOT大豆期货价格、国内豆粕现货价格、大北农季度毛利率变化"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "现有映射标的无效，且A股自身基本面偏弱，缺乏明确驱动逻辑，建议保持现金等待更佳机会。",
+      "position_advice": "空仓或极轻仓（不超过总仓位5%），不建议加仓。",
+      "stop_loss_signal": "若国内豆粕现货价格单周涨幅超过5%，立即触发止损。",
+      "take_profit_signal": "若大北农公告获得重大转基因种子品种审定或与海外农业巨头签订长期低价原料协议，可考虑介入。"
+    }
+  }
+}

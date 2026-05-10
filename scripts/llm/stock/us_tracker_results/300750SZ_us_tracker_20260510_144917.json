@@ -1,0 +1,126 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T14:49:17.440869",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "300750.SZ",
+    "stock_name": "宁德时代",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 10,
+        "relationship_detail": "宁德时代是特斯拉全球动力电池最大供应商之一，特斯拉销量直接影响宁德时代出货预期，情绪传导极强。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "英伟达代表AI算力和科技成长股情绪，可间接影响新能源及成长板块估值，但无直接业务关联。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 2,
+        "relationship_detail": "Vertiv为数据中心电力与热管理龙头，与宁德时代储能业务有一定产业链映射，但非直接客户或供应商。"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "波动较大，先跌后涨再跌，振幅超过5%",
+        "underlying_driver": "受特斯拉FSD进展、市场对电动汽车需求放缓的担忧以及科技股整体波动影响，短期缺乏明确方向。",
+        "transmission_path": "特斯拉股价影响市场对其供应链预期，进而影响宁德时代订单预期和估值情绪。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉是宁德时代最大客户之一，特斯拉股价下跌直接压制宁德时代海外订单和估值溢价预期。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅波动，先涨后跌，振幅约3.4%",
+        "underlying_driver": "英伟达受AI算力需求预期和芯片出口管制消息扰动，短期走势平稳。",
+        "transmission_path": "英伟达作为科技成长龙头，走势通过市场情绪和板块轮动间接影响宁德时代。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "英伟达与宁德时代业务关联极低，仅通过市场情绪传导，影响微弱。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅上涨，先涨后跌，振幅约3.8%",
+        "underlying_driver": "Vertiv受益于数据中心资本开支增加，电力热管理需求旺盛，走势稳健。",
+        "transmission_path": "Vertiv走强强化了储能及电力基础设施前景，间接利好宁德时代储能业务，但传导较弱。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "尽管储能业务逻辑相近，但宁德时代储能占比低于动力电池，且关联度不高，影响有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -3,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宁德时代2026Q1营收1291亿、净利润207亿，业绩稳健增长；国内新能源车渗透率提升及储能政策支持提供独立行情基础。",
+      "offsetting_factor": "内资机构持仓稳定，国内政策（新能源补贴、储能战略）提供支撑，可部分对冲美股情绪波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026Q2交付数据公布（预计7月初）",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付量超预期，有望带动宁德时代股价上涨5%-8%；反之则可能下跌3%-5%。",
+        "action_signal": "关注特斯拉周度保险注册数据，若连续两周环比提升为积极信号。"
+      },
+      {
+        "us_code": "NVDA",
+        "event": "英伟达2026Q1财报（预计5月底）",
+        "expected_date": "2026-05-27",
+        "potential_impact": "若英伟达业绩超预期，市场风险偏好提升，成长板块获支撑，宁德时代或间接受益。",
+        "action_signal": "关注财报前卖方预期调整及盘后股价反应。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉股价受需求放缓和竞争加剧影响，若跌破关键支撑位将拖累宁德时代海外预期。",
+        "trigger_level": "TSLA股价跌破350美元",
+        "suggested_action": "立即减仓宁德时代至20%以下，观察逻辑变化。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美贸易摩擦升级可能导致宁德时代对美电池出口受限，影响特斯拉订单。",
+        "trigger_level": "美国宣布针对中国电动汽车电池新关税或限制措施",
+        "suggested_action": "清仓宁德时代，转向国内纯内需标的。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "特斯拉短期走弱压制宁德时代情绪，但业绩基本面强劲且国内政策支撑，独立行情潜力大。短期宜观望等待美股情绪稳定，中长期可布局。",
+      "entry_signal": "特斯拉股价企稳（连续3日收涨）或宁德时代Q2业绩预告超预期（若营收增速>15%）",
+      "exit_signal": "特斯拉股价跌破350美元或中美贸易摩擦升级",
+      "key_watch_level": "宁德时代能否站稳600元（若跌破520元则减仓）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "特斯拉情绪偏弱，但宁德时代基本面强劲且国内预期独立，不宜追涨或恐慌割肉。等待美股情绪企稳或业绩催化。",
+      "position_advice": "当前仓位建议控制在30%-40%，等待信号明确后加仓。",
+      "stop_loss_signal": "宁德时代跌破520元或特斯拉单日跌幅超5%",
+      "take_profit_signal": "宁德时代放量突破650元且特斯拉收复420美元"
+    }
+  }
+}

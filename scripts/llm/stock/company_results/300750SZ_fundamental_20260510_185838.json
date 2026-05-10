@@ -1,0 +1,457 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T18:58:38.588954",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 28.002,
+    "pe_ttm": 25.5998,
+    "pb": 5.616,
+    "total_mv": 20217.773627770002,
+    "circ_mv": 18602.55550967,
+    "dv_ratio": 1.5461,
+    "dv_ttm": 1.8094,
+    "turnover_rate": 0.8599,
+    "volume_ratio": 0.97,
+    "roe": 5.9731,
+    "roe_ttm": null,
+    "latest_price": 437.0,
+    "change": -14.64,
+    "pct_chg": -3.2415,
+    "pre_close": 451.64,
+    "high_52w": 468.75,
+    "low_52w": 209.11,
+    "pct_from_high": -6.773333333333334,
+    "pct_from_low": 108.98091913347041,
+    "volume": 366048.51,
+    "amount": 16224287.222,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300750.SZ",
+      "name": "宁德时代",
+      "industry": "电气设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-05-10 15:49:40",
+    "business": {
+      "description": "公司是全球领先的动力电池系统提供商,专注于新能源汽车动力电池系统,储能系统的研发,生产和销售,致力于为全球新能源应用提供一流解决方案.公司在电池材料,电池系统,电池回收等产业链关键领域拥有核心技术优势及可持续研发能力,形成了全面,完善的生产服务体系.公司主要产品包括动力电池系统,储能系统和锂电池材料.",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 185839
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 437.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260420",
+          "open": 433.0,
+          "high": 437.9,
+          "low": 426.01,
+          "close": 432.5,
+          "vol": 529278.21,
+          "amount": 22768028.85
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260421",
+          "open": 435.0,
+          "high": 450.13,
+          "low": 425.1,
+          "close": 447.6,
+          "vol": 577745.62,
+          "amount": 25412275.749
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260422",
+          "open": 441.01,
+          "high": 447.97,
+          "low": 433.13,
+          "close": 436.35,
+          "vol": 460254.32,
+          "amount": 20173924.648
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260423",
+          "open": 443.5,
+          "high": 443.6,
+          "low": 435.0,
+          "close": 438.9,
+          "vol": 354309.66,
+          "amount": 15566836.621
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260424",
+          "open": 442.0,
+          "high": 448.45,
+          "low": 438.0,
+          "close": 444.9,
+          "vol": 395424.97,
+          "amount": 17517374.359
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260427",
+          "open": 444.63,
+          "high": 448.76,
+          "low": 433.8,
+          "close": 434.88,
+          "vol": 330612.83,
+          "amount": 14514326.132
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260428",
+          "open": 426.19,
+          "high": 433.3,
+          "low": 423.0,
+          "close": 427.67,
+          "vol": 350121.13,
+          "amount": 14992134.063
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260429",
+          "open": 432.0,
+          "high": 445.15,
+          "low": 428.0,
+          "close": 445.0,
+          "vol": 376335.6,
+          "amount": 16473164.318
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260430",
+          "open": 446.5,
+          "high": 449.5,
+          "low": 436.0,
+          "close": 436.0,
+          "vol": 298120.94,
+          "amount": 13127297.982
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260506",
+          "open": 457.5,
+          "high": 465.88,
+          "low": 448.63,
+          "close": 460.0,
+          "vol": 473727.18,
+          "amount": 21679900.613
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260507",
+          "open": 468.75,
+          "high": 468.75,
+          "low": 447.0,
+          "close": 451.64,
+          "vol": 386212.74,
+          "amount": 17551196.925
+        },
+        {
+          "ts_code": "300750.SZ",
+          "trade_date": "20260508",
+          "open": 449.0,
+          "high": 455.5,
+          "low": 436.2,
+          "close": 437.0,
+          "vol": 366048.51,
+          "amount": 16224287.222
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 444.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 436.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 437.0,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宁德时代",
+    "ts_code": "300750.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "动力电池系统",
+          "revenue_contribution": "~80%",
+          "characteristics": "面向电动汽车厂商的核心产品，包括电芯、模组、电池包等"
+        },
+        {
+          "name": "储能系统",
+          "revenue_contribution": "~15%",
+          "characteristics": "面向发电侧、电网侧及用户侧的储能解决方案，快速增长"
+        },
+        {
+          "name": "锂电池材料",
+          "revenue_contribution": "~5%",
+          "characteristics": "通过电池回收及材料子公司布局上游，形成闭环"
+        }
+      ],
+      "business_model": "B2B产品型供应商，以动力电池系统为核心，兼营储能系统及材料回收",
+      "market_rank": "全球动力电池装机量第一",
+      "market_share_estimate": "~35%（全球），~45%（国内）",
+      "brand_strength": "强",
+      "regional_coverage": "全球，生产基地覆盖中国、德国、匈牙利、印尼等，客户遍及欧美及亚洲"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "CTP（Cell to Pack）技术",
+          "description": "无模组电池包，提升体积利用率与能量密度",
+          "patent_count": 100
+        },
+        {
+          "name": "麒麟电池",
+          "description": "第三代CTP，体积利用率达72%，可搭载三元/磷酸铁锂体系",
+          "patent_count": 50
+        },
+        {
+          "name": "钠离子电池",
+          "description": "低温性能优异，成本优势，有望替代部分磷酸铁锂市场",
+          "patent_count": 30
+        },
+        {
+          "name": "凝聚态电池",
+          "description": "结合半固态电解质，能量密度达500Wh/kg，面向高端电动车及航空",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "全部自研，核心材料与工艺均自主掌控",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "宁德时代在电芯能量密度、快充、系统集成及规模制造工艺上均处于全球最前列，对LG新能源、松下等形成代差优势",
+      "rnd_personnel_ratio": "~18%",
+      "rnd_positioning": "研发绝对金额行业最高，研发强度（研发投入/营收）约6%，高于同业平均"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "25%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单覆盖未来12-18个月产能，长期协议为主",
+      "order_acquisition_mode": "战略合作",
+      "repeat_purchase_rate": "极高，主流客户复购率超90%",
+      "key_customers": [
+        "特斯拉",
+        "蔚来",
+        "理想",
+        "宝马",
+        "奔驰",
+        "大众",
+        "上汽",
+        "吉利"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖锂、钴、镍等矿产资源，公司通过全球布局锂矿及回收体系降低风险",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "产能超300GWh，全球最大，无瓶颈，但关键材料（锂、镍）价格波动影响显著",
+      "outsourcing_ratio": "<5%，核心环节全部自产",
+      "key_talent_dependence": "核心技术团队稳定，曾毓群等核心创始人深耕电池领域20年，依赖度低",
+      "ecosystem_dependence": "低，公司已构建从材料到回收的完整生态，对第三方依赖小"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "专精特新",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "入选国家级制造业单项冠军",
+        "承担多项国家/地方锂电池及储能重大科技项目",
+        "享受高新技术企业所得税优惠及研发加计扣除",
+        "多次获得中央及地方环保、技改补贴"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "作为国家‘双碳’战略核心执行者，注册制及行业标准制定中获得正面推动，海外市场（如欧盟碳关税）为机遇而非风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "曾毓群（华人）",
+      "pledge_ratio_estimate": "<5%",
+      "recent_trading": "近半年未披露管理层窗口内大额增减持",
+      "governance_violations": [
+        "2021年因未及时披露对外投资信息被深交所出具监管函"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "高，历年产能扩张、客户拓展及技术先行战略均超额完成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "当前主流锂电技术路线（磷酸铁锂/三元）成熟，固态电池仍处于实验室阶段，公司已全面布局"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心矿产资源（锂、钴）依赖海外，但已通过长期协议及海外矿权投资锁定"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比约60%，存在单一大客户（特斯拉）订单波动风险"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国内外新能源支持政策持续性较高，但美国IRA法案可能带来短期窗口压力"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "创始人团队稳定，核心技术骨干持股，忠诚度高"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "公司与ATL、LG等存在一定专利交叉诉讼，但总体可控且非核心业务标的"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日价格在423~470区间宽幅震荡，4月下旬从高位回落后于5月6日放量反弹至460，之后回落至437，多空博弈激烈",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "近15日日均成交额约180亿，量能稳定未出现异常放量或缩量，市场关注维持高位",
+      "weekly_ma7_position": "交叉",
+      "weekly_ma7_detail": "当前价格437元略低于最近一个完整周收盘价（20260508周收盘），且前期上升趋势的7周均线支撑已被跌破，短期均线纠缠，中期趋势不明朗",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年未披露管理层或主要股东关键增减持公告，内部人对当前股价态度未释放信号",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格高位震荡，量能维持，无明确方向性信号，7周线附近形成博弈区"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "4680大圆柱电池量产及客户导入（特斯拉等）",
+        "timeline": "2026H2",
+        "probability": "高"
+      },
+      {
+        "catalyst": "储能业务放量，全球储能出货量翻倍",
+        "timeline": "2026全年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "钠离子电池在A0级车型及储能领域规模化落地",
+        "timeline": "2027-2028",
+        "probability": "中"
+      },
+      {
+        "catalyst": "凝聚态电池获得航空领域认证及应用",
+        "timeline": "2028+",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球动力电池绝对龙头，技术+规模+客户锁定构建最深护城河",
+        "储能业务即将进入爆发期，第二增长曲线明确"
+      ],
+      "top_risks": [
+        "客户集中度偏高，特斯拉订单变化可能造成短期扰动",
+        "上游资源价格波动对成本端的传导风险"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司非财务维度健康度极高，管理层稳定、技术领先、供应链自主可控、政策强力支持，当前市场高位震荡但未出现恶化信号，长期成长逻辑清晰"
+    }
+  }
+}

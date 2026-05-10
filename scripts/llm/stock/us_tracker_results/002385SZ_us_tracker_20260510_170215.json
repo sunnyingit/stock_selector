@@ -1,0 +1,134 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T17:02:15.683459",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "ai_analysis": {
+    "stock_code": "002385.SZ",
+    "stock_name": "大北农",
+    "industry": "饲料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "大北农主营饲料和种子，与特斯拉（新能源汽车+AI）无直接业务关联。但特斯拉股价波动对A股整体科技/新能源情绪有传导效应，进而影响市场对包括农业板块在内的高beta成长股的风险偏好。映射关系为间接情绪映射。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "大北农在种业领域有生物育种和基因编辑技术，理论上与AI算力无直接关联。但英伟达作为AI算力龙头，其走势影响全球科技股估值和风险偏好，对A股农业板块中的科技属性（如生物育种）有一定间接情绪传导。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "Vertiv为数据中心基础设施供应商，与大北农的饲料和种子业务无任何直接或间接商业关联。映射关系极弱，仅为整体市场情绪传播。"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，日内振幅较大，成交量放大",
+        "underlying_driver": "市场对宏观数据（如通胀预期）的反复博弈，以及电动车需求边际降温的担忧，叠加RoboTaxi、4680电池等催化事件不确定性的影响。",
+        "transmission_path": "市场情绪传导：特斯拉下跌→削弱A股科技/成长板块风险偏好→间接压低农业板块估值（高beta品种）。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "大北农与特斯拉无业务关联，传导仅通过情绪，影响微弱。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅震荡，整体平稳，成交量温和",
+        "underlying_driver": "行业需求（AI算力）依然强劲，但短期受制于财报预期博弈和估值压力，整体维持高位震荡。",
+        "transmission_path": "影响极小，几乎可忽略。仅当英伟达出现极端波动（如暴跌15%以上）时，才可能通过系统性风险传导至A股农业板块。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "极低",
+        "impact_reasoning": "无业务关联，传导链条过长且间接。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅上行，走势稳健，成交量正常",
+        "underlying_driver": "数据中心资本开支预期持续向好，公司订单和业绩预期强劲，带动股价温和上涨。",
+        "transmission_path": "无实质传导路径。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "极低",
+        "impact_reasoning": "无业务关联。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -1,
+      "confidence": "低",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "大北农2026Q1营收71.91亿元，但净利润亏损1.75亿元，盈利能力疲弱；行业竞争格局不佳（饲料产能过剩），原料成本高企，缺乏独立上行逻辑。",
+      "offsetting_factor": "无明显的对冲因素，内资主导的农业板块与美股联动性差，但自身基本面疲弱使其难以独立走强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉2026Q2财报及2026年投资者日（预计7月）",
+        "expected_date": "2026-07-15",
+        "potential_impact": "若特斯拉业绩超预期或AI/机器人进展积极，可能提振A股科技情绪，间接小幅度带动大北农的估值修复。",
+        "action_signal": "关注特斯拉股价是否站稳420美元以上，若突破可考虑短线参与。"
+      },
+      {
+        "us_code": null,
+        "us_name": null,
+        "event": "国内生猪价格及饲料需求数据发布（每月10日）",
+        "expected_date": "2026-06-10",
+        "potential_impact": "直接影响公司营收和盈利预期，属于自身基本面催化。",
+        "action_signal": "若生猪价格环比回升，可考虑加仓。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若特斯拉大幅回调（如跌破360美元），可能通过系统性风险传导，导致A股农业板块估值承压。",
+        "trigger_level": "特斯拉股价跌破360美元或单日跌幅超过5%",
+        "suggested_action": "减仓至10%以下或清仓。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "对于大北农，主要风险来自国内饲料原料（大豆、玉米）进口政策或价格波动，与美股无关。",
+        "trigger_level": "豆粕价格单月涨幅超过15%",
+        "suggested_action": "减仓，因为成本上升压缩毛利。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "饲料行业产能过剩，若头部企业（如海大集团）持续降价，大北农市占率可能下滑。",
+        "trigger_level": "海大集团季度营收增速连续两个季度领先大北农超过5个百分点",
+        "suggested_action": "减仓，反映竞争格局恶化。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "大北农基本面疲弱（利润亏损），与美股映射极弱，自身缺乏独立行情驱动力。当前美股情绪中性偏空，但传导到该股的程度很低。不宜主动进攻，建议等待基本面改善信号。",
+      "entry_signal": "公司发布扭亏为盈预告（单季度净利润转正）或猪价周期拐点确认。",
+      "exit_signal": "若美股出现系统性暴跌（纳斯达克指数单日跌超4%），宜清仓规避流动性风险。",
+      "key_watch_level": "关注大北农是否有利好政策催化（如种业振兴政策），股价能否站稳7.5元（技术支撑）。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "基本面盈利较差，美股拉动逻辑极弱，且未看到明显催化，当前不具备安全边际。",
+      "position_advice": "当前仓位不宜超过10%（轻仓或空仓）。",
+      "stop_loss_signal": "股价跌破7.0元（前期低点）或公司预告持续亏损。",
+      "take_profit_signal": "股价接近8.5元（2026年Q1估值前高）或公司发布超预期订单。"
+    }
+  }
+}

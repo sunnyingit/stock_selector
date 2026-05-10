@@ -22,9 +22,10 @@ _SCRIPTS_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(_
 sys.path.insert(0, _SCRIPTS_DIR)
 
 from stock_info.financial import get_complete_financial_report  # noqa: E402
-from llm.model.deepseek import chat                                     # noqa: E402
+from stock_info.market import get_stock_valuation_metrics       # noqa: E402
+from llm.model.deepseek import chat                             # noqa: E402
 
-RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "financial_results")
 
 # ─────────────────────────────────────────────────────────────────────────────
 # System Prompt
@@ -40,7 +41,7 @@ SYSTEM_PROMPT = """你是一位拥有15年以上经验的A股资深基本面研�
 - 股票基本信息（行业、上市日期等）
 - 最近4个季度的财务三张表（利润表、资产负债表、现金流量表）
 - 关键财务指标（ROE、毛利率、净利率、负债率等）
-- 当前市场价格（current_price，若提供）
+- 实时市场估值数据（market_valuation）：包含最新价格、PE(TTM)、PB、ROE、总市值、52周高低、股息率、换手率等；请优先以此作为估值分析的基准数据
 
 **请遵循以下分析框架：**
 
@@ -213,10 +214,14 @@ def _extract_json(text: str) -> dict:
 # 数据预处理：提炼关键财务摘要，避免 Token 浪费
 # ─────────────────────────────────────────────────────────────────────────────
 
-def _build_analysis_payload(raw: dict, current_price: float | None) -> dict:
+def _build_analysis_payload(
+    raw: dict,
+    current_price: float | None,
+    valuation_metrics: dict | None = None,
+) -> dict:
     """
     从完整财务报告中提炼 LLM 分析所需的精简载荷。
-    过滤掉冗余字段，保留最近 4 个报告期数据，并注入当前价格。
+    过滤掉冗余字段，保留最近 4 个报告期数据，并注入当前价格与实时估值指标。
     """
     stock_info  = raw.get("stock_info", {})
     fin_stmts   = raw.get("financial_statements", {})
@@ -224,7 +229,6 @@ def _build_analysis_payload(raw: dict, current_price: float | None) -> dict:
     disclosure  = raw.get("disclosure_info", [])
 
     def _latest_n(records: list, n: int = 4) -> list:
-        """取按报告期降序排列的最近 n 条记录"""
         sorted_records = sorted(
             [r for r in records if r.get("report_period")],
             key=lambda x: x["report_period"],
@@ -232,12 +236,34 @@ def _build_analysis_payload(raw: dict, current_price: float | None) -> dict:
         )
         return sorted_records[:n]
 
-    # 最新披露信息（取最近 2 条）
     latest_disclosures = sorted(
         [d for d in disclosure if d.get("ann_date")],
         key=lambda x: x.get("ann_date", ""),
         reverse=True,
     )[:2]
+
+    # 实时市场估值摘要（只保留对分析有用的字段，过滤 None 值）
+    vm_summary = None
+    if valuation_metrics:
+        vm = valuation_metrics
+        vm_summary = {k: v for k, v in {
+            "trade_date":    vm.get("trade_date"),
+            "latest_price":  vm.get("latest_price"),
+            "pct_chg":       vm.get("pct_chg"),
+            "pe_ttm":        vm.get("pe_ttm"),
+            "pb":            vm.get("pb"),
+            "roe":           vm.get("roe"),
+            "roe_ttm":       vm.get("roe_ttm"),
+            "total_mv_yi":   round(vm["total_mv"], 2) if vm.get("total_mv") is not None else None,
+            "circ_mv_yi":    round(vm["circ_mv"], 2) if vm.get("circ_mv") is not None else None,
+            "dv_ttm":        vm.get("dv_ttm"),
+            "turnover_rate": vm.get("turnover_rate"),
+            "volume_ratio":  vm.get("volume_ratio"),
+            "high_52w":      vm.get("high_52w"),
+            "low_52w":       vm.get("low_52w"),
+            "pct_from_high": vm.get("pct_from_high"),
+            "pct_from_low":  vm.get("pct_from_low"),
+        }.items() if v is not None}
 
     payload = {
         "stock_info": {
@@ -248,6 +274,7 @@ def _build_analysis_payload(raw: dict, current_price: float | None) -> dict:
             "list_date": stock_info.get("list_date"),
         },
         "current_price": current_price,
+        "market_valuation": vm_summary,
         "analysis_time": raw.get("analysis_time"),
         "latest_disclosures": latest_disclosures,
         "income_statements":   _latest_n(fin_stmts.get("income", [])),
@@ -360,7 +387,8 @@ def _build_raw_financials(raw: dict) -> dict:
 # ─────────────────────────────────────────────────────────────────────────────
 
 def _save(ts_code: str, raw_data: dict, ai_result: dict,
-          current_price: float | None, latest_financials: dict) -> str:
+          current_price: float | None, latest_financials: dict,
+          valuation_metrics: dict | None = None) -> str:
     """将 AI 分析结果与原始摘要一并保存为 JSON 文件"""
     os.makedirs(RESULTS_DIR, exist_ok=True)
     code = ts_code.replace(".", "")
@@ -376,6 +404,7 @@ def _save(ts_code: str, raw_data: dict, ai_result: dict,
         "industry":          stock_info.get("industry"),
         "current_price":     current_price,
         "raw_analysis_time": raw_data.get("analysis_time"),
+        "valuation_metrics": valuation_metrics,
         "latest_financials": latest_financials,
         "ai_analysis":       ai_result,
     }
@@ -478,17 +507,30 @@ def analyze_financial_ai(
         ts_code,
         use_cache=use_cache,
         cache_days=cache_days,
-        save_to_disk=False,  # 由本模块统一管理结果存储
+        save_to_disk=False,
     )
     if not raw:
         return {"error": f"无法获取 {ts_code} 的财务报表数据"}
 
-    # Step 2：提取原始财报数据 + 精简 LLM 载荷
+    # Step 2：获取实时市场估值指标（PE/PB/ROE/市值等）
+    print("[AI财务分析] 获取实时市场估值指标...")
+    try:
+        vm = get_stock_valuation_metrics(ts_code)
+    except Exception as e:
+        print(f"⚠ 估值指标获取失败，跳过: {e}")
+        vm = None
+
+    # 若调用方未传入 current_price，优先用实时行情的最新价
+    if current_price is None and vm and vm.get("latest_price") is not None:
+        current_price = vm["latest_price"]
+        print(f"[AI财务分析] 自动使用实时最新价: {current_price}")
+
+    # Step 3：提取原始财报数据 + 精简 LLM 载荷
     print("[AI财务分析] 财务数据获取完成，构建分析载荷...")
     latest_financials = _build_raw_financials(raw)
-    payload = _build_analysis_payload(raw, current_price)
+    payload = _build_analysis_payload(raw, current_price, valuation_metrics=vm)
 
-    # Step 3：调用大模型
+    # Step 4：调用大模型
     print("[AI财务分析] 调用大模型进行估值与财报解读...")
     price_hint = f"（当前市场价格：{current_price} 元）" if current_price else "（当前市场价格未提供，请基于财务数据推算合理估值区间）"
     user_prompt = (
@@ -501,25 +543,26 @@ def analyze_financial_ai(
         system=SYSTEM_PROMPT,
     )
 
-    # Step 4：解析 JSON
+    # Step 5：解析 JSON
     try:
         ai_result = _extract_json(raw_text)
     except json.JSONDecodeError:
         print("⚠️  JSON 解析失败，返回原始文本")
         ai_result = {"raw_response": raw_text}
 
-    # Step 5：持久化
-    saved_path = _save(ts_code, raw, ai_result, current_price, latest_financials)
+    # Step 6：持久化
+    saved_path = _save(ts_code, raw, ai_result, current_price, latest_financials, valuation_metrics=vm)
 
-    # Step 6：控制台打印
+    # Step 7：控制台打印
     if print_report:
         _print_summary({"ai_analysis": ai_result})
 
-    # Step 7：组合返回值：原始财报数据 + AI 分析结果
+    # Step 8：组合返回值
     return {
-        "latest_financials": latest_financials,
-        "ai_analysis":       ai_result,
-        "_saved_path":       saved_path,
+        "latest_financials":  latest_financials,
+        "valuation_metrics":  vm,
+        "ai_analysis":        ai_result,
+        "_saved_path":        saved_path,
     }
 
 

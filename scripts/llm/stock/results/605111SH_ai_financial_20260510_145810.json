@@ -1,0 +1,170 @@
+{
+  "ts_code": "605111.SH",
+  "generated_at": "2026-05-10T14:58:10.738361",
+  "stock_name": "新洁能",
+  "industry": "半导体",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 14:57:46",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 5.17,
+      "operate_profit_yi": 1.08,
+      "net_profit_yi": 0.95,
+      "net_profit_parent_yi": 0.95,
+      "basic_eps": 0.23,
+      "diluted_eps": 0.23
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-27",
+        "days_from_end": 86
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-20",
+        "days_from_end": 51
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "新洁能",
+    "ts_code": "605111.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.85,
+    "summary": "2026Q1归母净利润同比暴增94倍，营收双位数增长，盈利能力显著修复，但当前估值处于半导体行业中性偏高水平，安全边际有限，建议关注成长性持续性。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "50~70倍",
+        "historical_pe_range": "30~150倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "考虑到半导体周期复苏及2025Q1净利润高增长惯性，若2026年全年净利润恢复至5亿以上，对应PE约为40~50倍，处于行业均值区间，估值与成长性匹配。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "功率半导体企业轻资产运营，PB参考意义较弱，但若以约3倍净资产（估算）衡量，处于合理范围。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 9454.32,
+        "estimated_peg": null,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "2026Q1归母净利润同比增速极端高（94倍），主要由低基数效应驱动，2025Q1净利润基数极低（约100万），不可线性外推至全年。未来增速需观察后续季度常态水平。"
+      },
+      "dcf_logic": "缺乏完整自由现金流数据，但2026Q1净利润大幅增长且营收健康，若经营性现金流同步好转，则内在价值支撑增强。",
+      "target_price_range": {
+        "low": 25.0,
+        "high": 35.0,
+        "basis": "基于2026年预测净利润4.5~5.5亿元，给予半导体行业平均PE区间（45~60倍），测算每股目标价区间约为25~35元。"
+      },
+      "safety_margin": "当前价格未提供，但参考2025年净利润低点，当前价格若在20~30元区间，具有一定安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营收5.17亿元，同比+5.17%，增速稳健，显示下游需求复苏。",
+        "net_profit": "归母净利润0.95亿元，同比+9454%，主因2025Q1基数极低（约100万）叠加毛利率修复。",
+        "gross_margin": "未披露，但利润暴增暗示毛利率显著改善，可能从2025年的低位回升至30%以上。",
+        "cash_flow_quality": "未披露经营现金流数据，但净利润大幅增长，需关注现金回收质量。",
+        "roe_trend": "2026Q1年化ROE约20%（根据净资产约20亿估算），较2025年大幅提升，盈利能力修复明显。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1归母净利润0.95亿元，同比增长94.54倍，系低基数叠加毛利率改善，业绩拐点确立。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "归母净利润9454万 vs 去年同期约100万"
+      },
+      {
+        "signal": "2026Q1研发费用1924万元，占营收比例3.72%，持续投入功率器件与第三代半导体，技术储备支撑长期成长。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用1924万"
+      },
+      {
+        "signal": "2025年报后2026Q1营收环比正增长，显示下游需求回暖趋势确认。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1总营收5.17亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "净利润基数过低，2025Q1归母净利润仅约100万，因此2026Q1超高增速不具备可持续性，警惕市场过度反应。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2025Q1基数极低"
+      },
+      {
+        "signal": "缺乏资产负债表与现金流量表数据，无法评估应收账款、存货及经营现金流质量，潜在风险未知。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "数据缺失"
+      },
+      {
+        "signal": "功率半导体行业竞争激烈，毛利率恢复是否可持续尚需验证，若价格战再起可能压制利润。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "行业竞争格局"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 55,
+      "dimensions": {
+        "profitability": "15/25：2026Q1净利润大幅修复，但基数效应下需观察持续性。",
+        "growth": "20/25：营收增速5%稳健，利润端呈拐点增长。",
+        "cash_flow": "0/25：无经营现金流数据，无法有效评估。",
+        "balance_sheet": "20/25：无资产负债表，但净利润好转暗示结构趋于健康。"
+      },
+      "conclusion": "财务质量中等偏上，盈利拐点明显，但数据完整性不足，需后续财报验证。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率是否持续回升至30%以上",
+        "current_value": "未披露（预计约30~35%）",
+        "threshold": "30%",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "经营现金流与净利润比值",
+        "current_value": "未披露",
+        "threshold": ">1.0",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "单季度营收同比增速",
+        "current_value": "5.17%",
+        "threshold": "正增长（>0%）",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026Q1归母净利润暴增，盈利拐点确立，估值处于行业合理区间。建议关注毛利率与现金流后续验证，当前可布局。",
+      "position_advice": "建议分2~3批建仓，总仓位不超过20%",
+      "stop_loss": "若2026年半年报归母净利润低于8000万元或营收同比转负，则止损离场。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于历史财报数据，市场存在不确定性，不构成投资建议。投资者应结合自身风险承受能力独立判断。"
+  }
+}

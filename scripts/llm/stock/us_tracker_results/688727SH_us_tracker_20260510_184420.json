@@ -1,0 +1,141 @@
+{
+  "ts_code": "688727.SH",
+  "generated_at": "2026-05-10T18:44:20.732389",
+  "stock_name": "恒坤新材",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688727.SH",
+    "stock_name": "恒坤新材",
+    "industry": "半导体",
+    "sub_sector": "半导体材料-前驱体与刻蚀气体",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "半导体材料-前驱体及刻蚀气体",
+      "us_search_scope": "美股半导体材料及特种气体领域，重点关注电子特气、前驱体、湿电子化学品龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ENTG",
+        "us_name": "Entegris",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Entegris是电子特气及高纯化学品领域的全球龙头，其产品与恒坤新材的前驱体及刻蚀气体业务直接对标，两者在先进制程材料环节竞争且共同服务晶圆代工厂。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "LRCX",
+        "us_name": "Lam Research",
+        "mapping_type": "核心客户",
+        "mapping_strength": 8,
+        "relationship_detail": "Lam Research是全球刻蚀设备巨头，其设备对特种气体消耗量大，是恒坤新材刻蚀气体的重要下游客户，设备出货量及技术迭代直接影响材料需求。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv是数据中心及精密空调/电源管理龙头，半导体资本开支扩张带动其业务，与恒坤新材同受全球半导体景气度影响，属于间接情绪传导。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ENTG",
+        "us_name": "Entegris",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "窄幅震荡下行，振幅约2.5%",
+        "underlying_driver": "短期市场对半导体材料板块获利了结，叠加部分宏观利率预期扰动",
+        "transmission_path": "ENTG作为同类材料龙头，其股价下跌反映行业情绪走弱，可能压制恒坤新材估值溢价",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "直接对标公司股价承压，传导至A股材料板块估值情绪"
+      },
+      {
+        "us_code": "LRCX",
+        "us_name": "Lam Research",
+        "recent_3d_change_pct": 0.6,
+        "recent_3d_volatility": "窄幅震荡偏强，振幅约3%",
+        "underlying_driver": "业绩期后市场对刻蚀设备需求保持乐观，下游晶圆厂扩产支撑",
+        "transmission_path": "LRCX需求向好意味着刻蚀气体消耗增加，对恒坤新材销量形成正向暗示",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "设备景气度向上利好上游材料供应商"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先涨后小幅回落，振幅约3.8%",
+        "underlying_driver": "AI数据中心资本开支预期持续强劲，Vertiv订单数据向好",
+        "transmission_path": "数据中心扩张带动整体半导体资本开支，间接利好材料需求",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "产业链间接利好，传导强度有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "LRCX（Lam Research）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "恒坤新材2026Q1营收1.52亿、净利润2557万，体量较小但盈利改善；科创板半导体材料国产替代逻辑提供一定独立性，但整体仍受行业β影响",
+      "offsetting_factor": "国内晶圆厂扩产（中芯、华虹）带动材料需求，内资主导国产替代行情可对冲部分美股情绪波动"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "LRCX",
+        "us_name": "Lam Research",
+        "event": "Lam Research最新季度财报与下季度指引",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若设备订单超预期，将验证刻蚀气体需求增长，正面影响恒坤新材",
+        "action_signal": "关注设备订单及资本开支数据，订单走强可加仓"
+      },
+      {
+        "us_code": "ENTG",
+        "us_name": "Entegris",
+        "event": "Entegris产品涨价或扩产公告",
+        "expected_date": "2026-06-01",
+        "potential_impact": "材料龙头涨价信号可带动国产材料跟随提价预期，正向利好",
+        "action_signal": "关注行业涨价动向，若ENTG涨价则加仓"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若Entegris股价持续下跌，可能引发A股材料板块估值回调",
+        "trigger_level": "ENTG跌破前期支撑位（100美元）",
+        "suggested_action": "减仓观察，待ENTG止跌企稳后再考虑加仓"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国对华半导体材料出口管制升级，可能影响恒坤新材部分原材料进口",
+        "trigger_level": "美国商务部新增材料出口管制清单",
+        "suggested_action": "清仓或大幅减仓，规避政策不确定性"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的走势分化，ENTG偏弱但LRCX偏强，整体影响偏正面但非强力；恒坤新材自身业绩体量小，尚未形成独立行情，短期宜观望等待明确催化",
+      "entry_signal": "LRCX财报指引超预期且ENTG止跌回升，或国内晶圆厂大规模材料招标公告",
+      "exit_signal": "ENTG跌破100美元，或美国新增材料管制措施",
+      "key_watch_level": "恒坤新材股价关键支撑位55元（假设），突破62元可加仓"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射情绪中性偏好，但A股自身逻辑中等，短期缺乏强盈利催化，建议等待LRCX财报及国内扩产信号",
+      "position_advice": "底仓不超过2%，等待信号确认",
+      "stop_loss_signal": "恒坤新材股价跌破最近一周最低价（假设为55元）",
+      "take_profit_signal": "股价反弹至62元以上且映射标的同时走强"
+    }
+  }
+}

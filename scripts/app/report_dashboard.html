@@ -13,12 +13,95 @@
   --border:rgba(255,255,255,.06);--border2:rgba(255,255,255,.12);
   --text:#dde1eb;--text2:#7c8496;--text3:#454d5e;
   --accent:#4f7cff;--accent-dim:rgba(79,124,255,.12);
-  --red:#e8526a;--red-dim:rgba(232,82,106,.12);     /* 红色 = 涨/盈利 */
-  --green:#25c99a;--green-dim:rgba(37,201,154,.12); /* 绿色 = 跌/亏损 */
+  --red:#e8526a;--red-dim:rgba(232,82,106,.12);
+  --green:#25c99a;--green-dim:rgba(37,201,154,.12);
   --amber:#e8a020;--amber-dim:rgba(232,160,32,.12);
   --purple:#a78bfa;--purple-dim:rgba(167,139,250,.12);
   --mono:'DM Mono',monospace;--sans:'Noto Sans SC',sans-serif;
+  --neutral-dim:rgba(255,255,255,.05);--neutral-border:rgba(255,255,255,.03);
 }
+[data-theme="light"]{
+  --bg:#f0f2f8;--bg2:#ffffff;--bg3:#f5f6fa;--bg4:#eaecf4;
+  --border:rgba(60,80,160,.09);--border2:rgba(60,80,160,.16);
+  --text:#0d1117;--text2:#3d4a68;--text3:#8892b0;
+  --accent:#2563eb;--accent-dim:rgba(37,99,235,.09);
+  --red:#dc2f4a;--red-dim:rgba(220,47,74,.09);
+  --green:#0f9e72;--green-dim:rgba(15,158,114,.09);
+  --amber:#b45309;--amber-dim:rgba(180,83,9,.09);
+  --purple:#7c3aed;--purple-dim:rgba(124,58,237,.09);
+  --neutral-dim:rgba(60,80,160,.05);--neutral-border:rgba(60,80,160,.07);
+  --card-shadow:0 1px 3px rgba(0,0,0,.07),0 4px 12px rgba(60,80,160,.06);
+  --card-shadow-sm:0 1px 2px rgba(0,0,0,.05),0 2px 6px rgba(60,80,160,.05);
+}
+
+/* ── 浅色主题整体提升 ─────────────────────────── */
+[data-theme="light"] body{background:var(--bg)}
+[data-theme="light"] .sidebar{background:#fff;border-right:1px solid var(--border);box-shadow:2px 0 12px rgba(60,80,160,.05)}
+
+/* 卡片阴影替代纯 border */
+[data-theme="light"] .sc,
+[data-theme="light"] .strat-card,
+[data-theme="light"] .table-wrap,
+[data-theme="light"] .ai-mc,
+[data-theme="light"] .ai-card,
+[data-theme="light"] .ai-fin-val-card,
+[data-theme="light"] .ai-aisec,
+[data-theme="light"] .sp-card,
+[data-theme="light"] .pv-card,
+[data-theme="light"] .ai-vm{
+  box-shadow:var(--card-shadow-sm);border-color:var(--border)
+}
+
+/* 数据表格 */
+[data-theme="light"] .table-wrap{box-shadow:var(--card-shadow)}
+[data-theme="light"] th{background:#f7f8fc;color:var(--text3);border-bottom:1px solid var(--border2)}
+[data-theme="light"] tbody tr.data-row:hover{background:#f0f3ff}
+[data-theme="light"] tbody tr.data-row.expanded{background:#eef1fb}
+[data-theme="light"] .detail-panel{background:#f7f8fc}
+
+/* 侧边栏导航激活态更鲜明 */
+[data-theme="light"] .sb-nav-item.active{background:#eff4ff;border-color:rgba(37,99,235,.25);color:var(--accent)}
+[data-theme="light"] .sb-nav-item:hover{background:#f3f6ff;color:var(--text2)}
+[data-theme="light"] .fi.active{background:#eff4ff;border-color:rgba(37,99,235,.22)}
+[data-theme="light"] .fi:hover{background:#f5f6fa}
+
+/* 输入框 */
+[data-theme="light"] .ai-si{background:#f7f8fc;border-color:var(--border2)}
+[data-theme="light"] .ai-si:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+[data-theme="light"] .search-wrap input{background:#fff;border-color:var(--border2)}
+[data-theme="light"] .search-wrap input:focus{box-shadow:0 0 0 2px rgba(37,99,235,.12)}
+[data-theme="light"] select{background-color:#fff;border-color:var(--border2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='5'%3E%3Cpath d='M0 0l4 5 4-5z' fill='%238892b0'/%3E%3C/svg%3E")}
+
+/* AI tabs */
+[data-theme="light"] .ai-tab.active{color:var(--accent);border-bottom-color:var(--accent)}
+[data-theme="light"] .ai-tabs{border-bottom-color:var(--border2)}
+
+/* 修正硬编码暗色值 */
+[data-theme="light"] .ai-su{background:var(--neutral-dim);color:var(--text3);border:1px solid var(--neutral-border)}
+[data-theme="light"] .ai-fint td{border-bottom:1px solid var(--neutral-border)}
+[data-theme="light"] .vtag-done{background:var(--neutral-dim);color:var(--text3);border:1px solid var(--border)}
+[data-theme="light"] .pv-badge-soon{background:var(--neutral-dim);color:var(--text3);border:1px solid var(--border2)}
+[data-theme="light"] .cond-row{background:var(--bg4)}
+[data-theme="light"] .dd-item{background:var(--bg4)}
+
+/* toast & 滚动条 */
+[data-theme="light"] .toast{background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.13);border-color:var(--border2)}
+[data-theme="light"] ::-webkit-scrollbar-thumb{background:#d0d4e8}
+
+/* 加载环 */
+[data-theme="light"] .ai-lring{border-color:var(--border2);border-top-color:var(--accent)}
+
+/* 标签胶囊微调 */
+[data-theme="light"] .tag-x{background:var(--neutral-dim);color:var(--text3);border-color:var(--border)}
+[data-theme="light"] .ai-mf-src{color:var(--text3)}
+
+/* 快捷键徽章 */
+[data-theme="light"] .kb-key{background:#f0f2f8;border-color:var(--border2);color:var(--text2)}
+/* theme toggle button */
+.theme-toggle{display:flex;align-items:center;justify-content:center;gap:0;padding:8px 10px;border-top:1px solid var(--border);flex-shrink:0}
+.theme-btn{display:flex;align-items:center;gap:7px;background:var(--bg3);border:1px solid var(--border2);border-radius:20px;padding:4px 12px 4px 8px;cursor:pointer;transition:all .18s;color:var(--text3);font-size:13px;user-select:none}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+.theme-btn svg{width:15px;height:15px;flex-shrink:0}
 html{font-size:15px;-webkit-font-smoothing:antialiased}
 body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;min-height:100vh;line-height:1.5;overflow-x:hidden}
 ::-webkit-scrollbar{width:4px;height:4px}
@@ -69,6 +152,19 @@ body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:
 .sp-soon{font-size:13px;color:var(--text3);text-align:center;padding:20px 0;letter-spacing:.05em}
 
 .kb-hint{font-size:13px;color:var(--text3);padding:10px 14px;border-top:1px solid var(--border);text-align:center;letter-spacing:.03em;flex-shrink:0}
+.sb-history{border-top:1px solid var(--border);padding:10px 10px 4px;flex-shrink:0;max-height:260px;display:flex;flex-direction:column}
+.sb-hist-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:5px;padding:0 4px}
+.sb-hist-title{font-size:11px;color:var(--text3);letter-spacing:.09em;text-transform:uppercase;font-weight:500}
+.sb-hist-clear{font-size:11px;color:var(--text3);cursor:pointer;padding:2px 6px;border-radius:4px;transition:background .1s,color .1s}
+.sb-hist-clear:hover{color:var(--text2);background:var(--bg3)}
+.sb-hist-list{overflow-y:auto;display:flex;flex-direction:column;gap:1px}
+.sb-hist-item{display:flex;align-items:center;gap:7px;padding:6px 8px;border-radius:6px;cursor:pointer;color:var(--text2);transition:background .1s}
+.sb-hist-item:hover{background:var(--bg3)}
+.sb-hist-name{font-size:13px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sb-hist-time{font-size:11px;color:var(--text3);flex-shrink:0;font-family:var(--mono)}
+.sb-hist-del{width:16px;height:16px;display:flex;align-items:center;justify-content:center;border-radius:3px;color:var(--text3);flex-shrink:0;opacity:0;transition:opacity .1s,background .1s;font-size:12px}
+.sb-hist-item:hover .sb-hist-del{opacity:1}
+.sb-hist-del:hover{background:var(--bg4);color:var(--text2)}
 .kb-key{display:inline-block;background:var(--bg3);border:1px solid var(--border2);border-radius:3px;padding:0 5px;font-family:var(--mono);font-size:13px;margin:0 1px}
 
 /* ── Main ─────────────────────────────────────── */
@@ -431,6 +527,15 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 .ai-nws-impact-chip{font-size:12px;padding:1px 8px;border-radius:3px;font-weight:500;flex-shrink:0}
 .ai-nws-pct{font-size:13px;font-family:var(--mono);font-weight:500;flex-shrink:0}
 .ai-nws-pct-up{color:var(--red)}.ai-nws-pct-dn{color:var(--green)}.ai-nws-pct-neu{color:var(--text3)}
+.ai-nws-evt{font-size:12px;padding:1px 7px;border-radius:3px;font-weight:500;background:var(--accent-dim);color:var(--accent);flex-shrink:0}
+.ai-nws-sig{font-size:12px;padding:1px 7px;border-radius:3px;font-weight:500;background:var(--red-dim);color:var(--red);flex-shrink:0}
+.ai-nws-priced-in{font-size:12px;padding:1px 7px;border-radius:3px;font-weight:500;background:var(--green-dim);color:var(--green);flex-shrink:0}
+.ai-nws-priced-out{font-size:12px;padding:1px 7px;border-radius:3px;font-weight:500;background:var(--amber-dim);color:var(--amber);flex-shrink:0}
+.ai-nws-tl-row2{display:flex;align-items:center;gap:7px;margin-bottom:5px;flex-wrap:wrap}
+.ai-nws-tl-badge{font-size:11px;padding:1px 7px;border-radius:3px;font-weight:700;background:var(--amber-dim);color:var(--amber);letter-spacing:.06em;flex-shrink:0}
+.ai-nws-tl-note{font-size:12px;color:var(--text3);line-height:1.5;margin-bottom:5px}
+.ai-nws-ts{display:flex;gap:14px;font-size:11px;color:var(--text3);font-family:var(--mono);margin-top:7px;padding-top:7px;border-top:1px solid var(--border2);flex-wrap:wrap}
+.ai-nws-stars-wrap{flex-shrink:0;text-align:right;line-height:1.3}
 .ai-nws-tl-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-bottom:10px}
 .ai-nws-tl-card{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:11px 13px}
 .ai-nws-tl-hd{font-size:12px;color:var(--text3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
@@ -495,23 +600,14 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
       </svg>
     </div>
     <div>
-      <div class="sb-title">选股看板</div>
+      <div class="sb-title">大黄-千里追踪AI理财狗</div>
       <div class="sb-sub">stock-selector</div>
     </div>
   </div>
 
   <!-- nav -->
   <nav class="sb-nav">
-    <div class="sb-nav-item active" id="nav-scan" onclick="switchNav('scan')">
-      <div class="sb-nav-icon">
-        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-          <rect x="1.5" y="2.5" width="13" height="11" rx="2"/>
-          <path d="M5 6h6M5 9h4"/>
-        </svg>
-      </div>
-      <span class="sb-nav-label">每日扫描</span>
-    </div>
-    <div class="sb-nav-item" id="nav-ai" onclick="switchNav('ai')">
+    <div class="sb-nav-item active" id="nav-ai" onclick="switchNav('ai')">
       <div class="sb-nav-icon">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="8" cy="8" r="3"/>
@@ -519,6 +615,15 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
         </svg>
       </div>
       <span class="sb-nav-label">AI 诊断</span>
+    </div>
+    <div class="sb-nav-item" id="nav-scan" onclick="switchNav('scan')">
+      <div class="sb-nav-icon">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <rect x="1.5" y="2.5" width="13" height="11" rx="2"/>
+          <path d="M5 6h6M5 9h4"/>
+        </svg>
+      </div>
+      <span class="sb-nav-label">每日扫描</span>
     </div>
     <div class="sb-nav-item" id="nav-market" onclick="switchNav('market')">
       <div class="sb-nav-icon">
@@ -537,9 +642,18 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
           <circle cx="12" cy="11.5" r="2" fill="currentColor" stroke="none" opacity=".5"/>
         </svg>
       </div>
-      <span class="sb-nav-label">定时任务</span>
+      <span class="sb-nav-label">扫描策略</span>
     </div>
   </nav>
+
+  <!-- 搜索历史记录 -->
+  <div class="sb-history" id="sb-history" style="display:none">
+    <div class="sb-hist-hd">
+      <span class="sb-hist-title">历史记录</span>
+      <span class="sb-hist-clear" onclick="clearSearchHistory()">清空</span>
+    </div>
+    <div class="sb-hist-list" id="sb-hist-list"></div>
+  </div>
 
   <!-- ai panel -->
   <div class="sb-panel hidden" id="panel-ai"></div>
@@ -550,6 +664,14 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
   <!-- task panel -->
   <div class="sb-panel hidden" id="panel-task"></div>
 
+  <div class="theme-toggle">
+    <div class="theme-btn" id="themeBtn" onclick="toggleTheme()">
+      <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+      </svg>
+      <span id="themeLabel">浅色模式</span>
+    </div>
+  </div>
   <div class="kb-hint" id="kbHint"><span class="kb-key">Esc</span> 收起详情</div>
 </aside>
 
@@ -557,7 +679,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 <main class="main">
 
   <!-- ── 每日扫描 view ── -->
-  <div class="main-view" id="view-scan">
+  <div class="main-view hidden" id="view-scan">
 
     <div class="state-screen" id="stateLoading">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="spin">
@@ -640,7 +762,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
   </div><!-- /view-scan -->
 
   <!-- ── AI 诊断 view ── -->
-  <div class="main-view hidden" id="view-ai">
+  <div class="main-view" id="view-ai">
     <div class="ai-search">
       <div class="ai-slbl">▸ AI 股票诊断</div>
       <div class="ai-srow">
@@ -651,9 +773,9 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
         <span class="ai-qt" onclick="aiSetT('贵州茅台')">贵州茅台</span>
         <span class="ai-qt" onclick="aiSetT('宁德时代')">宁德时代</span>
         <span class="ai-qt" onclick="aiSetT('比亚迪')">比亚迪</span>
-        <span class="ai-qt" onclick="aiSetT('AAPL')">AAPL</span>
-        <span class="ai-qt" onclick="aiSetT('NVDA')">NVDA</span>
-        <span class="ai-qt" onclick="aiSetT('TSLA')">TSLA</span>
+        <span class="ai-qt" onclick="aiSetT('三花智控')">三花智控</span>
+        <span class="ai-qt" onclick="aiSetT('拓普集团')">拓普集团</span>
+        <span class="ai-qt" onclick="aiSetT('泰晶科技')">泰晶科技</span>
       </div>
     </div>
     <div id="ai-empty" class="ai-empty">
@@ -671,17 +793,19 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
       </div>
       <div class="ai-mrow" id="ai-mrow"></div>
       <div class="ai-tabs">
-        <div class="ai-tab active" onclick="aiSw('ai')">AI 综合分析</div>
-        <div class="ai-tab" onclick="aiSw('fin')">AI 估值分析</div>
+        <div class="ai-tab active" onclick="aiSw('ai')">AI 基本面分析</div>
+        <div class="ai-tab" onclick="aiSw('fin')">AI 财务报表分析</div>
         <div class="ai-tab" onclick="aiSw('flow')">AI 资金流分析</div>
         <div class="ai-tab" onclick="aiSw('news')">AI 新闻分析</div>
         <div class="ai-tab" onclick="aiSw('chain')">AI 板块&产业链分析</div>
+        <div class="ai-tab" onclick="aiSw('us')">美股跟踪</div>
       </div>
       <div id="ai-aiP"    class="ai-tp active"></div>
       <div id="ai-chainP" class="ai-tp"></div>
       <div id="ai-newsP"  class="ai-tp"></div>
       <div id="ai-flowP"  class="ai-tp"></div>
       <div id="ai-finP"   class="ai-tp"></div>
+      <div id="ai-usP"    class="ai-tp"></div>
     </div>
   </div>
 
@@ -750,7 +874,7 @@ const STRAT_TAG   = {'强势突破':'tag-b','V型反转':'tag-g','突破平台':
 let allRows = [], filteredRows = [], currentFile = '', fileIndex = [];
 let availDDays = [], hasScanPrice = false, hasStockInfo = false;
 let toastTimer = null;
-let currentNav = 'scan';
+let currentNav = 'ai';
 
 // ── Nav switching ────────────────────────────
 function switchNav(name) {
@@ -762,6 +886,21 @@ function switchNav(name) {
     if (panel) panel.classList.toggle('hidden', n !== name);
   });
 }
+
+// ── Theme ─────────────────────────────────────
+const MOON_SVG=`<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>`;
+const SUN_SVG=`<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>`;
+function applyTheme(t){
+  document.documentElement.setAttribute('data-theme',t);
+  const isLight=t==='light';
+  document.getElementById('themeIcon').innerHTML=isLight?SUN_SVG:MOON_SVG;
+  document.getElementById('themeLabel').textContent=isLight?'深色模式':'浅色模式';
+  localStorage.setItem('theme',t);
+}
+function toggleTheme(){
+  applyTheme(document.documentElement.getAttribute('data-theme')==='light'?'dark':'light');
+}
+(function(){applyTheme(localStorage.getItem('theme')||'light');})();
 
 // ── Bootstrap ────────────────────────────────
 async function init() {
@@ -1204,12 +1343,65 @@ init();
 // ══ AI Diagnosis ══════════════════════════════
 const AI_STEPS=['▸ 连接行情数据接口...','▸ 抓取最新新闻资讯...','▸ 解析主力资金流向...','▸ 读取财务报表数据...','▸ DCF / PE / PB 估值建模...','▸ 产业链地图生成中...','▸ AI 综合评级输出...'];
 
-let _aiFlowGen=0,_aiFinGen=0,_aiNewsGen=0,_aiIndGen=0;
+let _aiFlowGen=0,_aiFinGen=0,_aiNewsGen=0,_aiIndGen=0,_aiFundGen=0,_aiUsGen=0;
 
-function aiSetT(t){sel('ai-si').value=t;aiRun();}
+// ── 搜索历史记录 ───────────────────────────────────────────
+const _HIST_KEY='ai_search_hist';
+const _HIST_MAX=15;
+
+function _getHistory(){try{return JSON.parse(localStorage.getItem(_HIST_KEY)||'[]');}catch(e){return[];}}
+
+function _saveHistory(ticker){
+  let hist=_getHistory().filter(h=>h.ticker!==ticker);
+  hist.unshift({ticker,ts:Date.now()});
+  hist=hist.slice(0,_HIST_MAX);
+  localStorage.setItem(_HIST_KEY,JSON.stringify(hist));
+  _renderHistory();
+}
+
+function _deleteHistItem(ticker,ev){
+  if(ev)ev.stopPropagation();
+  localStorage.setItem(_HIST_KEY,JSON.stringify(_getHistory().filter(h=>h.ticker!==ticker)));
+  _renderHistory();
+}
+
+function clearSearchHistory(){
+  localStorage.removeItem(_HIST_KEY);
+  _renderHistory();
+}
+
+function _fmtHistTime(ts){
+  const m=Math.floor((Date.now()-ts)/60000);
+  if(m<1)return'刚刚';
+  if(m<60)return m+'m前';
+  const h=Math.floor(m/60);
+  if(h<24)return h+'h前';
+  return Math.floor(h/24)+'天前';
+}
+
+function _renderHistory(){
+  const hist=_getHistory();
+  const wrap=document.getElementById('sb-history');
+  const list=document.getElementById('sb-hist-list');
+  if(!wrap||!list)return;
+  if(!hist.length){wrap.style.display='none';return;}
+  wrap.style.display='flex';
+  list.innerHTML=hist.map(h=>{
+    const t=h.ticker.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+    return`<div class="sb-hist-item" onclick="aiSetT('${t}')">
+  <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="flex-shrink:0;color:var(--text3)"><circle cx="6.5" cy="6.5" r="4.5"/><path d="M11 11l3 3"/></svg>
+  <span class="sb-hist-name">${h.ticker}</span>
+  <span class="sb-hist-time">${_fmtHistTime(h.ts)}</span>
+  <span class="sb-hist-del" onclick="_deleteHistItem('${t}',event)">✕</span>
+</div>`;}).join('');
+}
+
+setTimeout(_renderHistory,0);
+
+function aiSetT(t){sel('ai-si').value=t;switchNav('ai');aiRun();}
 
 function aiSw(tab){
-  const names=['ai','fin','flow','news','chain'];
+  const names=['ai','fin','flow','news','chain','us'];
   document.querySelectorAll('.ai-tab').forEach((el,i)=>el.classList.toggle('active',names[i]===tab));
   document.querySelectorAll('.ai-tp').forEach(el=>el.classList.remove('active'));
   sel('ai-'+tab+'P').classList.add('active');
@@ -1218,8 +1410,10 @@ function aiSw(tab){
 function aiRun(){
   const ticker=sel('ai-si').value.trim();
   if(!ticker)return;
-  // 立即发起资金流向 AI 分析（与加载动画并行）
+  _saveHistory(ticker);
   const _apiBase=location.protocol==='file:'?'http://localhost:8080':'';
+
+  // 立即并行发起所有接口请求
   window._aiFlowPromise=fetch(_apiBase+'/api/moneyflow?q='+encodeURIComponent(ticker))
     .then(function(r){return r.json();})
     .catch(function(e){return{status:'error',error:e.message};});
@@ -1232,10 +1426,27 @@ function aiRun(){
   window._aiIndPromise=fetch(_apiBase+'/api/industry?q='+encodeURIComponent(ticker))
     .then(function(r){return r.json();})
     .catch(function(e){return{status:'error',error:e.message};});
+  window._aiFundPromise=fetch(_apiBase+'/api/fundamental?q='+encodeURIComponent(ticker))
+    .then(function(r){return r.json();})
+    .catch(function(e){return{status:'error',error:e.message};});
+  window._aiUsPromise=fetch(_apiBase+'/api/ustracker?q='+encodeURIComponent(ticker))
+    .then(function(r){return r.json();})
+    .catch(function(e){return{status:'error',error:e.message};});
+
+  // 重置 UI
   sel('ai-empty').style.display='none';
   sel('ai-res').classList.remove('vis');
   sel('ai-ldp').style.display='block';
   sel('ai-sbtn').disabled=true;
+
+  // 立即启动其他面板渲染（在后台异步等待各自接口，显示 loading 占位）
+  aiRenderFlow(null,ticker,window._aiFlowPromise);
+  aiRenderFin(null,ticker,window._aiFinPromise);
+  aiRenderNews(null,ticker,window._aiNewsPromise);
+  aiRenderChain(null,ticker,window._aiIndPromise);
+  aiRenderUS(null,ticker,window._aiUsPromise);
+
+  // 步骤动画（视觉反馈）
   const se=sel('ai-lsteps');
   se.innerHTML=AI_STEPS.map(s=>`<div class="ai-step">${s}</div>`).join('');
   let c=0;
@@ -1243,22 +1454,54 @@ function aiRun(){
     const els=se.querySelectorAll('.ai-step');
     if(c>0)els[c-1].classList.add('done');
     if(c<els.length){els[c].classList.add('active');c++;setTimeout(adv,340+Math.random()*180);}
-    else setTimeout(()=>aiShow(ticker),120);
+    else{
+      // 步骤动画完成，等待基本面接口返回
+      const wait=document.createElement('div');
+      wait.style.cssText='margin-top:18px;color:var(--text3);font-size:13px;display:flex;align-items:center;justify-content:center;gap:8px';
+      wait.innerHTML='<div class="ai-lring" style="width:16px;height:16px;flex-shrink:0"></div>AI 深度分析中，请稍候...';
+      se.appendChild(wait);
+    }
   }
   adv();
+
+  // 等基本面接口完成后才渲染结果界面
+  window._aiFundPromise.then(function(resp){aiShow(ticker,resp);});
 }
 
-function aiShow(ticker){
+function aiShow(ticker,fundResp){
   sel('ai-ldp').style.display='none';
   sel('ai-sbtn').disabled=false;
-  const isCN=/[一-龥]/.test(ticker)||/^\d{6}$/.test(ticker);
-  const d=aiGenData(ticker,isCN);
-  sel('ai-dTicker').textContent=d.ticker;
-  sel('ai-dName').textContent=d.name;
-  sel('ai-dPrice').textContent=d.priceStr;
-  const ce=sel('ai-dChg');
-  ce.textContent=d.chgStr;ce.className='ai-chg '+(d.isUp?'ai-up':'ai-down');
-  aiRenderMetrics(d);aiRenderFlow(d,ticker,window._aiFlowPromise);aiRenderFin(d,ticker,window._aiFinPromise);aiRenderNews(d,ticker,window._aiNewsPromise);aiRenderAI(d,ticker,window._aiIndPromise);aiRenderChain(d,ticker,window._aiIndPromise);
+
+  // 从基本面接口提取真实数据填充标题栏
+  const vm=(fundResp&&fundResp.data&&fundResp.data.valuation_metrics)||null;
+  const stockInfo=(fundResp&&fundResp.data&&fundResp.data.stock_info)||null;
+  const rawMkt=((fundResp&&fundResp.data&&fundResp.data.comprehensive_data)||{}).market_behavior||{};
+
+  sel('ai-dTicker').textContent=ticker.toUpperCase();
+  sel('ai-dName').textContent=(stockInfo&&stockInfo.name)||ticker;
+
+  const ps=vm||rawMkt;
+  const price=ps&&ps.latest_price;
+  if(price!=null){
+    sel('ai-dPrice').textContent='¥'+Number(price).toFixed(2);
+    const pct=ps.pct_chg,chgAmt=vm?vm.change:null,ce=sel('ai-dChg');
+    if(pct!=null){
+      const up=pct>=0;
+      const chgStr=chgAmt!=null?(up?'+':'')+Number(chgAmt).toFixed(2)+' ':'';
+      ce.textContent=chgStr+'('+(up?'+':'')+Number(pct).toFixed(2)+'%)';
+      ce.className='ai-chg '+(up?'ai-up':'ai-down');
+    }
+  }else{
+    sel('ai-dPrice').textContent='—';
+    sel('ai-dChg').textContent='—';
+    sel('ai-dChg').className='ai-chg';
+  }
+
+  // 渲染估值指标行（有真实数据则用真实，否则全显示 —）
+  aiRenderMetrics(null,vm);
+  // 渲染基本面分析面板（promise 已 resolve，立即渲染）
+  aiRenderAI(null,ticker,window._aiFundPromise);
+
   sel('ai-res').classList.add('vis');
   aiSw('ai');
 }
@@ -1280,119 +1523,277 @@ function aiGenData(ticker,isCN){
   return{ticker:ticker.toUpperCase(),name:nameMap[ticker]||(ticker+' — 股票市场'),priceStr:cu+base.toFixed(2),chgStr:(isUp?'+':'-')+cu+chg+' ('+(isUp?'+':'-')+pct+'%)',isUp,base,isCN,seed,cu,r,pe:(12+seed%40).toFixed(1),pb:(1+(seed%50)/10).toFixed(2),roe:(12+seed%25).toFixed(1)};
 }
 
-function aiRenderMetrics(d){
-  const items=[{l:'P/E',v:d.pe},{l:'P/B',v:d.pb},{l:'ROE',v:d.roe+'%'},{l:'市值',v:d.isCN?(200+d.seed%20000)+'亿':(10+d.seed%2000)+'B'},{l:'52W高',v:d.cu+(d.base*1.35).toFixed(2)},{l:'52W低',v:d.cu+(d.base*0.65).toFixed(2)},{l:'股息率',v:((d.seed%40)/10).toFixed(2)+'%'},{l:'Beta',v:(0.6+(d.seed%14)/10).toFixed(2)}];
+function aiRenderMetrics(d,vm){
+  const _f=(v,dec=2)=>(v==null||v===''||isNaN(v))?'—':Number(v).toFixed(dec);
+  const _mv=v=>{if(v==null||isNaN(v))return'—';return v>=10000?(v/10000).toFixed(2)+'万亿':v.toFixed(0)+'亿';};
+  const items=vm?[
+    {l:'P/E(TTM)', v:_f(vm.pe_ttm)},
+    {l:'P/B',      v:_f(vm.pb)},
+    {l:'ROE',      v:vm.roe!=null?_f(vm.roe)+'%':'—'},
+    {l:'总市值',   v:_mv(vm.total_mv)},
+    {l:'52W高',    v:vm.high_52w!=null?'¥'+_f(vm.high_52w):'—'},
+    {l:'52W低',    v:vm.low_52w!=null?'¥'+_f(vm.low_52w):'—'},
+    {l:'股息率',   v:vm.dv_ttm!=null?_f(vm.dv_ttm)+'%':'—'},
+    {l:'换手率',   v:vm.turnover_rate!=null?_f(vm.turnover_rate)+'%':'—'},
+  ]:[
+    {l:'P/E(TTM)',v:'—'},{l:'P/B',v:'—'},{l:'ROE',v:'—'},{l:'总市值',v:'—'},
+    {l:'52W高',v:'—'},{l:'52W低',v:'—'},{l:'股息率',v:'—'},{l:'换手率',v:'—'},
+  ];
   sel('ai-mrow').innerHTML=items.map(m=>`<div class="ai-mc"><div class="ai-ml">${m.l}</div><div class="ai-mv">${m.v}</div></div>`).join('');
 }
 
 async function aiRenderAI(d,ticker,fp){
   const panel=sel('ai-aiP');
-  const gen=++_aiIndGen;
-  panel.innerHTML=`<div style="text-align:center;padding:44px 0;color:var(--text3)"><div class="ai-lring"></div><div style="font-size:14px;margin-top:10px">正在获取行业深度分析...</div></div>`;
+  const gen=++_aiFundGen;
+  panel.innerHTML=`<div style="text-align:center;padding:44px 0;color:var(--text3)"><div class="ai-lring"></div><div style="font-size:14px;margin-top:10px">正在获取公司基本面分析...</div></div>`;
   let resp;
   try{resp=await fp;}catch(e){resp={status:'error',error:e.message};}
-  if(gen!==_aiIndGen)return;
+  if(gen!==_aiFundGen)return;
 
   if(!resp||resp.status==='error'||!resp.data){
-    panel.innerHTML=`<div class="ai-empty"><div class="ai-et">获取行业分析失败</div><div style="font-size:14px;color:var(--text3);margin-top:6px">${(resp&&resp.error)||'未知错误'}</div></div>`;
+    panel.innerHTML=`<div class="ai-empty"><div class="ai-et">获取基本面分析失败</div><div style="font-size:14px;color:var(--text3);margin-top:6px">${(resp&&resp.error)||'未知错误'}</div></div>`;
     return;
   }
 
-  const ai=resp.data;
-  const thesis=ai.industry_investment_thesis||{};
-  const cp=ai.company_position||{};
-  const sugg=ai.investment_suggestion||{};
-  const catalysts=ai.catalysts||[];
-  const risks=ai.risks||[];
+  const ai=resp.data.ai_analysis||resp.data;
+  const rawMkt=(resp.data.comprehensive_data||{}).market_behavior||{};
+  const vm=resp.data.valuation_metrics||null;
 
-  const ratingCls={'强烈推荐':'ai-mf-r-buy','推荐':'ai-mf-r-buy','中性':'ai-mf-r-watch','回避':'ai-mf-r-sell','强烈回避':'ai-mf-r-sell'};
-  const actionCls={'买入':'ai-vbuy','加仓':'ai-vbuy','持有':'ai-vhold','观望':'ai-vhold','减仓':'ai-vsell','卖出':'ai-vsell'};
-  const tierColor={'龙头':'var(--red)','准龙头':'var(--amber)','腰部':'var(--text2)','尾部':'var(--text3)'};
-  const moatColor={'宽护城河':'var(--red)','窄护城河':'var(--amber)','无护城河':'var(--green)'};
-  const probColor={'高':'var(--red)','中':'var(--amber)','低':'var(--text3)'};
-  const impactColor={'高':'var(--red)','中':'var(--amber)','低':'var(--text3)'};
+  const biz=ai.business_overview||{};
+  const tech=ai.technology_analysis||{};
+  const cust=ai.customer_order_analysis||{};
+  const sc=ai.supply_chain_analysis||{};
+  const pol=ai.policy_analysis||{};
+  const gov=ai.governance_analysis||{};
+  const mkt=ai.market_behavior_analysis||{};
+  const riskMatrix=ai.risk_matrix||[];
+  const esg=ai.esg_summary||{};
+  const catalysts=ai.growth_catalysts||[];
+  const assess=ai.comprehensive_assessment||{};
 
-  // ══ 综合评级 header ══════════════════════════════
+  const lvlColor={'高':'var(--red)','中':'var(--amber)','低':'var(--text3)'};
+  const riskLvlColor={'高':'var(--green)','中':'var(--amber)','低':'var(--red)'};
+  const suggCls={'看好':'ai-vbuy','中性':'ai-vhold','谨慎':'ai-vsell'};
+  const healthColor={'低风险趋势':'var(--red)','中风险趋势':'var(--amber)','高风险趋势':'var(--green)'};
+  const trendColor={'上涨':'var(--red)','震荡':'var(--amber)','下跌':'var(--green)'};
+  const volColor={'放量':'var(--red)','缩量':'var(--text3)','正常':'var(--amber)'};
+  const sentColor={'偏多':'var(--red)','中性':'var(--amber)','偏空':'var(--green)'};
+  const polColor={'强力支持':'var(--red)','温和支持':'var(--amber)','中性':'var(--text2)','温和收紧':'var(--amber)','强力收紧':'var(--green)'};
+  const stbColor={'稳定':'var(--red)','一般':'var(--amber)','不稳定':'var(--green)'};
+
+  // ══ 综合评估 header ══════════════════════════════
   const headerHtml=`<div class="ai-mf-hd" style="margin-bottom:14px">
-  <span class="ai-mf-rating ${ratingCls[thesis.overall_rating]||'ai-mf-r-watch'}">${thesis.overall_rating||'中性'}</span>
-  <div class="ai-mf-sumbox">${thesis.rating_basis||''}</div>
-</div>`;
+  <span class="ai-mf-rating ${suggCls[assess.investment_suggestion]||'ai-mf-r-watch'}">${assess.investment_suggestion||'中性'}</span>
+  ${assess.overall_health?`<span style="font-size:13px;font-weight:500;color:${healthColor[assess.overall_health]||'var(--text2)'};margin-left:8px">${assess.overall_health}</span>`:''}
+  <div class="ai-mf-sumbox">${assess.suggestion_basis||''}</div>
+</div>
+${(assess.top_advantages||[]).length||(assess.top_risks||[]).length?`<div class="ai-bbg" style="margin-bottom:14px">
+  <div class="ai-bbl"><div class="ai-bbh">▲ 核心优势</div>${(assess.top_advantages||[]).map(a=>`<div class="ai-bbi">${a}</div>`).join('')}</div>
+  <div class="ai-bbr"><div class="ai-bbh">▼ 主要风险</div>${(assess.top_risks||[]).map(r=>`<div class="ai-bbi">${r}</div>`).join('')}</div>
+</div>`:''}`;
 
-  // ══ 公司竞争地位 ═════════════════════════════════
-  const advs=cp.core_advantages||[],wkns=cp.core_weaknesses||[];
-  const posHtml=`<div class="ai-sec">公司竞争地位</div>
+  // ══ 行情快照（原始数据） ══════════════════════════
+  const _fmtMv=v=>{if(!v&&v!==0)return'—';const b=v/10000;return b>=10000?(b/10000).toFixed(2)+'万亿':b.toFixed(2)+'亿';};
+  const _fmtNum=(v,dec=2)=>(v==null||v==='')?'—':Number(v).toFixed(dec);
+  const _pctChg=rawMkt.pct_chg;
+  const _chgColor=(_pctChg>0)?'var(--red)':(_pctChg<0)?'var(--green)':'var(--text2)';
+  const snapHtml=rawMkt.latest_price!=null?`<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-end">
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:2px">最新价</div>
+      <div style="font-size:22px;font-weight:600;font-family:var(--mono);color:${_chgColor}">${_fmtNum(rawMkt.latest_price)}</div>
+      ${_pctChg!=null?`<div style="font-size:13px;color:${_chgColor};margin-top:1px">${_pctChg>0?'+':''}${_fmtNum(_pctChg)}%</div>`:''}
+    </div>
+    ${rawMkt.total_mv!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">总市值</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${_fmtMv(rawMkt.total_mv)}</div></div>`:''}
+    ${rawMkt.circ_mv!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">流通市值</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${_fmtMv(rawMkt.circ_mv)}</div></div>`:''}
+    ${rawMkt.pe_ttm!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">PE(TTM)</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${_fmtNum(rawMkt.pe_ttm)}</div></div>`:''}
+    ${rawMkt.pb!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">PB</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${_fmtNum(rawMkt.pb)}</div></div>`:''}
+    ${rawMkt.volume_ratio!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">量比</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${_fmtNum(rawMkt.volume_ratio)}</div></div>`:''}
+  </div>
+</div>`:'';
+
+  // ══ 日线走势表 ════════════════════════════════════
+  const dailyRows=rawMkt.daily_data||[];
+  const dailyHtml=dailyRows.length?`<div class="ai-sec">近期日线走势</div>
+<div style="overflow-x:auto;margin-bottom:13px">
+  <table style="width:100%;border-collapse:collapse;font-size:12px;font-family:var(--mono)">
+    <thead><tr style="color:var(--text3);border-bottom:1px solid var(--border)">
+      <th style="padding:4px 8px;text-align:left;font-weight:400">日期</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">开</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">高</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">低</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">收</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">成交量(手)</th>
+    </tr></thead>
+    <tbody>${dailyRows.slice(-10).map(r=>{
+      const prev=dailyRows[dailyRows.indexOf(r)-1];
+      const up=prev?r.close>prev.close:true;
+      const clr=up?'var(--red)':'var(--green)';
+      return`<tr style="border-bottom:1px solid var(--border);color:var(--text2)">
+        <td style="padding:4px 8px">${(r.trade_date||'').replace(/(\d{4})(\d{2})(\d{2})/,'$1-$2-$3')}</td>
+        <td style="padding:4px 8px;text-align:right">${_fmtNum(r.open)}</td>
+        <td style="padding:4px 8px;text-align:right;color:var(--red)">${_fmtNum(r.high)}</td>
+        <td style="padding:4px 8px;text-align:right;color:var(--green)">${_fmtNum(r.low)}</td>
+        <td style="padding:4px 8px;text-align:right;font-weight:500;color:${clr}">${_fmtNum(r.close)}</td>
+        <td style="padding:4px 8px;text-align:right;color:var(--text3)">${r.vol!=null?Math.round(r.vol/100).toLocaleString():'—'}</td>
+      </tr>`;}).join('')}
+    </tbody>
+  </table>
+</div>`:'';
+
+  // ══ 股东增减持明细 ════════════════════════════════
+  const stTrades=rawMkt.shareholder_trade||[];
+  const stHtml=stTrades.length?`<div class="ai-sec">股东增减持明细（近3月）</div>
+<div style="overflow-x:auto;margin-bottom:13px">
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+    <thead><tr style="color:var(--text3);border-bottom:1px solid var(--border)">
+      <th style="padding:4px 8px;text-align:left;font-weight:400">公告日</th>
+      <th style="padding:4px 8px;text-align:left;font-weight:400">股东</th>
+      <th style="padding:4px 8px;text-align:center;font-weight:400">方向</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">变动股数</th>
+      <th style="padding:4px 8px;text-align:right;font-weight:400">变动比例</th>
+    </tr></thead>
+    <tbody>${stTrades.map(t=>{
+      const isBuy=t.in_de==='IN';
+      return`<tr style="border-bottom:1px solid var(--border)">
+        <td style="padding:4px 8px;color:var(--text3);font-family:var(--mono)">${t.ann_date||'—'}</td>
+        <td style="padding:4px 8px;color:var(--text2)">${t.holder_name||'—'}</td>
+        <td style="padding:4px 8px;text-align:center"><span style="padding:1px 7px;border-radius:4px;font-size:11px;background:${isBuy?'var(--red-dim)':'var(--green-dim)'};color:${isBuy?'var(--red)':'var(--green)'}">${isBuy?'增持':'减持'}</span></td>
+        <td style="padding:4px 8px;text-align:right;font-family:var(--mono);color:var(--text2)">${t.change_vol!=null?Number(t.change_vol).toLocaleString():'—'}</td>
+        <td style="padding:4px 8px;text-align:right;font-family:var(--mono);color:${isBuy?'var(--red)':'var(--green)'}">${t.change_ratio!=null?_fmtNum(t.change_ratio)+'%':'—'}</td>
+      </tr>`;}).join('')}
+    </tbody>
+  </table>
+</div>`:'';
+
+  // ══ 市场行为 ═════════════════════════════════════
+  const mktHtml=(mkt.price_trend||mkt.volume_ratio_signal||mkt.shareholder_signal)?`<div class="ai-sec">市场行为分析</div>
 <div class="ai-fin-val-card" style="margin-bottom:13px">
   <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
-    ${cp.market_rank?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">行业排名</div><div style="font-size:15px;font-weight:500;color:var(--text)">${cp.market_rank}</div></div>`:''}
-    ${cp.competitive_tier?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">竞争层级</div><div style="font-size:15px;font-weight:500;color:${tierColor[cp.competitive_tier]||'var(--text)'}">${cp.competitive_tier}</div></div>`:''}
-    ${cp.moat_rating?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">护城河</div><div style="font-size:15px;font-weight:500;color:${moatColor[cp.moat_rating]||'var(--text)'}">${cp.moat_rating}</div></div>`:''}
-    ${cp.market_share_pct!=null?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">市占率</div><div style="font-size:15px;font-weight:500;font-family:var(--mono)">${cp.market_share_pct}%</div></div>`:''}
+    ${mkt.price_trend?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">价格趋势</div><div style="font-size:15px;font-weight:500;color:${trendColor[mkt.price_trend]||'var(--text)'}">${mkt.price_trend}</div></div>`:''}
+    ${mkt.volume_ratio_signal?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">量比信号</div><div style="font-size:15px;font-weight:500;color:${volColor[mkt.volume_ratio_signal]||'var(--text)'}">${mkt.volume_ratio_signal}</div></div>`:''}
+    ${mkt.weekly_ma7_position?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">7周均线</div><div style="font-size:13px;font-weight:500;color:var(--text2)">${mkt.weekly_ma7_position}</div></div>`:''}
+    ${mkt.shareholder_signal?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">股东动向</div><div style="font-size:13px;font-weight:500;color:${mkt.shareholder_signal==='净增持'?'var(--red)':mkt.shareholder_signal==='净减持'?'var(--green)':'var(--text2)'}">${mkt.shareholder_signal}</div></div>`:''}
+    ${mkt.overall_market_sentiment?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">量价情绪</div><div style="font-size:15px;font-weight:500;color:${sentColor[mkt.overall_market_sentiment]||'var(--text)'}">${mkt.overall_market_sentiment}</div></div>`:''}
   </div>
-  ${cp.vs_peers_financials?`<div style="font-size:13px;color:var(--text3);margin-bottom:8px;line-height:1.6">${cp.vs_peers_financials}</div>`:''}
-  ${(advs.length||wkns.length)?`<div class="ai-bbg">
-    <div class="ai-bbl"><div class="ai-bbh">▲ 核心优势</div>${advs.map(a=>`<div class="ai-bbi">${a}</div>`).join('')}</div>
-    <div class="ai-bbr"><div class="ai-bbh">▼ 主要劣势</div>${wkns.map(w=>`<div class="ai-bbi">${w}</div>`).join('')}</div>
-  </div>`:''}
-  ${cp.matthew_rationale?`<div style="font-size:13px;color:var(--text3);margin-top:8px;padding-top:8px;border-top:1px solid var(--border)">马太效应：${cp.matthew_rationale}</div>`:''}
+  ${mkt.price_trend_detail?`<div style="font-size:13px;color:var(--text3);line-height:1.6;margin-bottom:5px">${mkt.price_trend_detail}</div>`:''}
+  ${mkt.shareholder_detail?`<div style="font-size:13px;color:var(--text3);line-height:1.6;margin-bottom:5px">${mkt.shareholder_detail}</div>`:''}
+  ${mkt.market_sentiment_basis?`<div style="font-size:12px;color:var(--text3);padding-top:7px;border-top:1px solid var(--border)">${mkt.market_sentiment_basis}</div>`:''}
+</div>`:'';
+
+  // ══ 业务概览 ════════════════════════════════════
+  const bizLines=biz.main_businesses||[];
+  const bizHtml=`<div class="ai-sec">业务概览</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${biz.business_model?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">商业模式</div><div style="font-size:13px;color:var(--text2)">${biz.business_model}</div></div>`:''}
+    ${biz.market_rank?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">市场排名</div><div style="font-size:13px;font-weight:500;color:var(--red)">${biz.market_rank}</div></div>`:''}
+    ${biz.market_share_estimate?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">市占率</div><div style="font-size:13px;font-weight:500;font-family:var(--mono)">${biz.market_share_estimate}</div></div>`:''}
+    ${biz.brand_strength?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">品牌</div><div style="font-size:13px;color:var(--text2)">${biz.brand_strength}</div></div>`:''}
+  </div>
+  ${bizLines.length?`<div style="display:flex;flex-direction:column;gap:5px">${bizLines.map(b=>`<div style="display:flex;align-items:flex-start;gap:9px;padding:7px 10px;background:var(--bg2);border-radius:6px">
+    <span style="font-size:13px;font-weight:500;color:var(--text);white-space:nowrap">${b.name||''}</span>
+    ${b.revenue_contribution?`<span style="font-size:12px;color:var(--accent);white-space:nowrap">${b.revenue_contribution}</span>`:''}
+    ${b.characteristics?`<span style="font-size:12px;color:var(--text3);line-height:1.5">${b.characteristics}</span>`:''}
+  </div>`).join('')}</div>`:''}
 </div>`;
 
-  // ══ 催化剂 ══════════════════════════════════════
-  const catHtml=catalysts.length?`<div class="ai-sec">未来催化剂</div>
-<div style="display:flex;flex-direction:column;gap:6px;margin-bottom:13px">
+  // ══ 技术分析 ════════════════════════════════════
+  const techKeys=tech.key_technologies||[];
+  const techHtml=`<div class="ai-sec">技术分析</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${tech.tech_leadership?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">技术领先性</div><div style="font-size:14px;font-weight:500;color:${tech.tech_leadership==='领先'?'var(--red)':tech.tech_leadership==='落后'?'var(--green)':'var(--amber)'}">${tech.tech_leadership}</div></div>`:''}
+    ${tech.import_risk?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">进口风险</div><div style="font-size:14px;font-weight:500;color:${riskLvlColor[tech.import_risk]||'var(--text)'}">${tech.import_risk}</div></div>`:''}
+    ${tech.rnd_personnel_ratio?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">研发人员占比</div><div style="font-size:13px;color:var(--text2)">${tech.rnd_personnel_ratio}</div></div>`:''}
+  </div>
+  ${tech.tech_independence?`<div style="font-size:13px;color:var(--text3);line-height:1.6;margin-bottom:6px">自主可控：${tech.tech_independence}</div>`:''}
+  ${techKeys.length?`<div style="display:flex;flex-direction:column;gap:4px">${techKeys.map(t=>`<div style="display:flex;align-items:center;gap:8px;font-size:13px"><span style="color:var(--accent)">◆</span><span style="color:var(--text2)">${t.name||''}</span>${t.patent_count?`<span style="color:var(--text3);font-size:12px">专利 ${t.patent_count}</span>`:''}</div>`).join('')}</div>`:''}
+</div>`;
+
+  // ══ 客户与订单 ══════════════════════════════════
+  const custTypes=cust.customer_types||[];
+  const keyCusts=cust.key_customers||[];
+  const custHtml=(custTypes.length||cust.order_stability)?`<div class="ai-sec">客户与订单</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${cust.customer_concentration?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">客户集中度</div><div style="font-size:13px;font-weight:500;color:var(--text2)">${cust.customer_concentration}</div></div>`:''}
+    ${cust.top_customer_risk?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">大客户风险</div><div style="font-size:13px;font-weight:500;color:${riskLvlColor[cust.top_customer_risk]||'var(--text)'}">${cust.top_customer_risk}</div></div>`:''}
+    ${cust.order_stability?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">订单稳定性</div><div style="font-size:13px;font-weight:500;color:${lvlColor[cust.order_stability]||'var(--text)'}">${cust.order_stability}</div></div>`:''}
+    ${cust.order_acquisition_mode?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">获单方式</div><div style="font-size:13px;color:var(--text2)">${cust.order_acquisition_mode}</div></div>`:''}
+  </div>
+  ${cust.order_visibility?`<div style="font-size:13px;color:var(--text3);margin-bottom:6px">订单可见度：${cust.order_visibility}</div>`:''}
+  ${keyCusts.length?`<div style="display:flex;flex-wrap:wrap;gap:5px">${keyCusts.map(c=>`<span style="padding:2px 9px;background:var(--accent-dim);color:var(--accent);border-radius:4px;font-size:12px">${c}</span>`).join('')}</div>`:''}
+</div>`:'';
+
+  // ══ 供应链 ══════════════════════════════════════
+  const scHtml=(sc.upstream_dependence||sc.single_supplier_risk)?`<div class="ai-sec">供应链</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${sc.supplier_concentration?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">供应商集中度</div><div style="font-size:13px;font-weight:500;color:var(--text2)">${sc.supplier_concentration}</div></div>`:''}
+    ${sc.single_supplier_risk?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">单供商风险</div><div style="font-size:13px;font-weight:500;color:${riskLvlColor[sc.single_supplier_risk]||'var(--text)'}">${sc.single_supplier_risk}</div></div>`:''}
+    ${sc.outsourcing_ratio?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">外包比例</div><div style="font-size:13px;color:var(--text2)">${sc.outsourcing_ratio}</div></div>`:''}
+  </div>
+  ${sc.upstream_dependence?`<div style="font-size:13px;color:var(--text3);line-height:1.6;margin-bottom:5px">上游：${sc.upstream_dependence}</div>`:''}
+  ${sc.bottleneck_risk?`<div style="font-size:13px;color:var(--text3);line-height:1.6">产能：${sc.bottleneck_risk}</div>`:''}
+</div>`:'';
+
+  // ══ 政策 ════════════════════════════════════════
+  const polPolicies=pol.aligned_policies||[];
+  const polSignals=pol.policy_support_signals||[];
+  const polHtml=(pol.policy_alignment||polPolicies.length)?`<div class="ai-sec">政策分析</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${pol.policy_alignment?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">政策取向</div><div style="font-size:14px;font-weight:500;color:${polColor[pol.policy_alignment]||'var(--text)'}">${pol.policy_alignment}</div></div>`:''}
+    ${pol.regulatory_risk?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">监管风险</div><div style="font-size:14px;font-weight:500;color:${riskLvlColor[pol.regulatory_risk]||'var(--text)'}">${pol.regulatory_risk}</div></div>`:''}
+  </div>
+  ${polPolicies.length?`<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px">${polPolicies.map(p=>`<span style="padding:2px 8px;background:var(--accent-dim);color:var(--accent);border-radius:4px;font-size:12px">${p}</span>`).join('')}</div>`:''}
+  ${polSignals.filter(Boolean).length?`<div style="display:flex;flex-direction:column;gap:3px">${polSignals.filter(Boolean).map(s=>`<div style="font-size:12px;color:var(--text3);padding-left:8px;border-left:2px solid var(--accent-dim)">${s}</div>`).join('')}</div>`:''}
+</div>`:'';
+
+  // ══ 治理 ════════════════════════════════════════
+  const govHtml=(gov.controller_stability||gov.recent_trading)?`<div class="ai-sec">治理与管理</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
+    ${gov.controller_stability?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">股权稳定性</div><div style="font-size:13px;font-weight:500;color:${stbColor[gov.controller_stability]||'var(--text)'}">${gov.controller_stability}</div></div>`:''}
+    ${gov.controller_name?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">实控人</div><div style="font-size:13px;color:var(--text2)">${gov.controller_name}</div></div>`:''}
+    ${gov.pledge_ratio_estimate?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">质押比例</div><div style="font-size:13px;font-family:var(--mono);color:var(--text2)">${gov.pledge_ratio_estimate}</div></div>`:''}
+    ${gov.litigation_risk?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">诉讼风险</div><div style="font-size:13px;font-weight:500;color:${riskLvlColor[gov.litigation_risk]||'var(--text)'}">${gov.litigation_risk}</div></div>`:''}
+  </div>
+  ${gov.recent_trading?`<div style="font-size:13px;color:var(--text3);line-height:1.6">增减持：${gov.recent_trading}</div>`:''}
+</div>`:'';
+
+  // ══ 风险矩阵 ════════════════════════════════════
+  const riskHtml=riskMatrix.length?`<div class="ai-sec">风险矩阵</div>
+<div style="display:flex;flex-direction:column;gap:5px;margin-bottom:13px">
+${riskMatrix.map(r=>`<div style="display:flex;align-items:flex-start;gap:9px;padding:8px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:7px">
+  <span style="font-size:11px;font-weight:600;color:${riskLvlColor[r.level]||'var(--text3)'};white-space:nowrap;padding-top:2px;min-width:28px">${r.level||''}</span>
+  <div><div style="font-size:13px;color:var(--text2);margin-bottom:2px">${r.risk_type||''}</div><div style="font-size:12px;color:var(--text3);line-height:1.5">${r.description||''}</div></div>
+</div>`).join('')}
+</div>`:'';
+
+  // ══ ESG ════════════════════════════════════════
+  const esgHtml=(esg.environmental_risk||esg.social_risk||esg.governance_risk)?`<div class="ai-sec">ESG 风险</div>
+<div style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px">
+  ${esg.environmental_risk?`<div class="ai-fin-val-card" style="flex:1;min-width:80px;text-align:center"><div style="font-size:11px;color:var(--text3);margin-bottom:4px">环境</div><div style="font-size:14px;font-weight:500;color:${riskLvlColor[esg.environmental_risk]||'var(--text)'}">${esg.environmental_risk}</div></div>`:''}
+  ${esg.social_risk?`<div class="ai-fin-val-card" style="flex:1;min-width:80px;text-align:center"><div style="font-size:11px;color:var(--text3);margin-bottom:4px">社会</div><div style="font-size:14px;font-weight:500;color:${riskLvlColor[esg.social_risk]||'var(--text)'}">${esg.social_risk}</div></div>`:''}
+  ${esg.governance_risk?`<div class="ai-fin-val-card" style="flex:1;min-width:80px;text-align:center"><div style="font-size:11px;color:var(--text3);margin-bottom:4px">治理</div><div style="font-size:14px;font-weight:500;color:${riskLvlColor[esg.governance_risk]||'var(--text)'}">${esg.governance_risk}</div></div>`:''}
+</div>`:'';
+
+  // ══ 成长催化剂 ══════════════════════════════════
+  const catHtml=catalysts.length?`<div class="ai-sec">成长催化剂</div>
+<div style="display:flex;flex-direction:column;gap:5px;margin-bottom:13px">
 ${catalysts.map(c=>`<div class="ai-fin-metric">
   <div class="ai-fin-metric-txt">
-    <div style="display:flex;align-items:center;gap:7px;margin-bottom:3px">
-      <span style="width:18px;height:18px;border-radius:50%;background:var(--accent-dim);color:var(--accent);font-size:11px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0">${c.rank}</span>
-      <span style="font-size:14px;color:var(--text)">${c.catalyst||''}</span>
-    </div>
-    ${c.trigger_signal?`<div style="font-size:12px;color:var(--text3);margin-top:3px">验证信号：${c.trigger_signal}</div>`:''}
+    <div style="font-size:14px;color:var(--text);margin-bottom:2px">${c.catalyst||''}</div>
+    ${c.timeline?`<div style="font-size:12px;color:var(--text3)">${c.timeline}</div>`:''}
   </div>
-  <div class="ai-fin-metric-num">
-    ${c.price_impact?`<div style="font-size:14px;font-family:var(--mono);font-weight:500;color:var(--red)">${c.price_impact}</div>`:''}
-    <div style="font-size:11px;color:${probColor[c.probability]||'var(--text3)'};margin-top:2px">${c.timeline||''}</div>
-    ${c.probability?`<div style="font-size:11px;color:${probColor[c.probability]};margin-top:1px">概率：${c.probability}</div>`:''}
-  </div>
+  ${c.probability?`<div style="font-size:12px;font-weight:500;color:${lvlColor[c.probability]||'var(--text3)'}">概率：${c.probability}</div>`:''}
 </div>`).join('')}
-</div>`:'';
-
-  // ══ 风险 ════════════════════════════════════════
-  const riskHtml=risks.length?`<div class="ai-sec">主要风险</div>
-<div style="display:flex;flex-direction:column;gap:6px;margin-bottom:13px">
-${risks.map(r=>`<div class="ai-nws-risk-card">
-  <div class="ai-nws-risk-txt">
-    <div style="display:flex;align-items:center;gap:7px;margin-bottom:3px">
-      <span style="width:18px;height:18px;border-radius:50%;background:var(--green-dim);color:var(--green);font-size:11px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0">${r.rank}</span>
-      <span style="font-size:14px;color:var(--text2)">${r.risk||''}</span>
-    </div>
-    ${r.hedge_signal?`<div style="font-size:12px;color:var(--text3);margin-top:3px">预警信号：${r.hedge_signal}</div>`:''}
-  </div>
-  <div class="ai-nws-risk-meta">
-    ${r.price_impact?`<div class="ai-nws-risk-pct">${r.price_impact}</div>`:''}
-    ${r.probability?`<div class="ai-nws-risk-prob" style="color:${impactColor[r.impact]||'var(--text3)'}">影响：${r.impact||''} · 概率：${r.probability}</div>`:''}
-  </div>
-</div>`).join('')}
-</div>`:'';
-
-  // ══ 布局时机 & 操作建议 ══════════════════════════
-  const timingHtml=(thesis.best_entry_timing||thesis.target_holding_period)?`<div class="ai-sec">布局时机</div>
-<div class="ai-fin-val-card" style="margin-bottom:13px;display:flex;gap:16px;flex-wrap:wrap">
-  ${thesis.best_entry_timing?`<div style="flex:1;min-width:120px"><div style="font-size:12px;color:var(--text3);margin-bottom:4px">最佳入场时机</div><div style="font-size:14px;color:var(--text2);line-height:1.6">${thesis.best_entry_timing}</div></div>`:''}
-  ${thesis.target_holding_period?`<div style="flex:1;min-width:120px"><div style="font-size:12px;color:var(--text3);margin-bottom:4px">建议持有周期</div><div style="font-size:14px;color:var(--text2)">${thesis.target_holding_period}</div></div>`:''}
-  ${thesis.key_assumption?`<div style="width:100%;font-size:12px;color:var(--text3);padding-top:8px;border-top:1px solid var(--border);margin-top:4px">核心假设：${thesis.key_assumption}</div>`:''}
-</div>`:'';
-
-  const suggHtml=sugg.action?`<div class="ai-aisec" style="margin-bottom:12px">
-  <div class="ai-aihdr"><span class="ai-aibadge">操作建议</span><span class="ai-verd ${actionCls[sugg.action]||'ai-vhold'}" style="margin-left:auto">${sugg.action}</span></div>
-  <div class="ai-aibody">
-    ${sugg.reason?`<div style="font-size:14px;color:var(--text2);line-height:1.8;margin-bottom:8px">${sugg.reason}</div>`:''}
-    ${sugg.entry_price_logic?`<div style="font-size:13px;color:var(--text3);margin-bottom:4px">介入逻辑：${sugg.entry_price_logic}</div>`:''}
-    ${sugg.exit_signal?`<div style="font-size:13px;color:var(--text3)">退出信号：${sugg.exit_signal}</div>`:''}
-  </div>
 </div>`:'';
 
   const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||''}`}</div>`;
 
-  panel.innerHTML=headerHtml+posHtml+catHtml+riskHtml+timingHtml+suggHtml+srcHtml;
+  panel.innerHTML=headerHtml+snapHtml+mktHtml+bizHtml+techHtml+custHtml+scHtml+polHtml+govHtml+riskHtml+esgHtml+catHtml+dailyHtml+stHtml+srcHtml;
 }
 
 async function aiRenderChain(d,ticker,fp){
@@ -1475,6 +1876,142 @@ ${competitors.map(p=>`<div class="ai-comp-card${p.name&&p.name.includes(ai.stock
   const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||''}`}</div>`;
 
   panel.innerHTML=pillsHtml+ovHtml+cycleHtml+barriersHtml+bargainingHtml+peersHtml+srcHtml;
+}
+
+async function aiRenderUS(d,ticker,fp){
+  const panel=sel('ai-usP');
+  const gen=++_aiUsGen;
+  panel.innerHTML=`<div style="text-align:center;padding:44px 0;color:var(--text3)"><div class="ai-lring"></div><div style="font-size:14px;margin-top:10px">正在获取美股映射分析...</div></div>`;
+  let resp;
+  try{resp=await fp;}catch(e){resp={status:'error',error:e.message};}
+  if(gen!==_aiUsGen)return;
+  if(!resp||resp.status==='error'||!resp.data){
+    panel.innerHTML=`<div class="ai-empty"><div class="ai-et">获取美股跟踪分析失败</div><div style="font-size:14px;color:var(--text3);margin-top:6px">${(resp&&resp.error)||'未知错误'}</div></div>`;
+    return;
+  }
+
+  const ai=resp.data;
+  const mapping=ai.us_mapping_summary||[];
+  const perf=ai.us_performance_analysis||[];
+  const agg=ai.aggregate_impact||{};
+  const cats=ai.catalyst_alerts||[];
+  const risks=ai.risk_alerts||[];
+  const conc=ai.investment_conclusion||{};
+  const trade=ai.trading_suggestion||{};
+
+  const dirColor={'positive':'var(--red)','negative':'var(--green)','neutral':'var(--amber)'};
+  const dirLabel={'positive':'正向','negative':'负向','neutral':'中性'};
+  const impactColor={'高':'var(--red)','中':'var(--amber)','低':'var(--text3)'};
+  const strColor={'strong':'var(--red)','medium':'var(--amber)','weak':'var(--text3)'};
+  const strLabel={'strong':'强独立','medium':'中跟随','weak':'弱跟风'};
+  const sentColor={'偏多':'var(--red)','偏空':'var(--green)','中性':'var(--amber)'};
+  const actionCls={'加仓':'ai-vbuy','买入':'ai-vbuy','持有':'ai-vhold','观望':'ai-vhold','减仓':'ai-vsell','清仓':'ai-vsell'};
+  const ratingCls={'进攻':'ai-mf-r-buy','防守':'ai-mf-r-watch','观望':'ai-mf-r-sell'};
+
+  // ══ 综合结论 header ══════════════════════════════
+  const headerHtml=`<div class="ai-mf-hd" style="margin-bottom:14px">
+  <span class="ai-mf-rating ${ratingCls[conc.overall_rating]||'ai-mf-r-watch'}">${conc.overall_rating||'观望'}</span>
+  ${conc.us_sentiment?`<span style="font-size:13px;font-weight:500;color:${sentColor[conc.us_sentiment]||'var(--text2)'};margin-left:8px">美股情绪：${conc.us_sentiment}</span>`:''}
+  ${conc.a_share_independence?`<span style="font-size:13px;color:var(--text3);margin-left:8px">${conc.a_share_independence}</span>`:''}
+  <div class="ai-mf-sumbox">${conc.rating_basis||''}</div>
+</div>
+${(conc.entry_signal||conc.exit_signal||conc.key_watch_level)?`<div class="ai-fin-val-card" style="margin-bottom:13px;display:flex;gap:14px;flex-wrap:wrap">
+  ${conc.entry_signal?`<div style="flex:1;min-width:140px"><div style="font-size:12px;color:var(--text3);margin-bottom:3px">介入信号</div><div style="font-size:13px;color:var(--text2);line-height:1.6">${conc.entry_signal}</div></div>`:''}
+  ${conc.exit_signal?`<div style="flex:1;min-width:140px"><div style="font-size:12px;color:var(--text3);margin-bottom:3px">退出信号</div><div style="font-size:13px;color:var(--text2);line-height:1.6">${conc.exit_signal}</div></div>`:''}
+  ${conc.key_watch_level?`<div style="width:100%;font-size:12px;color:var(--text3);padding-top:8px;border-top:1px solid var(--border);margin-top:4px">关键观察：${conc.key_watch_level}</div>`:''}
+</div>`:''}`;
+
+  // ══ 操作建议 ════════════════════════════════════
+  const tradeHtml=trade.action?`<div class="ai-aisec" style="margin-bottom:13px">
+  <div class="ai-aihdr"><span class="ai-aibadge">操作建议</span><span class="ai-verd ${actionCls[trade.action]||'ai-vhold'}" style="margin-left:auto">${trade.action}</span></div>
+  <div class="ai-aibody">
+    ${trade.reason?`<div style="font-size:14px;color:var(--text2);line-height:1.8;margin-bottom:8px">${trade.reason}</div>`:''}
+    ${trade.position_advice?`<div style="font-size:13px;color:var(--text3);margin-bottom:4px">仓位建议：${trade.position_advice}</div>`:''}
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:6px">
+      ${trade.stop_loss_signal?`<div style="flex:1;min-width:140px"><div style="font-size:12px;color:var(--green);margin-bottom:2px">止损信号</div><div style="font-size:13px;color:var(--text3)">${trade.stop_loss_signal}</div></div>`:''}
+      ${trade.take_profit_signal?`<div style="flex:1;min-width:140px"><div style="font-size:12px;color:var(--red);margin-bottom:2px">止盈信号</div><div style="font-size:13px;color:var(--text3)">${trade.take_profit_signal}</div></div>`:''}
+    </div>
+  </div>
+</div>`:'';
+
+  // ══ 美股映射 ════════════════════════════════════
+  const mappingHtml=mapping.length?`<div class="ai-sec">美股映射标的</div>
+<div style="display:flex;flex-direction:column;gap:6px;margin-bottom:13px">
+${mapping.map(m=>`<div class="ai-fin-val-card" style="padding:10px 13px">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:5px">
+    <span style="font-size:15px;font-weight:600;font-family:var(--mono);color:var(--accent)">${m.us_code||''}</span>
+    <span style="font-size:13px;color:var(--text2)">${m.us_name||''}</span>
+    <span style="margin-left:auto;font-size:12px;padding:1px 8px;background:var(--accent-dim);color:var(--accent);border-radius:4px">${m.mapping_type||''}</span>
+    ${m.mapping_strength!=null?`<span style="font-size:13px;font-weight:600;font-family:var(--mono);color:${m.mapping_strength>=7?'var(--red)':m.mapping_strength>=4?'var(--amber)':'var(--text3)'}">强度 ${m.mapping_strength}</span>`:''}
+  </div>
+  ${m.relationship_detail?`<div style="font-size:13px;color:var(--text3);line-height:1.6">${m.relationship_detail}</div>`:''}
+</div>`).join('')}
+</div>`:'';
+
+  // ══ 传导分析 ════════════════════════════════════
+  const perfHtml=perf.length?`<div class="ai-sec">美股走势传导分析</div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-bottom:13px">
+${perf.map(p=>{
+  const chg=p.recent_3d_change_pct;
+  const chgColor=chg>0?'var(--red)':chg<0?'var(--green)':'var(--text3)';
+  return`<div class="ai-fin-val-card" style="padding:11px 14px">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+    <span style="font-size:15px;font-weight:600;font-family:var(--mono);color:var(--accent)">${p.us_code||''}</span>
+    <span style="font-size:13px;color:var(--text2)">${p.us_name||''}</span>
+    ${chg!=null?`<span style="margin-left:auto;font-size:15px;font-weight:500;font-family:var(--mono);color:${chgColor}">${chg>0?'+':''}${chg}%</span>`:''}
+    ${p.impact_direction?`<span style="font-size:12px;padding:2px 8px;border-radius:4px;background:${p.impact_direction==='positive'?'var(--red-dim)':p.impact_direction==='negative'?'var(--green-dim)':'var(--amber-dim)'};color:${dirColor[p.impact_direction]||'var(--text3)'}">${dirLabel[p.impact_direction]||p.impact_direction}</span>`:''}
+    ${p.impact_magnitude?`<span style="font-size:12px;color:${impactColor[p.impact_magnitude]||'var(--text3)'}">影响 ${p.impact_magnitude}</span>`:''}
+  </div>
+  ${p.recent_3d_volatility?`<div style="font-size:12px;color:var(--text3);margin-bottom:4px">走势：${p.recent_3d_volatility}</div>`:''}
+  ${p.underlying_driver?`<div style="font-size:12px;color:var(--text3);margin-bottom:3px">驱动：${p.underlying_driver}</div>`:''}
+  ${p.transmission_path?`<div style="font-size:12px;color:var(--text3);margin-bottom:3px">传导：${p.transmission_path}</div>`:''}
+  ${p.impact_reasoning?`<div style="font-size:13px;color:var(--text2);line-height:1.6;padding-top:6px;border-top:1px solid var(--border)">${p.impact_reasoning}</div>`:''}
+</div>`;}).join('')}
+</div>`:'';
+
+  // ══ 综合传导评估 ════════════════════════════════
+  const aggHtml=(agg.net_direction||agg.a_share_own_strength)?`<div class="ai-sec">综合传导评估</div>
+<div class="ai-fin-val-card" style="margin-bottom:13px">
+  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:10px">
+    ${agg.net_direction?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">净影响方向</div><div style="font-size:15px;font-weight:500;color:${dirColor[agg.net_direction]||'var(--text)'}">${dirLabel[agg.net_direction]||agg.net_direction}</div></div>`:''}
+    ${agg.confidence?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">置信度</div><div style="font-size:15px;font-weight:500;color:${impactColor[agg.confidence]||'var(--text)'}">${agg.confidence}</div></div>`:''}
+    ${agg.a_share_own_strength?`<div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">A股独立性</div><div style="font-size:15px;font-weight:500;color:${strColor[agg.a_share_own_strength]||'var(--text)'}">${strLabel[agg.a_share_own_strength]||agg.a_share_own_strength}</div></div>`:''}
+  </div>
+  ${agg.key_driver_us?`<div style="font-size:13px;color:var(--text3);margin-bottom:5px">核心驱动美股：${agg.key_driver_us}</div>`:''}
+  ${agg.a_share_own_strength_reason?`<div style="font-size:13px;color:var(--text3);margin-bottom:5px">${agg.a_share_own_strength_reason}</div>`:''}
+  ${agg.offsetting_factor?`<div style="font-size:12px;color:var(--text3);padding-top:7px;border-top:1px solid var(--border)">对冲因素：${agg.offsetting_factor}</div>`:''}
+</div>`:'';
+
+  // ══ 催化剂预警 ══════════════════════════════════
+  const catHtml=cats.length?`<div class="ai-sec">催化剂预警</div>
+<div style="display:flex;flex-direction:column;gap:5px;margin-bottom:13px">
+${cats.map(c=>`<div style="padding:9px 12px;background:var(--amber-dim);border:1px solid rgba(180,83,9,.15);border-radius:7px">
+  <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px">
+    <span style="font-size:13px;font-weight:500;font-family:var(--mono);color:var(--accent)">${c.us_code||''}</span>
+    <span style="font-size:13px;color:var(--text2)">${c.event||''}</span>
+    ${c.expected_date?`<span style="margin-left:auto;font-size:12px;font-family:var(--mono);color:var(--text3)">${c.expected_date}</span>`:''}
+  </div>
+  ${c.potential_impact?`<div style="font-size:12px;color:var(--text3);margin-bottom:3px">${c.potential_impact}</div>`:''}
+  ${c.action_signal?`<div style="font-size:12px;color:var(--amber)">→ ${c.action_signal}</div>`:''}
+</div>`).join('')}
+</div>`:'';
+
+  // ══ 风险预警 ════════════════════════════════════
+  const riskHtml=risks.length?`<div class="ai-sec">风险预警</div>
+<div style="display:flex;flex-direction:column;gap:5px;margin-bottom:13px">
+${risks.map(r=>`<div class="ai-nws-risk-card">
+  <div class="ai-nws-risk-txt">
+    <div style="font-size:13px;font-weight:500;color:var(--text2);margin-bottom:3px">${r.risk_type||''}</div>
+    ${r.description?`<div style="font-size:12px;color:var(--text3);line-height:1.5;margin-bottom:3px">${r.description}</div>`:''}
+    ${r.trigger_level?`<div style="font-size:12px;color:var(--amber)">触发阈值：${r.trigger_level}</div>`:''}
+  </div>
+  ${r.suggested_action?`<div style="font-size:12px;color:var(--text3);margin-top:5px;padding-top:5px;border-top:1px solid var(--border)">建议：${r.suggested_action}</div>`:''}
+</div>`).join('')}
+</div>`:'';
+
+  const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||ai.data_date||''}`}</div>`;
+
+  panel.innerHTML=headerHtml+tradeHtml+mappingHtml+aggHtml+perfHtml+catHtml+riskHtml+srcHtml;
 }
 
 async function aiRenderNews(d,ticker,fp){
@@ -1583,21 +2120,42 @@ ${kn.map(n=>{
   const sc=sentLbl[n.sentiment]||'ai-su';
   const ic=impactLvlCls[n.impact_level]||'ai-su';
   const pctCls=n.price_impact_direction==='+正向'?'ai-nws-pct-up':n.price_impact_direction==='-负向'?'ai-nws-pct-dn':'ai-nws-pct-neu';
+  // 评星：区分原始/调整后
+  const starsOri=n.impact_stars_original||n.impact_stars||'';
+  const starsAdj=n.impact_stars_adjusted||'';
+  const starsHtml=starsAdj&&starsAdj!==starsOri
+    ?`<div class="ai-nws-stars">${starsOri}</div><div style="font-size:11px;color:var(--text3)">调整→${starsAdj}</div>`
+    :`<div class="ai-nws-stars">${starsOri}</div>`;
+  // 已定价
+  const pricedCls=n.already_priced_in==='已反映'?'ai-nws-priced-in':'ai-nws-priced-out';
   return`<div class="ai-nws-kcard">
   <div class="ai-nws-kcard-hd">
     <span class="ai-nws-rank${n.rank<=3?' ai-nws-rank-top':''}">${n.rank}</span>
     <span class="ai-nws-ktitle">${n.title||''}</span>
-    <span class="ai-nws-stars">${n.impact_stars||''}</span>
+    <div class="ai-nws-stars-wrap">${starsHtml}</div>
   </div>
   <div class="ai-nws-meta">
     <span class="ai-nbadge ${sc}">${n.sentiment||''}</span>
     <span class="ai-nws-impact-chip ${ic}">${n.impact_level||''}</span>
-    ${n.price_impact_range_pct?`<span class="ai-nws-pct ${pctCls}">${n.price_impact_range_pct}</span>`:''}
+    ${n.price_impact_direction?`<span class="ai-nws-pct ${pctCls}">${n.price_impact_direction}</span>`:''}
+    ${n.signal_strength?`<span class="ai-nws-sig">${n.signal_strength}</span>`:''}
     <span style="font-size:12px;color:var(--text3);margin-left:auto">${n.source||''} · ${n.source_credibility||''} ${n.credibility_pct!=null?n.credibility_pct+'%':''}</span>
+  </div>
+  <div class="ai-nws-tl-row2" style="margin-bottom:6px">
+    ${n.event_type?`<span class="ai-nws-evt">📌 ${n.event_type}</span>`:''}
+    ${n.already_priced_in?`<span class="${pricedCls}">${n.already_priced_in==='已反映'?'✓ 已反映':n.already_priced_in==='部分反映'?'◑ 部分反映':'⚡ 未反映'}</span>`:''}
+    ${(n.timeliness_level||n.timeliness_label)?`<span class="ai-nws-tl-badge">${n.timeliness_level||''}</span><span style="font-size:12px;color:var(--text3)">${n.timeliness_label||''}</span>`:''}
   </div>
   ${n.limit_up_down_risk&&n.limit_up_down_risk!=='无涨跌停风险'?`<div style="font-size:13px;color:var(--amber);margin-bottom:5px">⚡ ${n.limit_up_down_risk}</div>`:''}
   ${n.impact_time_window?`<div style="font-size:12px;color:var(--text3);margin-bottom:5px">影响窗口：${n.impact_time_window}</div>`:''}
+  ${n.price_impact_range_pct?`<div style="font-size:13px;font-family:var(--mono);font-weight:500;color:${pctCls==='ai-nws-pct-up'?'var(--red)':pctCls==='ai-nws-pct-dn'?'var(--green)':'var(--text3)'};margin-bottom:5px">${n.price_impact_range_pct}</div>`:''}
   <div class="ai-nws-reason">${n.reason||''}</div>
+  ${n.timeliness_note?`<div class="ai-nws-tl-note" style="margin-top:5px">${n.timeliness_note}</div>`:''}
+  ${n.is_duplicate&&n.duplicate_note?`<div style="font-size:12px;color:var(--amber);margin-top:4px">⚠ 重复新闻：${n.duplicate_note}</div>`:''}
+  <div class="ai-nws-ts">
+    ${n.published_at?`<span>发布 ${n.published_at}</span>`:''}
+    ${n.fetched_at?`<span>抓取 ${n.fetched_at}</span>`:`<span style="color:var(--text3)">抓取时间未知</span>`}
+  </div>
 </div>`;}).join('')}
 </div>`:'';
 
@@ -1836,22 +2394,7 @@ ${discRows?`<div class="ai-sec">历史披露记录</div>
   let heroHtml='';
   if(lo!=null&&hi!=null){
     const cur=ai.current_price??raw.current_price;
-    let curHtml='';
-    if(cur!=null&&lo<hi){
-      const pct=Math.min(96,Math.max(4,((cur-lo)/(hi-lo))*100));
-      const vsLow=(((cur-lo)/Math.abs(lo))*100).toFixed(1);
-      const vsHigh=(((hi-cur)/Math.abs(cur))*100).toFixed(1);
-      curHtml=`<div style="position:relative;height:28px;margin-top:6px">
-        <div style="position:absolute;left:${pct}%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center">
-          <div style="width:2px;height:10px;background:var(--amber)"></div>
-          <div class="ai-fin-cur-badge">当前 ¥${cur}</div>
-        </div>
-      </div>
-      <div style="display:flex;justify-content:center;gap:16px;margin-top:2px">
-        <span class="ai-fin-cur-pct">较下限 ${+vsLow>=0?'+':''}${vsLow}%</span>
-        <span class="ai-fin-cur-pct">距上限 +${vsHigh}%</span>
-      </div>`;
-    }
+    const curHtml='';
     const smPct=ct.safety_margin_pct??ct.safety_margin;
     const smComment=ct.safety_margin_comment||ct.safety_margin||val.safety_margin||'';
     const smColor=smPct!=null?(+smPct>10?'var(--green)':+smPct<-10?'var(--red)':'var(--amber)'):'var(--text3)';
@@ -1973,7 +2516,7 @@ ${metrics.map(m=>`<div class="ai-fin-metric"><div class="ai-fin-metric-txt">${m.
 
   const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||''} · 置信度 ${ai.confidence!=null?Math.round(ai.confidence*100)+'%':''}`}</div>`;
 
-  panel.innerHTML=rawFinHtml+headerHtml+heroHtml+valHtml+bizHtml+reportHtml+signalsHtml+scoreHtml+metricsHtml+suggHtml+srcHtml;
+  panel.innerHTML=headerHtml+heroHtml+valHtml+bizHtml+reportHtml+signalsHtml+scoreHtml+metricsHtml+suggHtml+rawFinHtml+srcHtml;
 }
 
 sel('ai-si').addEventListener('keydown',e=>{if(e.key==='Enter')aiRun();});

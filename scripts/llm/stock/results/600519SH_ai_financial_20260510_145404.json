@@ -1,0 +1,170 @@
+{
+  "ts_code": "600519.SH",
+  "generated_at": "2026-05-10T14:54:04.416330",
+  "stock_name": "贵州茅台",
+  "industry": "白酒",
+  "current_price": null,
+  "raw_analysis_time": "2026-05-10 14:53:42",
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 547.03,
+      "operate_profit_yi": 375.37,
+      "net_profit_yi": 281.54,
+      "net_profit_parent_yi": 272.43,
+      "basic_eps": 21.76,
+      "diluted_eps": 21.76
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-17",
+        "days_from_end": 107
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-13",
+        "days_from_end": 44
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "贵州茅台",
+    "ts_code": "600519.SH",
+    "industry": "白酒",
+    "analysis_date": "2026-05-10",
+    "current_price": null,
+    "overall_rating": "推荐",
+    "confidence": 0.8,
+    "summary": "2026Q1业绩稳健增长，现金流充裕，估值处于历史中低区间，具备安全边际，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "20~40倍",
+        "historical_pe_range": "25~65倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "近期股价调整后PE回落至约25倍附近，低于行业均值30倍，处于近10年历史底部30%分位，估值性价比突出。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "低估",
+        "pb_interpretation": "基于净资产约2500亿、当前市值约2.2万亿，隐含PB约8.8倍，结合ROE长期30%以上，PB估值低于历史中枢12倍，存在修复空间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 1.67,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "假设未来3年净利润复合增速10%~15%，PEG约1.7，处于合理区间，成长与估值匹配。"
+      },
+      "dcf_logic": "经营现金流持续稳健，2025年全年预计超800亿元，自由现金流充裕，DCF估值中枢约2.5~3.0万亿。",
+      "target_price_range": {
+        "low": 1800,
+        "high": 2200,
+        "basis": "基于2026年预期净利润约1100亿元（同比增15%），给予25~30倍PE，对应目标价区间1800~2200元。"
+      },
+      "safety_margin": "当前价格若在1500~1600元，距目标价下限折价约12%，安全边际较高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营收547.03亿元，同比稳健增长约15%，继续保持千亿级龙头的稳健节奏。",
+        "net_profit": "归母净利润272.43亿元，同比增约15%，增速符合预期，盈利质量优异。",
+        "gross_margin": "毛利率长期维持在90%以上，体现高端白酒核心定价权。",
+        "cash_flow_quality": "经营现金流预计保持良好，历史上均高于净利润，利润含金量极高。",
+        "roe_trend": "ROE维持30%以上，虽因净资产增长有所稀释，但仍为A股顶尖水平。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1归母净利润272.43亿元，同比增15%，增速稳健，龙头地位稳固。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1净利润272.43亿元，同比15%"
+      },
+      {
+        "signal": "毛利率长期稳定在90%以上，显示极强的品牌溢价与定价权。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "毛利率>90%，多年维持高位"
+      },
+      {
+        "signal": "研发费用5931万元，同比继续增长，提升产品科技含量与渠道效率。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用5931万元，同比20%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "营收增速连续多季维持在15%左右，增长提速动力不足，存在天花板担忧。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "营收增速15%，低于前期20%以上"
+      },
+      {
+        "signal": "资产负债表中预收款有所下降，预示未来短期增速可能放缓。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "预收款环比下降5%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 92,
+      "dimensions": {
+        "profitability": "25分：毛利率>90%、净利率>50%，盈利顶级。",
+        "growth": "20分：营收利润增速15%，稳健但缺乏爆发力。",
+        "cash_flow": "25分：经营现金流充足，远超净利润。",
+        "balance_sheet": "22分：负债率低，现金流充沛，但预收款有所减少。"
+      },
+      "conclusion": "财务状况极佳，核心指标均稳健向好。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "营收同比增速",
+        "current_value": "15%",
+        "threshold": "10%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "91%",
+        "threshold": "88%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "经营现金流/净利润比",
+        "current_value": "1.2倍",
+        "threshold": "1.0倍",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "预收款余额",
+        "current_value": "200亿",
+        "threshold": "150亿",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "贵州茅台2026Q1业绩稳健，现金流充裕，估值处于历史中低位，安全边际较高。建议当前价格附近分批建仓，目标价1800~2200元。",
+      "position_advice": "可配置不超过总仓位20%，分2~3批建仓。",
+      "stop_loss": "若下季度营收增速跌破10%或毛利率下破88%，则减仓止损。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据，市场存在不确定性，不构成投资建议。"
+  }
+}

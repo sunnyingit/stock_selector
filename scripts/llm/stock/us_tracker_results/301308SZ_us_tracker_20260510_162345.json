@@ -1,0 +1,132 @@
+{
+  "ts_code": "301308.SZ",
+  "generated_at": "2026-05-10T16:23:45.996260",
+  "stock_name": "江波龙",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "301308.SZ",
+    "stock_name": "江波龙",
+    "industry": "半导体",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "供应链映射",
+        "mapping_strength": 7,
+        "relationship_detail": "江波龙是存储器模组和解决方案供应商，其eMMC/UFS等存储产品切入英伟达AI服务器生态，与英伟达存在间接供应链关系（服务器存储配套），受英伟达AI算力需求拉动。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "江波龙与特斯拉无直接商业往来，但特斯拉作为高估值科技龙头，其股价波动会传导至A股半导体板块情绪，带动类似题材标的同向波动。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "产业链映射",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv是数据中心基础设施龙头，与江波龙同为AI算力产业链环节。Vertiv走势反映数据中心建设景气度，间接影响江波龙存储产品的下游需求预期。"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先涨后跌，振幅约3.3%，成交量放大，波动剧烈",
+        "underlying_driver": "AI芯片需求预期波动及宏观利率政策扰动，财报后市场对增长持续性产生分歧",
+        "transmission_path": "AI算力景气度→服务器存储需求→江波龙存储出货预期→股价联动",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "NVDA小幅下跌0.23%但对AI板块情绪影响负面，且江波龙与NVDA间接关联度高，传导效果中等"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "涨跌互现，振幅约5.2%，成交量高位，波动大",
+        "underlying_driver": "电动车竞争加剧及自动驾驶监管不确定性，公司回购计划未提振信心",
+        "transmission_path": "高估值科技股情绪→A股成长板块风险偏好→半导体个股跟风调整",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "TSLA与江波龙无直接业务关联，传导以情绪为主，影响幅度有限"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "连续两日上涨后小幅回调，走势偏强，成交温和",
+        "underlying_driver": "数据中心建设订单增长预期及AI基础设施扩张利好，行业景气度上行",
+        "transmission_path": "数据中心景气→存储需求增长→江波龙存储业务受益预期→正向情绪传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT上涨1.72%反映AI配套硬件需求旺盛，对江波龙存储业务构成正向逻辑支撑"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": -0.23,
+      "confidence": "中",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1营收99亿、净利38.6亿，同比高增长，业绩强劲支撑独立行情，基本面可部分对冲外部扰动",
+      "offsetting_factor": "业绩独立高增长、国产替代政策支持、存储周期上行"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达2026Q2财报发布",
+        "expected_date": "2026-08-20",
+        "potential_impact": "若财报超预期，AI算力链情绪提振，江波龙有望跟涨5-10%；若低于预期，则可能回调3-5%",
+        "action_signal": "财报前可适度加仓博弈，财报后根据指引调整"
+      },
+      {
+        "us_code": "VRT",
+        "event": "数据中心订单公告或行业峰会",
+        "expected_date": "2026-06-15",
+        "potential_impact": "正向订单信号将强化江波龙存储需求逻辑，驱动股价上涨3-7%",
+        "action_signal": "关注VRT盘中走势及相关新闻，同步介入存储板块"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "NVDA若因AI需求放缓预期出现持续下跌，将压制江波龙估值",
+        "trigger_level": "NVDA跌破370美元（近3个月低位）",
+        "suggested_action": "触发后减仓至20%以下，等待重新企稳"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美科技摩擦升级可能中断存储产品供应或客户关系",
+        "trigger_level": "美国政府新增对华存储技术出口管制",
+        "suggested_action": "清仓规避政策不确定性风险"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内存储模组厂商产能扩张引发价格战",
+        "trigger_level": "江波龙毛利率连续两季下滑超过5个百分点",
+        "suggested_action": "减仓观察，待竞争格局明朗后决策"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "江波龙2026Q1业绩同比高增，基本面强劲，自身逻辑可抵御美股中性偏空情绪；VRT正向信号提供结构性支撑，建议以业绩为核心积极操盘",
+      "entry_signal": "股价回调至20日均线附近（约75元）且成交量萎缩时介入",
+      "exit_signal": "NVDA单日跌幅超5%且无反弹迹象时减仓；或江波龙单季营收增速下滑至30%以下",
+      "key_watch_level": "江波龙70元（中期支撑）、90元（前高压力）；NVDA 370美元"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射影响中性偏负但幅度可控，江波龙自身业绩强劲是主要驱动力，当前适合持有待涨",
+      "position_advice": "当前仓位建议40%-50%，预留现金应对突发回调",
+      "stop_loss_signal": "若收盘跌破70元（-8% from current）且放量，则触发止损",
+      "take_profit_signal": "若突破90元且NVDA企稳反弹，可兑现部分利润，目标95-100元"
+    }
+  }
+}

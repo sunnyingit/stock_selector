@@ -1,0 +1,453 @@
+{
+  "ts_code": "601018.SH",
+  "generated_at": "2026-05-10T20:46:51.428693",
+  "stock_name": "宁波港",
+  "industry": "港口",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 14.1528,
+    "pe_ttm": 14.1659,
+    "pb": 0.8925,
+    "total_mv": 731.4850038,
+    "circ_mv": 731.4850038,
+    "dv_ratio": 3.6702,
+    "dv_ttm": 3.6702,
+    "turnover_rate": 0.3899,
+    "volume_ratio": 1.12,
+    "roe": 1.438,
+    "roe_ttm": null,
+    "latest_price": 3.76,
+    "change": 0.03,
+    "pct_chg": 0.8043,
+    "pre_close": 3.73,
+    "high_52w": 4.35,
+    "low_52w": 3.38,
+    "pct_from_high": -13.563218390804597,
+    "pct_from_low": 11.242603550295856,
+    "volume": 758619.24,
+    "amount": 284844.147,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "601018.SH",
+      "name": "宁波港",
+      "industry": "港口",
+      "market": "主板"
+    },
+    "data_time": "2026-05-10 20:44:18",
+    "business": {
+      "description": "主要业务:集装箱,铁矿石,原油,煤炭,液体化工,粮食及其他货种装卸及相关业务,同时从事综合物流,贸易销售等其他业务.",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 17901
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 3.76,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260420",
+          "open": 3.83,
+          "high": 3.85,
+          "low": 3.81,
+          "close": 3.84,
+          "vol": 335693.0,
+          "amount": 128665.185
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260421",
+          "open": 3.84,
+          "high": 3.89,
+          "low": 3.82,
+          "close": 3.85,
+          "vol": 370477.15,
+          "amount": 142955.445
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260422",
+          "open": 3.84,
+          "high": 3.87,
+          "low": 3.82,
+          "close": 3.83,
+          "vol": 282476.13,
+          "amount": 108372.609
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260423",
+          "open": 3.83,
+          "high": 3.85,
+          "low": 3.81,
+          "close": 3.83,
+          "vol": 385962.0,
+          "amount": 147862.043
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260424",
+          "open": 3.83,
+          "high": 3.85,
+          "low": 3.8,
+          "close": 3.83,
+          "vol": 324106.46,
+          "amount": 123969.668
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260427",
+          "open": 3.84,
+          "high": 3.88,
+          "low": 3.79,
+          "close": 3.8,
+          "vol": 561419.51,
+          "amount": 215136.292
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260428",
+          "open": 3.79,
+          "high": 3.86,
+          "low": 3.79,
+          "close": 3.85,
+          "vol": 576258.51,
+          "amount": 220185.044
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260429",
+          "open": 3.84,
+          "high": 3.84,
+          "low": 3.74,
+          "close": 3.79,
+          "vol": 620604.01,
+          "amount": 234595.406
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260430",
+          "open": 3.78,
+          "high": 3.79,
+          "low": 3.69,
+          "close": 3.7,
+          "vol": 873349.78,
+          "amount": 324485.626
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260506",
+          "open": 3.7,
+          "high": 3.72,
+          "low": 3.68,
+          "close": 3.72,
+          "vol": 739329.24,
+          "amount": 273875.495
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260507",
+          "open": 3.72,
+          "high": 3.74,
+          "low": 3.71,
+          "close": 3.73,
+          "vol": 590404.16,
+          "amount": 219851.958
+        },
+        {
+          "ts_code": "601018.SH",
+          "trade_date": "20260508",
+          "open": 3.73,
+          "high": 3.78,
+          "low": 3.72,
+          "close": 3.76,
+          "vol": 758619.24,
+          "amount": 284844.147
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 3.83,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 3.7,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 3.76,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宁波港",
+    "ts_code": "601018.SH",
+    "industry": "港口",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "集装箱装卸及相关业务",
+          "revenue_contribution": "约30%",
+          "characteristics": "核心业务，连接全球主要航线，受益于外贸增长"
+        },
+        {
+          "name": "干散货装卸（铁矿石、煤炭等）",
+          "revenue_contribution": "约25%",
+          "characteristics": "为长江流域钢厂和电厂提供进口原材料接卸，与腹地工业高度关联"
+        },
+        {
+          "name": "液体化工及油品装卸",
+          "revenue_contribution": "约15%",
+          "characteristics": "包括原油、成品油及液体化工品，服务于大型石化企业"
+        },
+        {
+          "name": "综合物流服务",
+          "revenue_contribution": "约20%",
+          "characteristics": "延伸至仓储、运输、货代、船代等，增强客户粘性"
+        },
+        {
+          "name": "贸易销售及其他",
+          "revenue_contribution": "约10%",
+          "characteristics": "辅助性贸易活动，与主业协同但不构成主要利润来源"
+        }
+      ],
+      "business_model": "B2B港口运营商，为船公司、货主提供码头装卸、物流及配套服务，具有天然垄断区位属性",
+      "market_rank": "全球货物吞吐量第一大港、集装箱吞吐量国内前三、全球排名前列",
+      "market_share_estimate": "全球港口货物吞吐量市占率约4-5%（宁波舟山港超13亿吨），集装箱全国份额约9-10%",
+      "brand_strength": "强",
+      "regional_coverage": "以宁波舟山港为核心枢纽，辐射长江三角洲及长江沿江经济带，连接全球200多个港口"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "自动化集装箱码头",
+          "description": "梅山港区等拥有全流程自动化作业能力，采用智能岸桥、场桥和无人集卡，提升效率",
+          "patent_count": 40
+        },
+        {
+          "name": "智能堆场管理与调度系统",
+          "description": "基于AI和大数据的船舶排班、堆场优化，降低空间占用和作业冲突",
+          "patent_count": 30
+        },
+        {
+          "name": "绿色港口技术",
+          "description": "岸电系统、LNG替代能源应用、粉尘治理技术，降低排放",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "主要设备中岸桥、场桥等硬件部分采购自国内振华重工，软件系统自研或合作开发，基本自主可控",
+      "import_risk": "低",
+      "tech_leadership": "国内领先，国际先进",
+      "tech_leadership_rationale": "梅山自动化码头被列为全球智慧港口典型案例，作业效率达到全球领先水平，但整体自动化覆盖率仍有提升空间",
+      "rnd_personnel_ratio": "未单独披露，港口属重资产行业，研发人员占比估计低于5%",
+      "rnd_positioning": "研发投入强度低于高科技行业，但在国内港口同行业中处于前列，聚焦应用型创新"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "班轮公司（全球及国内主要船公司）",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "大型工矿及能源企业（钢铁、石化、电厂）",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "综合物流及贸易商",
+          "proportion_estimate": "约20%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "港口作业以即期为主，但多与大客户签订长期战略合作协议和箱量折扣协议，业务量可预见性较高；同时受益于班轮联盟的长期航线布局",
+      "order_acquisition_mode": "战略合作与框架协议为主，部分通过招投标（如国家储备物资、军交运输）",
+      "repeat_purchase_rate": "不适用，但核心客户粘性极强，因港口地理位置不可替代",
+      "key_customers": [
+        "中远海运集团",
+        "马士基",
+        "地中海航运",
+        "巴西淡水河谷",
+        "中国石化"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖港口机械设备（振华重工等）、信息系统服务商、电力能源；上游供应商充足，不存在单一依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "产能瓶颈在于岸线、泊位审批及建设周期较长，短期内无法快速扩产，但现有产能足以支撑吞吐量增长；生产运营无明显瓶颈",
+      "outsourcing_ratio": "核心装卸、堆场作业全部自营，部分物流运输、修理修配外包，外包比例约10-15%",
+      "key_talent_dependence": "依赖经验丰富的港口运营管理人员和高级技术工人，但人才梯队完善，流失风险较低",
+      "ecosystem_dependence": "高度依赖腹地经济发展及全球贸易环境，对特定平台无依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "一带一路",
+        "交通强国",
+        "长三角一体化",
+        "长江经济带"
+      ],
+      "policy_support_signals": [
+        "作为国家级主要港口，享受港口建设费返还等专项资金支持",
+        "进口设备关税减免、现代服务业综合试点等税收优惠",
+        "承担国家原油、铁矿石战略储备基地等任务",
+        "入选国家多式联运示范工程、智慧港口示范工程"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "交通运输部定价监管主要针对港口收费目录清单，实行市场调节价为主的定价机制，干预风险小；无显著安全或环保监管新增压力"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "浙江省国有资产监督管理委员会（通过浙江省海港投资运营集团最终控股）",
+      "pledge_ratio_estimate": "0% （地方国企实控，股权高度集中，无质押）",
+      "recent_trading": "无迹象显示实际控制人或管理层有大规模增减持行为，近半年未披露重大内部交易",
+      "governance_violations": [
+        "无重大违规记录，公司治理评级良好"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持港口主业，推进一体两翼多联发展战略，从宁波港成功整合舟山港并持续加强长江经济带布局，战略目标达成度高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "自动化、绿色化技术路线清晰，与国际趋势一致，试错成本可控"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心设备国产化程度高，备件供应充足，无单一来源依赖"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "业务量对全球主要班轮公司和国内龙头工矿企业依赖度较高，若客户因联盟重组或贸易流改变而转移部分航线，会导致短期波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "港口为国家鼓励的基础设施，费率市场化改革已完成，政策方向稳定"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "国企平台稳定，薪酬福利有竞争力，核心管理技术团队流动性低"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未涉及重大知识产权纠纷，历史诉讼金额较小"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大环境事故或社会负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日，前期在3.83-3.85元平台震荡，4月27日后破位下行，最低至3.68元，随后小幅反弹至3.76元，反弹力度较弱，未能收复前期平台",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "下跌过程中明显放量，4月30日成交量8.7亿手为近期天量，之后反弹时成交量萎缩，显示抄底资金谨慎，抛压消化尚未完成",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "当前价格3.76元，预计低于下行的7周均线（约3.80元附近），中期趋势偏弱，未出现向上突破信号",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露股东增减持记录，表明产业资本处于观望状态",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "价格跌破支撑平台，量能结构为跌时放量、反弹缩量，且处于周均线下方，短期无反转形态，资金流入意愿不足"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "一带一路贸易量增加，特别是RCEP区域航线加密，集装箱吞吐量有望提升",
+        "timeline": "2026-2028年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "梅山二期等自动化码头全面达产，降低单箱成本，提升利润率",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "长江经济带多式联运政策推动，扩大腹地货源",
+        "timeline": "长期持续",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球第一大货物吞吐量港，具备不可替代的区位垄断优势，业务基石稳固",
+        "自动化与绿色技术布局领先国内同行，提升长期运营效率"
+      ],
+      "top_risks": [
+        "盈利增长驱动不足，收入与外贸景气高度关联，成长性有限",
+        "股价短期技术面偏弱，市场缺乏催化剂，可能继续维持弱势整理"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面扎实，适合长期配置获取稳定分红，但短期无明确业绩爆发点，且技术面偏弱，估值提升需等待宏观或政策催化剂"
+    }
+  }
+}

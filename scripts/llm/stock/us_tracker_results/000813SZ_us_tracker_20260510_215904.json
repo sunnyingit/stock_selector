@@ -1,0 +1,114 @@
+{
+  "ts_code": "000813.SZ",
+  "generated_at": "2026-05-10T21:59:04.052076",
+  "stock_name": "德展健康",
+  "industry": "化学制药",
+  "ai_analysis": {
+    "stock_code": "000813.SZ",
+    "stock_name": "德展健康",
+    "industry": "化学制药",
+    "sub_sector": "化学仿制药/心血管药物",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "化学仿制药（心血管领域，主力产品阿托伐他汀钙片）",
+      "us_search_scope": "美股化学仿制药及医药供应链相关标的（仿制药生产商、心血管药物同行、大型仿制药分销商）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TEVA",
+        "us_name": "Teva Pharmaceutical Industries",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Teva为全球最大仿制药企业之一，德展健康同属化学仿制药赛道，Teva的定价趋势、全球仿制药政策及国际贸易机会（如FDA批准动态）均会通过行业估值体系传导至国内仿制药标的，A股仿制药板块情绪常跟随全球龙头。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VTRS",
+        "us_name": "Viatris Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Viatris（由Mylan和Upjohn合并）同样聚焦仿制药及品牌药，心血管产品线（如立普妥仿制药）与德展健康产品直接可比，其业绩及预期变动反映全球仿制药盈利周期，进而影响国内同类企业的估值锚。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TEVA",
+        "us_name": "Teva",
+        "recent_3d_change_pct": -0.97,
+        "recent_3d_volatility": "先稳后跌，振幅约2.0%，成交平稳",
+        "underlying_driver": "近期无重大业绩公告，主要跟随XBI生物科技ETF波动，市场对美联储利率政策敏感，仿制药板块资金小幅流出；此外，美国处方药定价改革提案略有进展压制仿制药情绪。",
+        "transmission_path": "仿制药行业定价预期 → 全球仿制药估值中枢下移 → A股仿制药板块跟随下调情绪，德展健康作为典型低价仿制药股可能受到拖累。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "全球仿制药龙头走弱暗示行业短期情绪偏谨慎，但A股仿制药标的更多受国内集采政策主导，外部影响程度中等。"
+      },
+      {
+        "us_code": "VTRS",
+        "us_name": "Viatris",
+        "recent_3d_change_pct": 0.34,
+        "recent_3d_volatility": "窄幅震荡，振幅约1.5%，交投清淡",
+        "underlying_driver": "公司近期完成小规模资产剥离优化，市场反应平淡；业绩指引未更新，整体观望情绪浓厚。",
+        "transmission_path": "Viatris的平稳表现对国内仿制药股无额外情绪刺激，但中和了Teva的负面扰动，综合影响偏向中性。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "波动微弱且无方向性，难以构成明确驱动力，对德展健康影响几乎可忽略。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TEVA（代表仿制药板块基准）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "德展健康自身2026Q1营收仅8.8千万且持续亏损，基本面疲弱；但其走势主要受国内医药政策（集采续约、医保谈判）和A股医药板块情绪主导，美股联动性弱于自身流动性博弈。",
+      "offsetting_factor": "内资主导，A股医药板块近期存在超跌反弹逻辑，可能对冲美股偏弱情绪；此外国内心血管仿制药集采格局已相对稳定，突发事件概率低。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TEVA",
+        "event": "Teva季度业绩发布（预计7月底）",
+        "expected_date": "2026-07-28",
+        "potential_impact": "若业绩超预期并上调全年指引，可能提振全球仿制药情绪，间接利好德展健康；反之则负面。",
+        "action_signal": "关注Teva对北美市场定价环境的描述，若透露竞争缓和信号，可视为A股仿制药左侧买入窗口。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "TEVA若单日跌幅超过4%且伴随XPH板块下挫，可能引发A股仿制药板块恐慌跟跌。",
+        "trigger_level": "TEVA跌破10美元整数关口",
+        "suggested_action": "德展健康若同步跌破近期箱体下沿（参考A股自身支撑），应减仓规避情绪传导风险。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "美国通胀削减法案(IRA)药品定价条款若加大对仿制药压价力度，将形成行业长期利空。",
+        "trigger_level": "相关立法草案在国会关键委员会获得通过",
+        "suggested_action": "密切跟踪美国政策新闻，一旦法案实质性推进，A股仿制药板块需系统性降低仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股仿制药龙头略偏弱但波动小，未形成显著方向；德展健康自身亏损且无新增催化剂，叠加A股医药板块处于存量博弈，短期宜保持观望等待国内政策信号或量价异动。",
+      "entry_signal": "德展健康日成交额放大至5日均量的1.5倍且站稳5日均线，同时TEVA无明显负面异动，可轻仓试多",
+      "exit_signal": "TEVA单日跌幅超3%或跌破关键支撑，德展健康也同步破位；或公司公告大额计提/诉讼风险",
+      "key_watch_level": "德展健康股价在3.0元附近能否形成底部结构，TEVA 10美元关口"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射中性，A股基本面疲弱且没有明确触发点，贸然介入风险收益比不佳，等待右侧信号。",
+      "position_advice": "现有持仓建议轻仓（不超过总仓位5%），若已持有且成本较高，可设置止损；新仓不建议此时建立。",
+      "stop_loss_signal": "德展健康跌破2.80元或美股仿制药板块指数（如XPH）周跌幅超5%",
+      "take_profit_signal": "短期暂无，若股价快速反弹至3.50元以上且无基本面支撑可考虑减仓"
+    }
+  }
+}

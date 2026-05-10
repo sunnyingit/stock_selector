@@ -1,0 +1,324 @@
+{
+  "ts_code": "300750.SZ",
+  "stock_name": "宁德时代",
+  "generated_at": "2026-05-10T17:40:48.449870",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "宁德时代",
+    "ts_code": "300750.SZ",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "12:00:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 14,
+    "expired_news_count": 15,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": true,
+      "event_type": "国家级高层调研基础研究（丁薛祥赴宁德时代）",
+      "magnitude": "重大",
+      "timeliness": "T1",
+      "expected_price_impact": "基准情景预期+3%~+8%（概率约55%）；若市场情绪亢奋或引发政策催化预期，涨幅或扩大至+8%~+15%（概率约25%）；若大盘弱势或消息被淡化，涨幅或收窄至+1%~+3%（概率约20%）",
+      "detail": "国务院副总理丁薛祥于2026-05-09赴宁德时代、华为、怀柔国家实验室调研基础研究。此行为明确的国家级政策信号，凸显宁德时代在新能源领域基础研究中的核心地位，有望带来后续政策支持或专项资金倾斜，构成重大利好。",
+      "opportunity_action": "可考虑在次日开盘或回调时分批建仓，设置止损在-5%，止盈设在+10%以上。需注意大盘情绪和消息是否被提前定价。"
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于14条时效内有效新闻（T1~T3），利好新闻集中且强度较高，包括国家级高层调研、储能新单、技术合作、底部合作订单等多重催化；利空新闻虽有时效性问题，但无实质性重大利空。过期新闻已排除。",
+    "confidence": 0.7,
+    "bullish_count": 11,
+    "bearish_count": 1,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 33,
+      "bearish_weighted_score": 4,
+      "net_score": 29,
+      "bull_bear_ratio": "8.25:1",
+      "score_note": "利好加权分包含T1~T3新闻原始星级（部分降1档），利空仅1条时效内中低冲击新闻；过期新闻（如4/21超充电池、4/28花旗评级等）虽为利好但已过期，不计入评分。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "scenarios": {
+        "bull_case": {
+          "probability_pct": 25,
+          "condition": "消息持续发酵+大盘配合+新能源板块情绪火热",
+          "expected_range_pct": "+8%~+15%"
+        },
+        "base_case": {
+          "probability_pct": 55,
+          "condition": "消息正常消化+大盘平稳",
+          "expected_range_pct": "+3%~+8%"
+        },
+        "bear_case": {
+          "probability_pct": 20,
+          "condition": "大盘走弱+部分消息已被提前定价",
+          "expected_range_pct": "-2%~+2%"
+        }
+      },
+      "max_upside_pct": 15,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:3",
+      "time_window": "T+0~T+5",
+      "limit_up_probability_pct": 10,
+      "limit_down_probability_pct": 2,
+      "key_uncertainty_factors": [
+        "大盘整体情绪（科技股是否回调）",
+        "消息是否已被部分提前定价（近期股价已有所上涨）",
+        "匈牙利工厂地缘政治风险（纽约时报报道，虽时效性弱但有累积效应）"
+      ]
+    },
+    "summary": "偏多（中高信心）：丁薛祥调研宁德时代构成国家级政策催化，叠加储能新单量产合作等技术面利好，基准情景预期+3%~+8%。但需警惕大盘拖累及地缘风险累积，总体风险收益比有利。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "丁薛祥赴宁德时代、华为、怀柔国家实验室等，调研基础研究-观察者网",
+        "source": "guancha.cn",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-09 02:17:00",
+        "fetched_at": "2026-05-10 12:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布<24h，市场尚未充分反应",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "政策",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+8%~+15%（概率25%，前提：市场情绪亢奋+政策利好兑现预期）",
+          "base_case": "基准情景：+3%~+8%（概率55%）",
+          "bear_case": "悲观情景：+1%~+3%（概率20%，前提：大盘走弱+消息提前消化）"
+        },
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "可能触发涨停（前提：消息发酵+板块联动），但概率较低（约10%）",
+        "reason": "国务院副总理丁薛祥调研属于最高级别政策信号，明确指向基础研究支持，宁德时代作为新能源电池龙头企业将直接受益于后续政策倾斜。事件时效极强（<24h），市场尚未完全定价，预计短线有显著正向冲击。但需关注调研内容细节（是否涉及具体扶持措施），存在预期差风险。"
+      },
+      {
+        "rank": 2,
+        "title": "超3GWh储能新单！宁德时代等三家，同时落子这里",
+        "source": "电子工程专辑",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 10:23:00",
+        "fetched_at": "2026-05-10 12:00:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布2天，市场可能已部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+5%~+10%（概率30%，前提：订单细节披露+储能赛道热度提升）",
+          "base_case": "基准情景：+2%~+5%（概率50%）",
+          "bear_case": "悲观情景：0%~+2%（概率20%，前提：订单金额未超预期）"
+        },
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "3GWh储能新单对宁德时代来说是典型的业务利好，但金额相对其体量（2025年营收约6000亿）有限，属于常规订单。时效2天，市场或有部分反映，但整体仍构成短期正面催化。"
+      },
+      {
+        "rank": 3,
+        "title": "宁德时代滑板底盘“出海” 与土耳其企业合作开发新车",
+        "source": "财新",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-08 08:00:00",
+        "fetched_at": "2026-05-10 12:00:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布2天，市场可能已部分消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "订单/合作",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+6%（概率25%，前提：合作细节披露+出海预期升温）",
+          "base_case": "基准情景：+1%~+3%（概率55%）",
+          "bear_case": "悲观情景：-1%~+1%（概率20%，前提：市场关注度低）"
+        },
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "滑板底盘出海是宁德时代技术输出的重要一步，但土耳其市场体量有限，短期业绩贡献不大。时效2天，市场已有一定反应，对股价影响温和偏正面。"
+      },
+      {
+        "rank": 4,
+        "title": "宁德时代与Togg达成磐石底盘量产合作",
+        "source": "CATL",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published_at": "2026-05-07 13:25:09",
+        "fetched_at": "2026-05-10 12:00:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布3天，市场可能已部分消化，且与滑板底盘重合度高",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻14/18内容高度重复，冲击力不叠加",
+        "event_type": "合作",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+5%（概率20%，前提：量产进度超预期）",
+          "base_case": "基准情景：+1%~+3%（概率55%）",
+          "bear_case": "悲观情景：-1%~+1%（概率25%，前提：消息重复市场疲劳）"
+        },
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "与土耳其公司Togg的磐石底盘合作是官宣的利好，但与滑板底盘条目高度重复，且时效已过3天，市场已充分吸收，对短线股价驱动力有限。"
+      },
+      {
+        "rank": 5,
+        "title": "日均赚超2亿！宁德时代的“躺赢”根本不是躺平",
+        "source": "凤凰网财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-10 08:49:13",
+        "fetched_at": "2026-05-10 12:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布<3h，市场尚未消化",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报/业绩",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_scenarios": {
+          "bull_case": "乐观情景：+3%~+5%（概率30%，前提：业绩数据超预期）",
+          "base_case": "基准情景：+1%~+3%（概率55%）",
+          "bear_case": "悲观情景：-1%~+1%（概率15%，前提：文章内容无新颖数据）"
+        },
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "凤凰网财经的报道‘日均赚超2亿’指向宁德时代2025年报或2026Q1业绩优秀，但该文属于媒体解读，并非正式财报披露，且数据可能已体现在过往股价中。时效虽新但实质冲击有限。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "丁薛祥调研宁德时代，释放国家级政策利好信号（T1）",
+        "超3GWh储能新单落子（T2）",
+        "滑板底盘出海土耳其合作（T2）",
+        "与Togg磐石底盘量产合作官方公告（T2）",
+        "媒体报道日均赚超2亿，盈利能力强劲（T1）",
+        "4月储能电芯中标前三（T2）",
+        "与Togg合作开发3款车型（T2）"
+      ],
+      "negative_factors": [
+        "纽约时报报道匈牙利中资电池厂风波，地缘政治风险累积（T3→时效降级后冲击有限）"
+      ],
+      "neutral_factors": [
+        "宁德时代展台展示最新技术（无具体数据）"
+      ],
+      "expired_factors": [
+        "4/21 超充电池发布（T4）",
+        "4/28 花旗维持买入评级（T4）",
+        "5/6 科技日全材料体系（T3但仍过期）",
+        "5/9 国际专利申请（T3）",
+        "4/28 钠电储能合作协议（T4）"
+      ],
+      "geopolitical_factors": [
+        "匈牙利工厂地缘政治风险（纽约时报报道，时效虽弱但需警惕长期发酵）"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "丁薛祥调研宁德时代（T1，★★★★）",
+          "日均赚超2亿媒体解读（T1，★★★）",
+          "超3GWh储能新单（T2，★★★）"
+        ],
+        "expected_price_move": "基准情景+3%~+8%（概率55%）"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "滑板底盘出海合作落地进展（T2，★★）",
+          "储能电芯中标排名持续发布（T2，★★）",
+          "匈牙利工厂动态"
+        ],
+        "expected_price_move": "震荡上行，+2%~+5%（概率50%）"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "丁薛祥调研后续配套政策（中长期催化）",
+          "钠电储能技术路线商业化进度"
+        ],
+        "expected_price_move": "方向性偏多，但幅度不确定性较高，+5%~+15%（概率40%）"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "大盘系统性回调（科技股杀估值）",
+          "probability": "中",
+          "potential_impact_pct": 5,
+          "trigger_condition": "A股市场情绪转弱或外资流出"
+        },
+        {
+          "risk": "匈牙利工厂地缘政治风险升级",
+          "probability": "低",
+          "potential_impact_pct": 10,
+          "trigger_condition": "中欧关系进一步恶化或匈牙利政策突变"
+        },
+        {
+          "risk": "调研利好被提前定价，消息落地后冲高回落",
+          "probability": "中",
+          "potential_impact_pct": 3,
+          "trigger_condition": "开盘大幅高开或T+1日内涨幅已超5%"
+        }
+      ],
+      "tail_risk": "极端情景：若匈牙利工厂遭遇制裁或重大负面事件，叠加大盘暴跌，单日跌幅或达-8%~-12%（概率<5%）"
+    },
+    "investment_suggestion": {
+      "action": "分批买入",
+      "urgency": "较紧急（本周内）",
+      "reason": "丁薛祥调研为明显的国家级政策催化，时效内有效，基准情景预期+3%~+8%。储能新单和出海合作提供多重利好叠加，风险收益比有利（约1:3）。建议利用可能出现的日内回调逐步建仓。",
+      "entry_strategy": "建议采用分批低吸策略：首仓在次日（5月11日）开盘企稳后介入，仓位30%；若出现2%以上回调则加仓至50%；若直接高开超3%则暂缓，等待回调至平盘附近再考虑。统一设置止损在买入价下方5%。",
+      "position_size": "建议占个人股票仓位10%~20%，严格控制总风险敞口。",
+      "key_watch_points": [
+        "丁薛祥调研后续是否有具体政策或资金支持出台",
+        "储能新单金额及客户明细披露",
+        "大盘及新能源板块整体走势",
+        "匈牙利中资电池厂相关动态"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 17:39:39",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 22 Ja"
+    }
+  }
+}

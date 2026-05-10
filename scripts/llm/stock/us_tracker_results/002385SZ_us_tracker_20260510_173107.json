@@ -1,0 +1,133 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T17:31:07.832107",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "ai_analysis": {
+    "stock_code": "002385.SZ",
+    "stock_name": "大北农",
+    "industry": "饲料",
+    "sub_sector": "猪饲料/兽药/种子",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "饲料原料及种业",
+      "us_search_scope": "在美股中搜索农业大宗商品、饲料原料、种业、动物保健相关标的",
+      "mapping_gap": "美股中缺乏与国内饲料/种业完全对标的上市企业，替代参考指标包括CBOT玉米/大豆期货价格、ADM/BG等农业大宗商品贸易商走势, MOO农业ETF",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "特斯拉为大北农客户关系，但仅涉及极少量饲料运输电动卡车采购，对核心业务影响可忽略",
+        "invalid_mapping": true
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 0,
+        "relationship_detail": "无任何行业关联，属于无效映射",
+        "invalid_mapping": true
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 0,
+        "relationship_detail": "数据中心基础设施提供商，与大北农饲料/种业业务无任何关联",
+        "invalid_mapping": true
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "高波动，先跌后涨再跌，振幅5.14%",
+        "underlying_driver": "市场对新能源车需求放缓担忧及马斯克政治表态引发的情绪波动",
+        "transmission_path": "无直接行业传导路径，仅通过整体市场情绪影响A股风险偏好",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "非行业相关标的，影响极弱"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "中等波动，先涨后跌，振幅4.3%",
+        "underlying_driver": "AI芯片需求预期波动及行业竞争格局变化",
+        "transmission_path": "无任何行业逻辑关联，无法传导",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "完全无关标的，不影响大北农"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "平稳上涨后小幅回调，振幅3.79%",
+        "underlying_driver": "数据中心资本开支预期改善及订单增长",
+        "transmission_path": "无直接行业关联，大北农非其客户或供应商",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "无业务关联"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "低",
+      "key_driver_us": "无",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "大北农处于饲料行业景气度低位，2026Q1营收71.91亿元但净利润亏损1.75亿，基本面偏弱但国内猪周期见底预期提供支撑",
+      "offsetting_factor": "内资主导（饲料板块受国内猪价、存栏量及政策影响），外资美股联动影响极弱，可忽略"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ADM",
+        "event": "ADM季度财报发布（关注大豆压榨利润及谷物贸易量）",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若ADM业绩超预期，可能间接利好国内饲料原料成本预期，但对大北农影响中性偏正面；若低于预期，影响中性偏负面",
+        "action_signal": "关注ADM财报后的CBOT大豆期货走势，若单日涨超2%，可适度调整饲料股仓位"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "玉米、豆粕等饲料原料价格大幅上涨将压缩大北农毛利率，当前净利润已亏损，成本端压力尤为敏感",
+        "trigger_level": "CBOT大豆期货5个交易日涨幅超5%",
+        "suggested_action": "若触发，考虑减仓或配置期货对冲"
+      },
+      {
+        "risk_type": "猪周期下行风险",
+        "description": "国内生猪存栏量持续下降将压制饲料需求，大北农营收增长乏力",
+        "trigger_level": "月度能繁母猪存栏环比下降超2%",
+        "suggested_action": "若触发，减仓至低配"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股标的无有效映射，大北农走势核心驱动力在国内猪周期及原材料成本，当前净利润亏损且营收增长乏力，缺乏明确催化剂，暂宜观望",
+      "entry_signal": "国内猪价触底反弹且饲料原料成本企稳，可轻仓介入",
+      "exit_signal": "饲料原料价格单月涨幅超10%或猪价跌破前低",
+      "key_watch_level": "生猪价格14元/公斤、玉米现货2700元/吨"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股无有效联动，大北农基本面偏弱（亏损），国内宏观缺乏强驱动，建议观望等待猪周期右侧信号",
+      "position_advice": "不持仓或极低仓位（<5%）",
+      "stop_loss_signal": "若持仓，跌破前低5.5元（假设）时止损",
+      "take_profit_signal": "若介入，猪价确认回暖至16元/公斤以上时逐步止盈"
+    }
+  }
+}

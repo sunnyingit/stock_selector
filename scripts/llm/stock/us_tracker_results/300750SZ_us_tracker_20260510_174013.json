@@ -1,0 +1,138 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T17:40:13.902410",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "300750.SZ",
+    "stock_name": "宁德时代",
+    "industry": "电气设备",
+    "sub_sector": "动力电池/储能电池",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "动力电池/储能电池",
+      "us_search_scope": "电动车整车、电池供应链、储能系统、上游锂资源",
+      "mapping_gap": null,
+      "excluded_stocks": []
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 10,
+        "relationship_detail": "特斯拉是宁德时代最大的动力电池客户之一，宁德时代为特斯拉上海工厂及全球部分车型供应磷酸铁锂及三元锂电池。特斯拉销量及财报直接影响宁德时代电池出货预期和产业链信心。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "技术对标",
+        "mapping_strength": 6,
+        "relationship_detail": "英伟达并非宁德时代直接客户或供应商。但两者同属‘AI+能源’及‘智能制造’主题，NVDA走势反映市场对算力/能源双轮驱动的高成长科技股情绪，间接影响电池板块估值。此外，英伟达的超级计算机功耗需求带动储能电池需求预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "产业链下游",
+        "mapping_strength": 8,
+        "relationship_detail": "Vertiv是数据中心与关键基础设施热管理及电源解决方案龙头，其储能系统（ESS）及备用电源对锂离子电池需求快速增长，是宁德时代在储能领域的重要下游客户。Vertiv订单及业绩是储能电池需求的先行指标。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "剧烈波动，先跌后涨再跌，振幅达5.2%",
+        "underlying_driver": "特斯拉FSD V13.6推送后市场反应平平，叠加马斯克出售股票传闻，多空分歧加大。",
+        "transmission_path": "特斯拉股价下跌→市场担忧其电动车销量及毛利率→压低电池采购预期→触发宁德时代估值下调",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉是宁德时代最大客户，其股价下跌直接打压电池板块情绪，且三天累计下跌约0.65%，构成偏空信号。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅震荡，区间涨幅-2%至+2.5%，波动有限",
+        "underlying_driver": "英伟达财报前交易清淡，资金观望；AI芯片出口管制政策不确定性压低风偏。",
+        "transmission_path": "英伟达小幅下跌→市场风险偏好中性→对A股高估值成长板块的压制作用有限",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA与宁德时代无直接业务关联，其波动主要反映AI情绪，对锂电池板块传导较弱。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行，累计涨幅+1.72%，回调幅度小于1%",
+        "underlying_driver": "Vertiv公布超预期Q1订单，数据中心储能系统（ESS）需求同比大增35%，并上调全年收入指引。",
+        "transmission_path": "Vertiv财报超预期→储能电池需求高增长确认→提升宁德时代储能业务估值→对冲电动车需求疲软担忧",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "Vertiv强劲的储能订单直接证实了宁德时代在储能领域的增长逻辑，是重要的正向催化。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "高",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1财报显示营收1291亿、净利润207亿，同比增速仍超20%，毛利率稳步提升；神行电池、麒麟电池技术领先；LFP钠离子电池等新品拓展新增长极。",
+      "offsetting_factor": "内资机构重仓抱团、新能源车以旧换新及储能政策独立于美股、国内电池出口数据强韧可对冲TSLA负面扰动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "event": "Vertiv Q2季度财报（储能业务更新）",
+        "expected_date": "2026-07-28",
+        "potential_impact": "若储能订单继续超预期，将正面催化宁德时代储能板块估值约3-5%",
+        "action_signal": "在财报前1周关注宁德时代储能业务相关消息，若VRT股价再度上行可加仓"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉Q2交付量公布",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付量低于市场预期（<45万辆），可能引发宁德时代3%以上跌幅",
+        "action_signal": "Q1交付量公布前3日降仓至5成以下，规避TSLA带动回调风险"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "TSLA若跌破380美元支撑位（对应年线），可能触发AAST波动率飙升，拖累宁德时代跟跌3-5%",
+        "trigger_level": "TSLA 380美元附近若放量跌破",
+        "suggested_action": "减仓至3成以内，待TSLA企稳或宁德时代自身利好出现后回补"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国关税政策若进一步升级至新能源汽车电池全产业链，将直接影响宁德时代对美出口及北美建厂预期",
+        "trigger_level": "美国贸易代表办公室（USTR）发布关于中国电池关税的声明",
+        "suggested_action": "若政策落地，立刻减仓至半仓以下，转配内需为主的白电板块对冲"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "VRT储能超预期增长确认宁德时代储能第二曲线逻辑，TSLA短期负面影响可被强劲财报及国内政策对冲，自身基本面韧性足，可逢低布局。",
+      "entry_signal": "宁德时代股价回踩60日均线（约240元）且VRT维持涨势时，为加仓点",
+      "exit_signal": "VRT单日跌幅超3%或宁德时代跌破220元且TSLA同步破位，触发全部清仓",
+      "key_watch_level": "宁德时代240元（60日均线）；TSLA 380美元；VRT 125美元"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "VRT财报催化储能逻辑、自身Q1利润207亿超预期、国内新能车政策催化，综合美股传导偏正向，建议逢低加仓。",
+      "position_advice": "当前仓位6成，可加至7-8成",
+      "stop_loss_signal": "宁德时代收盘价跌破220元",
+      "take_profit_signal": "宁德时代突破前期高点280元，或VRT跌回120美元以下、TSLA跌破380美元"
+    }
+  }
+}

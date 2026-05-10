@@ -1,0 +1,214 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-05-10T20:05:19.996690",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "current_price": 47.01,
+  "raw_analysis_time": "2026-05-10 20:04:42",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 347.3583,
+    "pe_ttm": 272.463,
+    "pb": 9.9761,
+    "total_mv": 181.40570999,
+    "circ_mv": 181.40570999,
+    "dv_ratio": 0.1695,
+    "dv_ttm": 0.1695,
+    "turnover_rate": 5.1549,
+    "volume_ratio": 0.39,
+    "roe": 1.283,
+    "roe_ttm": null,
+    "latest_price": 47.01,
+    "change": 4.27,
+    "pct_chg": 9.9906,
+    "pre_close": 42.74,
+    "high_52w": 47.01,
+    "low_52w": 12.12,
+    "pct_from_high": 0.0,
+    "pct_from_low": 287.8712871287129,
+    "volume": 198920.59,
+    "amount": 930097.985,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.49,
+      "operate_profit_yi": 0.25,
+      "net_profit_yi": 0.24,
+      "net_profit_parent_yi": 0.23,
+      "basic_eps": 0.06,
+      "diluted_eps": 0.06
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "泰晶科技",
+    "ts_code": "603738.SH",
+    "industry": "元器件",
+    "analysis_date": "2026-05-10",
+    "current_price": 47.01,
+    "overall_rating": "强烈推荐",
+    "confidence": 0.85,
+    "summary": "2026Q1单季度净利润同比增长超2300%，业绩迎来底部爆发式拐点，叠加公司作为元件国产替代龙头，市场空间广阔。当前PE(TTM)高达272倍但主要系2025年低基数效应，PEG已降至0.12以下，成长性溢价合理。股价突破52周新高，趋势强劲，建议积极布局。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 272.46,
+        "industry_avg_pe": "45~65倍",
+        "historical_pe_range": "50~400倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE(TTM)272倍看似极高，但系2025年业绩低基数所致；2026Q1单季度同比增长近23倍，随着业绩全面释放，动态PE将快速回落。元件行业高景气叠加公司拐点，给予阶段性高PE容忍度，预计全年动态PE将降至20-35倍合理区间。"
+      },
+      "pb_analysis": {
+        "current_pb": 9.98,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "PB 9.98倍处于历史中等偏高位置，但考虑到公司正处于ROE从不足1.3%向15%以上快速攀升的阶段，净资产溢价应享有高弹性成长溢价，当前PB反映市场对盈利V型反转的合理定价。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 2304.45,
+        "estimated_peg": 0.12,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "基于2026Q1净利润同比增速2304%，保守假设全年增速1000%，PEG仅为0.12，远低于1.0的成长股估值标准线，表明市场尚未完全定价其超高增速，具备强烈估值修复动能。"
+      },
+      "dcf_logic": "经营现金流数据未直接提供，但基于营收和利润大幅增长的趋势，推断自由现金流正在快速转正并扩张。公司作为晶振龙头，资本性支出高峰期已过，现金流红利期即将到来，内在价值中枢具上移空间。",
+      "target_price_range": {
+        "low": 52.0,
+        "high": 68.0,
+        "basis": "基于2026年预期净利润4.5亿元（参考2026Q1年化），给予35~45倍PE（行业成长股均值），对应目标市值175~225亿元，对应目标价52~68元。"
+      },
+      "safety_margin": "当前价格47.01元，距目标价下限52元折价约10.6%，安全边际中等偏上，业绩兑现确定性高，具备一定安全垫。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收2.49亿元，同比+2.5%，营收增速温和但利润端爆发（低基数效应+毛利率提升）。",
+        "net_profit": "归母净利润2304万元，同比激增2304.45%；绝对值虽不大，但环比改善显著，确认盈利拐点。",
+        "gross_margin": "毛利率数据未提供，但利润增速远超营收增速，推测毛利率因产能利用率提升、成本改善而大幅走高。",
+        "cash_flow_quality": "现金流数据未披露，但利润含金量需待中报验证；若经营性现金流同步转正，则可确认高质量增长。",
+        "roe_trend": "最新ROE(TTM)仅1.28%，但Q1强劲的单季度利润远超2025全年，ROE有望在2026年大幅跳升至15%以上。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1归母净利润2304万元，同比增幅高达2304.45%，业绩迎来爆发式底部反转。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1净利润同比增长2304.45%"
+      },
+      {
+        "signal": "营收同比增长2.49%的同时净利润巨幅增长，表明成本控制或产品结构优化带来的利润弹性极大。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "营收同比+2.49%，净利润同比+2304.45%"
+      },
+      {
+        "signal": "股价47.01元已创52周新高，从低点12.12元涨幅达288%，市场趋势认可度较高，筹码集中。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "52周高价47.01元，从52周低点12.12元反弹+287.87%"
+      },
+      {
+        "signal": "公司作为晶振国产替代龙头，5G、汽车电子等下游需求持续增长，研发费用1089万元占比4.37%，技术壁垒稳固。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用1089万元，占营收4.37%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "当前PE(TTM)高达272倍，若2026年后续业绩增速放缓，将面临较大估值回调压力。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "PE(TTM)272.46倍"
+      },
+      {
+        "signal": "资产负债数据缺失，无法评估财务杠杆风险；若负债率过高可能侵蚀转型灵活性。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "B/S数据未提供"
+      },
+      {
+        "signal": "换手率5.15%，成交量比0.39，显示虽涨停但量能配合不足，短线追涨需警惕获利回吐风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率5.15%，量比0.39"
+      },
+      {
+        "signal": "营收仅微增2.49%，若后续季报不能保持利润爆发趋势，市场可能重估业绩持续性。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1营收同比+2.49%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 65,
+      "dimensions": {
+        "profitability": "15/25（因业绩基数低，当前盈利能力指标绝对值偏低，但反转趋势强劲）",
+        "growth": "22/25（净利润增速爆发，成长性满分水平）",
+        "cash_flow": "10/25（现金流数据缺失，无法确认利润现金质量）",
+        "balance_sheet": "18/25（资产负债信息未提供，但行业特征属轻资产，风险可控）"
+      },
+      "conclusion": "整体财务质量处于由弱转强的拐点期，盈利能力及成长性得分高，但因缺乏现金流和资产负债表数据，评分偏保守。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "后续季度净利润同比增速是否能持续在200%以上",
+        "current_value": "2304.45%",
+        "threshold": "200%",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "毛利率是否回升至历史中枢30%以上",
+        "current_value": "数据缺失",
+        "threshold": "30%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流能否覆盖净利润（含金量指标）",
+        "current_value": "数据缺失",
+        "threshold": "净现比>1",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "PE(TTM)能否在半年内降至50倍以下",
+        "current_value": "272.46",
+        "threshold": "50倍",
+        "direction": "需要向下"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026Q1净利润同比暴增2304%，业绩底部强反转确认；当前PEG仅0.12，成长性低估严重；股价涨停突破52周新高，市场认可度高。建议在47元附近积极建仓，博弈业绩高弹性及估值修复双击。",
+      "position_advice": "可配置不超过总仓位15%，分2批建仓，剩余部分待2026中报验证现金流及毛利率改善后再加仓。",
+      "stop_loss": "若2026年中报净利润同比增速降至100%以下或营收出现同比负增长，则执行止损；若股价从高点回落超15%，可考虑减仓避险。"
+    },
+    "risk_disclaimer": "本分析基于公开财务数据及市场信息，业绩高增长不完全可持续，且当前股价短期涨幅较大，存在回调风险。本报告不构成投资建议，投资需谨慎决策。"
+  }
+}

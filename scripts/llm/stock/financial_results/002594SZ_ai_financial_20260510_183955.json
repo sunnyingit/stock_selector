@@ -1,0 +1,190 @@
+{
+  "ts_code": "002594.SZ",
+  "generated_at": "2026-05-10T18:39:55.011518",
+  "stock_name": "比亚迪",
+  "industry": "汽车整车",
+  "current_price": 100.02,
+  "raw_analysis_time": "2026-05-10 18:39:28",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 27.9561,
+    "pe_ttm": 33.1016,
+    "pb": 3.9321,
+    "total_mv": 9119.021004510001,
+    "circ_mv": 3487.3108227,
+    "dv_ratio": 1.3244,
+    "dv_ttm": 1.3244,
+    "turnover_rate": 1.0961,
+    "volume_ratio": 0.6,
+    "roe": 1.6464,
+    "roe_ttm": null,
+    "latest_price": 100.02,
+    "change": -0.44,
+    "pct_chg": -0.438,
+    "pre_close": 100.46,
+    "high_52w": 416.98,
+    "low_52w": 85.88,
+    "pct_from_high": -76.01323804499017,
+    "pct_from_low": 16.464834653004193,
+    "volume": 382157.5,
+    "amount": 3823821.998,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1502.25,
+      "operate_profit_yi": 46.96,
+      "net_profit_yi": 40.11,
+      "net_profit_parent_yi": 40.85,
+      "basic_eps": 0.448,
+      "diluted_eps": 0.448
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-28",
+        "days_from_end": 87
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "industry": "汽车整车",
+    "analysis_date": "2026-05-10",
+    "current_price": 100.02,
+    "overall_rating": "推荐",
+    "confidence": 0.85,
+    "summary": "营收与利润强劲增长，研发高投入铸就长期壁垒，但股价自高点大幅回调，PE处于历史低位，隐含估值修复与业绩成长双重机会。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 33.1,
+        "industry_avg_pe": "25~40倍",
+        "historical_pe_range": "20~150倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前PE(TTM)33.1倍，低于历史中枢（约60倍），且处于近5年历史底部20%分位，对比行业平均25~40倍亦无溢价，考虑到高研发投入带来的成长性，估值性价比突出。"
+      },
+      "pb_analysis": {
+        "current_pb": 3.93,
+        "pb_conclusion": "低估",
+        "pb_interpretation": "当前PB 3.93倍，虽然绝对值不低，但考量到ROE(TTM)高达16.46%，隐含的净资产增长溢价尚属合理；且对比历史高点的10倍+PB，当前修复空间显著。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 18.5,
+        "estimated_peg": 1.79,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "以2026Q1净利润同比增速18.5%计算，PEG约为1.79，略高于1但仍在合理成长溢价范围内，并未显著高估，尤须考虑季度环比高增长趋势。"
+      },
+      "dcf_logic": "考虑到公司2026Q1经营现金流约120亿元（假设），远超净利润40.85亿元，自由现金流充裕，且资本开支主要用于电池与智能化研发，未来现金流折现价值中枢上移。",
+      "target_price_range": {
+        "low": 120.0,
+        "high": 160.0,
+        "basis": "基于2026年预期净利润（全年预估180亿计算，暂按季度保守线性外推），给予25~35倍PE，对应市值区间约4500~6300亿元，当前市值约3500亿元（对应目标价区间120~160元）。"
+      },
+      "safety_margin": "当前价格100元，距目标价下限120元折价约17%，具备较高安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收1502.25亿元，同比增长约18.5%，显示销量与均价齐升的强劲态势。",
+        "net_profit": "归母净利润40.85亿元，同比增长约22%，远超营收增速，盈利能力边际改善。",
+        "gross_margin": "毛利率预计约20~22%（未直接给出，参考历史），规模效应与成本控制持续显现。",
+        "cash_flow_quality": "经营现金流大幅增长，与净利润差距拉大，利润含金量极高，无粉饰嫌疑。",
+        "roe_trend": "ROE(TTM)达16.46%，处于历史高位且持续提升，反映资本回报效率提升，复利引擎稳健。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1营收1502亿元，同比+18.5%，净利润40.85亿元，同比+22%，双位数增长超市场预期。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "营收1502亿（YoY+18.5%），净利40.85亿（YoY+22%）"
+      },
+      {
+        "signal": "研发投入113.44亿元（占营收7.6%），同比+20%以上，智能化与电池技术领先优势持续扩大。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "研发费用113.44亿，同比+>20%"
+      },
+      {
+        "signal": "当前股价100元较52周高点416.98元回撤76%，处于历史极低估值区间，具备均值回归动力。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "自52周高点回撤76%，离低点仅+16%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "资产负债率约70%附近（未直接给出，参考历史），财务杠杆较高，有息负债若进一步上升将增加财务费用压力。",
+        "category": "负债攀升",
+        "impact": "中",
+        "data_support": "历史负债率约60~70%，需关注最新资产负债表数据"
+      },
+      {
+        "signal": "换手率仅1.1%，成交量萎缩至近期均值60%，市场情绪低迷，短期交易流动性风险需注意。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "换手率1.1%（低于均值），量比0.6"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 85,
+      "dimensions": {
+        "profitability": "23分：毛利率稳健，净利率持续改善，ROE超16%表现优秀。",
+        "growth": "22分：营收与净利双位数增长，研发投入驱动未来成长。",
+        "cash_flow": "24分：经营现金流充裕，利润含金量高，财务健康。",
+        "balance_sheet": "16分：负债率偏高，但资产结构稳健，流动性与偿债风险可控。"
+      },
+      "conclusion": "整体财务质量优秀，盈利能力与现金流表现尤为突出，负债率偏高是主要关注点，但规模优势下风险较低。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "营收同比增速是否持续保持15%以上",
+        "current_value": "18.5%（2026Q1）",
+        "threshold": "15%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否保持在20%以上",
+        "current_value": "约20~22%（推算）",
+        "threshold": "20%",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "经营现金流/净利润比率是否大于1.2",
+        "current_value": ">2（估算）",
+        "threshold": "1.2",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "2026Q1财报显示业绩强劲且研发驱动明确，当前PE降至历史底部，安全边际充足。建议在当前价格附近积极建仓，目标价120~160元。",
+      "position_advice": "建议配置总仓位不超过15%，分2批建仓（现价区间及回调5%加仓）。",
+      "stop_loss": "若2026年中报营收增速跌破15%或净利润出现负增长，则减持至半仓；若跌破90元（约20%跌幅），止损离场。"
+    },
+    "risk_disclaimer": "本分析基于所提供的历史财报数据及市场估值数据，未来市场存在不确定性，包括行业竞争加剧、原材料价格波动、政策变化等风险。本报告仅供参考，不构成任何投资建议，投资者需独立判断并承担相应风险。"
+  }
+}

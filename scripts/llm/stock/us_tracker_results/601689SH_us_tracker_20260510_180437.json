@@ -1,0 +1,140 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-05-10T18:04:37.561098",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "ai_analysis": {
+    "stock_code": "601689.SH",
+    "stock_name": "拓普集团",
+    "industry": "汽车配件",
+    "sub_sector": "汽车零部件/新能源车底盘及车身结构件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "汽车零部件—底盘及车身结构件（轻量化、一体化压铸）",
+      "us_search_scope": "在美股中搜索新能源车产业链相关标的，聚焦于整车制造、汽配供应商、以及汽车电子/自动化设备公司。",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "AAPL",
+        "MSFT",
+        "AMZN"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "拓普集团是特斯拉中国供应链的核心供应商，为其提供减震器、内饰功能件、底盘系统及轻量化零部件。特斯拉的产量及订单预期直接影响拓普的收入体量。特斯拉股价反映市场对其销量/新车型前景的判断，直接影响同产业链的拓普估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "技术对标|情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "英伟达在自动驾驶芯片及AI训练平台占据主导地位。拓普的发展（如智能驾驶执行部件）间接受自动驾驶技术路线及算力需求影响。近3天NVDA走势更多反映AI算力情绪，并非直接映射拓普的汽配业务，存在间接情绪传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "Vertiv是数据中心基础设施提供商，与拓普的业务无直接商业联系。其股价表现主要受AI数据中心的资本开支影响，与汽车零部件行业关联度极低。将VRT纳入映射分析，可能导致噪声干扰。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅较高（-2.11%至+3.03%），成交活跃",
+        "underlying_driver": "受宏观利率预期变化、市场对二季度交付量预期及FSD新进展等消息驱动，属于行业β性波动。",
+        "transmission_path": "商业传导路径：TSLA股价波动→市场对TSLA产量/订单预期调整→进而影响对拓普集团等供应商的收入预测。估值传导路径：TSLA作为新能源车板块估值锚，其涨跌传递至A股相应零部件板块。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "TSLA是拓普最大客户，其股价的上涨将显著提振市场对拓普的业绩预期，是直接正向传导。近3日整体累计微跌，但单日波动幅度大，影响方向略偏中性。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅震荡，振幅约3.4%，成交量平稳",
+        "underlying_driver": "受AI算力需求预期及半导体周期影响，整体呈盘整态势。",
+        "transmission_path": "情绪传导路径：NVDA上涨→市场对智能驾驶/自动驾驶前景看好→提升对执行部件供应商（拓普）的远期估值。反之，NVDA下跌会短期压制板块情绪。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA对拓普影响偏远期且间接，近3日走势平稳，情绪干扰很小，方向中性。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "缓慢上涨后小幅回落，振幅3.8%，成交温和",
+        "underlying_driver": "受益于AI数据中心资本开支预期，短期走势独立于汽车行业。",
+        "transmission_path": "无直接商业联系。其上涨不能被映射为拓普的利好。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT与拓普业务无关，近3日走势对拓普没有明确的传导逻辑，方向为中性。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "TSLA（特斯拉）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "拓普2026年一季度营收66.28亿、净利5.52亿，营收规模及利润处于较高增长通道，基本面较为扎实。但汽车行业竞争激烈，且公司受大客户依赖度较高，自身独立行情能力为中等。",
+      "offsetting_factor": "内资主导：A股汽配板块受北向资金及内资情绪影响，不完全跟随美股波动，尤其在大盘震荡时常有独立走势。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉二季度产销数据发布",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若超预期，将直接提振拓普股价；若不及预期，可导致下跌。预计影响幅度3%-5%。",
+        "action_signal": "在数据发布前1-2个交易日，可适度减仓以对冲不确定性，若数据公布后大跌，则是低吸机会。"
+      },
+      {
+        "us_code": "NVDA",
+        "event": "GTC等自动驾驶相关发布",
+        "expected_date": "2026-06-01",
+        "potential_impact": "中长期利好智驾产业链，对拓普估值有上修空间。",
+        "action_signal": "自动驾驶大会前可逢低布局拓普。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉股价若跌破关键支撑位（如370美元），可能引发A股特斯拉供应商集体回调。",
+        "trigger_level": "TSLA股价跌破370美元",
+        "suggested_action": "若跌破，建议减仓拓普至半仓以下，等待企稳。"
+      },
+      {
+        "risk_type": "供应链脱钩风险",
+        "description": "若中美贸易摩擦升级，限制汽车零部件出口，拓普作为特斯拉核心供应商将受直接影响。",
+        "trigger_level": "美国对华加征汽车零部件关税或出台限制法规",
+        "suggested_action": "每当此类消息出现，应及时降低仓位，或切换至以内需为主的个股。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏弱（TSLA横盘震荡，NVDA微跌）",
+      "a_share_independence": "中跟随（自身基本面能提供一定支撑，但特斯拉走势仍是核心变量）",
+      "overall_rating": "观望",
+      "rating_basis": "近期特斯拉股价波动较大且方向不明，对拓普产生情绪干扰；拓普自身业绩增长稳健但不足以完全脱离大客户影响。近期缺乏明确单边催化，建议观望。",
+      "entry_signal": "特斯拉股价放量突破420美元且站稳，或拓普公布重大新订单/新客户（如华为、比亚迪），可加仓。",
+      "exit_signal": "特斯拉股价跌破370美元或公司发布不及预期的季度指引。",
+      "key_watch_level": "关注TSLA 370美元支撑位，以及拓普周线55元（参考前值）一带的支撑。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射标的（TSLA）短期方向不明，近3日整体微跌但震荡剧烈，缺乏明确指引。A股自身处于业绩真空期，建议等待更明确信号。",
+      "position_advice": "当前可持有轻仓（2成以下），不宜新建仓位。",
+      "stop_loss_signal": "拓普股价跌破近期小平台低点（例如55元），或特斯拉收于370美元以下。",
+      "take_profit_signal": "特斯拉股价放量站稳420美元以上，且拓普同步放量突破前高（例如65元）。"
+    }
+  }
+}

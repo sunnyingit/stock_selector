@@ -1,0 +1,293 @@
+{
+  "ts_code": "688017.SH",
+  "stock_name": "绿的谐波",
+  "generated_at": "2026-05-10T21:12:55.063892",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "绿的谐波",
+    "ts_code": "688017.SH",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "21:09:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 16,
+    "expired_news_count": 4,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "当前无黑天鹅事件触发。新闻列表中无财务造假、实控人被刑拘、重大事故或破产清算等极端利空。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "当前无由国家战略或重大政策倾斜触发的白天鹅事件。净利增121%及机器人产业链热潮属基本面驱动，非政策指定型极端利好。",
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1-T3时效内新闻（16条）分析：基本面依托2025年净利增长121%的催化尚未完全消退（T2时效，降档至中等冲击），叠加5月8日股价创历史新高的惯性记忆与融资盘持续流入，多头氛围占优。但T1核心催化多为对5月8日大涨的滞后复盘或杂讯，缺乏新的增量引爆点，且过期新闻（如春晚展示等，4条）已排除，情绪信号有衰减风险。",
+    "confidence": 0.65,
+    "bullish_count": 10,
+    "bearish_count": 2,
+    "neutral_count": 4,
+    "sentiment_score": {
+      "bullish_weighted_score": 18,
+      "bearish_weighted_score": 4,
+      "net_score": 14,
+      "bull_bear_ratio": "4.5:1",
+      "score_note": "时效降级规则已应用。T4过期新闻（如春晚展示、2025年报静态解读）不纳入评分；T2新闻（如业绩分化报道、股东会资料）冲击力降1档；重复性盘中异动新闻合并计算，避免叠加。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "reference_range_pct": "+3%~+8%",
+      "upside_condition": "人形机器人产业链持续发酵+主力资金维持净流入且大盘稳定，股价在创历史新高后完成换手，T+1~T+3短线延续惯性上攻。",
+      "downside_condition": "5月8日大涨已部分透支机器人概念预期，若后续无新订单或业绩上调公告，叠加主力资金高位获利了结，股价或面临T+0~T+5技术性回调。",
+      "max_upside_pct": 15,
+      "max_downside_pct": 10,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+0~T+5（本周内）",
+      "limit_up_signal": "中等信号。触发条件：特斯拉人形机器人量产消息出现超预期细节（如年产量明确超10万台）叠加绿的谐波被明确提及为核心一供，且大盘走强，方有可能触发20%涨停。",
+      "limit_down_signal": "弱信号。触发条件：公司次日发布辟谣公告澄清未参与特斯拉量产，或大盘系统性暴跌超2%，触发高位恐慌性出逃，不排除下跌超10%，但跌停概率极低。",
+      "key_uncertainty_factors": [
+        "5月8日创历史新高后，面临较强的技术性获利盘抛压",
+        "特斯拉人形机器人量产信息的具体时间表与供应商标的尚未得到公司官方确认",
+        "A股大盘整体情绪与主力资金风格切换（如转向防御板块）",
+        "部分社交媒体消息（雪球等）可信度较低，易导致非理性追涨"
+      ]
+    },
+    "summary": "偏多（中等信号）：净利高增与具身智能浪潮的核心逻辑尚在，但短线催化剂多为对5月8日大涨的滞后扩散，叠加部分旧闻已被市场消化，维持震荡偏强。若大盘配合且机器人产业链维持热度，参考涨幅区间+3%~+8%；需警惕高位获利盘回吐，主要干扰变量是大盘情绪及公司是否正式确认核心供应商资格。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "绿的谐波盘中一度涨超15%，股价最高达到266.05元/股，创下历史新高 - 东方财富",
+        "source": "东方财富/新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 03:32:16",
+        "fetched_at": "2026-05-10 21:09",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于5月8日盘中，距今不足48小时，但该涨幅已包含在5月8日收盘价内。属于T1盘中异动回顾，对当下交易有参考价值但非新驱动。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻5、新闻6内容重复，均为5月8日股价创新高事件的并列报道。",
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "当日已反映，剩余影响有限，更多是对多头情绪的确认。",
+        "impact_time_window": "T+0当日（已消化）",
+        "limit_up_down_risk": "无明显涨跌停风险（当日盘中已生效）",
+        "reason": "此条为核心复盘信号，确认了绿的谐波作为人形机器人龙头的弹性。但由于是已发生事实，其后续驱动力取决于能否持续吸引增量资金。若后续震荡守住历史新高，则偏多；若高位放量滞涨，则为短期风险信号。"
+      },
+      {
+        "rank": 2,
+        "title": "机器人产业链业绩分化，绿的谐波净利增121%，宇树科技营收增335%，部分公司仍亏损 - 凤凰网",
+        "source": "凤凰网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-06 23:12:19",
+        "fetched_at": "2026-05-10 21:09",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已过4天，市场对其业绩暴增已有认知，冲击力由原始★★★★下调1档至★★★。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若业绩改善逻辑持续验证，中线参考涨幅+5%~+10%；但短线已非新闻，驱动作用衰减。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "净利润同比增长121%属于高成长佐证，是机器人赛道中真正将收入转化为利润的稀缺标的。产业链分化为其提供了更长的溢价窗口。但T2时效下，该利好已大部分Price-in，仅作为中线持股的基石逻辑存在。"
+      },
+      {
+        "rank": 3,
+        "title": "绿的谐波：融资净买入1.33亿元，融资余额16.19亿元 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-09 16:20:33",
+        "fetched_at": "2026-05-10 21:09",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "5月9日融资数据，时效性高，反映昨日杠杆资金态度。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若该数据在次日开盘前形成情绪溢价，参考+1%~+3%。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "融资余额创阶段新高，单日净买入1.33亿是大手笔，表明高风险偏好资金（游资/大户）在5月8日大涨后选择继续加码，而非获利了结。这是短线极强的承接信号，但需警惕融资盘助涨助跌的双面性。"
+      },
+      {
+        "rank": 4,
+        "title": "特斯拉人形机器人量产在即_新浪新闻",
+        "source": "新浪网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-10 11:22:00",
+        "fetched_at": "2026-05-10 21:09",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "当日新闻，热点发酵中,尚未充分反映在盘面。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若绿的身为谐波减速器龙头受益于量产预期，参考+3%~+8%。",
+        "impact_time_window": "T+0~T+5（本周内）",
+        "limit_up_down_risk": "可能触发涨停（前提：绿的谐波被确认已进入特斯拉供应链采购名单）",
+        "reason": "特斯拉Optimus量产在即，人形机器人行业从0到1的关键催化剂。谐波减速器作为核心关节，市场需求面临指数级增长。绿的谐波作为国产谐波减速器冠军，直接受益于行业贝塔。该信息是今日盘中最重要的板块情绪支点。"
+      },
+      {
+        "rank": 5,
+        "title": "绿的谐波(688017)：受益于具身智能浪潮 公司收入业绩高增 - 富途牛牛",
+        "source": "富途牛牛",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-08 11:43:58",
+        "fetched_at": "2026-05-10 21:09",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于5月8日，为机构在当日大涨后的跟进报告，时效性强。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "强化中线逻辑，对短线脉冲有限。",
+        "impact_time_window": "中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "机构报告并非短线趋势的主要驱动，但作为研究背书，巩固了中长期看多逻辑（具身智能+业绩改善），能有效将短线获利盘转化为中线持股盘。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "T2业绩高增（净利+121%），稀缺的盈利型机器人标的，中线基石稳固（新闻7）",
+        "T1融资盘创纪录买入（1.33亿），高风险偏好资金确认看多，浮筹兑现压力被承接（新闻11）",
+        "T1产业贝塔驱动：特斯拉人形机器人量产在即，谐波减速器赛道迎来规模化契机（新闻10）",
+        "股价创历史新高（266元）后未现大幅回撤，技术面呈现突破形态（新闻1）"
+      ],
+      "negative_factors": [
+        "T2主力资金5月6日仍有3093万净卖出，显示机构拉高兑现行为（新闻9）",
+        "T1/T2大量股价拉涨复盘新闻，若后续无新催化剂，容易形成情绪透支（新闻1/5/6/12/13）"
+      ],
+      "neutral_factors": [
+        "股东会资料（新闻3）属常规治理事项，无实质冲击力",
+        "社交媒体围观热帖（新闻4）显示高热度高关注度，极易引发盘中波动，属中性"
+      ],
+      "expired_factors": [
+        "春晚展示旧闻（新闻19，4月14日）：已完全透支消化，不产生新冲击，计入T4",
+        "2025年报浅析（新闻20，4月22日）：年报行情的时效性已过，数据老已，不计入评分"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "融资余额刷新与资金态度确认",
+          "特斯拉人形机器人量产概念发酵",
+          "5月8日创新高后盘中博弈惯性"
+        ],
+        "signal": "偏多信号，参考涨幅+3%~+8%。需防止冲高回落。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "一季报/中报预告能否证实121%净利高增的延续性",
+          "特斯拉5月供应商大会是否明确华企份额",
+          "行业同向大票（如五洲新春）能否继续连扳带动板块效应"
+        ],
+        "signal": "偏多信号，若业绩拐点确认且产业化信息落地，参考涨幅可能+10%以上；若预期落空，则转向震荡阴跌。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "具身智能与国产机器人渗透率政策（T3阶段格局）",
+          "春晚等品牌曝光（已过期，仅作背景）"
+        ],
+        "signal": "强结构性利好信号，但幅度不确定性高，高度依赖于国内减速器替代率与整机厂量产进度。"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "高位筹码兑现风险",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "由于5月8日单日涨幅巨大，若次日冲高未果且主力大幅流出，短线博弈盘和获利盘可能造成急跌。"
+        },
+        {
+          "risk": "催化剂证伪风险",
+          "signal": "强烈看空（短期）",
+          "potential_impact_pct": 15,
+          "trigger_condition": "若公司明确澄清未进入特斯拉供应链或相关人形机器人业务占比极低，支撑本次大涨的产业逻辑将崩塌。"
+        },
+        {
+          "risk": "大盘环境回调风险",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "指数系统性走弱时，题材股补跌惯性大。"
+        }
+      ],
+      "tail_risk": "极端情况：若出现全国范围内对AI/机器人行业的阶段性强监管降温政策（类似之前的教培或互联网金融指导意见），可能导致估值逻辑断层，参考跌幅可能达-30%以上。但当前概率极低。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前股价已大幅兑现业绩增量与机器人行业贝塔。虽T1融资盘承接有力且产业热度高涨，但T1最前沿的驱动（特斯拉量产）尚处预期炒作阶段，且5月8日大涨已集中释放利好。近期无强力新增买点信号，短线追高风险大于机会。建议观望，等待股价回踩均线或出现实体性大订单后的右侧确认。",
+      "entry_strategy": "若属持仓，则持续持有，以上升趋势5日线作为移动止盈线。若属空仓，建议在5日线回调不破且缩量企稳时，结合机器人产业官宣进展，小仓位介入试盘。切勿在方向不明朗时贸然重仓追高。",
+      "position_size": "持仓者建议5-6成仓持有，剩下的现金做T或防范黑天鹅；空仓者先行观察，若出现确定性回踩信号，可先建1-2成仓，止损位设于前期高点（266元）回撤8%的位置。",
+      "key_watch_points": [
+        "绿的谐波官方渠道对\"进入特斯拉产业链\"传闻是否发布任何澄清或确认公告",
+        "后续主力资金能否持续净流入，尤其是融资融券数据的每日追踪",
+        "特斯拉官方在5月将有机器人量产说明会，其中核心供应商名单将是关键引爆点",
+        "大盘能否稳住3200点以上为题材股提供活跃温床"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 21:09:44",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 22 Ap"
+    }
+  }
+}

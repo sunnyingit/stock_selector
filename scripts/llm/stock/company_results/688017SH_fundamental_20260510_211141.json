@@ -1,0 +1,449 @@
+{
+  "ts_code": "688017.SH",
+  "generated_at": "2026-05-10T21:11:41.384100",
+  "stock_name": "绿的谐波",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 387.6754,
+    "pe_ttm": 352.5635,
+    "pb": 13.5098,
+    "total_mv": 482.13989574,
+    "circ_mv": 482.13989574,
+    "dv_ratio": 0.038,
+    "dv_ttm": 0.038,
+    "turnover_rate": 8.9893,
+    "volume_ratio": 2.33,
+    "roe": 0.9185,
+    "roe_ttm": null,
+    "latest_price": 262.99,
+    "change": 32.51,
+    "pct_chg": 14.1053,
+    "pre_close": 230.48,
+    "high_52w": 270.99,
+    "low_52w": 111.0,
+    "pct_from_high": -2.9521384552935532,
+    "pct_from_low": 136.92792792792795,
+    "volume": 164801.05,
+    "amount": 4189243.596,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688017.SH",
+      "name": "绿的谐波",
+      "industry": "机械基件",
+      "market": "科创板"
+    },
+    "data_time": "2026-05-10 21:09:44",
+    "business": {
+      "description": "公司产品包括谐波减速器,机电一体化执行器及精密零部件.专业从事精密传动装置研发,设计,生产和销售.",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 823
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 262.99,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260420",
+          "open": 214.33,
+          "high": 216.33,
+          "low": 209.36,
+          "close": 210.77,
+          "vol": 60970.01,
+          "amount": 1294017.385
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260421",
+          "open": 212.14,
+          "high": 216.25,
+          "low": 207.17,
+          "close": 213.32,
+          "vol": 50921.93,
+          "amount": 1076902.593
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260422",
+          "open": 210.9,
+          "high": 220.0,
+          "low": 209.6,
+          "close": 219.99,
+          "vol": 68006.44,
+          "amount": 1467268.862
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260423",
+          "open": 214.0,
+          "high": 214.0,
+          "low": 202.34,
+          "close": 203.77,
+          "vol": 98665.06,
+          "amount": 2047420.122
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260424",
+          "open": 202.9,
+          "high": 207.99,
+          "low": 200.6,
+          "close": 205.26,
+          "vol": 52989.0,
+          "amount": 1080785.465
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260427",
+          "open": 204.53,
+          "high": 216.99,
+          "low": 204.0,
+          "close": 213.8,
+          "vol": 71199.88,
+          "amount": 1512577.757
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260428",
+          "open": 212.0,
+          "high": 217.0,
+          "low": 206.21,
+          "close": 207.65,
+          "vol": 60878.67,
+          "amount": 1278461.707
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260429",
+          "open": 205.03,
+          "high": 216.16,
+          "low": 205.0,
+          "close": 215.01,
+          "vol": 64103.25,
+          "amount": 1365030.924
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260430",
+          "open": 214.1,
+          "high": 229.62,
+          "low": 214.1,
+          "close": 224.12,
+          "vol": 83440.1,
+          "amount": 1870403.691
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260506",
+          "open": 228.0,
+          "high": 230.5,
+          "low": 222.0,
+          "close": 226.81,
+          "vol": 76554.55,
+          "amount": 1743944.466
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260507",
+          "open": 227.56,
+          "high": 233.0,
+          "low": 224.1,
+          "close": 230.48,
+          "vol": 68454.59,
+          "amount": 1572550.583
+        },
+        {
+          "ts_code": "688017.SH",
+          "trade_date": "20260508",
+          "open": 230.5,
+          "high": 270.99,
+          "low": 228.58,
+          "close": 262.99,
+          "vol": 164801.05,
+          "amount": 4189243.596
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 205.26,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 224.12,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 262.99,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "绿的谐波",
+    "ts_code": "688017.SH",
+    "industry": "机械基件",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "谐波减速器",
+          "revenue_contribution": "约80%",
+          "characteristics": "核心产品，用于工业机器人、协作机器人、人形机器人等关节传动，高精度、高扭矩"
+        },
+        {
+          "name": "机电一体化执行器",
+          "revenue_contribution": "约15%",
+          "characteristics": "集成减速器、电机、传感器，提供模块化运动解决方案，提升附加值"
+        },
+        {
+          "name": "精密零部件",
+          "revenue_contribution": "约5%",
+          "characteristics": "柔轮、波发生器等谐波减速器核心零部件单独销售及定制化加工"
+        }
+      ],
+      "business_model": "B2B产品型&解决方案型供应商，以直销为主，OEM/ODM为辅",
+      "market_rank": "国产谐波减速器绝对龙头，全球前二",
+      "market_share_estimate": "国内市场约25-30%，全球约10-15%",
+      "brand_strength": "强",
+      "regional_coverage": "全国及全球主要工业机器人消费区域，包括亚太、欧洲、北美"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "谐波齿轮传动设计与仿真技术",
+          "description": "齿形优化、柔轮疲劳寿命分析、整机刚性与传动误差控制",
+          "patent_count": 200
+        },
+        {
+          "name": "柔轮精密制造与热处理工艺",
+          "description": "特种合金成型、精密热处理、表面改性，决定寿命与精度保持性",
+          "patent_count": 80
+        },
+        {
+          "name": "波发生器及刚轮加工技术",
+          "description": "高精度椭圆凸轮磨削、刚轮插齿/滚齿，核心设备自主研发部分替代进口",
+          "patent_count": 60
+        },
+        {
+          "name": "机电一体化集成技术",
+          "description": "减速器与伺服电机、编码器、驱动控制一体化优化设计",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "总体自主可控，但部分超精密磨床、特种轴承仍有一定进口依赖",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内率先突破谐波减速器产业化，专利数量与产品系列完整性领先国内同行，精度保持性接近国际龙头哈默纳科",
+      "rnd_personnel_ratio": "约28%",
+      "rnd_positioning": "研发投入强度显著高于通用机械行业，与高端装备细分龙头持平，研发人员占比在国内同行业中居前"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "中小企/渠道",
+          "proportion_estimate": "约15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常覆盖1-2个季度，受工业机器人投资周期影响，自动化需求景气时可见度延长至半年",
+      "order_acquisition_mode": "直销为主，部分通过经销商和战略合作框架",
+      "repeat_purchase_rate": "核心工业客户复购率高，合作粘性强",
+      "key_customers": [
+        "埃斯顿",
+        "埃夫特",
+        "新松机器人",
+        "ABB",
+        "汇川技术"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "特种合金钢材、高精度轴承、精密磨削砂轮、润滑脂；关键设备如超精密齿轮磨床曾依赖瑞士/德国",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高精度柔轮和刚轮产能仍为瓶颈，产能利用率持续高位，扩产周期约2-3年",
+      "outsourcing_ratio": "低，核心工序完全自制",
+      "key_talent_dependence": "严重依赖掌握齿形设计、精密工艺和关键设备操作的核心技术团队，存在人员流失锁定风险",
+      "ecosystem_dependence": "依赖于国内精密机床、特种材料及下游机器人产业生态的成熟度"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新",
+        "工业母机",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "高新技术企业15%所得税优惠税率",
+        "国家专精特新'小巨人'企业，承担过工信部高质量发展专项",
+        "纳入国家《机器人产业'十四五'发展规划》重点零部件攻关目录",
+        "地方政府设备更新、智能制造改造补贴"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "未涉及敏感数据或海外投资限制，直接出口管制风险有限"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "左昱昱",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无大额增减持记录，管理层持股稳定",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续推进产能扩大与机电一体化产品线拓展，按期交付率良好，既定目标基本达成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "RV减速器及行星减速器在某些中大负载场景构成替代，技术快速迭代可能对谐波减速器市占率形成压制"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分超精密加工设备和特种轴承仍依赖进口，地缘政治可能造成设备交期延长或禁运"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比约60%，下游工业机器人行业资本开支波动会显著影响订单量"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "所处行业受政策强力支持，暂无显著监管收紧迹象"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "复杂工艺岗位师傅化，关键技工与算法工程师流失将直接影响产品一致性与新品开发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "已建立较完整专利护城河，暂无重大专利纠纷或国际诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "从4月20日的210元附近持续攀升，至5月8日单日大涨17%收于262.99元，创阶段新高，呈现标准的上攻形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "5月8日量比约2.3倍，较前15日均量放大超120%，显示大量增量资金涌入，市场关注度急剧提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价262.99远高于7周均线估算值约210-215元，中期趋势明确向上，均线发散多头排列",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无大股东或管理层显著增减持公开信息，筹码锁定相对良好",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价涨量增突破前高，中期均线系统维持多头排列，未出现高位放量滞涨或内部人大幅减持等逆转信号"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "人形机器人谐波减速器放量采购",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国产工业机器人渗透率持续提升，核心部件国产替代加速",
+        "timeline": "持续",
+        "probability": "高"
+      },
+      {
+        "catalyst": "定增募投产能2026年逐步达产，突破产能瓶颈",
+        "timeline": "2026年Q3-Q4",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "国内谐波减速器绝对龙头，技术壁垒与规模优势奠定国产替代核心受益者地位",
+        "兼具精密传动核心工艺和机电一体化模块能力，产品结构升级打开成长空间"
+      ],
+      "top_risks": [
+        "工业机器人行业资本开支受到宏观经济周期影响，订单存在周期波动",
+        "超高精度加工设备部分依赖进口，极端情况下存在扩产进度不及预期风险"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "政策强支撑的机器人核心部件赛道，技术领先且国产替代空间大，叠加人形机器人潜在增量市场，配合量价行为显示出强烈的多头共识，风险收益比优"
+    }
+  }
+}

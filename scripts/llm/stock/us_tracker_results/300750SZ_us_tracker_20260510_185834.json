@@ -1,0 +1,141 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T18:58:34.396105",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "300750.SZ",
+    "stock_name": "宁德时代",
+    "industry": "电气设备",
+    "sub_sector": "锂电池/动力电池",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "锂电池/动力电池",
+      "us_search_scope": "在美股中搜索新能源汽车产业链（整车、电池、电池材料、储能、电动化相关科技）标的。",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "AAPL",
+        "MSFT",
+        "AMZN",
+        "GOOGL"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "特斯拉是宁德时代锂电池最核心的客户之一，双方有长期供货协议，特斯拉车型（Model 3/Y等）的大规模量产直接影响宁德时代的电池订单量和营收。特斯拉的销量、财报及股价对宁德时代的市场预期和估值有强联动效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业龙头（储能/电气设备）",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv是数据中心和储能基础设施的关键电气设备供应商，与宁德时代的储能业务（大储能、工商业储能）处于同一产业链，都属于能源转型和电气化核心环节。Vertiv的业绩和股价反映了储能/电气设备景气度，间接影响宁德时代储能板块的估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "英伟达作为全球科技和AI龙头，其股价和业绩趋势影响整个市场风险偏好和科技成长股估值中枢。宁德时代作为创业板权重股和成长股代表，其估值在一定程度上受市场整体风险偏好影响，但两者无直接业务关联。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，波动较大，累计微跌。",
+        "underlying_driver": "市场对特斯拉季度交付量预期变化、宏观利率预期波动、以及马斯克相关言论扰动。",
+        "transmission_path": "特斯拉作为核心客户，其股价波动反映市场对其销量的预期，进而影响市场对宁德时代电池出货量的预期，形成估值传导。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉走势疲弱，可能引发市场对宁德时代订单的担忧，短期情绪偏负面。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "连续两日上涨后小幅回调，整体偏强。",
+        "underlying_driver": "财报业绩超预期或行业景气度持续改善，AI数据中心建设需求拉动。",
+        "transmission_path": "Vertiv作为电气设备/储能行业成功对标，其股价走强映射上游景气度，提振市场对宁德时代储能业务的信心。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "Vertiv的强势表现部分对冲特斯拉带来的负面情绪，但对宁德时代的直接影响弱于特斯拉。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先跌后涨再跌，整体窄幅震荡。",
+        "underlying_driver": "市场对AI资本开支预期的微调及宏观经济数据影响。",
+        "transmission_path": "英伟达走势代表市场风险偏好。其窄幅震荡对宁德时代情绪影响偏中性。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "市场风险偏好无显著变化，对该A股影响可忽略。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -1,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宁德时代2026年Q1营收增速稳健（+1291亿人民币），净利润高增（+207亿人民币），基本面强劲。公司技术优势（麒麟电池、钠离子电池）和全球市场份额领先，具备独立于美股波动的行情能力。",
+      "offsetting_factor": "有，宁德时代基本面强劲、业绩独立、内资主导，可部分对冲特斯拉带来的负面情绪。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年Q2交付量公告",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付量超预期，将显著提振市场对宁德时代的订单预期，股价正面；若不及预期，则负面。",
+        "action_signal": "关注交付量数据发布，若超预期可加仓，反之减仓。"
+      },
+      {
+        "us_code": "VRT",
+        "event": "Vertiv 2026年Q2财报",
+        "expected_date": "2026-07-25",
+        "potential_impact": "若Vertiv业绩持续超预期，将强化储能赛道景气度，对宁德时代储能板块构成利好。",
+        "action_signal": "财报发布后，若Vertiv股价上涨，可关注宁德时代储能业务相关公告。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若特斯拉股价连续大幅下跌（例如跌破20日线或重要技术位），可能引发市场对产业链的悲观预期，拖累宁德时代。",
+        "trigger_level": "特斯拉股价低于20日均线（约390美元），且持续加速下跌。",
+        "suggested_action": "适当减仓，等待股价企稳。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "特斯拉自研4680电池或引入其他电池供应商可能削弱宁德时代份额。",
+        "trigger_level": "特斯拉公开宣布与竞争对手（如松下、LG）签订新的长协。",
+        "suggested_action": "密切关注消息面，若出现实质性转移则减仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射（特斯拉）方向偏空，但宁德时代自身业绩强劲，具备独立行情能力。短期多空交织，宜观望等待更明确信号。",
+      "entry_signal": "特斯拉股价企稳反弹，且宁德时代股价未跟随下跌，或能在A股形成独立上涨趋势。",
+      "exit_signal": "宁德时代股价跌破近期支撑位（如60日均线），或特斯拉股价持续创出新低。",
+      "key_watch_level": "重点关注特斯拉股价能否站稳400美元，以及宁德时代是否出现放量突破近期高点。"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "宁德时代强基本面可对抗特斯拉带来的短期负面情绪，但不宜追高。持有观察，等待明确方向。",
+      "position_advice": "维持现有仓位，不加仓不减仓。",
+      "stop_loss_signal": "宁德时代股价跌破60日均线（约180元）或特斯拉股价跌破380美元。",
+      "take_profit_signal": "宁德时代创出历史新高或特斯拉股价连续站上400美元并放量上涨。"
+    }
+  }
+}

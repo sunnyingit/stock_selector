@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 from flask import Flask, jsonify, request, send_file, send_from_directory
 
 # ── 路径：scripts/llm/api/ → scripts/ ────────────────────────────────────────
@@ -28,6 +29,8 @@ from llm.stock.money_flow_analysis import RESULTS_DIR, analyze_moneyflow_ai     
 from llm.stock.financial_analysis import RESULTS_DIR as FIN_RESULTS_DIR, analyze_financial_ai  # noqa: E402
 from llm.stock.news_analysis import RESULTS_DIR as NEWS_RESULTS_DIR, analyze_news_ai           # noqa: E402
 from llm.stock.industry_analysis import RESULTS_DIR as IND_RESULTS_DIR, analyze_industry_ai    # noqa: E402
+from llm.stock.base_analysis import RESULTS_DIR as BASE_RESULTS_DIR, analyze_company_fundamental  # noqa: E402
+from llm.stock.us_tracker import RESULTS_DIR as US_RESULTS_DIR, analyze_us_mapping_ai           # noqa: E402
 
 _STOCK_LIST_PATH = os.path.join(_SCRIPTS_DIR, "stock_picker", "a_stock_list_basic.json")
 _APP_DIR = os.path.join(_SCRIPTS_DIR, "app")
@@ -191,8 +194,11 @@ def list_cache():
     return jsonify({"count": len(items), "files": items})
 
 
-def _latest_financial_cache(ts_code: str) -> tuple[dict, str] | None:
-    """读取该股票最新的财务分析缓存文件，返回 (ai_analysis, cache_file_name)"""
+_FIN_CACHE_TTL = 6 * 3600  # 财务分析缓存有效期：6小时
+
+
+def _latest_financial_cache(ts_code: str) -> tuple[dict, str, float] | None:
+    """返回 (ai_analysis, filename, age_seconds)，文件不存在时返回 None。"""
     code = ts_code.replace(".", "")
     files = sorted(
         glob.glob(os.path.join(FIN_RESULTS_DIR, f"{code}_ai_financial_*.json")),
@@ -200,9 +206,11 @@ def _latest_financial_cache(ts_code: str) -> tuple[dict, str] | None:
     )
     if not files:
         return None
-    with open(files[0], "r", encoding="utf-8") as f:
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
-    return data.get("ai_analysis", data), os.path.basename(files[0])
+    return data.get("ai_analysis", data), os.path.basename(filepath), age
 
 
 @app.route("/api/financial", methods=["GET", "POST"])
@@ -225,6 +233,21 @@ def financial():
 
     current_price = float(price) if price else None
 
+    # 优先返回 6 小时内的缓存
+    cache = _latest_financial_cache(ts_code)
+    if cache:
+        cached_result, cache_file, age = cache
+        if age < _FIN_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": cached_result,
+            })
+
+    # 缓存过期或不存在，调用实时分析
     try:
         result = analyze_financial_ai(ts_code, current_price=current_price, print_report=False)
         return jsonify({
@@ -234,16 +257,17 @@ def financial():
             "data": result,
         })
     except Exception as exc:
-        cache = _latest_financial_cache(ts_code)
+        # 实时调用失败，降级到任意旧缓存
         if cache:
-            ai_result, cache_file = cache
+            cached_result, cache_file, age = cache
             return jsonify({
                 "status": "cached",
                 "source": "cache",
                 "ts_code": ts_code,
                 "cache_file": cache_file,
+                "cache_age_seconds": int(age),
                 "live_error": str(exc),
-                "data": ai_result,
+                "data": cached_result,
             })
         return jsonify({
             "status": "error",
@@ -252,8 +276,11 @@ def financial():
         }), 500
 
 
-def _latest_news_cache(ts_code: str, stock_name: str) -> tuple[dict, str] | None:
-    """读取该股票最新的新闻分析缓存文件，返回 (ai_analysis, cache_file_name)"""
+_NEWS_CACHE_TTL = 5 * 60  # 新闻分析缓存有效期：5分钟
+
+
+def _latest_news_cache(ts_code: str, stock_name: str) -> tuple[dict, str, float] | None:
+    """返回 (ai_analysis, filename, age_seconds)，文件不存在时返回 None。"""
     code = ts_code.replace(".", "") if ts_code else stock_name
     files = sorted(
         glob.glob(os.path.join(NEWS_RESULTS_DIR, f"{code}_news_analysis_*.json")),
@@ -261,9 +288,11 @@ def _latest_news_cache(ts_code: str, stock_name: str) -> tuple[dict, str] | None
     )
     if not files:
         return None
-    with open(files[0], "r", encoding="utf-8") as f:
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
-    return data.get("ai_analysis", data), os.path.basename(files[0])
+    return data.get("ai_analysis", data), os.path.basename(filepath), age
 
 
 @app.route("/api/news", methods=["GET", "POST"])
@@ -285,6 +314,22 @@ def news():
     _load_stock_map()
     stock_name = _name_map.get(ts_code) or ts_code.split(".")[0]
 
+    # 优先返回 5 分钟内的缓存
+    cache = _latest_news_cache(ts_code, stock_name)
+    if cache:
+        cached_result, cache_file, age = cache
+        if age < _NEWS_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "stock_name": stock_name,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": cached_result,
+            })
+
+    # 缓存过期或不存在，调用实时分析
     try:
         result = analyze_news_ai(ts_code=ts_code, stock_name=stock_name)
         return jsonify({
@@ -295,17 +340,18 @@ def news():
             "data": result,
         })
     except Exception as exc:
-        cache = _latest_news_cache(ts_code, stock_name)
+        # 实时调用失败，降级到任意旧缓存
         if cache:
-            ai_result, cache_file = cache
+            cached_result, cache_file, age = cache
             return jsonify({
                 "status": "cached",
                 "source": "cache",
                 "ts_code": ts_code,
                 "stock_name": stock_name,
                 "cache_file": cache_file,
+                "cache_age_seconds": int(age),
                 "live_error": str(exc),
-                "data": ai_result,
+                "data": cached_result,
             })
         return jsonify({
             "status": "error",
@@ -314,7 +360,11 @@ def news():
         }), 500
 
 
-def _latest_industry_cache(ts_code: str) -> tuple[dict, str] | None:
+_IND_CACHE_TTL = 1 * 3600  # 行业分析缓存有效期：1小时
+
+
+def _latest_industry_cache(ts_code: str) -> tuple[dict, str, float] | None:
+    """返回 (ai_analysis, filename, age_seconds)，文件不存在时返回 None。"""
     code = ts_code.replace(".", "")
     files = sorted(
         glob.glob(os.path.join(IND_RESULTS_DIR, f"{code}_industry_*.json")),
@@ -322,9 +372,11 @@ def _latest_industry_cache(ts_code: str) -> tuple[dict, str] | None:
     )
     if not files:
         return None
-    with open(files[0], "r", encoding="utf-8") as f:
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
-    return data.get("ai_analysis", data), os.path.basename(files[0])
+    return data.get("ai_analysis", data), os.path.basename(filepath), age
 
 
 @app.route("/api/industry", methods=["GET", "POST"])
@@ -347,6 +399,21 @@ def industry():
 
     current_price = float(price) if price else None
 
+    # 优先返回 1 小时内的缓存
+    cache = _latest_industry_cache(ts_code)
+    if cache:
+        cached_result, cache_file, age = cache
+        if age < _IND_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": cached_result,
+            })
+
+    # 缓存过期或不存在，调用实时分析
     try:
         result = analyze_industry_ai(ts_code, current_price=current_price)
         return jsonify({
@@ -356,16 +423,183 @@ def industry():
             "data": result,
         })
     except Exception as exc:
-        cache = _latest_industry_cache(ts_code)
+        # 实时调用失败，降级到任意旧缓存
         if cache:
-            ai_result, cache_file = cache
+            cached_result, cache_file, age = cache
             return jsonify({
                 "status": "cached",
                 "source": "cache",
                 "ts_code": ts_code,
                 "cache_file": cache_file,
+                "cache_age_seconds": int(age),
                 "live_error": str(exc),
-                "data": ai_result,
+                "data": cached_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+_FUND_CACHE_TTL = 2 * 3600  # 基本面缓存有效期：2小时
+
+
+def _latest_base_cache(ts_code: str) -> tuple[dict, str, float] | None:
+    """返回 (result_dict, filename, age_seconds)，文件不存在时返回 None。"""
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(BASE_RESULTS_DIR, f"{code}_fundamental_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    result = {
+        "stock_info": data.get("stock_info") or {"ts_code": ts_code},
+        "comprehensive_data": data.get("comprehensive_data", {}),
+        "valuation_metrics": data.get("valuation_metrics", {}),
+        "ai_analysis": data.get("ai_analysis", data),
+    }
+    return result, os.path.basename(filepath), age
+
+
+@app.route("/api/fundamental", methods=["GET", "POST"])
+def fundamental():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    # 优先返回 2 小时内的缓存，避免重复调用 LLM
+    cache = _latest_base_cache(ts_code)
+    if cache:
+        cached_result, cache_file, age = cache
+        if age < _FUND_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": cached_result,
+            })
+
+    # 缓存过期或不存在，调用实时分析
+    try:
+        result = analyze_company_fundamental(ts_code)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "data": result,
+        })
+    except Exception as exc:
+        # 实时调用失败，降级到任意版本的缓存（即使已过期）
+        if cache:
+            cached_result, cache_file, age = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "live_error": str(exc),
+                "data": cached_result,
+            })
+        return jsonify({
+            "status": "error",
+            "ts_code": ts_code,
+            "error": str(exc),
+        }), 500
+
+
+_US_CACHE_TTL = 1 * 3600  # 美股跟踪缓存有效期：1小时
+
+
+def _latest_us_cache(ts_code: str) -> tuple[dict, str, float] | None:
+    """返回 (ai_analysis, filename, age_seconds)，文件不存在时返回 None。"""
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(US_RESULTS_DIR, f"{code}_us_tracker_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return None
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data.get("ai_analysis", data), os.path.basename(filepath), age
+
+
+@app.route("/api/ustracker", methods=["GET", "POST"])
+def ustracker():
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        query = body.get("q") or body.get("code") or body.get("name", "")
+        price = body.get("price") or body.get("current_price")
+    else:
+        query = request.args.get("q") or request.args.get("code") or request.args.get("name", "")
+        price = request.args.get("price") or request.args.get("current_price")
+
+    query = (query or "").strip()
+    if not query:
+        return jsonify({"error": "缺少参数，请传入 q=股票名称或代码"}), 400
+
+    ts_code = _resolve(query)
+    if not ts_code:
+        return jsonify({"error": f"未找到股票: {query}"}), 404
+
+    current_price = float(price) if price else None
+
+    # 优先返回 1 小时内的缓存
+    cache = _latest_us_cache(ts_code)
+    if cache:
+        cached_result, cache_file, age = cache
+        if age < _US_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": cached_result,
+            })
+
+    # 缓存过期或不存在，调用实时分析
+    try:
+        result = analyze_us_mapping_ai(ts_code, current_price=current_price)
+        return jsonify({
+            "status": "ok",
+            "source": "live",
+            "ts_code": ts_code,
+            "data": result,
+        })
+    except Exception as exc:
+        # 实时调用失败，降级到任意旧缓存
+        if cache:
+            cached_result, cache_file, age = cache
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "live_error": str(exc),
+                "data": cached_result,
             })
         return jsonify({
             "status": "error",
@@ -382,5 +616,7 @@ if __name__ == "__main__":
     print(f"   财务分析:   http://localhost:8080/api/financial?q=宁德时代")
     print(f"   新闻分析:   http://localhost:8080/api/news?q=宁德时代")
     print(f"   行业分析:   http://localhost:8080/api/industry?q=宁德时代")
+    print(f"   公司基本面: http://localhost:8080/api/fundamental?q=宁德时代")
+    print(f"   美股跟踪:   http://localhost:8080/api/ustracker?q=宁德时代")
     print(f"   缓存目录:   {RESULTS_DIR}")
     app.run(host="0.0.0.0", port=8080, debug=False)

@@ -1,0 +1,119 @@
+{
+  "ts_code": "002011.SZ",
+  "generated_at": "2026-05-10T18:14:03.981133",
+  "stock_name": "盾安环境",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002011.SZ",
+    "stock_name": "盾安环境",
+    "industry": "家用电器",
+    "sub_sector": "制冷配件/热管理",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "制冷配件/热管理",
+      "us_search_scope": "在美股中搜索与制冷系统、热管理、暖通空调（HVAC）产业链直接相关的标的，包括特种制冷（如数据中心冷却）、新能源车热管理等细分环节。",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA（虽为新能源车龙头，但制冷/热管理非其主营核心，属于广义供应链，而非行业直接对标或核心客户关系；其自身走势对盾安传导复杂，需谨慎使用，不宜作为主要映射）",
+        "NVDA（AI芯片用于数据中心，但盾安作为制冷配件商的价值在于硬件散热方案，NVDA走势更多反映AI产业整体景气，属于产业链前端情绪映射，强度较低）",
+        "VRT（Vertiv是温控与数字基础设施解决方案商，与盾安无直接竞争或客户关系，但同属于数据中心散热产业链，映射强度中等偏弱）"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 7,
+        "relationship_detail": "盾安环境作为新能源车热管理核心供应商，为特斯拉提供电子膨胀阀等关键零部件。特斯拉产销与热管理系统需求直接影响盾安订单量，是核心终端客户映射。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射（产业链前端）",
+        "mapping_strength": 5,
+        "relationship_detail": "NVDA作为AI算力龙头，其芯片功耗巨大，驱动数据中心散热需求爆发。盾安环境布局数据中心液冷散热市场（如冷板式液冷），NVDA的景气度可反映下游散热投资意愿，属于产业链前端景气映射。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "mapping_type": "行业龙头（竞争/竞合）",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv是数据中心温控和数字基础设施解决方案的全球龙头，与盾安在数据中心液冷、精密空调等细分领域存在一定竞争与合作（盾安为上游组件商）。Vertiv的订单景气度和技术路线对盾安在数据中心热管理业务有直接参考意义。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，日内振幅较大，整体呈震荡微跌格局",
+        "underlying_driver": "市场对特斯拉一季报毛利压力及交付量增速放缓的担忧，叠加宏观利率预期波动",
+        "transmission_path": "特斯拉产销增速放缓→热管理订单预期减弱→盾安新能源车热管理业务增速预期下调→市场情绪传导至A股",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "特斯拉作为核心客户，其股价下跌反映市场对其基本面前景悲观，可能压制盾安新能源车热管理业务的估值预期，传导力度中等但方向明确负向。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "冲高回落，波动幅度较小，走势趋于震荡",
+        "underlying_driver": "AI芯片需求长期强劲，但短期受获利回吐与宏观数据扰动",
+        "transmission_path": "AI算力投资长期趋势不变→数据中心散热需求持续增长→盾安液冷业务长期预期未受损→短期波动对A股情绪影响有限",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA短期波动不大，且数据中心散热并非盾安主要收入来源（仍在拓展期），映射强度较低，影响趋于中性。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步走高，累计涨幅明显，走势强于大盘",
+        "underlying_driver": "市场对数据中心基础设施建设（包括温控）在AI浪潮下持续扩张的乐观预期，业绩指引超预期",
+        "transmission_path": "VRT作为温控龙头股价上涨→反映数据中心散热赛道高景气→盾安环境作为该赛道上游组件/方案提供者受益→正向情绪传导至A股",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT与盾安在数据中心热管理领域高度相关，其上涨明确强化了市场对散热赛道的信心，对盾安形成正向映射，传导力度中等。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TSLA（核心客户，影响最大）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "盾安环境最新一期（2026Q1）营收30.57亿、净利1.96亿，同比较强，显示热管理与制冷配件主业稳健。但市场对新能源车热管理增速存在疑虑，国内政策与行业景气形成对冲，独立行情能力一般。",
+      "offsetting_factor": "国内新能源车补贴/产业政策持续、家电以旧换新政策对传统制冷业务的支撑，可部分对冲TSLA负面情绪",
+      "non_affected_reason": null
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉5月交付数据/一季度财报电话会议纪要发布",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若交付/业绩超预期，将显著正面影响盾安热管理订单预期；反之则压制",
+        "action_signal": "关注财报前一周盾安股价，若提前下行可视为悲观预期反映，可考虑逢低布局"
+      },
+      {
+        "us_code": "VRT",
+        "event": "维谛技术（Vertiv）季度财报及数据中心订单更新",
+        "expected_date": "2026-06-01",
+        "potential_impact": "VRT订单强劲可强化盾安液冷业务估值，反之则削弱",
+        "action_signal": "若VRT财报前后持续上涨，可作为盾安液冷业务的买入确认信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "TSLA若因宏观因素或竞争加剧持续下跌，可能拖累盾安新能源车热管理板块估值",
+        "trigger_level": "TSLA跌破390美元（约20日均线支撑）",
+        "suggested_action": "减仓或暂避，等待TSLA企稳或盾安自身独立超预期表现"
+      }
+    ]
+  }
+}

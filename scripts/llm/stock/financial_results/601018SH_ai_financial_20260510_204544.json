@@ -1,0 +1,190 @@
+{
+  "ts_code": "601018.SH",
+  "generated_at": "2026-05-10T20:45:44.631668",
+  "stock_name": "宁波港",
+  "industry": "港口",
+  "current_price": 3.76,
+  "raw_analysis_time": "2026-05-10 20:44:22",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": 14.1528,
+    "pe_ttm": 14.1659,
+    "pb": 0.8925,
+    "total_mv": 731.4850038,
+    "circ_mv": 731.4850038,
+    "dv_ratio": 3.6702,
+    "dv_ttm": 3.6702,
+    "turnover_rate": 0.3899,
+    "volume_ratio": 1.12,
+    "roe": 1.438,
+    "roe_ttm": null,
+    "latest_price": 3.76,
+    "change": 0.03,
+    "pct_chg": 0.8043,
+    "pre_close": 3.73,
+    "high_52w": 4.35,
+    "low_52w": 3.38,
+    "pct_from_high": -13.563218390804597,
+    "pct_from_low": 11.242603550295856,
+    "volume": 758619.24,
+    "amount": 284844.147,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 81.91,
+      "operate_profit_yi": 16.47,
+      "net_profit_yi": 13.12,
+      "net_profit_parent_yi": 11.7,
+      "basic_eps": 0.06,
+      "diluted_eps": 0.06
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-02",
+        "days_from_end": 92
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宁波港",
+    "ts_code": "601018.SH",
+    "industry": "港口",
+    "analysis_date": "2026-05-10",
+    "current_price": 3.76,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "估值处合理偏低区间，PB破净提供安全垫，但近期财报数据极度有限，ROE仅1.44%，盈利质量与成长性待年报完整数据验证，建议观望。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 14.17,
+        "industry_avg_pe": "12~18倍",
+        "historical_pe_range": "10~25倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前TTM市盈率14.17倍，处于港口行业历史中位水平，低于近5年中枢约16倍，但鉴于全球贸易增速放缓，该估值反映了市场对稳定现金流的合理定价。"
+      },
+      "pb_analysis": {
+        "current_pb": 0.89,
+        "pb_conclusion": "低估",
+        "pb_interpretation": "PB仅0.89倍，处于破净状态。参考港口行业重资产属性及历史PB区间0.8~2.5倍，当前估值位于底部区域。然而，ROE仅1.44%严重拖累净资产增值预期，破净更多是资产盈利能力低下的体现，需关注后续ROE能否回升至8%以上以支撑PB修复。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "因缺乏连续多期财报及前瞻性增速指引，无法精确计算PEG。从一季报数据推测，若全年维持平稳增长，PEG或在1附近。港口业务成熟期，市场通常不给予成长性溢价，PEG略高于1属合理。"
+      },
+      "dcf_logic": "港口属于典型的重资产、稳定现金流行业。虽然缺少详细的现金流报表，但基于其特许经营权和高壁垒，预计长期自由现金流稳定。内在价值核心锚点为净资产和股息率（当前3.67%）。若未来资本开支收缩，自由现金流改善，DCF估值中枢有望上移。",
+      "target_price_range": {
+        "low": 3.4,
+        "high": 4.3,
+        "basis": "基于净资产估值修复（给予0.9~1.1倍PB）及股息回报率（3%~4%）测算。考虑到港口资产壁垒及52周高低点区间，给予3.40~4.30元目标价区间。"
+      },
+      "safety_margin": "当前价格3.76元处于目标价中枢位置，距下限约9.6%空间，安全边际一般。若不考虑分红，股价弹性有限。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1总营收81.91亿元。由于缺少同比数据，无法判断增速趋势，但从绝对量看，全年营收有望维持在300亿以上规模。",
+        "net_profit": "归母净利润11.70亿元，基本每股收益0.06元。缺少去年同期对比，无法确定增长拐点是否出现。",
+        "gross_margin": "财报数据缺失，无法评估毛利率水平与趋势。港口行业毛利率通常在35%~45%区间，需等待年报详细披露。",
+        "cash_flow_quality": "现金流量表缺失，无法进行现金流与净利润含金量对比分析，这是本次分析最大盲点。",
+        "roe_trend": "实时ROE仅1.44%，可能是年化数据失真。假设全年归母净利润约45~50亿元，对应净资产约520亿元，则ROE应在8.6%~9.6%区间，较为合理。但需年报确认。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "市净率仅0.89倍，股价跌破净资产，处于绝对估值底部区域，高股息率（3.67%）提供下行保护。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "PB=0.8925，52周低点3.38元。"
+      },
+      {
+        "signal": "总市值731亿，作为全球吞吐量第一大港，具备核心资产稀缺性和地域垄断壁垒，长期经营确定性高。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "宁波舟山港货物吞吐量连续多年全球第一。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "财报数据严重缺失（无资产负债表、无现金流量表、无同比数据），无法评估应收账款、商誉、负债率等核心风险指标，信息不对称风险极高。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "仅提供2026Q1利润表简表，且缺失毛利率等关键分项。"
+      },
+      {
+        "signal": "实时ROE仅1.44%异常偏低，若数据真实反映年化盈利能力，则表明资产回报率极低，难以支撑股价上涨。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "ROE=1.438，远低于港口行业平均6%~8%的水平。"
+      },
+      {
+        "signal": "换手率仅0.39%，交投清淡，若缺乏业绩催化，股价可能长期横盘，资金使用效率低。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "turnover_rate=0.3899。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "盈利能力评分：10分。单季营收81.91亿规模尚可，但缺少毛利、净利同比增速及核心利润率数据，无法全面评估盈利能力。",
+        "growth": "成长性评分：10分。仅有一期一季报数据，无历史可比数据，无法判断营收及利润的成长趋势，存在较大不确定性。",
+        "cash_flow": "现金流质量评分：10分。现金流量表数据完全缺失，无法评估利润含金量及自由现金流状况，此为重大信息缺陷。",
+        "balance_sheet": "资产负债表健康度评分：15分。市净率0.89倍，处于破净状态。虽无负债数据，但重资产港口公司通常负债率不低，在利润缺失的情况下，需警惕财务杠杆风险。"
+      },
+      "conclusion": "财务数据完整度极低，仅凭一季报营收和净利润难以做出可靠的财务质量判断。建议等待2025年年报及2026年中报完整数据后再行评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "净资产收益率（ROE）是否回升至8%以上",
+        "current_value": "1.44%",
+        "threshold": "8%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流与净利润比率是否大于1",
+        "current_value": "数据缺失",
+        "threshold": "> 1",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "资产负债率是否控制在40%以内",
+        "current_value": "数据缺失",
+        "threshold": "40%",
+        "direction": "不能跌破（注：此处应为不能超过40%）"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值（PE 14倍，PB 0.89倍）具备一定安全边际，股息率尚可。但本次分析中核心财务数据严重缺失，无法评估利润真实性、现金流健康度及负债风险。不建议在信息不全的情况下贸然重仓。",
+      "position_advice": "已持仓者可继续持有等待年报披露，股息再投资；未持仓者建议等待2025年年报披露完毕（预计2026年4月前后），确认ROE、经营现金流及负债率正常后再考虑建仓。",
+      "stop_loss": "若2025年报显示扣非净利润大幅下滑（同比降超10%）或经营现金流为负，则应考虑减仓。"
+    },
+    "risk_disclaimer": "本分析基于2026年5月8日市场数据及极度有限的2026年一季报信息。分析所涉财务指标的缺失严重降低了结论的置信度。市场有风险，历史表现不代表未来，此分析不构成任何投资建议，投资者需结合完整年报自行决策。"
+  }
+}

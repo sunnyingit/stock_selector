@@ -1,0 +1,27 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-05-10T18:04:39.239106",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "ai_analysis": {
+    "stock_name": "拓普集团",
+    "ts_code": "601689.SH",
+    "industry": "汽车配件",
+    "industry_track": "汽车零部件（NVH减震器、轻量化底盘、智能驾驶执行系统）",
+    "analysis_date": "2025-04-15",
+    "industry_overview": {
+      "market_size": "2024年全球汽车零部件市场约2.8万亿元，国内约1.2万亿元；其中轻量化底盘/智能驾驶执行系统等细分赛道快速扩容",
+      "growth_rate": "近3年行业年均增速约8%（受新能源汽车渗透率提升和智能驾驶落地加速驱动，细分赛道如热管理/线控制动增速超20%）",
+      "development_stage": "成长期",
+      "stage_rationale": "新能源汽车渗透率仍低于50%，叠加智能驾驶L3/L4加速落地，关键零部件（一体化压铸、线控制动、空气悬架等）渗透率快速提升；行业龙头份额持续集中，但新进入者仍有机会",
+      "concentration": "CR5约25%，分散竞争格局；但在轻量化底盘（一体化压铸）等细分领域CR5超50%",
+      "competition_intensity": "较激烈"
+    },
+    "cycle_positioning": {
+      "current_cycle": "上行周期",
+      "cycle_evidence": [
+        "新能源汽车渗透率持续提升（2025Q1国内渗透率约40%），带动零部件需求景气"
+      ]
+    }
+  }
+}

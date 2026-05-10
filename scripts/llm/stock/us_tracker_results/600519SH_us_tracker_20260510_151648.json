@@ -1,0 +1,128 @@
+{
+  "ts_code": "600519.SH",
+  "generated_at": "2026-05-10T15:16:48.626788",
+  "stock_name": "贵州茅台",
+  "industry": "白酒",
+  "ai_analysis": {
+    "stock_code": "600519.SH",
+    "stock_name": "贵州茅台",
+    "industry": "白酒",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "特斯拉作为全球科技与制造业龙头，其股价波动主要通过市场情绪和风险偏好影响A股整体，与茅台无直接商业或供应链关系，属于间接情绪传导。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "英伟达作为AI算力龙头，其股价波动亦主要通过市场风险偏好和科技情绪影响A股整体，与茅台无直接商业关联，传导力度弱。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "Vertiv作为数据中心基础设施提供商，与茅台无直接商业关系，美股波动对茅台影响极小。"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "宽幅震荡，先跌后涨再回落，振幅约5%",
+        "underlying_driver": "特斯拉股价受市场对电动车需求前景、宏观利率预期以及盈利节奏担忧影响，近期波动反映多空分歧。",
+        "transmission_path": "情绪传导：特斯拉作为美股重要标的，其波动影响全球风险偏好，间接作用于A股，但对茅台影响非常有限。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "特斯拉与茅台无直接产业链或商业关系，影响主要通过非常间接的情绪传导，强度极低。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅震荡，整体微跌",
+        "underlying_driver": "英伟达股价受AI行业走向、新一代芯片发布预期以及宏观利率影响，近期波动温和。",
+        "transmission_path": "情绪传导：英伟达波动通过科技和AI情绪影响A股相关板块，对白酒板块几乎无直接传导。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "英伟达与茅台无业务关联，传导路径极为薄弱，对茅台走势影响可忽略。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上涨，振幅约3%",
+        "underlying_driver": "Vertiv股价受数据中心资本开支预期和管理层消息驱动，近期小幅上涨。",
+        "transmission_path": "情绪传导：Vertiv体量较小，与A股白酒完全无关，对茅台的影响几乎为零。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Vertiv与茅台无任何业务关联，传导路径不存在。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "无，茅台走势主要由国内消费和自身基本面驱动",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "贵州茅台是国内消费龙头，品牌壁垒极高，业绩稳定，是典型的独立行情标的，受外盘情绪影响很小。",
+      "offsetting_factor": "内资主导、政策独立（国内消费政策）、自身业绩独立，可完全对冲美股情绪扰动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉2026Q2交付量数据（7月初）",
+        "expected_date": "2026-07-05",
+        "potential_impact": "若数据超预期，可能短期提振全球风险偏好，间接小幅利好A股整体，不含茅台。",
+        "action_signal": "无需基于此调整茅台操作"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "event": "英伟达GTC大会（2026年9月）",
+        "expected_date": "2026-09-20",
+        "potential_impact": "AI行业情绪波动难以传导至茅台，影响极微。",
+        "action_signal": "无需关注"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "美股若出现系统性大幅回调，可能通过全球风险偏好影响A股整体，茅台作为核心资产或受短期流动性牵连。",
+        "trigger_level": "标普500单周跌幅超5%",
+        "suggested_action": "监控系统性风险，若美股持续暴跌，可适度降低仓位避险。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "国内消费税改革或高端白酒限价政策出台，对茅台基本面产生直接冲击。",
+        "trigger_level": "政策征求意见或草案发布",
+        "suggested_action": "提前减仓规避政策不确定性"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "贵州茅台与美股映射标的（特斯拉、英伟达、Vertiv）无直接商业或产业链关联，美股情绪传导影响极弱。茅台走势由国内消费、业绩和品牌逻辑主导，独立性极强。当前美股波动不会改变茅台固有走势，建议观望等待国内催化剂。",
+      "entry_signal": "茅台自身估值进入历史低位（如PE<25倍）或出现基本面利好（如动销数据转好、提价落地）",
+      "exit_signal": "基本面恶化（如批价持续下跌、存货大增）或国内消费政策出现严厉收紧信号",
+      "key_watch_level": "茅台批价（原箱飞天茅台）、社会库存、国内社零数据"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "茅台基本面扎实，与美股联动极弱，持股待估值修复或等待国内催化事件。",
+      "position_advice": "维持现有仓位，建议占总组合不超过20%",
+      "stop_loss_signal": "飞天茅台批价跌破2100元/瓶或社零数据连续两月低于预期",
+      "take_profit_signal": "动态PE回升至30倍以上或国家出台重大消费刺激政策"
+    }
+  }
+}

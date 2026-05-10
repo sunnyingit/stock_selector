@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-05-10 20:44:18",
+    "expires_at": "2026-05-17 20:44:18",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "601018.SH",
+    "symbol": "601018",
+    "name": "宁波港",
+    "industry": "港口",
+    "market": "主板",
+    "exchange": "SSE",
+    "list_date": "20100928"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "ts_code": "002130.SZ",
+  "generated_at": "2026-05-10T17:49:22.369931",
+  "stock_name": "沃尔核材",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "002130.SZ",
+    "stock_name": "沃尔核材",
+    "industry": "电气设备",
+    "sub_sector": "核电电缆/电线电缆料/热缩材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电线电缆、热缩材料、核电电缆",
+      "us_search_scope": "美股电力设备、电线电缆、核能、数据中心电缆相关标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Vertiv是数据中心关键基础设施（电力分配、热管理）全球龙头，与沃尔核材同属于电力设备产业链下游应用端。Vertiv的订单增长直接反映数据中心建设景气度，拉动对电线电缆、热缩材料等上游产品的需求。同时，Vertiv业务高度依赖核电/绿色能源供电方案，与沃尔核材核电电缆业务形成共振。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla, Inc.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "Tesla作为新能源及电气化龙头，其股价波动通过市场情绪间接影响A股电气设备板块（包括沃尔核材），无直接供应链或客户关系，但特斯拉的充电桩、储能需求会带动电缆需求，传导路径极为间接。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "NVIDIA作为算力龙头，其股价反映AI投资热度，间接影响数据中心建设预期，进而传导至电力基础设施需求。但该链条非常间接，且沃尔核材非直接供应商。严格排除规则下应列为情绪映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上涨，波动较小",
+        "underlying_driver": "受AI数据中心建设长期需求提振，以及财报季电力设备板块整体走强推动",
+        "transmission_path": "Vertiv订单增长→数据中心建设加速→电缆/热缩材料需求上升→沃尔核材订单预期向好",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "Vertiv近3日累计上涨1.72%，反映数据中心产业链景气度延续，利好上游电缆企业沃尔核材。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla, Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，波动较大",
+        "underlying_driver": "市场对电动汽车需求放缓担忧，叠加马斯克收购推特后续效应，整体表现疲弱",
+        "transmission_path": "Tesla股价下跌→新能源/电气设备板块情绪降温→沃尔核材受轻微负向情绪传导",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Tesla与沃尔核材无直接商业关联，情绪传导效应弱，其下跌对沃尔核材影响有限。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，波动较小",
+        "underlying_driver": "AI芯片需求依旧强劲，但短期技术性回调，市场等待财报确认",
+        "transmission_path": "NVIDIA股价平稳→AI投资热度不减→数据中心建设确定性高→电力基础设施需求稳定→利好沃尔核材",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA波动极低，对沃尔核材情绪和基本面传导均不明显，方向中性。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "沃尔核材2025年一季度营收20.32亿元，净利润2.31亿元，同比保持增长。公司是国内热缩材料龙头，并积极拓展核电电缆、风电电缆，具备独立成长逻辑。此外，国内特高压、电网投资政策为业务提供内生支撑。",
+      "offsetting_factor": "国内电网投资政策独立于美股，内资机构配置偏好较强，核电/新能源政策催化频出，可部分对冲外盘波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "Vertiv即将公布Q1财报",
+        "expected_date": "2026-06-01",
+        "potential_impact": "若Vertiv财报超预期，将强化数据中心产业链景气预期，利好沃尔核材；若低于预期，则可能引发短期回调",
+        "action_signal": "关注Vertiv财报前市场预期变化，若持续走强可提前加仓沃尔核材"
+      },
+      {
+        "us_code": "TSLA",
+        "event": "Tesla AI Day / 储能产品发布",
+        "expected_date": "2026-06-15",
+        "potential_impact": "推出新储能产品可能带动充电桩、电缆需求，间接利好沃尔核材",
+        "action_signal": "若Tesla发布会提及超大电站级储能，可提前布局相关电缆股"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT因数据中心投资放缓预期大幅回调，将压制沃尔核材估值，但公司国内订单可提供缓冲",
+        "trigger_level": "VRT跌破120美元（近3个月低点）",
+        "suggested_action": "逢低减仓5%-10%仓位，等待VRT企稳"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、铝等电缆原材料价格大幅上涨将挤压沃尔核材毛利率",
+        "trigger_level": "LME铜价突破10500美元/吨",
+        "suggested_action": "若铜价持续上升，可考虑减仓或做多电缆类商品期货对冲"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "核心驱动VRT温和上涨，数据中心产业链景气未变；沃尔核材自身业绩稳健，国内政策催化不断，具备独立上行潜力。",
+      "entry_signal": "若沃尔核材回调至5日均线附近，可逢低吸纳",
+      "exit_signal": "若VRT跌破120美元或公司Q1营收增速低于15%，建议减仓",
+      "key_watch_level": "VRT 120-130美元区间，沃尔核材10元/股整数关口"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射整体偏正，公司自身基本面良好，当前市场环境下适合持股待涨。",
+      "position_advice": "保持现有仓位，若有闲置资金可逢低加仓至8成",
+      "stop_loss_signal": "若VRT连续两日跌幅超3%且沃尔核材跌破9.5元，止损减仓至5成",
+      "take_profit_signal": "若VRT突破140元且沃尔核材站上12元，可分批止盈30%-50%仓位"
+    }
+  }
+}

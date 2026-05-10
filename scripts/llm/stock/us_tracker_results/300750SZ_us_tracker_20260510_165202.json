@@ -1,0 +1,134 @@
+{
+  "ts_code": "300750.SZ",
+  "generated_at": "2026-05-10T16:52:02.530340",
+  "stock_name": "宁德时代",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "300750.SZ",
+    "stock_name": "宁德时代",
+    "industry": "电气设备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "宁德时代是特斯拉动力电池核心供应商，供应LFP电池用于Model 3/Y，营收占比约15%-20%，双方合作紧密并可能延伸至储能和4680电池等"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "技术对标",
+        "mapping_strength": 4,
+        "relationship_detail": "虽然直接商业关联不强，但英伟达在AI算力领域的景气度对宁德时代的储能/智能制造业务有情绪映射，且同为科技成长龙头，估值情绪联动"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "维谛技术是数据中心/储能热管理全球龙头，与宁德时代在储能系统、UPS温控领域有产业链映射（供应商/下游），其走势可反映储能需求景气度"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "高波动，先跌后涨再跌，振幅达5.2%",
+        "underlying_driver": "市场博弈：①FSD在华获批传闻推动5/9上涨；②5/10因Reddit负面贴称4680产量不及预期+大盘科技股回调压力",
+        "transmission_path": "商业逻辑：特斯拉销量预期→电池需求→宁德订单/排产→股价；估值情绪：特斯拉下跌拖累新能源板块估值",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉作为最大客户，其产量/销量隐忧直接压制宁德时代订单增长预期，情绪传导最强"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "中低波动，先跌后涨再跌，整体窄幅震荡",
+        "underlying_driver": "AI算力需求稳定，但市场对芯片出口管制升级的担忧加剧，且财报前资金观望",
+        "transmission_path": "情绪映射：AI算力景气度→储能/智能制造/电池管理系统需求预期；NVDA走势影响科技成长股情绪",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "直接供应链关联弱，更多通过市场情绪传导，短期影响有限"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "中波动，稳步上涨，5/9涨幅较大，5/10回调",
+        "underlying_driver": "数据中心/储能热管理需求景气度持续，Q1财报超预期（储能订单增长30%+），部分买方调高目标价",
+        "transmission_path": "产业链映射：VRT储能热管理业务增长→验证储能行业高景气→宁德时代储能业务收入预期提升",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT作为储能热管理龙头，其业绩和股价表现间接验证储能需求景气，支撑宁德时代储能业务估值"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -2,
+      "confidence": "中",
+      "key_driver_us": "特斯拉",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宁德时代2026Q1营收1291亿（同比+25%）、利润207亿（同比+30%），动力电池全球市占率45%+，储能业务翻倍增长，自身基本面强劲；且A股内资主导，政策（新能源补贴、电动化）独立",
+      "offsetting_factor": "储能业务高增长（2026Q1储能收入同比+80%）可对冲特斯拉订单波动；A股市场独立行情，内资机构配置需求强，北向资金影响占比约10%"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "event": "特斯拉2026Q2交付量数据（预计7月初发布）",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付量超预期（市场预计45万辆），正向驱动宁德时代；若低于40万辆，则负面冲击",
+        "action_signal": "如特斯拉交付量指标低于42万辆，建议减仓宁德时代；若高于47万辆，加仓"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "event": "维谛技术2026年Q2财报（预计7月下旬）",
+        "expected_date": "2026-07-25",
+        "potential_impact": "储能订单增长情况将验证行业景气，超预期则间接利好宁德时代储能业务",
+        "action_signal": "关注VRT储能业务增长率，若超过35%则对宁德时代形成正面催化"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉股价受负面消息（4680产量不及预期、宏观风险）继续下跌，带动新能源板块估值下行",
+        "trigger_level": "特斯拉股价跌破380美元",
+        "suggested_action": "减仓至20%以下，或设3%-5%止损"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美贸易/科技摩擦加剧，可能导致宁德时代对特斯拉供货受限（如关税、实体清单）",
+        "trigger_level": "美国政府宣布对华电动汽车电池加征25%以上关税",
+        "suggested_action": "清仓观望，转投内需主导标的"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "特斯拉自建电池或引入其他供应商（如松下、LG）减少对宁德时代依赖",
+        "trigger_level": "特斯拉宣布新供应商获得北美工厂大额订单",
+        "suggested_action": "适当减仓，关注储能业务对冲能力"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "特斯拉短期负面情绪（波动+量不确定）压制宁德，但公司自身储能高增和基本面强劲提供支撑，A股内资主导提供安全垫，当前不宜追高，等待特斯拉利空出清或催化事件",
+      "entry_signal": "特斯拉股价企稳（连续3日站上405美元）或宁德时代回调至400元以下且成交量萎缩",
+      "exit_signal": "特斯拉跌破380元且无反抽，或宁德时代营收/利润增速出现拐点",
+      "key_watch_level": "宁德时代400元（支撑位）、特斯拉405美元（反转确认位）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "宁德自身基本面强劲、储能高增长、A股内资主导，短期美股波动不破坏长期逻辑，当前估值合理（PE约20-25x），持有等待催化",
+      "position_advice": "当前仓位维持30%-40%",
+      "stop_loss_signal": "宁德时代收盘价跌破400元（-3%），或特斯拉跌破380美元",
+      "take_profit_signal": "宁德时代突破前期高点（如480元），或特斯拉交付量大超预期"
+    }
+  }
+}

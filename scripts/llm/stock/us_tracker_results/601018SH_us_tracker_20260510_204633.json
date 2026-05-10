@@ -1,0 +1,121 @@
+{
+  "ts_code": "601018.SH",
+  "generated_at": "2026-05-10T20:46:33.439928",
+  "stock_name": "宁波港",
+  "industry": "港口",
+  "ai_analysis": {
+    "stock_code": "601018.SH",
+    "stock_name": "宁波港",
+    "industry": "港口",
+    "sub_sector": "港口运营",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "集装箱及散杂货港口运营",
+      "us_search_scope": "全球航运公司与干散货/集装箱运价ETF，港口主要客户与景气度指标",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AMKBY",
+        "us_name": "A.P. Moller-Maersk A/S (ADR)",
+        "mapping_type": "核心客户",
+        "mapping_strength": 7,
+        "relationship_detail": "马士基是全球最大集装箱航运公司，是宁波港集装箱码头的主要客户，其货运量及航线部署直接影响宁波港的吞吐量和单箱收入。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BDRY",
+        "us_name": "Breakwave Dry Bulk Shipping ETF",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "BDRY挂钩干散货运价指数，反映全球干散货贸易景气度，与宁波港铁矿石、煤炭等散杂货业务间接相关，可作为贸易活跃度的参考。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AMKBY",
+        "us_name": "A.P. Moller-Maersk A/S (ADR)",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "先跌后涨，周三受宏观数据影响小幅下挫，周四反弹，周五企稳，振幅约2%",
+        "underlying_driver": "美国4月零售销售数据超预期，市场对跨太平洋航线三季度旺季货量持乐观预期，推动航运股反弹。",
+        "transmission_path": "马士基作为宁波港核心客户，其运量预期改善→宁波港集装箱吞吐量有望受益→增厚装卸及堆存收入→正向传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "马士基走势反映全球集装箱贸易需求端边际回暖，对宁波港出口相关业务形成温和正面预期。"
+      },
+      {
+        "us_code": "BDRY",
+        "us_name": "Breakwave Dry Bulk Shipping ETF",
+        "recent_3d_change_pct": 2.1,
+        "recent_3d_volatility": "震荡上行，每日波幅约1.5%，成交活跃",
+        "underlying_driver": "铁矿石、煤炭等大宗商品短期补库需求推动海岬型船运价上涨，叠加南美粮食出口旺季来临。",
+        "transmission_path": "干散货运价上涨→大宗商品贸易活跃度提升→宁波港散杂货吞吐量预期改善，但散杂货占比已逐年下降，影响相对有限。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "干散货景气对宁波港增量贡献有限，更多是情绪层面验证全球贸易总量仍在修复。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 4,
+      "confidence": "中",
+      "key_driver_us": "AMKBY（马士基）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "宁波港腹地经济发达，以内贸及亚洲区内航线为主，美线直接占比约15%，且港口费收受政策指导，盈利弹性弱于航运股，自身具备一定防御属性。",
+      "offsetting_factor": "内资定价主导、长三角一体化及浙江自贸区政策支持，业绩受国内进出口及区域经济驱动更大，海外纯情绪传导有限。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AMKBY",
+        "event": "马士基预计发布5月前半月全球集装箱运量初步数据",
+        "expected_date": "2026-05-16",
+        "potential_impact": "若运量同比增速回升至3%以上，将进一步强化对宁波港三季度旺季吞吐量预期，对A股形成短期正面催化；若增速低于1%，则可能削弱乐观情绪。",
+        "action_signal": "关注马士基官网或航运咨询机构周度数据，作为仓位调整的领先指标。"
+      },
+      {
+        "us_code": "BDRY",
+        "event": "巴西大豆出口量周度更新与铁矿石发运量报告",
+        "expected_date": "2026-05-14",
+        "potential_impact": "若巴西大豆出口持续放量，BDI可能维持强势，宁波港可能受益于散改集或相关中转业务，但弹性较小。",
+        "action_signal": "观察BDRY是否有效突破前高，作为全球贸易活力的附加验证。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "中美贸易摩擦升级风险",
+        "description": "若美国重新对中国商品加征大规模关税，或对中国港口船只实施额外检查，将直接冲击跨太平洋航线货量。",
+        "trigger_level": "美方宣布对华新关税清单或限制措施",
+        "suggested_action": "若出现此类消息，应降低港口股仓位至防守水平，止损参考宁波港股价跌破60日均线（假设3.8元附近）。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "部分制造业加速向东南亚、墨西哥转移，可能导致长期箱量结构性流失。",
+        "trigger_level": "连续两个季度宁波港出口箱量同比下滑超过3%",
+        "suggested_action": "若财务数据显示出口箱量趋势性下滑，应重新评估成长逻辑，考虑逐步清仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股权重客户马士基小幅走强，全球贸易情绪温和回升，但宁波港自身盈利弹性不足，估值处于历史中低位，缺乏短期强力催化剂。美股正向传导力度中等，A股可能小幅高开但难以形成持续攻势，需等待国内进出口数据或政策催化。",
+      "entry_signal": "若马士基周线站稳13美元（ADR）且BDI指数连续两周收阳，同时宁波港日成交额放大至2亿元以上，可试探性建立仓位。",
+      "exit_signal": "马士基跌破12美元或BDI单周跌幅超5%，或宁波港跌破4.0元整数关口，应离场观望。",
+      "key_watch_level": "宁波港股价4.2元（前低平台）与4.6元（60日均线）之间的方向选择。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射提供正向情绪但力度不足，A股自身缺乏独立催化，且港口板块整体处于跟随状态，建议等待更明确的全球贸易量数据验证或国内政策加码信号。",
+      "position_advice": "当前仓位不超过2成，若触发介入信号可加至3成，止损严格设在4.0元。",
+      "stop_loss_signal": "股价跌破4.0元或BDI单日跌幅超3%。",
+      "take_profit_signal": "股价反弹至4.8-5.0元区间且马士基ADR出现高位滞涨信号时，可分批止盈。"
+    }
+  }
+}

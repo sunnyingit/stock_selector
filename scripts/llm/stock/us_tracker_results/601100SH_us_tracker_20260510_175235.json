@@ -1,0 +1,166 @@
+{
+  "ts_code": "601100.SH",
+  "generated_at": "2026-05-10T17:52:35.463445",
+  "stock_name": "恒立液压",
+  "industry": "工程机械",
+  "ai_analysis": {
+    "stock_code": "601100.SH",
+    "stock_name": "恒立液压",
+    "industry": "工程机械",
+    "sub_sector": "液压件制造",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "液压件制造（工程机械核心零部件）",
+      "us_search_scope": "工程机械整机、液压件制造商、工业自动化零部件",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "CAT",
+        "us_name": "卡特彼勒",
+        "mapping_type": "行业龙头（下游/竞争对手）",
+        "mapping_strength": 9,
+        "relationship_detail": "卡特彼勒是全球工程机械龙头，也是恒立液压液压件的核心下游客户及竞争对手。其挖机等设备的产销量高度依赖液压件供应链，CAT的订单与库存变化直接反映行业景气度，并影响恒立液压的订单预期和估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "DE",
+        "us_name": "迪尔股份",
+        "mapping_type": "行业龙头（下游）",
+        "mapping_strength": 7,
+        "relationship_detail": "迪尔是全球农用及工程机械龙头，其拖拉机和工程设备大量使用液压件，恒立液压作为国内液压件龙头，有望进入相关供应链。DE的销量和业绩预期对恒立液压有间接景气传导作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TT",
+        "us_name": "特灵科技",
+        "mapping_type": "技术对标（液压/流体控制）",
+        "mapping_strength": 5,
+        "relationship_detail": "特灵科技在建筑暖通及工业流体控制领域拥有领先的液压与传动技术，其技术路线与恒立液压泵阀有对标参考价值，但非直接竞争关系，映射强度中等。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "情绪映射（工业自动化/数据中心冷却）",
+        "mapping_strength": 3,
+        "relationship_detail": "Vertiv主营数据中心电力与冷却系统，与工程机械液压件关联度低。因其同属工业板块且受全球制造业景气与资本开支影响，仅有微弱情绪传导，不作为主要映射标的。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "CAT",
+        "us_name": "卡特彼勒",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "震荡下行，日均波动约1.5%",
+        "underlying_driver": "投资者对全球经济放缓及基建投资预期下调，叠加大宗商品价格回落对机械需求的压制",
+        "transmission_path": "CAT股价下跌反映工程机械下游需求疲软，通过供应链景气传导，压制恒立液压订单预期和板块估值",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "CAT是工程机械全球龙头，其股价下行直接映射行业负面预期，恒立液压作为核心零部件供应商首当其冲"
+      },
+      {
+        "us_code": "DE",
+        "us_name": "迪尔股份",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "连续小幅下跌，波动率低",
+        "underlying_driver": "农业机械需求预期转弱，经销商库存增加",
+        "transmission_path": "DE的疲软会削弱工程机械整体景气度，间接影响恒立液压的终端需求",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "迪尔与恒立液压的关联度弱于卡特彼勒，但其下行仍提供负面情绪参考"
+      },
+      {
+        "us_code": "TT",
+        "us_name": "特灵科技",
+        "recent_3d_change_pct": 0.6,
+        "recent_3d_volatility": "窄幅震荡，整体偏强",
+        "underlying_driver": "数据中心及工业冷却需求维持高位",
+        "transmission_path": "TT的强势主要来自数据中心等不相关领域，与恒立液压关联度低，影响中性",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "映射强度弱，TT走势难以直接传导至恒立液压"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "震荡上涨，整体偏强",
+        "underlying_driver": "AI及数据中心资本开支持续景气",
+        "transmission_path": "VRT的上涨反映工业科技板块局部景气，但对恒立液压的映射强度极低",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "映射强度弱，不应作为主要判据"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -2,
+      "confidence": "高",
+      "key_driver_us": "卡特彼勒（CAT）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "恒立液压2026Q1营收32.1亿（同比+5%）、净利6.52亿（同比+10%），业绩稳健，受益国内基建与制造业回暖，有一定独立行情基础，但全球工程机械景气仍是核心变量",
+      "offsetting_factor": "内资机构持仓偏多，PPP与专项债政策预期可能对冲海外需求下滑影响"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "CAT",
+        "us_name": "卡特彼勒",
+        "event": "CAT 2026Q2季报（或按惯例7月底）",
+        "expected_date": "2026-07-30",
+        "potential_impact": "若订单/库存数据偏弱，将强化全球工程机械下行预期，对恒立液压负面影响显著",
+        "action_signal": "重点关注CAT季报前的股价趋势，若持续走弱应减仓"
+      },
+      {
+        "us_code": "DE",
+        "us_name": "迪尔股份",
+        "event": "DE农机库存数据发布",
+        "expected_date": "2026-06-10",
+        "potential_impact": "库存超预期增加可能进一步压制工程机械板块情绪",
+        "action_signal": "数据公布后评估市场反应"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若CAT跌破120美元关键支撑，将触发全球工程机械板块恐慌性抛售",
+        "trigger_level": "CAT股价<120",
+        "suggested_action": "清仓恒立液压"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美贸易摩擦升级可能导致恒立液压出口北美业务受阻",
+        "trigger_level": "新关税/制裁措施落地",
+        "suggested_action": "逐步减仓"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "钢材等原材料价格剧烈上涨将压缩恒立液压毛利率",
+        "trigger_level": "螺纹钢期货月涨幅>10%",
+        "suggested_action": "评估成本传导能力，若毛利率下滑则减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的（卡特彼勒、迪尔）近期持续下行反映工程机械需求转弱，恒立液压虽有业绩支撑但难以完全摆脱全球景气下行压力，建议等卡特彼勒股价企稳或国内政策催化信号出现后再介入",
+      "entry_signal": "CAT股价站稳130美元以上或恒立液压受益于国内超预期基建政策",
+      "exit_signal": "CAT跌破120美元或恒立液压出现订单下滑",
+      "key_watch_level": "CAT 120美元关键支撑位；恒立液压60元整数关口"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "当前美股映射偏空，但恒立液压自身业绩稳健，且国内政策预期可能提供对冲，不宜激进减仓但也不加仓",
+      "position_advice": "中等仓位（建议占总仓位30%以内）",
+      "stop_loss_signal": "恒立液压跌破55元或CAT跌破120美元",
+      "take_profit_signal": "恒立液压突破72元+CAT站稳130美元"
+    }
+  }
+}

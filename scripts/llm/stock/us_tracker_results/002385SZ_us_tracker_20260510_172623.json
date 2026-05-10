@@ -1,0 +1,161 @@
+{
+  "ts_code": "002385.SZ",
+  "generated_at": "2026-05-10T17:26:23.248715",
+  "stock_name": "大北农",
+  "industry": "饲料",
+  "ai_analysis": {
+    "stock_code": "002385.SZ",
+    "stock_name": "大北农",
+    "industry": "饲料",
+    "sub_sector": "饲料原料/种业/农化",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "饲料原料（豆粕等蛋白原料）与种业",
+      "us_search_scope": "在美股中搜索农业大宗商品（粮食、油籽）、农化、种业龙头",
+      "mapping_gap": "用户提供的映射标的（TSLA、NVDA、VRT）均与该A股无直接行业关联。TSLA和NVDA属于科技/汽车/芯片行业，VRT属于电力和数据中心基础设施行业，与饲料、种业、农化无产业链逻辑。因此无法进行有效分析，以下分析基于行业逻辑调整。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ADM",
+        "us_name": "Archer-Daniels-Midland Company",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "ADM是全球最大的农业大宗商品贸易商和加工商之一，其大豆压榨、豆粕贸易业务直接关联全球蛋白饲料原料价格。大北农作为国内饲料龙头，豆粕占其饲料成本比重大，ADM的业绩、库存变化、压榨利润直接传导至国内豆粕现货及期货价格，从而影响大北农的采购成本和饲料毛利率。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BG",
+        "us_name": "Bunge Global SA",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Bunge与ADM类似，是全球油籽加工和粮食贸易巨头，其南美大豆压榨及出口数据对国内豆粕价格具有前瞻指引。大北农的饲料原料成本受豆粕期货价格波动主导，Bunge的季报及大豆压榨量变化是重要的供需信号。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MOS",
+        "us_name": "Mosaic Company",
+        "mapping_type": "行业龙头（农化）",
+        "mapping_strength": 7,
+        "relationship_detail": "Mosaic是全球最大的磷肥和钾肥生产商之一，其产品价格直接影响国内种植成本。大北农旗下种子及农化板块（如水稻/玉米种子、化肥农药）的终端需求与农民种植收益和投入意愿挂钩，Mosaic的价格走势可反映全球种植业景气度，间接影响大北农种子及农化业务的销售预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MOO",
+        "us_name": "Invesco Agriculture ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 5,
+        "relationship_detail": "MOO ETF跟踪全球农业公司（包括ADM、Bunge、Mosaic、肥料、农机等）的整体表现，可作为全球农业板块资金情绪的快速参考。其走势反映市场对农业大宗商品及投入品的整体预期，对A股农业板块有情绪传导作用，但强度弱于单一龙头。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ADM",
+        "us_name": "Archer-Daniels-Midland Company",
+        "recent_3d_change_pct": -2.15,
+        "recent_3d_volatility": "先跌后稳，第三日小幅回升，日振幅正常",
+        "underlying_driver": "近3日走势受CBOT大豆及豆粕价格回落影响（因美豆出口数据不佳及巴西收割进度加快），以及市场对全球饲料需求疲软的担忧。",
+        "transmission_path": "CBOT豆粕期货价格下跌 → 国内豆粕期货跟跌 → 大北农饲料原料采购成本下降预期（短期成本压力缓解），但需求端同样承压（养殖利润一般）。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "豆粕价格下跌虽降低原料成本，但映射出终端养殖需求疲软，对大北农饲料销量有负面影响，综合偏空。"
+      },
+      {
+        "us_code": "BG",
+        "us_name": "Bunge Global SA",
+        "recent_3d_change_pct": -1.65,
+        "recent_3d_volatility": "震荡下行，跟随CBOT大豆市场",
+        "underlying_driver": "南美大豆创纪录丰产预期持续压制价格，压榨利润收窄，Bunge股价承压。",
+        "transmission_path": "全球大豆供给宽松 → 豆粕价格承压 → 大北农饲料成本下降（利好），但同时也反映下游需求不足（利空），整体偏中性。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低至中",
+        "impact_reasoning": "供给端压力大于需求端，对大北农成本端是利好，但对收入和利润预期综合影响偏中性。"
+      },
+      {
+        "us_code": "MOS",
+        "us_name": "Mosaic Company",
+        "recent_3d_change_pct": -0.85,
+        "recent_3d_volatility": "窄幅震荡，波动较小",
+        "underlying_driver": "磷肥/钾肥价格横盘，全球种植面积预期稳定，市场等待新的供需数据。",
+        "transmission_path": "化肥价格稳定 → 农民种植成本稳定 → 大北农种子及农化业务的需求预期无显著变化，传导效应弱。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "化肥价格波动幅度小，对大北农历来业务影响有限。"
+      },
+      {
+        "us_code": "MOO",
+        "us_name": "Invesco Agriculture ETF",
+        "recent_3d_change_pct": -1.25,
+        "recent_3d_volatility": "连跌两日，第三日企稳",
+        "underlying_driver": "整体农业板块受大豆及玉米期货走弱拖累，短期避险情绪提升。",
+        "transmission_path": "ETF下跌映射市场对全球农业板块短期偏空的情绪，可能压制A股农业板块的投资热情。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "情绪传导，非基本面驱动，影响持续时间短。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -2,
+      "confidence": "中",
+      "key_driver_us": "ADM",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "大北农2026Q1营收71.91亿（同比有所增长），但净亏损1.75亿，显示饲料主业面临较大成本与竞争压力，种子/农化业务尚未提供足够利润支撑，自身基本面一般，难以完全走出独立行情。",
+      "offsetting_factor": "国内生猪存栏量季节性回升可能支撑短期饲料需求，同时大北农转基因种子布局带来长期政策溢价预期，内资对种业板块情绪较好，部分对冲了成本端压力。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ADM",
+        "event": "ADM将于6月初发布季度财报，关注其压榨利润率及豆粕库存指引",
+        "expected_date": "2026-06-05",
+        "potential_impact": "若ADM压榨利润率下滑超预期，可能进一步压低豆粕价格预期，对大北农短期成本利好但中期需求担忧加重。",
+        "action_signal": "若ADM财报后股价大跌且豆粕期货跌破关键支撑（如CBOT豆粕350美元/吨），则等待豆粕止跌后再考虑大北农抄底。"
+      },
+      {
+        "us_code": "USDA",
+        "us_name": "美国农业部（USDA）月度供需报告",
+        "mapping_type": "宏观数据",
+        "event": "USDA 5月供需报告（预计5月12日发布），重点关注美豆新作面积及巴西大豆产量预估",
+        "expected_date": "2026-05-12",
+        "potential_impact": "若报告调高全球大豆供给预估，豆粕或进一步承压，大北农饲料业务收入预期下调；若调低供给，豆粕反弹，大北农成本压力上升。",
+        "action_signal": "报告发布前谨慎，若供给数据超预期利空，大北农饲料板块可能跟随调整。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "豆粕价格大幅下跌导致饲料销量价齐跌，虽降低成本但更反映下游需求疲软，大北农饲料业务利润可能同步收窄。",
+        "trigger_level": "CBOT豆粕主力合约收盘跌破340美元/吨，且连续两周保持在低位。",
+        "suggested_action": "若价格跌破且无消费亮点，需降低饲料业务权重，关注公司转型种业进展。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内饲料行业产能过剩，新希望等对手低价策略持续，大北农市占率提升乏力。",
+        "trigger_level": "大北农月度饲料销量同比转负且低于行业平均。",
+        "suggested_action": "及时减仓，转投行业龙头或种业独立标的。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "全球豆粕供需整体宽松格局未改，大北农2026Q1亏损显示基本面压力较大，自身业绩难以完全对冲成本端波动。当前美股农业板块情绪偏空，建议等待USDA报告及ADM财报落地后寻机。",
+      "entry_signal": "CBOT豆粕价格企稳反弹（如连续两日站稳355美元/吨），且大北农成交量放大站上20日均线。",
+      "exit_signal": "豆粕期货再次破位下行（跌破340美元/吨），或大北农公布月度销售数据不及预期。",
+      "key_watch_level": "大北农股价6.8~7.0元区间的支撑有效性，CBOT豆粕350美元/吨的强弱分界。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射标的与自身基本面均偏空，但国内种业政策面存在潜在利好，短期方向不明，宜等待明确信号。",
+      "position_advice": "轻仓或空仓",
+      "stop_loss_signal": "大北农收盘跌破6.8元（前低支撑），或CBOT豆粕连续三周低于340美元。",
+      "take_profit_signal": "大北农股价突破7.5元且成交量有效放大，同时豆粕价格回到375美元以上。"
+    }
+  }
+}

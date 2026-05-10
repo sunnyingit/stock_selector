@@ -1,0 +1,130 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-05-10T20:05:12.254844",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "频率控制与选择器件（石英晶体谐振器/振荡器）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "频率控制与选择器件（石英晶振）",
+      "us_search_scope": "美股无纯石英晶振上市公司，搜索产业链上下游：电子元件分销商（Arrow、Avnet）、通信设备含晶振需求（Skyworks、Qorvo）、工业自动化元件（AB、Rockwell）",
+      "mapping_gap": "美股市场缺乏与泰晶科技同一细分赛道（石英晶体谐振器/振荡器制造）的纯正上市公司，无法找到直接映射标的。最接近的替代参考为：1) 电子元器件分销商（如Arrow Electronics）作为晶振需求方代理，但传导间接；2) 晶振下游应用场景（如通信射频厂商Skyworks/Qorvo）仅体现部分需求拉动。此外，全球晶振巨头（如日本Epson Toyocom、台湾晶技）未在美股上市。故映射强度整体偏低。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "特斯拉为新能源汽车龙头，泰晶科技生产的晶振产品可作为基础电子元器件用于汽车电子，但无直接供应关系。特斯拉股价波动更多反映新能源车终端需求情绪，对晶振类元器件仅为极微弱的远期预期传导，非核心业务逻辑。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "英伟达为AI算力产业链核心，晶振为AI服务器/交换机等设备提供时钟信号，泰晶科技产品理论上可用于该领域，但非核心受益方，且泰晶主要市场在华。英伟达走势对泰晶科技仅能通过算力投资情绪形成微弱映射。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "Vertiv为数字基础设施与关键电源、热管理解决方案提供商，其数据中心建设需求可间接拉动上游电子元器件包括晶振的需求。但晶振在数据中心中价值量极低，且泰晶科技非其供应链核心。Vertiv走势可反映数据中心投资景气度，对泰晶科技形成较弱的情绪与基本面联动。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅较大，成交量放大",
+        "underlying_driver": "市场对特斯拉交付量预期波动及宏观不确定性",
+        "transmission_path": "情绪传导：新能源车终端需求变化→汽车电子元器件需求预期→晶振需求弱相关",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "关联极弱，传导链长，不构成实质性影响"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，先涨后跌",
+        "underlying_driver": "AI算力板块高位整理，市场等待新产品催化",
+        "transmission_path": "情绪传导：AI资本开支预期→数据中心建设→晶振需求（极小占比）",
+        "impact_magnitude": "低",
+        "impact_reasoning": "关联极弱，泰晶科技并非AI核心供应链公司"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先涨后小幅回落，整体上行",
+        "underlying_driver": "数据中心资本开支维持高景气，Vertiv订单增长预期",
+        "transmission_path": "景气传导：数据中心投资→数字基础设施需求→电子元器件需求预期（间接）",
+        "impact_magnitude": "低",
+        "impact_reasoning": "中间环节多，晶振在数据中心价值占比极低，传导微弱但方向略偏正面"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "低",
+      "key_driver_us": "无（映射强度均极弱）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "泰晶科技2026Q1营收2.49亿、净利润2304.45万，体量偏小，业绩基本保持稳定但未出现爆发增长。作为国内晶振龙头，受益国产替代及下游物联网、汽车电子渗透，自身基本面有一定韧性，但非强独立行情。",
+      "offsetting_factor": "内资主导，美股情绪影响有限；政策端有国产替代支持"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "Vertiv季度财报发布（数据中心项目订单更新）",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若Vertiv订单指引强劲，可能带动泛电子元件关注度，对泰晶科技产生微弱正面情绪提振",
+        "action_signal": "关注但不作为主要交易依据"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若TSLA、NVDA等科技股大幅回调，可能引发A股科技板块整体情绪走弱，泰晶科技被动承压",
+        "trigger_level": "TSLA跌破380美元或NVDA跌破370美元",
+        "suggested_action": "若触发，考虑减仓规避短期系统性回调"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内晶振行业竞争格局分散，价格战可能压缩利润空间",
+        "trigger_level": "泰晶科技单季毛利率持续下滑至20%以下",
+        "suggested_action": "关注毛利率变化，若持续恶化应减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "泰晶科技与美股映射强度极弱，美股走势对其影响微乎其微，当前股价走势主要受A股自身科技板块情绪及公司基本面驱动，方向尚不明确，建议观望。",
+      "entry_signal": "若股价突破关键阻力位（如20日均线上方放量），且行业层面(如晶振涨价）出现催化",
+      "exit_signal": "若股价跌破近期支撑（如前低），或年报季业绩不及预期",
+      "key_watch_level": "关注泰晶科技20日均线走势及2026年半年报预告"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射关联度极弱，无法提供有效联动信号；公司自身基本面强度中等，不足以独立驱动趋势行情。",
+      "position_advice": "当前不宜重仓，保留轻仓观察，或暂时空仓等待更明确的信号。",
+      "stop_loss_signal": "若股价跌破前期低点（例如18元附近），应考虑止损。",
+      "take_profit_signal": "若股价放量突破20日均线且成交量配合，可小仓位试探性参与，目标位前期高点。"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "ts_code": "002594.SZ",
+  "generated_at": "2026-05-10T18:20:38.757599",
+  "stock_name": "比亚迪",
+  "industry": "汽车整车",
+  "ai_analysis": {
+    "stock_code": "002594.SZ",
+    "stock_name": "比亚迪",
+    "industry": "汽车整车",
+    "sub_sector": "新能源汽车整车制造",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "新能源汽车整车制造",
+      "us_search_scope": "在美股中搜索新能源汽车制造商、自动驾驶技术供应商及新能源车产业链关键环节（如动力电池、智能驾驶芯片、热管理等）",
+      "mapping_gap": null,
+      "excluded_stocks": []
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "特斯拉与比亚迪同属全球新能源汽车整车制造龙头，两者在产品定位、技术路线（电动化+智能化）和市场格局上高度对标。特斯拉的销量、盈利、创新及股价表现直接反映市场对新能源汽车赛道的景气度判断，通过估值情绪和竞争格局预期传导至比亚迪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "核心供应商",
+        "mapping_strength": 7,
+        "relationship_detail": "英伟达是智能驾驶芯片（Drive Thor/Orin等）的核心供应商，与比亚迪在高级辅助驾驶（ADAS）及未来自动驾驶系统上深度合作。英伟达的芯片性能、出货量及股价走势反映智能驾驶产业链景气度，传导至比亚迪智能化迭代速度和市场预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "Vertiv是数据中心和电力基础设施供应商，与比亚迪的直接业务关联较弱。其股价上涨主要受益于AI算力需求驱动的数据中心建设，与新能源车产业的相关性较低，属于广义科技情绪映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先涨后跌，振幅较大，单日波动3%以上",
+        "underlying_driver": "市场对特斯拉交付量增速放缓及价格战加剧的担忧，叠加宏观利率不确定性",
+        "transmission_path": "行业景气度传导：特斯拉估值承压→市场对新能源车赛道整体预期降温→比亚迪估值情绪承压",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "特斯拉是电车板块情绪标尺，其下跌直接压制比亚迪短期股价预期"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "整体窄幅震荡，日均振幅约2%",
+        "underlying_driver": "AI芯片需求持续旺盛但市场等待新催化事件，股价窄幅整理",
+        "transmission_path": "产业链信心传导：英伟达智能驾驶业务预期稳定→比亚迪智能化投资逻辑未受损",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "NVDA平稳走势对比亚迪智能化估值影响偏中性，无明显正面或负面拉动"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上涨，单日波动不超过2.5%",
+        "underlying_driver": "AI算力基础设施投资预期升温",
+        "transmission_path": "科技主题情绪传导：数据中心高景气映射至特斯拉/比亚迪等科技属性标的，但力度较弱",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT上涨反映科技板块信心，但对比亚迪的直接联动性极低，传导力量有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.5,
+      "confidence": "中",
+      "key_driver_us": "特斯拉（TSLA）",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "比亚迪2026Q1营收1502亿、净利润40.85亿，增长稳健；DM-i技术及海外市场扩张提供内生增长动力，独立行情能力较强",
+      "offsetting_factor": "内资主力主导、政策端（新能源车购置税减免/补贴）独立于美股情绪、海外销量高增长形成对冲"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026Q2交付量公布",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付量低于预期，可能引发新能源车板块整体估值下调，对比亚迪造成短期负面冲击；反之则提振板块情绪",
+        "action_signal": "关注TSLA交付量预期变化，若连续下调，建议减仓"
+      },
+      {
+        "us_code": "NVDA",
+        "event": "英伟达GTC大会公布下一代智能驾驶芯片进展",
+        "expected_date": "2026-06-15",
+        "potential_impact": "技术突破将强化比亚迪智能化预期，对股价形成支撑",
+        "action_signal": "若发布超预期，可适度加仓"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "美团联动的特斯拉若跌破380美元关键支撑，可能触发新一轮板块杀估值",
+        "trigger_level": "TSLA < 380",
+        "suggested_action": "当TSLA持续3日低于380美元，对比亚迪减仓至中等仓位"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "特斯拉全球降价可能加剧新能源车价格战，压缩比亚迪盈利空间",
+        "trigger_level": "TSLA国内售价再降5%以上",
+        "suggested_action": "若特斯拉国内降价，可短线观望，等待比亚迪应对策略明确"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "特斯拉短期震荡偏弱带来情绪压制，但比亚迪自身量利双增且政策独立，短期以消化外围压力为主，中长期格局不改",
+      "entry_signal": "比亚迪股价回踩关键支撑位（如60日均线）且特斯拉企稳380美元以上",
+      "exit_signal": "比亚迪单日跌破20日均线且成交量放大1.5倍以上",
+      "key_watch_level": "比亚迪支撑位：280元（对应2026年PE约22倍）；特斯拉支撑位：380美元"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射偏空但比亚迪基本面强劲、自主性高，短期不建议追涨或恐慌杀跌，等待明确信号",
+      "position_advice": "维持中等仓位（50%-60%），留足灵活仓位应对外部波动",
+      "stop_loss_signal": "比亚迪收盘价跌破280元",
+      "take_profit_signal": "比亚迪股价突破350元且特斯拉站上420美元"
+    }
+  }
+}

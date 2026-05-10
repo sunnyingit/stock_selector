@@ -1,0 +1,479 @@
+{
+  "ts_code": "002594.SZ",
+  "stock_name": "比亚迪",
+  "generated_at": "2026-05-10T15:10:04.277169",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "比亚迪",
+    "ts_code": "002594.SZ",
+    "analysis_date": "2026-05-10",
+    "analysis_time": "06:00:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "confidence": 0.75,
+    "bullish_count": 6,
+    "bearish_count": 2,
+    "neutral_count": 12,
+    "sentiment_score": {
+      "bullish_weighted_score": 13,
+      "bearish_weighted_score": 6,
+      "net_score": 7,
+      "bull_bear_ratio": "2.17:1"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "expected_range_pct": "+3%~+8%",
+      "max_upside_pct": 8,
+      "max_downside_pct": 4,
+      "risk_reward_ratio": "1:2",
+      "time_window": "T+1~T+3短线冲击为主，中线关注4月销量及订单落地进展",
+      "limit_up_probability_pct": 10,
+      "limit_down_probability_pct": 5
+    },
+    "summary": "偏多：10万台租车大单+4月海外销量创新高+新车领汇e9上市，利好叠加支撑股价上行；但业绩大跌疑云及资本化异常、辟谣约谈事件提供不确定性，预期上涨+3%~+8%，注意盘中震荡。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "被国内最大租车平台看中！比亚迪再获10万台大单",
+        "source": "驱动之家",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 03:52:00 GMT",
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+3%~+8%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "10万台新能源车采购框架协议规模庞大，按单车均价15万估算订单金额约150亿元，相当于2025年营收的较大比例，短期提振市场信心，参考以往大订单公告日涨幅通常在3%~6%。"
+      },
+      {
+        "rank": 2,
+        "title": "比亚迪4月销量32.11万辆，海外销量创历史新高",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 02:29:39 GMT",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+5%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "4月销量维持高位且海外销量创历史新高，印证全球化战略顺利推进，对股价形成基本面支撑。"
+      },
+      {
+        "rank": 3,
+        "title": "比亚迪业绩大跌之际，研发投入资本化金额突然暴增465%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 09:13:20 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-3%~-6%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "研发投入资本化暴增465%可能被解读为利润调节手段，引发市场对会计质量的担忧，参考类似事件（如蓝色光标）对股价有3%~6%的短期压制。"
+      },
+      {
+        "rank": 4,
+        "title": "比亚迪与神州租车签署10万台新能源车采购框架协议并推进充电设施建设",
+        "source": "凤凰网汽车",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sun, 10 May 2026 04:13:00 GMT",
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+3%~+7%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "与行业头部租车平台的大额框架协议具有战略意义，同时配套充电设施建设能强化生态协同，股价反应与上述10万台大单相似。"
+      },
+      {
+        "rank": 5,
+        "title": "特斯拉、比亚迪、广汽埃安、小鹏等否认被约谈",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sat, 09 May 2026 10:59:31 GMT",
+        "event_type": "政策",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "辟谣澄清市场对监管的负面预期，短期可能消除部分担忧，但事件本身未提供增量利好。"
+      },
+      {
+        "rank": 6,
+        "title": "售价15.08万元起！比亚迪领汇e9 解锁全场景闪充出行新体验",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sun, 10 May 2026 04:05:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "新车上市属于常规产品周期，领汇品牌定位对公市场，增量贡献温和，对股价驱动有限。"
+      },
+      {
+        "rank": 7,
+        "title": "比亚迪：累计建成5924座闪充站",
+        "source": "每日经济新闻",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sat, 09 May 2026 14:47:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "充电基础设施数据更新，属长期竞争力体现但短期催化不足。"
+      },
+      {
+        "rank": 8,
+        "title": "比亚迪李云飞最新发声：不胜其烦",
+        "source": "金融界",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 08:43:22 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+0.5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "高管个人表态情绪，通常对股价无实质影响。"
+      },
+      {
+        "rank": 9,
+        "title": "2026年比亚迪公司深度报告：开启新能源全球化时代",
+        "source": "电子工程专辑",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 06:43:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "深度报告提供中长期看好逻辑，但短期催化不足。"
+      },
+      {
+        "rank": 10,
+        "title": "三大车企一季度财报横评：比亚迪在换挡，吉利在加速，上汽在磨合",
+        "source": "车家号",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sun, 10 May 2026 06:53:36 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+0.5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "行业横向对比文章，定性描述为主，对股价影响微弱。"
+      },
+      {
+        "rank": 11,
+        "title": "售价40多万比国内贵一倍 比亚迪海狮07获欧盟2025年度最佳大型SUV",
+        "source": "驱动之家",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 10:46:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "奖项利好品牌溢价，但缺乏实质性财务弹性。"
+      },
+      {
+        "rank": 12,
+        "title": "渠道体系独立！比亚迪新品牌“领汇”第二款车上市 聚焦对公出行",
+        "source": "每日经济新闻",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sat, 09 May 2026 12:27:00 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+0.5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "品牌策略调整属常态化经营，短期股价催化有限。"
+      },
+      {
+        "rank": 13,
+        "title": "AI模型误点名?比亚迪、特斯拉等约十家车企辟谣“因锁电被约谈”",
+        "source": "eeo.com.cn",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 10:53:00 GMT",
+        "event_type": "政策",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "辟谣澄清负面传闻，短期消除不确定性，但无新增利好。"
+      },
+      {
+        "rank": 14,
+        "title": "中国车企比亚迪：没有美国市场，亦能蓬勃发展",
+        "source": "BBC",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sun, 26 Apr 2026 07:00:00 GMT",
+        "event_type": "行业动态",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+0%~+1%",
+        "impact_time_window": "1个月以上长线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "外媒正面报道，强化全球化叙事，但时效性不足，短线催化弱。"
+      },
+      {
+        "rank": 15,
+        "title": "比亚迪4月销售321123辆，海外再创历史新高！",
+        "source": "byd.com",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published": "Wed, 06 May 2026 04:42:58 GMT",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "+正向",
+        "price_impact_range_pct": "+2%~+4%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "官方数据验证销量稳健及海外突破，提供真实基本面支撑。"
+      },
+      {
+        "rank": 16,
+        "title": "比亚迪领汇e9 15.08万起售！搭载闪充技术与第二代刀片电池，天神之眼上车",
+        "source": "凤凰网汽车",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sun, 10 May 2026 04:10:40 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+1%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "技术亮点属于产品升级，对股价驱动温和。"
+      },
+      {
+        "rank": 17,
+        "title": "15.08万起！比亚迪新车官宣，正式上市",
+        "source": "车家号",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 23:02:45 GMT",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars": "★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-0%~+0.5%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "产品上市新闻量较多但缺乏超预期价格或技术突破。"
+      },
+      {
+        "rank": 18,
+        "title": "比亚迪、特斯拉、小鹏、理想、蔚来、广汽埃安，集中辟谣-观察者网",
+        "source": "观察者",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sat, 09 May 2026 07:31:00 GMT",
+        "event_type": "政策",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "集体辟谣消除约谈恐慌，短期情绪修复。"
+      },
+      {
+        "rank": 19,
+        "title": "比亚迪、小鹏、广汽埃安、蔚来、特斯拉、极氪、零跑、理想，集体发声！",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published": "Sun, 10 May 2026 05:56:09 GMT",
+        "event_type": "政策",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars": "★★★",
+        "price_impact_direction": "○中性",
+        "price_impact_range_pct": "+/-1%~+2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "与辟谣事件重复性高，边际效应递减。"
+      },
+      {
+        "rank": 20,
+        "title": "比亚迪业绩大跌之际，研发投入资本化金额突然暴增465%",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published": "Sat, 09 May 2026 09:13:20 GMT",
+        "event_type": "财报",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars": "★★★★",
+        "price_impact_direction": "-负向",
+        "price_impact_range_pct": "-3%~-6%",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无涨跌停风险",
+        "reason": "研发投入资本化暴增465%可能被解读为利润调节手段，引发市场对会计质量的担忧，参考类似事件（如蓝色光标）对股价有3%~6%的短期压制。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "比亚迪与神州租车签署10万台新能源车采购框架协议，订单金额预估150亿元以上，对业绩弹性明显",
+        "4月销量32.11万辆，海外销量创历史新高，全球化战略稳步推进",
+        "领汇e9上市、闪充站建设累计5924座，基础设施持续完善"
+      ],
+      "negative_factors": [
+        "业绩大跌背景下研发投入资本化暴增465%，存在利润调节嫌疑，削弱财报可信度"
+      ],
+      "neutral_factors": [
+        "多家车企集体辟谣被约谈，消除市场短期忧虑，但未提供新利好",
+        "新车发布及奖项属常规品牌活动，对股价驱动有限"
+      ],
+      "geopolitical_factors": [
+        "没有美国市场亦能蓬勃发展的BBC报道，表明公司对单一市场依赖度低，地缘风险较小"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "10万台租车大单落地",
+          "4月销量及海外数据创新高"
+        ],
+        "expected_price_move": "+3%~+8%，盘中可能有快速拉高但涨停概率低"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "业绩资本化疑虑发酵",
+          "后续订单执行情况"
+        ],
+        "expected_price_move": "+2%~+5%，震荡偏强，受财报透明度和订单进展影响"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "全球化拓展持续",
+          "对公出行品牌领汇的长期渗透"
+        ],
+        "expected_price_move": "中长期看多，预计年涨幅20%~30%"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "会计处理质疑引发市场信任危机，若后续调查显示资本化不当，股价可能下跌5%~10%",
+          "probability": "低",
+          "potential_impact_pct": 10,
+          "trigger_condition": "监管问询或第三方审计质疑研发资本化合理性"
+        },
+        {
+          "risk": "10万台订单实际交付不及预期，若执行进度缓慢则情绪回落",
+          "probability": "中",
+          "potential_impact_pct": 5,
+          "trigger_condition": "后续公告显示交付量低于预期"
+        },
+        {
+          "risk": "辟谣约谈事件的后续政策风险未完全消除，若实际监管收紧则承压",
+          "probability": "中",
+          "potential_impact_pct": 8,
+          "trigger_condition": "监管层正式出台针对新能源车锁电、安全等问题的整改措施"
+        }
+      ],
+      "tail_risk": "若研发资本化质疑升级为财务造假指控，参考近期A股会计黑天鹅案例，股价可能下跌20%以上，但概率极低。"
+    },
+    "investment_suggestion": {
+      "action": "分批买入",
+      "urgency": "较紧急（本周内）",
+      "reason": "10万台大单+销量数据强劲构成短期催化，业绩资本化疑虑可控，但非极端利好，分批建仓可平滑成本。",
+      "entry_strategy": "价格在280元以下可分批低吸，设5%止损，目标区间310~320元",
+      "position_size": "不超过总仓位15%，中等仓位",
+      "key_watch_points": [
+        "后续对10万台订单的正式公告及交付时间表",
+        "一季度业绩详细报表及研发资本化情况回复",
+        "海外销量能否持续创纪录"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-05-10 15:08:32",
+      "news_time_range": "Fri, 10 Ap 至 Wed, 06 Ma"
+    }
+  }
+}

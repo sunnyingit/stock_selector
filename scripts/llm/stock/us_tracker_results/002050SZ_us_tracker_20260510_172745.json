@@ -1,0 +1,119 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-05-10T17:27:45.465025",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002050.SZ",
+    "stock_name": "三花智控",
+    "industry": "家用电器",
+    "sub_sector": "热管理/温控零部件",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "热管理/温控零部件",
+      "us_search_scope": "在美股中搜索与新能源汽车热管理、数据中心液冷、热泵及高效热交换相关的行业标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "三花智控是特斯拉热管理系统核心供应商，为Model S/X/3/Y及Cybertruck提供电子膨胀阀、水冷板、换热器等关键组件，与特斯拉销量及热泵方案推广高度绑定。此外，特斯拉储能及Dojo超算中心的液冷需求也为三花带来新增市场。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "mapping_type": "情绪映射/潜在客户",
+        "mapping_strength": 5,
+        "relationship_detail": "维谛技术是全球数据中心精密温控和液冷方案龙头，与三花智控在数据中心液冷（浸没式/冷板式）领域存在直接竞争与合作关系（三花供应冷板、水泵阀件等）。VRT订单及技术路线变化影响市场对三花数据中心业务增速的预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，单日振幅均超过2%，成交放大",
+        "underlying_driver": "受马斯克言论、整体科技股回调及Q1交付预期下调传闻影响，短期空头情绪占优",
+        "transmission_path": "TSLA短期走势直接影响三花智控的供应链订单预期和估值折现。TSLA若持续下跌将压缩其热管理供应商的估值溢价，并推演交付量下滑→订单削减的负面逻辑。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "TSLA为三花第一大客户，短期股价承压将直接引发A股对三花订单与业绩的担忧"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "连续两日上涨后小幅回调，成交温和放大",
+        "underlying_driver": "受AI算力扩建及数据中心液冷渗透率提升预期推动，VRT获得订单乐观情绪修复",
+        "transmission_path": "VRT上涨反映数据中心液冷需求旺盛，三花智控作为液冷零部件供应商（冷板、阀件）可受益于此。VRT财报指引上调也间接为三花数据中心业务业绩预期提供正面参考。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "数据中心液冷为三花第二增长曲线，VRT强势表现提振细分板块估值，但占比仍低于车用业务"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -1,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "三花智控基本面稳健，营收同比增长约10%，Q1利润维持增长，且非车业务（储能、液冷）快速放量提供一定对冲，但汽车热管理主业仍为主要收入来源（估计>70%），受TSLA影响敏感",
+      "offsetting_factor": "数据中心液冷概念热度、储能热管理出货高增可能部分对冲汽车客户波动的不利影响"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉Q1交付量数据及后续财报发布",
+        "expected_date": "2026-07-01",
+        "potential_impact": "交付量若低于预期，可能带动三花板块回调5-8%；若超预期则推动修复",
+        "action_signal": "密切跟踪TSLA交付预期，若出现连续2日跌幅超3%可考虑短期减仓"
+      },
+      {
+        "us_code": "VRT",
+        "event": "Vertiv数据中心散热技术白皮书/液冷订单公告",
+        "expected_date": "2026-07-15",
+        "potential_impact": "若VRT宣布液冷订单大幅增长，将直接提振三花数据中心业务估值",
+        "action_signal": "关注液冷行业技术突破，股价在20日线附近可视为建仓信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、铝等原材料价格上涨将压缩三花毛利率",
+        "trigger_level": "LME铜价突破11,000美元/吨并持续，可能侵蚀公司利润",
+        "suggested_action": "若LME铜价突破11,200美元/吨且公司未及时调价，应考虑减仓"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉股价持续下跌可能引发A股对供应链订单的负面预期传导",
+        "trigger_level": "TSLA跌破380美元并成交放大",
+        "suggested_action": "若TSLA出现单周累计跌幅超5%，建议降低三花仓位至中性以下"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "核心客户特斯拉短期走势偏空，但三花数据中心及储能业务强劲提供缓冲。当前性价比一般，宜等待TSLA企稳或行业催化出现。",
+      "entry_signal": "特斯拉股价连续两日反弹超3%且站稳400美元，同时三花自身成交量放大至均量1.5倍以上",
+      "exit_signal": "三花跌破60日线且均线走弱，或TSLA跌破380美元造成趋势破坏",
+      "key_watch_level": "三花智控股价能否在18元（对应30倍PE附近）获得有效支撑，及TSLA在390美元附近的多空争夺"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "当前美股映射方向偏空但自身基本面尚可，数据中心逻辑提供支撑，无需清仓但不宜加仓",
+      "position_advice": "中性仓位（30-50%），若TSLA进一步恶化可降至20%",
+      "stop_loss_signal": "三花收盘跌破17元（对应2026年5月最低点）且TSLA同步下跌",
+      "take_profit_signal": "三花放量突破20元且TSLA站稳450美元，或数据中心订单显著超预期"
+    }
+  }
+}

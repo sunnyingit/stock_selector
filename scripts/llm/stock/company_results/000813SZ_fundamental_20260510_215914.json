@@ -1,0 +1,423 @@
+{
+  "ts_code": "000813.SZ",
+  "generated_at": "2026-05-10T21:59:14.323858",
+  "stock_name": "德展健康",
+  "industry": "化学制药",
+  "valuation_metrics": {
+    "trade_date": "20260508",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 1.7501,
+    "total_mv": 80.52885274,
+    "circ_mv": 80.51560474,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 2.8336,
+    "volume_ratio": 1.4,
+    "roe": -0.7453,
+    "roe_ttm": null,
+    "latest_price": 3.84,
+    "change": 0.08,
+    "pct_chg": 2.1277,
+    "pre_close": 3.76,
+    "high_52w": 5.26,
+    "low_52w": 2.79,
+    "pct_from_high": -26.996197718631176,
+    "pct_from_low": 37.63440860215053,
+    "volume": 594138.63,
+    "amount": 227051.199,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000813.SZ",
+      "name": "德展健康",
+      "industry": "化学制药",
+      "market": "主板"
+    },
+    "data_time": "2026-05-10 18:17:35",
+    "business": {
+      "description": "主营业务:药品的研发,生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1054
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 3.84,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260420",
+          "open": 3.37,
+          "high": 3.37,
+          "low": 3.32,
+          "close": 3.34,
+          "vol": 206798.41,
+          "amount": 69124.107
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260421",
+          "open": 3.33,
+          "high": 3.37,
+          "low": 3.28,
+          "close": 3.3,
+          "vol": 224107.96,
+          "amount": 74181.718
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260422",
+          "open": 3.3,
+          "high": 3.33,
+          "low": 3.27,
+          "close": 3.33,
+          "vol": 240605.5,
+          "amount": 79513.523
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260423",
+          "open": 3.32,
+          "high": 3.42,
+          "low": 3.31,
+          "close": 3.37,
+          "vol": 372407.5,
+          "amount": 125363.508
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260424",
+          "open": 3.34,
+          "high": 3.43,
+          "low": 3.33,
+          "close": 3.4,
+          "vol": 363109.75,
+          "amount": 122936.191
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260427",
+          "open": 3.35,
+          "high": 3.58,
+          "low": 3.3,
+          "close": 3.54,
+          "vol": 582804.12,
+          "amount": 201879.318
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260428",
+          "open": 3.55,
+          "high": 3.62,
+          "low": 3.54,
+          "close": 3.58,
+          "vol": 515366.38,
+          "amount": 184535.05
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260429",
+          "open": 3.55,
+          "high": 3.64,
+          "low": 3.51,
+          "close": 3.62,
+          "vol": 379294.15,
+          "amount": 136370.318
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260430",
+          "open": 3.6,
+          "high": 3.72,
+          "low": 3.59,
+          "close": 3.64,
+          "vol": 365244.28,
+          "amount": 133330.364
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260506",
+          "open": 3.64,
+          "high": 3.77,
+          "low": 3.61,
+          "close": 3.72,
+          "vol": 464584.2,
+          "amount": 172002.821
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260507",
+          "open": 3.73,
+          "high": 3.8,
+          "low": 3.72,
+          "close": 3.76,
+          "vol": 394672.52,
+          "amount": 148591.082
+        },
+        {
+          "ts_code": "000813.SZ",
+          "trade_date": "20260508",
+          "open": 3.74,
+          "high": 3.92,
+          "low": 3.68,
+          "close": 3.84,
+          "vol": 594138.63,
+          "amount": 227051.199
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260424",
+          "close": 3.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260430",
+          "close": 3.64,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260508",
+          "close": 3.84,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "德展健康",
+    "ts_code": "000813.SZ",
+    "industry": "化学制药",
+    "analysis_date": "2026-05-08",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "阿托伐他汀钙片（阿乐）",
+          "revenue_contribution": "约85%",
+          "characteristics": "首仿降脂药，通过一致性评价，集采中标品种，贡献绝大部分收入"
+        },
+        {
+          "name": "其他化学药及生物制品",
+          "revenue_contribution": "约15%",
+          "characteristics": "包括注射用重组人尿激酶原等，处于培育期，收入规模较小"
+        }
+      ],
+      "business_model": "B2B仿制药生产销售商，以自有品牌通过经销商体系覆盖全国公立医院与药店终端",
+      "market_rank": "国内阿托伐他汀仿制药前三，首仿地位突出",
+      "market_share_estimate": "集采中标区域市场份额约15%-20%，全国零售端份额~5%",
+      "brand_strength": "中",
+      "regional_coverage": "全国性销售网络，重点覆盖华东、华北、华南等医药消费大省"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "阿托伐他汀钙片一致性评价工艺",
+          "description": "与原研立普妥达到生物等效，具备稳定的制剂放大生产技术",
+          "patent_count": 12
+        },
+        {
+          "name": "原料药自产工艺",
+          "description": "部分关键原料药具备自主生产能力，降低供应链风险",
+          "patent_count": 5
+        }
+      ],
+      "tech_independence": "原料药与制剂基本自主可控，少量辅料从国产渠道采购",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "产品为仿制药，不具备原创性技术壁垒，但在制剂一致性评价方面与国内同类仿制药企处于同一水平",
+      "rnd_personnel_ratio": "约15%",
+      "rnd_positioning": "研发强度低于创新药企，略低于一线仿制药龙头，主要集中于仿制药新规格开发和一致性评价"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "经销商/分销商",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "公立医院/基层医疗机构",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "零售药店",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "中",
+      "order_visibility": "阿托伐他汀钙片集采协议期限一般为2-3年，在手集采订单可覆盖未来12个月的约定采购量，非集采渠道订单可见度约3-6个月",
+      "order_acquisition_mode": "招投标（国家集采、省级集采）、经销框架协议",
+      "repeat_purchase_rate": "集采品种复购率极高，属于稳定慢病用药",
+      "key_customers": [
+        "国药控股",
+        "华润医药",
+        "上海医药"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游为普通化工原料药和药用辅料，国内供应充足，无明显依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "制剂产能充足，无显著瓶颈；原料药产能可支撑当前销售规模",
+      "outsourcing_ratio": "极低，核心工艺全部自有生产",
+      "key_talent_dependence": "对生产质量管理和注册申报人才有一定依赖，但整体可替代性较强，人才流失风险中等",
+      "ecosystem_dependence": "对医保准入和集采政策高度依赖，商业生态相对简单"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和收紧",
+      "aligned_policies": [
+        "国产替代"
+      ],
+      "policy_support_signals": [
+        "曾获高新技术企业所得税优惠",
+        "核心产品中选国家集采，享受以价换量下的稳定采购保证",
+        "不属于当前明确的战略新兴产业重点扶持对象"
+      ],
+      "regulatory_risk": "高",
+      "regulatory_risk_detail": "集采降价压力持续存在，阿托伐他汀钙片纳入集采后价格降幅超90%，且后续续约存在进一步降价或丢失市场份额的风险；仿制药一致性评价和环保监管逐渐趋严，增加合规成本"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "新疆维吾尔自治区国资委（通过新疆凯迪投资有限责任公司）",
+      "pledge_ratio_estimate": "约10%",
+      "recent_trading": "近半年无显著的控股股东增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦于心血管仿制药领域，除阿乐外多次尝试扩充产品线（如注射用尿激酶原），但新业务体量尚小，战略目标达成情况一般"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "阿托伐他汀技术路线成熟，短期内被替代可能性极低"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "原料药和辅料均为市场常见品种，国产化程度高，断供概率小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "收入高度集中于单一产品阿乐，虽客户分散，但产品集中度过高带来经营脆弱性"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "高",
+        "description": "集采续约降价及市场份额重新分配风险是公司最大不确定性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "GMP生产和质量负责人若同时离职可能短期影响生产，但整体可替代性较强"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "主要产品专利已过期，知识产权纠纷风险极低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近12个交易日股价从3.34元持续上扬至3.84元，累计涨幅约15%，期间未见明显回调，走势强劲",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "5月8日成交量较4月20日放大近3倍，呈现典型的放量上涨形态，市场关注度显著提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "收盘价已明显高于数周前均价，中期均线方向向上，支撑价格继续走强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露重要股东或管理层增减持信息，市场缺乏内部人信号指引",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价放量突破前期整理区间，量价配合良好，短期技术面偏多，但中期仍需关注基本面能否配合"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "阿托伐他汀钙片新规格或新剂型获批，丰富产品线",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "注射用重组人尿激酶原新适应症获批并逐步放量",
+        "timeline": "2027年以后",
+        "probability": "低"
+      },
+      {
+        "catalyst": "集采到期后主要竞争对手报价策略失误，公司市场份额扩大",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "阿托伐他汀钙片首仿地位及品牌效应，在集采以价换量中仍能保持规模优势",
+        "实控人变更为地方国资后治理结构趋于稳定，经营风险相对可控"
+      ],
+      "top_risks": [
+        "核心产品单一，业绩对阿乐集采后续约价格高度敏感",
+        "研发管线薄弱，缺乏可预见的中长期增长动力"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "短期股价受益于市场情绪回暖及超跌反弹，但基本面面临集采续约降价和产品结构单一的双重压力，缺乏长期成长逻辑，建议维持中性评级，需等待产品管线或重大订单催化"
+    }
+  }
+}

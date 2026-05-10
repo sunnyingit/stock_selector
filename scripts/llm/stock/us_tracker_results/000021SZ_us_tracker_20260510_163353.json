@@ -1,0 +1,119 @@
+{
+  "ts_code": "000021.SZ",
+  "generated_at": "2026-05-10T16:33:53.950793",
+  "stock_name": "深科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "000021.SZ",
+    "stock_name": "深科技",
+    "industry": "元器件",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 8,
+        "relationship_detail": "深科技是特斯拉存储芯片封测的重要供应商，其产品应用于特斯拉车载娱乐及自动驾驶域控制器"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "深科技作为全球领先的存储封测和HBM封装潜在参与方，与英伟达AI算力芯片产业链景气度高度关联"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "mapping_type": "供应链映射",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv的液冷和数据中心冷却产品与深科技拓展的AI存储及服务器封测业务形成产业链协同映射"
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "冲高回落，振幅较大，先跌后涨再跌",
+        "underlying_driver": "市场对特斯拉2026Q2交付预期有所分化，叠加宏观经济数据扰动，股价波动加剧",
+        "transmission_path": "通过客户订单预期影响深科技存储封测出货量→若特斯拉股价企稳则封测需求稳定，若持续下跌可能引发库存调整",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "特斯拉是深科技的重要终端客户，股价波动显示市场对需求前景存疑，可能导致短期封测订单增速放缓"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "小幅波动，整体震荡偏弱",
+        "underlying_driver": "AI算力投资长期趋势明确，但短期市场等待HBM等新品进展，股价横盘整理",
+        "transmission_path": "英伟达AI芯片需求传导至HBM/存储封测行业景气度→深科技如切入HBM供应链将直接受益，当前情绪中性微偏负",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA微弱下跌反映AI板块短期乏力，对深科技情绪影响有限，核心逻辑取决于深科技自身HBM封装进展"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅上涨，走势相对坚挺",
+        "underlying_driver": "数据中心资本开支持续增长，液冷和基础设施需求旺盛，支撑股价",
+        "transmission_path": "Vertiv上涨映射数据中心及AI基础设施景气度持续→利好深科技服务器级存储封测业务长期前景",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT良好表现暗示行业上游景气，对深科技形成情绪上的正向催化，但商业关联度较弱"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -1,
+      "confidence": "中",
+      "key_driver_us": "特斯拉",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "深科技2026Q1营收和净利润保持稳健增长，存储封测基本盘稳固，但HBM概念尚未落地，独立度中等",
+      "offsetting_factor": "内资主导逻辑下，深科技可能受益于国产替代和存储行业周期复苏预期，部分抵消美股负面情绪"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达2026财年Q2财报及HBM量产进展公告",
+        "expected_date": "2026-06-10",
+        "potential_impact": "若HBM进展超预期，将极大提振HBM封测板块情绪，对深科技正向影响幅度高",
+        "action_signal": "关注英伟达财报前后股价走势及HBM产业链新闻"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉股价若持续跌破380美元，可能引发市场对电动车需求的悲观预期，传递至深科技",
+        "trigger_level": "TSLA股价跌破380美元",
+        "suggested_action": "适当减仓存储封测仓位，等待企稳信号"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "若中美科技限制进一步收紧，深科技可能面临对特斯拉等客户供货的不确定性",
+        "trigger_level": "美方出台新的对华芯片或封测出口管制",
+        "suggested_action": "降低仓位至10%以下，观望政策落地"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的整体走势中性偏弱，特斯拉和英伟达的短期波动带来不确定性，但深科技自身业绩稳健、存储周期向上提供一定支撑，不宜盲目进攻",
+      "entry_signal": "TSLA站稳420美元以上或NVDA重回400美元以上，且深科技成交量显著放大",
+      "exit_signal": "深科技跌破30日均线或特朗普宣布对华新增关税政策",
+      "key_watch_level": "深科技技术面支撑位16.5元（前低），美股TSLA 390美元（关键支撑）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股短期偏弱但深科技自身基本面尚可，以时间换空间，等待催化事件",
+      "position_advice": "当前仓位不超过20%",
+      "stop_loss_signal": "深科技收盘跌破16.0元或TSLA单日跌幅>5%",
+      "take_profit_signal": "深科技放量突破20元且NVDA创新高"
+    }
+  }
+}
