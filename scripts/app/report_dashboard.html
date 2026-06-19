@@ -731,6 +731,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
           </svg>
           <input type="text" id="q" placeholder="代码/名称/行业…" oninput="renderTable()">
         </div>
+        <select id="filterScanDate" onchange="renderTable()"><option value="">全部日期</option></select>
         <select id="filterStrat"    onchange="renderTable()"><option value="">全部策略</option></select>
         <select id="filterMarket"   onchange="renderTable()"><option value="">全部板块</option></select>
         <select id="filterIndustry" onchange="renderTable()"><option value="">全部行业</option></select>
@@ -1045,6 +1046,11 @@ function renderDashboard(name) {
   renderStratCards();
 
   // populate filters
+  const scanDates = uniq(allRows.map(r => r['扫描日期']).filter(Boolean)).sort().reverse();
+  const dateCnt = d => allRows.filter(r => r['扫描日期'] === d).length;
+  sel('filterScanDate').innerHTML = '<option value="">全部日期</option>' +
+    scanDates.map(d => `<option value="${d}">${d}（${dateCnt(d)}只）</option>`).join('');
+
   sel('filterStrat').innerHTML    = '<option value="">全部策略</option>' + strats.map(s => `<option>${s}</option>`).join('');
   sel('filterMarket').innerHTML   = '<option value="">全部板块</option>' + markets.map(s => `<option>${s}</option>`).join('');
   sel('filterIndustry').innerHTML = '<option value="">全部行业</option>' + industries.map(s => `<option>${s}</option>`).join('');
@@ -1126,6 +1132,7 @@ function buildTableHead() {
 
 function renderTable() {
   const q   = sel('q').value.toLowerCase();
+  const sd  = sel('filterScanDate').value;
   const sf  = sel('filterStrat').value;
   const mkt = sel('filterMarket').value;
   const ind = sel('filterIndustry').value;
@@ -1134,6 +1141,7 @@ function renderTable() {
   const so  = sel('sortBy').value;
   let rows = [...allRows];
 
+  if (sd)  rows = rows.filter(r => r['扫描日期'] === sd);
   if (q)   rows = rows.filter(r =>
     (r['股票代码']||'').toLowerCase().includes(q) ||
     (r['股票名称']||'').toLowerCase().includes(q) ||
