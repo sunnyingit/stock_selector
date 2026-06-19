@@ -1194,7 +1194,7 @@ function renderTable() {
       cells += `<td class="c-dim" title="${r['行业']||''}">${r['行业']||'—'}</td>`;
     }
 
-    const _fc = _flowBuySet.has(r['股票代码']) ? '<span class="flow-buy-tag">资金↑</span>' : '';
+    const _fc = _flowBuySet.has((r['股票代码']||'').replace('.SS','.SH')) ? '<span class="flow-buy-tag">资金↑</span>' : '';
     cells += `<td><span class="tag ${tc}" style="font-size:11px;padding:1px 5px">${r['策略']||'—'}</span>${_fc}</td>`;
 
     if (hasScanPrice)
