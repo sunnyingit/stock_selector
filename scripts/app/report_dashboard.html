@@ -885,7 +885,7 @@ let allRows = [], filteredRows = [], currentFile = '', fileIndex = [];
 let availDDays = [], hasScanPrice = false, hasStockInfo = false;
 let toastTimer = null;
 let currentNav = 'ai';
-let _flowMap = new Map(); // ts_code → flow rating 字符串
+let _diagMap = new Map(); // ts_code → { flow, news, fin, fund } analyses 对象
 
 // ── Nav switching ────────────────────────────
 function switchNav(name) {
@@ -920,14 +920,11 @@ async function loadFlowDiagnosis() {
     const r = await fetch(base + '/stock_picker/ai_diagnoses/latest.json');
     if (!r.ok) return;
     const data = await r.json();
-    _flowMap = new Map();
+    _diagMap = new Map();
     for (const s of (data.stocks || [])) {
-      const flow = (s.analyses || {}).flow || {};
-      if (flow.status === 'ok' && flow.rating) {
-        _flowMap.set(s.ts_code, flow.rating);
-      }
+      if (s.analyses) _diagMap.set(s.ts_code, s.analyses);
     }
-    if (_flowMap.size > 0) renderTable();
+    if (_diagMap.size > 0) renderTable();
   } catch(_) {}
 }
 
@@ -1110,12 +1107,12 @@ function getFixedCols() {
   }
   cols.push({k:'_strat',   l:'策略',   w:76});
   if (hasScanPrice) cols.push({k:'扫描价', l:'扫描价', w:64});
-  cols.push({k:'止损价',   l:'止损',   w:62});
-  cols.push({k:'止盈价',   l:'止盈',   w:62});
-
   cols.push({k:'最新价',   l:'最新价', w:62});
   cols.push({k:'最新盈亏', l:'盈亏',   w:76});
-  cols.push({k:'_flow',   l:'资金流', w:72});
+  cols.push({k:'_flow',   l:'资金流', w:68});
+  cols.push({k:'_news',   l:'新闻',   w:68});
+  cols.push({k:'_fin',    l:'财报',   w:68});
+  cols.push({k:'_fund',   l:'基本面', w:68});
   cols.push({k:'_diag',   l:'',       w:52});
   return cols;
 }
@@ -1204,12 +1201,13 @@ function renderTable() {
     if (hasScanPrice)
       cells += `<td class="c-num">${r['扫描价']||'—'}</td>`;
 
-    cells += `<td class="c-num" style="color:var(--green)">${r['止损价']||'—'}</td>`;
-    cells += `<td class="c-num" style="color:var(--red)">${r['止盈价']||'—'}</td>`;
     cells += `<td class="c-num">${r['最新价']||'—'}</td>`;
     cells += `<td>${pc(r['最新盈亏'])}</td>`;
-    const _flowRating = _flowMap.get((r['股票代码']||'').replace('.SS','.SH')) || '';
-    cells += `<td>${flowCell(_flowRating)}</td>`;
+    const _diag = _diagMap.get((r['股票代码']||'').replace('.SS','.SH')) || {};
+    cells += `<td>${flowCell((_diag.flow||{}).rating||'')}</td>`;
+    cells += `<td>${newsCell((_diag.news||{}).sentiment||'')}</td>`;
+    cells += `<td>${finCell((_diag.fin||{}).action||'')}</td>`;
+    cells += `<td>${fundCell((_diag.fund||{}).investment_suggestion||'')}</td>`;
     const _dt=r['股票名称']||r['股票代码']||'';
     const _de=_dt.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
     cells += `<td onclick="event.stopPropagation()"><button class="diag-btn" onclick="aiSetT('${_de}')" title="AI诊断 ${_dt}">AI</button></td>`;
@@ -1225,13 +1223,39 @@ function pc(v) {
 }
 
 function flowCell(rating) {
-  if (!rating) return '<span class="flow-nil">—</span>';
+  if (!rating || rating === '—') return '<span class="flow-nil">—</span>';
   if (rating.includes('强势买入')) return `<span class="flow-tag flow-strong-buy">${rating}</span>`;
-  if (rating.includes('买入'))   return `<span class="flow-tag flow-buy">${rating}</span>`;
-  if (rating.includes('观望'))   return `<span class="flow-tag flow-watch">${rating}</span>`;
-  if (rating.includes('减持'))   return `<span class="flow-tag flow-reduce">${rating}</span>`;
-  if (rating.includes('卖出'))   return `<span class="flow-tag flow-sell">${rating}</span>`;
+  if (rating.includes('买入'))    return `<span class="flow-tag flow-buy">${rating}</span>`;
+  if (rating.includes('观望'))    return `<span class="flow-tag flow-watch">${rating}</span>`;
+  if (rating.includes('减持'))    return `<span class="flow-tag flow-reduce">${rating}</span>`;
+  if (rating.includes('卖出'))    return `<span class="flow-tag flow-sell">${rating}</span>`;
   return `<span class="flow-nil">${rating}</span>`;
+}
+
+function newsCell(sentiment) {
+  if (!sentiment || sentiment === '—') return '<span class="flow-nil">—</span>';
+  if (sentiment.includes('看涨') || sentiment.includes('利好')) return `<span class="flow-tag flow-strong-buy">${sentiment}</span>`;
+  if (sentiment.includes('看跌') || sentiment.includes('利空')) return `<span class="flow-tag flow-sell">${sentiment}</span>`;
+  if (sentiment.includes('中性')) return `<span class="flow-tag flow-watch">${sentiment}</span>`;
+  return `<span class="flow-nil">${sentiment}</span>`;
+}
+
+function finCell(action) {
+  if (!action || action === '—') return '<span class="flow-nil">—</span>';
+  if (action === '买入' || action === '加仓') return `<span class="flow-tag flow-strong-buy">${action}</span>`;
+  if (action === '持有')                      return `<span class="flow-tag flow-buy">${action}</span>`;
+  if (action === '观望')                      return `<span class="flow-tag flow-watch">${action}</span>`;
+  if (action === '减仓')                      return `<span class="flow-tag flow-reduce">${action}</span>`;
+  if (action === '卖出')                      return `<span class="flow-tag flow-sell">${action}</span>`;
+  return `<span class="flow-nil">${action}</span>`;
+}
+
+function fundCell(suggestion) {
+  if (!suggestion || suggestion === '—') return '<span class="flow-nil">—</span>';
+  if (suggestion === '看好') return `<span class="flow-tag flow-strong-buy">${suggestion}</span>`;
+  if (suggestion === '中性') return `<span class="flow-tag flow-watch">${suggestion}</span>`;
+  if (suggestion === '谨慎') return `<span class="flow-tag flow-sell">${suggestion}</span>`;
+  return `<span class="flow-nil">${suggestion}</span>`;
 }
 
 function statusCell(r) {

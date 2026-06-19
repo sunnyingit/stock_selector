@@ -138,19 +138,16 @@ def _extract_conclusion(module: str, result: dict) -> dict:
         }
 
     if module == "fin":
-        # 兼容不同版本字段名
-        verdict = (
-            ai.get("valuation_summary")
-            or ai.get("overall_valuation")
-            or ai.get("valuation_verdict_summary")
-            or {}
-        )
+        val  = ai.get("valuation", {})
+        tp   = val.get("target_price_range", {})
+        sugg = ai.get("investment_suggestion", {})
         return {
             "status":            "ok",
-            "valuation_verdict": verdict.get("verdict",          ai.get("valuation_verdict", "—")),
-            "target_price_low":  verdict.get("target_price_low"),
-            "target_price_high": verdict.get("target_price_high"),
-            "safety_margin":     verdict.get("safety_margin",    "—"),
+            "overall_rating":    ai.get("overall_rating", "—"),
+            "action":            sugg.get("action", "—"),
+            "target_price_low":  tp.get("low"),
+            "target_price_high": tp.get("high"),
+            "safety_margin":     val.get("safety_margin", "—"),
         }
 
     if module == "flow":
@@ -193,7 +190,7 @@ def _conclusion_label(module: str, conclusion: dict) -> str:
     if module == "fund":
         return conclusion.get("investment_suggestion", "—")
     if module == "fin":
-        return conclusion.get("valuation_verdict", "—")
+        return conclusion.get("action", conclusion.get("overall_rating", "—"))
     if module == "flow":
         return conclusion.get("rating", "—")
     if module == "news":
