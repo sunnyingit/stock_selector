@@ -713,6 +713,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
           <div class="page-meta" id="pageMeta">—</div>
         </div>
         <div class="header-right">
+          <select id="reportSelect" onchange="loadReport(this.value)" style="max-width:190px"></select>
           <span id="latestBadge" class="badge badge-latest" style="display:none">最新</span>
           <span id="scanBadge"  class="badge badge-scan"   style="display:none"></span>
         </div>
@@ -934,6 +935,7 @@ async function init() {
   try {
     fileIndex = await fetchIndex();
     renderSidebar();
+    renderReportSelect();
     if (fileIndex.length) await loadReport(fileIndex[0].name, true);
     else showError('verify_reports/ 下暂无 pnl_report_*.csv 文件');
   } catch(e) {
@@ -985,7 +987,7 @@ async function loadReport(name, isInit = false) {
     hasStockInfo  = allRows.length > 0 && '股票名称' in allRows[0];
 
     const fi = fileIndex.find(f => f.name === name);
-    if (fi) { fi.count = allRows.length; renderSidebar(); }
+    if (fi) { fi.count = allRows.length; renderSidebar(); renderReportSelect(); }
 
     renderDashboard(name);
     show('dashboard');
@@ -1370,6 +1372,16 @@ function buildDetail(r) {
 
 // ── Sidebar ───────────────────────────────────
 function renderSidebar() {}
+
+function renderReportSelect() {
+  const el = sel('reportSelect');
+  if (!el || !fileIndex.length) return;
+  el.innerHTML = fileIndex.map(f => {
+    const label = f.date || f.name.replace('pnl_report_','').replace('.csv','');
+    const cnt = f.count != null ? ` (${f.count})` : '';
+    return `<option value="${f.name}"${f.name===currentFile?' selected':''}>${label}${cnt}</option>`;
+  }).join('');
+}
 
 // ── Utilities ─────────────────────────────────
 function sel(id) { return document.getElementById(id); }
