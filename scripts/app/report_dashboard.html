@@ -2160,7 +2160,11 @@ ${(bullS||bearS)?`<div style="margin:-4px 0 10px">
 </div>`:'';
 
   // ══ 重点新闻分析 ═════════════════════════════════
-  const kn=ai.key_news_analysis||[];
+  const kn=(ai.key_news_analysis||[]).slice().sort((a,b)=>{
+    const da=a.published_at||'',db=b.published_at||'';
+    if(db!==da)return db.localeCompare(da);
+    return(a.rank||99)-(b.rank||99);
+  });
   const knHtml=kn.length?`<div class="ai-sec">重点新闻分析 (${kn.length}条)</div>
 <div style="margin-bottom:12px">
 ${kn.map(n=>{

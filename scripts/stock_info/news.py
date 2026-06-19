@@ -1,6 +1,7 @@
 import feedparser
 import requests
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import json
 import time
 import os
@@ -200,6 +201,18 @@ def get_stock_news_rss(stock_code, stock_name=None, max_results=20, use_cache=Tr
         if news['title'] not in seen_titles:
             seen_titles.add(news['title'])
             unique_news.append(news)
+
+    # 按发布时间降序排列（最新在前）
+    def _pub_ts(item):
+        pub = item.get('published', '')
+        if not pub:
+            return datetime.min.replace(tzinfo=timezone.utc)
+        try:
+            return parsedate_to_datetime(pub)
+        except Exception:
+            return datetime.min.replace(tzinfo=timezone.utc)
+
+    unique_news.sort(key=_pub_ts, reverse=True)
 
     return unique_news
 
