@@ -1658,35 +1658,6 @@ ${(assess.top_advantages||[]).length||(assess.top_risks||[]).length?`<div class=
   </div>
 </div>`:'';
 
-  // ══ 日线走势表 ════════════════════════════════════
-  const dailyRows=rawMkt.daily_data||[];
-  const dailyHtml=dailyRows.length?`<div class="ai-sec">近期日线走势</div>
-<div style="overflow-x:auto;margin-bottom:13px">
-  <table style="width:100%;border-collapse:collapse;font-size:12px;font-family:var(--mono)">
-    <thead><tr style="color:var(--text3);border-bottom:1px solid var(--border)">
-      <th style="padding:4px 8px;text-align:left;font-weight:400">日期</th>
-      <th style="padding:4px 8px;text-align:right;font-weight:400">开</th>
-      <th style="padding:4px 8px;text-align:right;font-weight:400">高</th>
-      <th style="padding:4px 8px;text-align:right;font-weight:400">低</th>
-      <th style="padding:4px 8px;text-align:right;font-weight:400">收</th>
-      <th style="padding:4px 8px;text-align:right;font-weight:400">成交量(手)</th>
-    </tr></thead>
-    <tbody>${dailyRows.slice(-10).map(r=>{
-      const prev=dailyRows[dailyRows.indexOf(r)-1];
-      const up=prev?r.close>prev.close:true;
-      const clr=up?'var(--red)':'var(--green)';
-      return`<tr style="border-bottom:1px solid var(--border);color:var(--text2)">
-        <td style="padding:4px 8px">${(r.trade_date||'').replace(/(\d{4})(\d{2})(\d{2})/,'$1-$2-$3')}</td>
-        <td style="padding:4px 8px;text-align:right">${_fmtNum(r.open)}</td>
-        <td style="padding:4px 8px;text-align:right;color:var(--red)">${_fmtNum(r.high)}</td>
-        <td style="padding:4px 8px;text-align:right;color:var(--green)">${_fmtNum(r.low)}</td>
-        <td style="padding:4px 8px;text-align:right;font-weight:500;color:${clr}">${_fmtNum(r.close)}</td>
-        <td style="padding:4px 8px;text-align:right;color:var(--text3)">${r.vol!=null?Math.round(r.vol/100).toLocaleString():'—'}</td>
-      </tr>`;}).join('')}
-    </tbody>
-  </table>
-</div>`:'';
-
   // ══ 股东增减持明细 ════════════════════════════════
   const stTrades=rawMkt.shareholder_trade||[];
   const stHtml=stTrades.length?`<div class="ai-sec">股东增减持明细（近3月）</div>
@@ -1840,7 +1811,7 @@ ${catalysts.map(c=>`<div class="ai-fin-metric">
 
   const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||''}`}</div>`;
 
-  panel.innerHTML=headerHtml+snapHtml+mktHtml+bizHtml+techHtml+custHtml+scHtml+polHtml+govHtml+riskHtml+esgHtml+catHtml+dailyHtml+stHtml+srcHtml;
+  panel.innerHTML=headerHtml+snapHtml+mktHtml+bizHtml+techHtml+custHtml+scHtml+polHtml+govHtml+riskHtml+esgHtml+catHtml+stHtml+srcHtml;
 }
 
 async function aiRenderChain(d,ticker,fp){
@@ -2297,9 +2268,11 @@ async function aiRenderFlow(d,ticker,fp){
   const el=sel('ai-flowP');
   const gen=++_aiFlowGen;
   el.innerHTML=`<div style="text-align:center;padding:50px 0"><div style="width:28px;height:28px;border:2px solid var(--border2);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 12px"></div><div style="font-size:14px;color:var(--text3);font-family:var(--mono)">AI 正在分析 ${ticker} 资金流向...</div></div>`;
-  let resp;
-  try{resp=await(fp||Promise.resolve({status:'error',error:'无可用数据'}));}
-  catch(e){resp={status:'error',error:e.message};}
+  let resp, _fundRespForDaily=null;
+  try{[resp,_fundRespForDaily]=await Promise.all([
+    fp||Promise.resolve({status:'error',error:'无可用数据'}),
+    window._aiFundPromise||Promise.resolve(null)
+  ]);}catch(e){resp={status:'error',error:e.message};}
   if(gen!==_aiFlowGen)return;
   if(!resp||resp.status==='error'){
     el.innerHTML=`<div class="ai-aisec"><div class="ai-aihdr"><span class="ai-aibadge">AI MONEY FLOW</span><span class="ai-aititle">AI 资金流分析</span></div><div class="ai-aibody"><div style="font-size:14px;color:var(--green);line-height:2;font-family:var(--mono)">接口调用失败：${(resp&&resp.error)||'未知错误'}<br><span style="color:var(--text3)">请确认后端已启动：python scripts/llm/api/server.py</span></div></div></div>`;
@@ -2355,6 +2328,7 @@ ${periods.map(p=>{const pd=pa[p.k]||{};const isIn=pd.trend==='净流入';const a
   <div class="ai-mf-capcard" style="grid-column:span 2"><div class="ai-mf-caplbl" style="color:var(--amber)">主力 vs 散户背离分析</div><div class="ai-mf-captxt">${cs.divergence||'—'}</div></div>
 </div>
 ${ks.length?`<div class="ai-sec">关键异常信号</div>${ks.map(sig=>{const dc=sig.direction==='利好'?'ai-sp':sig.direction==='利空'?'ai-sn':'ai-su';const wc=sig.weight==='高'?'var(--red)':sig.weight==='中'?'var(--amber)':'var(--text3)';return`<div class="ai-mf-sig"><div style="flex:1"><div style="font-size:23px;color:var(--text2);line-height:1.55;margin-bottom:4px">${sig.signal}</div><span style="font-size:18px;color:var(--text3)">周期：${sig.period||'—'}</span></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap"><span class="ai-nbadge ${dc}">${sig.direction||'—'}</span><span style="font-size:18px;font-weight:500;color:${wc}">权重 ${sig.weight||'—'}</span></div></div>`;}).join('')}`:''}
+${(()=>{const _fn=(v,d=2)=>(v==null||v==='')?'—':Number(v).toFixed(d);const _dr=(((_fundRespForDaily&&_fundRespForDaily.data&&_fundRespForDaily.data.comprehensive_data)||{}).market_behavior||{}).daily_data||[];if(!_dr.length)return'';return`<div class="ai-sec" style="margin-top:4px">近期日线走势</div><div style="overflow-x:auto;margin-bottom:13px"><table style="width:100%;border-collapse:collapse;font-size:12px;font-family:var(--mono)"><thead><tr style="color:var(--text3);border-bottom:1px solid var(--border)"><th style="padding:4px 8px;text-align:left;font-weight:400">日期</th><th style="padding:4px 8px;text-align:right;font-weight:400">开</th><th style="padding:4px 8px;text-align:right;font-weight:400">高</th><th style="padding:4px 8px;text-align:right;font-weight:400">低</th><th style="padding:4px 8px;text-align:right;font-weight:400">收</th><th style="padding:4px 8px;text-align:right;font-weight:400">成交量(手)</th></tr></thead><tbody>${_dr.slice(-10).map(r=>{const prev=_dr[_dr.indexOf(r)-1];const up=prev?r.close>prev.close:true;const clr=up?'var(--red)':'var(--green)';return`<tr style="border-bottom:1px solid var(--border);color:var(--text2)"><td style="padding:4px 8px">${(r.trade_date||'').replace(/(\d{4})(\d{2})(\d{2})/,'$1-$2-$3')}</td><td style="padding:4px 8px;text-align:right">${_fn(r.open)}</td><td style="padding:4px 8px;text-align:right;color:var(--red)">${_fn(r.high)}</td><td style="padding:4px 8px;text-align:right;color:var(--green)">${_fn(r.low)}</td><td style="padding:4px 8px;text-align:right;font-weight:500;color:${clr}">${_fn(r.close)}</td><td style="padding:4px 8px;text-align:right;color:var(--text3)">${r.vol!=null?Math.round(r.vol/100).toLocaleString():'—'}</td></tr>`;}).join('')}</tbody></table></div>`;})()}
 <div class="ai-sec" style="margin-top:4px">风险评估</div>
 <div class="ai-card" style="margin-bottom:11px">
   <span class="ai-mf-risk ${riskCls}">风险等级：${risk.level||'—'}</span>
