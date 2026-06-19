@@ -156,7 +156,7 @@ def _extract_conclusion(module: str, result: dict) -> dict:
     if module == "flow":
         return {
             "status":     "ok",
-            "rating":     ai.get("rating",   "—"),
+            "rating":     ai.get("overall_rating", ai.get("rating", "—")),
             "summary":    ai.get("summary",  ""),
             "risk_level": (ai.get("risk_assessment") or {}).get("risk_level", "—"),
         }
@@ -311,14 +311,19 @@ def batch_analyze(
 def save_summary(results: list, scan_ids: list) -> str:
     os.makedirs(DIAG_DIR, exist_ok=True)
     ts  = datetime.now().strftime("%Y%m%d_%H%M%S")
+    output = {
+        "generated_at": datetime.now().isoformat(),
+        "scan_ids":     scan_ids,
+        "total":        len(results),
+        "stocks":       results,
+    }
     path = os.path.join(DIAG_DIR, f"ai_diagnosis_{ts}.json")
     with open(path, "w", encoding="utf-8") as f:
-        json.dump({
-            "generated_at": datetime.now().isoformat(),
-            "scan_ids":     scan_ids,
-            "total":        len(results),
-            "stocks":       results,
-        }, f, ensure_ascii=False, indent=2)
+        json.dump(output, f, ensure_ascii=False, indent=2)
+    # 覆写 latest.json，供前端直接读取，无需遍历目录
+    latest_path = os.path.join(DIAG_DIR, "latest.json")
+    with open(latest_path, "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
     return path
 
 

@@ -586,6 +586,11 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 .task-log{padding:12px 14px;font-family:var(--mono);font-size:14px;line-height:1.8;color:var(--text2);min-height:100px;max-height:220px;overflow-y:auto;white-space:pre-wrap}
 .task-log-ph{color:var(--text3)}
 .tl-info{color:var(--text2)}.tl-ok{color:var(--green)}.tl-err{color:var(--red)}.tl-dim{color:var(--text3)}
+.diag-btn{background:var(--accent-dim);border:1px solid rgba(79,124,255,.25);color:var(--accent);font-size:11px;font-weight:600;padding:2px 7px;border-radius:4px;cursor:pointer;transition:all .15s;font-family:var(--sans);letter-spacing:.04em;white-space:nowrap}
+.diag-btn:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+[data-theme="light"] .diag-btn{background:var(--accent-dim);border-color:rgba(37,99,235,.2)}
+.flow-buy-tag{display:inline-block;padding:1px 5px;border-radius:3px;font-size:11px;font-weight:600;background:var(--red-dim);color:var(--red);border:1px solid rgba(232,82,106,.25);letter-spacing:.02em;vertical-align:middle;margin-left:3px}
+[data-theme="light"] .flow-buy-tag{background:var(--red-dim);border-color:rgba(220,47,74,.2)}
 </style>
 </head>
 <body>
@@ -875,6 +880,7 @@ let allRows = [], filteredRows = [], currentFile = '', fileIndex = [];
 let availDDays = [], hasScanPrice = false, hasStockInfo = false;
 let toastTimer = null;
 let currentNav = 'ai';
+let _flowBuySet = new Set(); // ts_code 集合：flow 诊断结果为买入的股票
 
 // ── Nav switching ────────────────────────────
 function switchNav(name) {
@@ -902,8 +908,28 @@ function toggleTheme(){
 }
 (function(){applyTheme(localStorage.getItem('theme')||'light');})();
 
+// ── Flow diagnosis ────────────────────────────
+async function loadFlowDiagnosis() {
+  try {
+    const base = location.protocol === 'file:' ? 'http://localhost:8080' : '';
+    const r = await fetch(base + '/stock_picker/ai_diagnoses/latest.json');
+    if (!r.ok) return;
+    const data = await r.json();
+    _flowBuySet = new Set();
+    for (const s of (data.stocks || [])) {
+      const flow = (s.analyses || {}).flow || {};
+      if (flow.status === 'ok') {
+        const rating = flow.rating || '';
+        if (rating.includes('买入')) _flowBuySet.add(s.ts_code);
+      }
+    }
+    if (_flowBuySet.size > 0) renderTable(); // 有数据时刷新表格
+  } catch(_) {}
+}
+
 // ── Bootstrap ────────────────────────────────
 async function init() {
+  loadFlowDiagnosis(); // 非阻塞，后台加载
   try {
     fileIndex = await fetchIndex();
     renderSidebar();
@@ -1085,6 +1111,7 @@ function getFixedCols() {
 
   cols.push({k:'最新价',   l:'最新价', w:62});
   cols.push({k:'最新盈亏', l:'盈亏',   w:76});
+  cols.push({k:'_diag',   l:'',       w:52});
   return cols;
 }
 
@@ -1167,7 +1194,8 @@ function renderTable() {
       cells += `<td class="c-dim" title="${r['行业']||''}">${r['行业']||'—'}</td>`;
     }
 
-    cells += `<td><span class="tag ${tc}" style="font-size:11px;padding:1px 5px">${r['策略']||'—'}</span></td>`;
+    const _fc = _flowBuySet.has(r['股票代码']) ? '<span class="flow-buy-tag">资金↑</span>' : '';
+    cells += `<td><span class="tag ${tc}" style="font-size:11px;padding:1px 5px">${r['策略']||'—'}</span>${_fc}</td>`;
 
     if (hasScanPrice)
       cells += `<td class="c-num">${r['扫描价']||'—'}</td>`;
@@ -1176,6 +1204,9 @@ function renderTable() {
     cells += `<td class="c-num" style="color:var(--red)">${r['止盈价']||'—'}</td>`;
     cells += `<td class="c-num">${r['最新价']||'—'}</td>`;
     cells += `<td>${pc(r['最新盈亏'])}</td>`;
+    const _dt=r['股票名称']||r['股票代码']||'';
+    const _de=_dt.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+    cells += `<td onclick="event.stopPropagation()"><button class="diag-btn" onclick="aiSetT('${_de}')" title="AI诊断 ${_dt}">AI</button></td>`;
 
     return `<tr class="data-row" id="row-${i}" onclick="toggleDetail(${i})">${cells}</tr>`;
   }).join('');
