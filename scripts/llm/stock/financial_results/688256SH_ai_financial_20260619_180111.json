@@ -1,0 +1,190 @@
+{
+  "ts_code": "688256.SH",
+  "generated_at": "2026-06-19T18:01:11.695179",
+  "stock_name": "寒武纪",
+  "industry": "半导体",
+  "current_price": 1507.46,
+  "raw_analysis_time": "2026-06-19 18:00:37",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 459.9424,
+    "pe_ttm": 348.5957,
+    "pb": 73.5843,
+    "total_mv": 9471.265657799999,
+    "circ_mv": 9471.265657799999,
+    "dv_ratio": null,
+    "dv_ttm": 0.0668,
+    "turnover_rate": 3.5285,
+    "volume_ratio": 1.71,
+    "roe": 8.2017,
+    "roe_ttm": null,
+    "latest_price": 1507.46,
+    "change": 187.46,
+    "pct_chg": 14.2015,
+    "pre_close": 1320.0,
+    "high_52w": 1966.0,
+    "low_52w": 520.67,
+    "pct_from_high": -23.323499491353,
+    "pct_from_low": 189.52311444869113,
+    "volume": 221694.16,
+    "amount": 32153278.755,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 28.85,
+      "operate_profit_yi": 10.14,
+      "net_profit_yi": 10.13,
+      "net_profit_parent_yi": 10.13,
+      "basic_eps": 2.4,
+      "diluted_eps": 2.38
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-13",
+        "days_from_end": 72
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-18",
+        "days_from_end": 18
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "寒武纪",
+    "ts_code": "688256.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "current_price": 1507.46,
+    "overall_rating": "强烈回避",
+    "confidence": 0.85,
+    "summary": "公司实现扭亏为盈，业绩出现爆发式增长，但当前股价已极度透支未来多年增长预期，静态PE高达348倍，安全边际严重不足，估值泡沫风险显著。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 348.6,
+        "industry_avg_pe": "40~80倍",
+        "historical_pe_range": "亏损状态至600倍以上（历史区间受盈亏影响大，可参考性低）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前348倍的PE(TTM)远超半导体行业平均估值中枢，即使对比其自身历史，也处于极高水平。虽然公司实现了盈利，但其盈利规模和稳定性尚不足以支撑如此高的溢价。"
+      },
+      "pb_analysis": {
+        "current_pb": 73.58,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "73.6倍的市净率在任何行业都是极其罕见的。ROE仅为8.2%，远无法支撑如此高的PB水平，这表明市场完全脱离净资产回报进行交易，隐含了极高的资产泡沫风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "由于上一年度公司处于亏损状态（净利润为负），无法计算有效的同比增速及PEG。但仅从PE的绝对数值（348倍）看，即便未来连续多年保持100%的利润增速，当前估值也严重过高，成长性完全无法覆盖估值。"
+      },
+      "dcf_logic": "由于公司长期亏损，历史经营性现金流非常不稳定，无法基于历史自由现金流进行可靠的DCF估值。即便假设其未来5年能实现年均50%的超高速自由现金流增长，折现到当前的合理市值也远低于当前的9471亿总市值。当前市值需要未来十年以上持续、稳定的超高速增长才能消化，不确定性极高。",
+      "target_price_range": {
+        "low": 200.0,
+        "high": 500.0,
+        "basis": "目标价基于极度乐观的估值假设。以2026年全年预估净利润40亿元（Q1年化），给予半导体龙头公司高成长阶段50-100倍PE计算。尽管如此，当前股价仍远超此上限。"
+      },
+      "safety_margin": "当前价格已数倍于极度乐观假设下的目标价上限，不存在任何安全边际，存在巨大的估值下杀风险。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1总营收28.85亿元，同比实现大幅增长，显示出公司产品开始放量，商业化进程取得关键突破。",
+        "net_profit": "Q1归母净利润10.13亿元，单季基本每股收益2.4元，成功实现扭亏为盈，业绩拐点信号明确。",
+        "gross_margin": "财报未提供毛利数据，但从营业利润10.14亿看，扣除研发等费用后仍有盈利，推测毛利率处于较高水平。",
+        "cash_flow_quality": "缺少现金流量表数据，无法判断利润的现金含量，这是评估盈利质量的关键缺失项。",
+        "roe_trend": "ROE为8.2%，由负转正，显示盈利能力正在修复，但仍处于较低水平，远不及同等市净率水平的金融或消费龙头。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026年Q1营收28.85亿元，归母净利润10.13亿元，实现历史性扭亏，业绩出现爆发式增长拐点。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1归母净利润为10.13亿元，2025年全年为亏损状态。"
+      },
+      {
+        "signal": "单季度基本每股收益达2.4元，年化盈利能力可观，若此趋势维持，公司有望成为高盈利企业。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1 basic_eps为2.4元。"
+      },
+      {
+        "signal": "研发费用3.24亿元，虽未提供同比数据但绝对金额高，持续的研发投入有助于保持AI芯片领域的技术竞争力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1 rd_expense为3.24亿元，占营收比例约11.2%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "静态市盈率高达348.6倍，PB高达73.6倍，市值已接近万亿，估值处于极度泡沫化状态，任何业绩不达预期都将引发戴维斯双杀。",
+        "category": "估值过高",
+        "impact": "高",
+        "data_support": "market_valuation中PE TTM为348.5957，PB为73.5843。"
+      },
+      {
+        "signal": "缺少资产负债表和现金流量表数据，无法判断盈利的现金含量、负债水平及商誉等潜在风险。业绩的可持续性与真实性存疑。",
+        "category": "数据缺失风险",
+        "impact": "高",
+        "data_support": "balance_sheets和cash_flow_statements均为空。"
+      },
+      {
+        "signal": "当前股价距近52周高点已回落23.3%，但距离近52周低点仍有189%的涨幅，获利盘巨大，回调风险极高。",
+        "category": "技术面风险",
+        "impact": "中",
+        "data_support": "market_valuation中pct_from_high为-23.3%，pct_from_low为189.5%。"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "盈利能力实现扭亏为盈，利润规模可观，但ROE（8.2%）仍偏低。评分：15/25",
+        "growth": "营收和利润均出现爆炸性增长，显示业务进入爆发期。但历史数据缺乏，无法评估增长的可持续性。评分：20/25",
+        "cash_flow": "缺少现金流量表，无法评估现金回款能力。考虑到公司业务模式，现金流可能弱于净利润，此为核心扣分项。评分：0/25",
+        "balance_sheet": "缺少资产负债表，无法评估资产负债结构、潜在商誉减值及存货跌价风险。评分：10/25 (给予基础分)"
+      },
+      "conclusion": "财务数据严重不完整，质量评估困难。尽管利润表已显露出强劲的增长势头，但缺乏现金流和资产负债表的验证，财务健康度和盈利真实性存在重大疑问。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营性现金流能否持续为正并与净利润匹配",
+        "current_value": "数据缺失",
+        "threshold": "经营现金流/净利润 > 0.8",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "Q2及后续季度的营收环比增长是否持续",
+        "current_value": "Q1营收28.85亿",
+        "threshold": "环比Q1增长 > 10%",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "公司虽已实现盈利，但当前估值已包含了对未来数年超高速、无间断增长的极度乐观预期。万亿市值对应不足50亿的年化利润（基于Q1），风险收益比极差。建议投资者坚决回避，已持仓者应考虑在反弹中逐步减仓。",
+      "position_advice": "零仓位。",
+      "stop_loss": "无买入计划，无需止损。对于现有持仓者，可将跌破1200元作为无条件止损线。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于您提供的有限历史财报数据，公司的多项关键财务数据缺失，可能导致评估结果出现严重偏差。市场存在不确定性，股票价格波动风险极大，本报告不构成任何投资建议。"
+  }
+}

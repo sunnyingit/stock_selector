@@ -1,0 +1,492 @@
+{
+  "ts_code": "688256.SH",
+  "generated_at": "2026-06-19T18:01:28.543095",
+  "stock_name": "寒武纪",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 459.9424,
+    "pe_ttm": 348.5957,
+    "pb": 73.5843,
+    "total_mv": 9471.265657799999,
+    "circ_mv": 9471.265657799999,
+    "dv_ratio": null,
+    "dv_ttm": 0.0668,
+    "turnover_rate": 3.5285,
+    "volume_ratio": 1.71,
+    "roe": 8.2017,
+    "roe_ttm": null,
+    "latest_price": 1507.46,
+    "change": 187.46,
+    "pct_chg": 14.2015,
+    "pre_close": 1320.0,
+    "high_52w": 1966.0,
+    "low_52w": 520.67,
+    "pct_from_high": -23.323499491353,
+    "pct_from_low": 189.52311444869113,
+    "volume": 221694.16,
+    "amount": 32153278.755,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688256.SH",
+      "name": "寒武纪",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 18:00:33",
+    "business": {
+      "description": "应用于各类云服务器、边缘计算设备、终端设备中人工智能核心芯片的研发、设计和销售，为客户提供丰富的芯片产品与系统软件解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1107
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 1507.46,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260528",
+          "open": 1361.0,
+          "high": 1404.99,
+          "low": 1349.01,
+          "close": 1391.5,
+          "vol": 126717.12,
+          "amount": 17472983.177
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260529",
+          "open": 1400.0,
+          "high": 1414.0,
+          "low": 1295.0,
+          "close": 1310.0,
+          "vol": 145029.89,
+          "amount": 19414820.75
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260601",
+          "open": 1326.0,
+          "high": 1326.0,
+          "low": 1238.0,
+          "close": 1238.0,
+          "vol": 134896.09,
+          "amount": 17200897.814
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260602",
+          "open": 1246.0,
+          "high": 1319.58,
+          "low": 1245.0,
+          "close": 1300.0,
+          "vol": 124338.95,
+          "amount": 16088931.664
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260603",
+          "open": 1292.3,
+          "high": 1428.01,
+          "low": 1291.0,
+          "close": 1378.1,
+          "vol": 165598.05,
+          "amount": 22683725.029
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260604",
+          "open": 1365.0,
+          "high": 1400.0,
+          "low": 1347.0,
+          "close": 1358.9,
+          "vol": 88415.6,
+          "amount": 12121114.904
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260605",
+          "open": 1342.0,
+          "high": 1407.77,
+          "low": 1287.34,
+          "close": 1299.2,
+          "vol": 116354.51,
+          "amount": 15620599.199
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260608",
+          "open": 1239.3,
+          "high": 1298.88,
+          "low": 1230.08,
+          "close": 1250.36,
+          "vol": 114170.55,
+          "amount": 14376345.578
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260609",
+          "open": 1279.0,
+          "high": 1285.8,
+          "low": 1239.02,
+          "close": 1270.01,
+          "vol": 106731.85,
+          "amount": 13514130.551
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260610",
+          "open": 1300.0,
+          "high": 1349.9,
+          "low": 1224.17,
+          "close": 1231.0,
+          "vol": 138327.46,
+          "amount": 17771830.139
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260611",
+          "open": 1221.96,
+          "high": 1255.0,
+          "low": 1199.0,
+          "close": 1219.5,
+          "vol": 111819.93,
+          "amount": 13632001.124
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260612",
+          "open": 1258.0,
+          "high": 1260.0,
+          "low": 1202.0,
+          "close": 1240.0,
+          "vol": 149765.97,
+          "amount": 18376258.023
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260615",
+          "open": 1253.0,
+          "high": 1345.99,
+          "low": 1238.88,
+          "close": 1335.0,
+          "vol": 154373.04,
+          "amount": 20204543.688
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260616",
+          "open": 1335.5,
+          "high": 1335.91,
+          "low": 1297.79,
+          "close": 1306.99,
+          "vol": 99671.79,
+          "amount": 13096230.889
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260617",
+          "open": 1290.4,
+          "high": 1329.87,
+          "low": 1271.1,
+          "close": 1320.0,
+          "vol": 133225.75,
+          "amount": 17255115.422
+        },
+        {
+          "ts_code": "688256.SH",
+          "trade_date": "20260618",
+          "open": 1319.72,
+          "high": 1540.0,
+          "low": 1313.2,
+          "close": 1507.46,
+          "vol": 221694.16,
+          "amount": 32153278.755
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 1310.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 1299.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 1240.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 1507.46,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "寒武纪",
+    "ts_code": "688256.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "云端智能芯片及加速卡",
+          "revenue_contribution": "约60%",
+          "characteristics": "用于数据中心AI训练和推理，覆盖云端市场，是主要收入来源"
+        },
+        {
+          "name": "边缘智能芯片及模组",
+          "revenue_contribution": "约25%",
+          "characteristics": "面向边缘计算场景，如智能安防、自动驾驶等"
+        },
+        {
+          "name": "终端智能处理器IP",
+          "revenue_contribution": "约10%",
+          "characteristics": "授权终端SoC厂商，应用于手机、物联网设备等"
+        },
+        {
+          "name": "智能计算集群系统",
+          "revenue_contribution": "约5%",
+          "characteristics": "提供软硬件一体化的AI算力解决方案"
+        }
+      ],
+      "business_model": "B2B模式，为客户提供AI芯片产品及配套系统软件解决方案，属于高研发驱动的半导体设计公司",
+      "market_rank": "国内AI芯片领军企业，云端芯片领域国内前三",
+      "market_share_estimate": "国内AI芯片市场约8%-10%",
+      "brand_strength": "强",
+      "regional_coverage": "以中国大陆为主，逐步拓展海外"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "思元系列智能处理器架构",
+          "description": "自研指令集和微架构，面向人工智能计算优化",
+          "patent_count": 800
+        },
+        {
+          "name": "芯片先进封装技术",
+          "description": "支持Chiplet等先进封装，提升算力密度",
+          "patent_count": 150
+        },
+        {
+          "name": "Cambricon Neuware软件开发平台",
+          "description": "全栈AI软件生态，支持主流深度学习框架",
+          "patent_count": 200
+        }
+      ],
+      "tech_independence": "核心架构和IP大部分自研，但制造环节高度依赖境外先进制程代工厂（如台积电）",
+      "import_risk": "高",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "公司是少数同时布局云端、边缘、终端的AI芯片企业，思元370等产品性能对标国际一线，国内生态构建先发优势明显",
+      "rnd_personnel_ratio": "研发人员占比约80%",
+      "rnd_positioning": "研发强度极高，显著高于传统半导体公司，与海外AI芯片巨头持平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/互联网厂商",
+          "proportion_estimate": "65%"
+        },
+        {
+          "type": "国企/央企/金融客户",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "10%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "项目制与直销结合，部分云端芯片订单为短期框架协议，可见度约一个季度",
+      "order_acquisition_mode": "直销为主，部分通过系统集成商招投标",
+      "repeat_purchase_rate": "云端客户复购率较高，但项目间有波动",
+      "key_customers": [
+        "头部互联网公司",
+        "国内主要服务器厂商",
+        "部分地方政府智能计算中心"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "芯片制造重度依赖台积电（TSMC）等境外先进制程代工厂，EDA工具依赖Synopsys/Cadence，部分IP受国际管制",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "先进制程产能紧张且受出口管制，可能导致产品迭代延迟或产能受限",
+      "outsourcing_ratio": "制造全外包（Fabless模式），封装测试也主要外包",
+      "key_talent_dependence": "对核心架构师和算法团队依赖度极高，行业人才争夺激烈",
+      "ecosystem_dependence": "高度依赖CUDA生态替代（自建Neuware），若主流框架兼容性不足则影响推广"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "数字经济",
+        "信创",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "国务院《新一代人工智能发展规划》重点扶持企业",
+        "享受重点集成电路企业所得税优惠（10%税率等）",
+        "承担过多项国家科技重大专项和揭榜挂帅项目",
+        "入选工信部专精特新“小巨人”企业"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "受美国出口管制影响，先进计算芯片可能被限制代工或应用；国内反垄断及数据安全法规可能影响部分客户部署"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "陈天石",
+      "pledge_ratio_estimate": "极低（不足5%）",
+      "recent_trading": "近半年无公开增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚持全栈AI芯片路线，未发生重大战略偏移，产品迭代符合预期"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "AI芯片架构快速演进，Transformer、MoE等新模型对算力需求变化快，若自研架构无法适配可能丢失市场份额"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "高度依赖台积电先进制程，中美科技战升级可能直接切断代工，影响产品供货"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户收入占比较高，丢失关键客户将造成业绩波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "美国出口管制及国产替代政策调整带来双向不确定性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "AI芯片设计人才稀缺，BAT等互联网企业高薪抢人，容易流失核心骨干"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现有重大未决知识产权诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日由1310元震荡后下探至1219元，最后一日放量拉升15%至1507.46元，突破前高并创阶段新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交量较前5日均量放大46%，量比约1.46，显示资金介入明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "虽然无法计算精确7周均线，但从4周收盘价1310→1299→1240→1507可见，最新价大幅拉升，已远高于近期均价，中期趋势转为多头",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的股东增减持记录，内部人无明确看多看空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "放量突破前期整理区间，价格创近期新高，技术面呈现强势突破特征；无内部人减持干扰"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "国产替代加速，信创服务器批量采购AI芯片",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "下一代思元芯片发布，性能大幅提升，切入高端训练市场",
+        "timeline": "2026年Q3",
+        "probability": "中"
+      },
+      {
+        "catalyst": "获得国家大基金或产业资本追加投资",
+        "timeline": "不确定",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全栈AI芯片龙头，技术生态稀缺性极强",
+        "深度受益于国产替代与智能算力新基建"
+      ],
+      "top_risks": [
+        "先进制程供应链断供可能导致产品延迟",
+        "客户和订单集中带来的业绩波动风险"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "技术价值和政策红利突出，但市场定价已高度反映远期预期，且存在供应链实质性风险，需关注代工保障和营收兑现进展"
+    }
+  }
+}

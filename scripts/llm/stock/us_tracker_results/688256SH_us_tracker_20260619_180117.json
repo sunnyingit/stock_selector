@@ -1,0 +1,112 @@
+{
+  "ts_code": "688256.SH",
+  "generated_at": "2026-06-19T18:01:17.903214",
+  "stock_name": "寒武纪",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688256.SH",
+    "stock_name": "寒武纪",
+    "industry": "半导体",
+    "sub_sector": "AI芯片设计（云端推理/训练加速芯片）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "AI芯片设计",
+      "us_search_scope": "AI芯片、GPU/加速器、数据中心芯片及基础设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "NVIDIA是全球AI训练和推理芯片的绝对霸主，寒武纪是中国AI芯片的代表，两者均面向云/边缘AI算力市场，NVDA的估值、新品节奏直接牵引全球AI芯片板块情绪，并通过产业订单预期传导至寒武纪",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv是数据中心电力、冷却基础设施供应商，其业务与AI芯片部署量高度相关，可反映AI算力基建景气度，间接影响寒武纪的行业需求预期",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，先跌后涨再回落，成交量平稳",
+        "underlying_driver": "市场消化下一季AI芯片出货预期，短期无新催化，资金在业绩静默期前小幅调仓",
+        "transmission_path": "NVDA作为全球AI芯片定价锚，其走势直接影响市场对AI芯片产业增速的判断，寒武纪作为同类标的，估值中枢会跟随NVDA的情绪波动，但受国产替代逻辑和中国本土AI需求支撑有一定对冲",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "NVDA近3日几乎平盘，未给出明确的方向信号，对寒武纪短期情绪影响有限，寒武纪更依赖自身业绩和国内信创/大模型招标消息"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上涨后小幅回调，整体偏强",
+        "underlying_driver": "AI数据中心建设需求强劲，华尔街对下半年资本开支保持乐观，Vertiv作为基础设施核心供应商连续获得大单",
+        "transmission_path": "数据中心基建高景气意味着下游对AI芯片的采购需求旺盛，间接证实寒武纪所处的AI算力产业链处于扩张期，有利于提振寒武纪的市场信心和未来业务量预期",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT的强势更多是验证算力基建趋势，对寒武纪是情绪上的微小利好，但传导链条较长，实际影响有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "寒武纪最新财报显示净利润超10亿，首次实现规模盈利，基本面历史性反转，内资机构对其国产AI芯片龙头地位认可度极高，拥有独立于美股波动的逻辑",
+      "offsetting_factor": "中国市场AI信创政策驱动、国内互联网厂商采购链自主可控需求，以及寒武纪自身盈利拐点，均构成强对冲因素"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "NVIDIA FY2027 Q1财报发布",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若NVDA业绩超预期且给出强劲指引，将全线提振AI芯片板块情绪，寒武纪可能跳空高开；若不及预期，可能带来短暂估值压力",
+        "action_signal": "关注NVDA财报前市场的预期变化，若美股提前重挫，则寒武纪宜轻仓回避；若走势平稳，可持有等待共振"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美股AI板块整体因宏观加息预期或业绩兑现不及预期而大幅回调，可能拖累寒武纪短期情绪",
+        "trigger_level": "NVDA跌破370美元或VRT跌破120美元",
+        "suggested_action": "若NVDA连续两日跌破370美元且无收回迹象，考虑减仓寒武纪避险"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内其他AI芯片公司新品发布或斩获大厂订单，可能削弱寒武纪的市场独占性预期",
+        "trigger_level": "主要竞争对手（如华为昇腾）公布云端大客户时",
+        "suggested_action": "密切关注寒武纪客户动态，若丢失关键订单，无论美股走势如何均应减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "寒武纪自身实现盈利拐点，基本面强劲，美股映射标的未出现明显负面信号，且国内AI需求独立，当前属于‘强基本面+美股中性’的进攻窗口期。但需警惕NVDA财报前波动。",
+      "entry_signal": "在A股大盘情绪稳定、北向资金未大幅流出AI板块时，可依托20日均线介入",
+      "exit_signal": "若寒武纪单日放量下跌破关键支撑（如10日线），且NVDA同步破位，应止盈止损",
+      "key_watch_level": "NVDA 370美元，寒武纪前高位置（根据技术面判断）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射情绪中性偏正面，A股自身盈利逻辑强劲，可继续持有，但不宜追高加仓，等待NVDA财报落地后形势明朗",
+      "position_advice": "维持现有仓位5-6成，剩余资金灵活应对",
+      "stop_loss_signal": "寒武纪收盘价跌破20日均线且NVDA同步跌破370美元",
+      "take_profit_signal": "若短期内因国内AI政策利好急涨20%以上，可分批止盈；NVDA财报若超预期大幅高开，可持股但上移止盈位"
+    }
+  }
+}

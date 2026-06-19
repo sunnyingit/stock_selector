@@ -1,0 +1,290 @@
+{
+  "ts_code": "688256.SH",
+  "stock_name": "寒武纪",
+  "generated_at": "2026-06-19T18:01:30.209648",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "寒武纪",
+    "ts_code": "688256.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "18:00:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 20,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": true,
+      "event_type": "关键技术突破与市场情绪共振",
+      "magnitude": "极端",
+      "timeliness": "T1",
+      "signal_strength": "强烈看多",
+      "expected_price_impact": "强烈看多信号，公司已公开澄清对外供货传闻，但股价持续强势创新高且成交活跃，反映市场对国产AI芯片龙头长期逻辑的深度认可。若市场情绪持续且无监管干预，短期仍有冲高惯性，参考涨幅+10%~+20%；若澄清公告引发短期获利盘兑现，涨幅或收窄至±5%以内波动。",
+      "detail": "在AI芯片国产替代加速的大背景下，寒武纪作为A股稀缺的AI芯片标的，近期股价加速上涨逼近万亿市值。尽管公司已否认向特定大厂大量供货，但市场并未将其视为利空，反而解读为‘辟谣澄清、减少信息干扰’，叠加科创50指数大涨3%，芯片板块集体新高，形成强烈的板块效应与情绪共振。成交额放大至300亿元级别，换手率上升，显示多空博弈加剧但多头占优。",
+      "opportunity_action": "对于已持仓者可享受趋势，但需在5日线或10日线设置动态止盈位；场外资金追高需谨慎，可等待分歧回调至5日均线附近企稳后再做决策，控制仓位并严格设置止损。"
+    },
+    "sentiment": "强烈看多",
+    "sentiment_basis": "基于过去48小时内（T1阶段）全部新闻的综合评估。所有20条新闻均处于有效期，市场尚未消化此轮由国产替代逻辑与业绩预期驱动的加速上涨行情。虽然公司否认了对外供货传闻，但舆情完全偏向股价创历史新高、市值冲击万亿、芯片ETF大涨等看多叙事，市场情绪极度亢奋。",
+    "confidence": 0.8,
+    "bullish_count": 17,
+    "bearish_count": 1,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 68,
+      "bearish_weighted_score": 2,
+      "net_score": 66,
+      "bull_bear_ratio": "17:1",
+      "score_note": "剔除10条纯股价新高类重复描述的冗余信息后，核心驱动事件为‘国产芯片加速抢夺英伟达蛋糕（板块共振）+ 股价持续新高引发的虹吸效应’。公司对供货传闻的否认仅产生微弱降温，未改变总体上行趋势。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "强烈看多",
+      "reference_range_pct": "+10%~+20%",
+      "upside_condition": "消息属实（国产替代逻辑继续强化）+ 科创50及半导体板块维持强势 + 300亿元巨量成交后续有资金接力",
+      "downside_condition": "公司否认供货的消息在周末进一步发酵引发分歧 + 交易所对异常交易加强监管或重点监控 + 大盘整体出现系统性回调",
+      "max_upside_pct": 20,
+      "max_downside_pct": 10,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+0~T+3（极短线情绪博弈窗口）",
+      "limit_up_signal": "中等信号。前提：若次日市场继续情绪炒作且无视澄清公告，存在冲板可能；但20%涨停限制下，连续涨停难度较大，因已处于历史高位且分歧加剧。",
+      "limit_down_signal": "弱信号。前提：除非出现公司层面的实质性重大利空（如被制裁、业绩大幅变脸），否则在强趋势下直接跌停概率较低。",
+      "key_uncertainty_factors": [
+        "公司明确否认供货传闻后，炒作预期与现实业绩间的巨大差距",
+        "监管层对当前科创芯片股短期内过快上涨的态度",
+        "临近季度末基金调仓换股可能引发的波动",
+        "300亿元成交额后是否动能衰竭",
+        "中美科技竞争加剧带来的制裁风险"
+      ]
+    },
+    "summary": "强烈看多（极高情绪驱动）：近两日密集发布的股价再创新高及国产芯片抢夺份额的消息持续刺激市场神经，信号强烈。公司虽否认出货但未被市场接受，若大盘配合，短期或仍有+10%~+20%的冲高惯性，但需高度警惕股价已处历史超买区、成交天量后的波动风险及传闻澄清带来的预期修正。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "寒武纪等科技龙头齐创历史新高 节后市场主线在哪里？",
+        "source": "第一财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 06:57:02",
+        "fetched_at": "2026-06-19 16:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "新闻发布于24小时前，市场正在发酵。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "市场热点",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "强烈看多",
+        "price_impact_range_pct": "若下周开盘市场选择芯片为主线，作为龙头仍有+5%~+15%溢价空间。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险，但存在大幅冲高回落可能。",
+        "reason": "权威财经媒体对市场主线的定义，将寒武纪确立为科技龙头标杆，吸引增量资金按图索骥，此为主流叙事强化信号，进一步增强了市场对该股的关注度和风险偏好。"
+      },
+      {
+        "rank": 2,
+        "title": "华为、寒武纪带头，国产芯片玩家加速抢夺英伟达的蛋糕",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 10:07:00",
+        "fetched_at": "2026-06-19 16:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "最新发布的推动性逻辑新闻。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "强烈看多",
+        "price_impact_range_pct": "若证实有实质性国产替代订单落地，参考涨幅+10%~+20%。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险。",
+        "reason": "直接点燃行情的核心题材逻辑。将寒武纪与华为并列，定性为抢夺英伟达份额的主力，极大地提升了市场对寒武纪技术实力和未来业绩的想象空间，是当前股价的核心支撑逻辑。"
+      },
+      {
+        "rank": 3,
+        "title": "股价新高市值逼近10000亿元，寒武纪否认向字节供货",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 07:36:13",
+        "fetched_at": "2026-06-19 16:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "最新发布，包含企业澄清信息。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "市场传闻澄清",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "澄清公告本身属降温信号，但在当前极度乐观的市况下，能否引发调整存疑。若市场纠偏，或导致-5%~-10%的技术回调。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "可能触发高位获利回吐。",
+        "reason": "衡量市场非理性的关键指标。公司正式否认了市场的核心炒作逻辑（向字节等大厂供货），但股价仍创新高。这暗示着当前股价由更宏观的国产替代逻辑或纯资金博弈主导，而非具体订单，这是一个需要高度警惕的风险信号。"
+      },
+      {
+        "rank": 4,
+        "title": "芯片板块飙升，寒武纪创新高！芯片ETF涨超4%",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 10:41:26",
+        "fetched_at": "2026-06-19 16:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "板块共振信息。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "市场联动",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "跟风板块上涨，幅度参考ETF涨幅+4%左右。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无。",
+        "reason": "展示寒武纪上涨并非孤立事件，具备坚实的板块基础。芯片ETF的同步走强为股价提供了安全垫，表明有系统性配置资金流入，而非单纯的个股投机。"
+      },
+      {
+        "rank": 5,
+        "title": "寒武纪成交额达300亿元",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 15:44:59",
+        "fetched_at": "2026-06-19 16:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "盘中数据。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金博弈",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性偏多",
+        "price_impact_range_pct": "天量之后常有天价，但也可能成为短期顶部。波动幅度或显著放大至±10%。",
+        "impact_time_window": "T+1~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险，但有剧烈震荡风险。",
+        "reason": "300亿的日成交额是极端活跃的表现，既是强趋势的确认，也是对后续流动性的巨大考验。一旦增量资金难以为继，可能引发多杀多的连锁调整。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "被《第一财经》等权威媒体定义为节后核心主线龙头。",
+        "与华为并列被提及为国产替代英伟达的主力军，叙事宏大。",
+        "所处板块（科创芯片）出现ETF同步新高，有板块级别的资金共振。",
+        "股价持续创出历史新高，上方无套牢盘压力，进入筹码真空区。"
+      ],
+      "negative_factors": [
+        "公司已明确澄清‘否认向互联网厂商大量供货’，核心炒作逻辑受到官方质疑，若市场恢复理性，面临估值修正风险。",
+        "日成交额达到令人瞩目的300亿元，天量消耗了巨额流动性，后续承接难度极大，易引发高位震荡。"
+      ],
+      "neutral_factors": [
+        "大宗交易平价成交，表明机构之间无大幅折价套现冲动，情绪稳定。"
+      ],
+      "expired_factors": [],
+      "geopolitical_factors": [
+        "中美科技竞争：AI芯片领域的追赶叙事既是机遇也是风险，若美国升级对华芯片出口管制或技术封锁，可能对寒武纪的研发及供应链构成潜在威胁。"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "公司否认供货传闻与市场极端乐观情绪的资金博弈",
+          "节后市场主线争夺战中的资金流向",
+          "300亿元天量成交后的短期方向选择"
+        ],
+        "signal": "强烈看多信号，但波动剧烈。若市场情绪延续，参考+10%~+20%冲高；若分歧加剧，参考-5%~-10%回调。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "二季度末的基金持仓风格再平衡",
+          "是否有实质性的AI芯片销售数据或重大项目落地来证伪或证实当前上涨逻辑"
+        ],
+        "signal": "中性偏多。若缺乏业绩支撑，纯粹的预期炒作难以持续，但国产替代的长逻辑不会轻易终结，可能在高位搭建新的震荡平台。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "国产AI算力建设的具体政策出台及补贴落地",
+          "公司新一代智能处理器产品的发布与客户导入情况"
+        ],
+        "signal": "方向性看多，但当前股价已严重透支中期利好预期，长期持有性价比极低，且面临巨大的回撤风险。"
+      }
+    },
+    "risk_assessment": {
+      "level": "极高",
+      "main_risks": [
+        {
+          "risk": "预期与现实背离，估值消化风险",
+          "signal": "强烈看空",
+          "potential_impact_pct": 30,
+          "trigger_condition": "公司后续财报显示产品无法大规模商业化落地，或国产替代进程慢于预期，导致当前世纪之赌的宏大叙事被证伪。"
+        },
+        {
+          "risk": "流动性衰竭与踩踏风险",
+          "signal": "偏空",
+          "potential_impact_pct": 20,
+          "trigger_condition": "日成交额从300亿元快速萎缩至100亿元以下，短线投机资金后续无接力，在高位触发程序化及融资盘的连锁抛售。"
+        },
+        {
+          "risk": "监管政策干预",
+          "signal": "偏空",
+          "potential_impact_pct": 15,
+          "trigger_condition": "交易所对个股实施重点监控、限制异常交易账户，甚至临时停牌核查，为过热的市场情绪强制降温。"
+        }
+      ],
+      "tail_risk": "极端情景：公司技术路线被颠覆或遭受更严厉技术封锁，叠加市场整体走熊，可能引发戴维斯双杀（双杀），股价在1-2年内从高点下跌70%-80%。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前信号极度矛盾：股价走势为强烈看多，但公司已亲自辟谣核心炒作逻辑。这已脱离基本面博弈进入纯情绪与资金博弈阶段。追高有较大的风险，而做空则逆强势趋势。最佳策略是保持观望，等待市场对‘否认供货’这一信息做出充分反应，若股价在澄清后仍能缩量企稳，才是相对安全的介入点。",
+      "entry_strategy": "建议不参与本次已临近情绪极致点的博弈。若考虑介入，需等待股价大幅回落，并于5周均线或20日均线附近出现极致缩量（成交额萎缩至50亿以下）后，以10%仓位试探性建仓，并将止损设于建仓成本价-8%。",
+      "position_size": "总仓位不宜超过10%，且仅限风险承受能力强的投资者，此为高风险投机行为。",
+      "key_watch_points": [
+        "公司是否会进一步发布更详细的澄清或说明公告。",
+        "节后第一个交易日成交额是否能维持或温和放大。",
+        "交易所盘后公布的龙虎榜，关注游资与机构席位是否出现分歧巨大的对倒或一致出货。"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 18:00:33",
+      "news_time_range": "Fri, 19 Ju 至 Tue, 03 Fe"
+    }
+  }
+}

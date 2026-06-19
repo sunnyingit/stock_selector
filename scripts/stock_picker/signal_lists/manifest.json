@@ -1,19 +1,23 @@
 {
   "scans": [
     {
-      "scan_id": "a_stock_top100_all_20260509_220509",
-      "scan_date": "2026-05-09",
-      "pool": "a_stock_top100",
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
       "strategy": "all",
-      "total_signals": 53,
+      "total_signals": 8,
+      "new_signals": 8,
+      "merged_signals": 0,
+      "signal_expire_days": 15,
       "verified": true,
       "fully_verified": false,
       "completed_count": 0,
-      "tracking_count": 53,
+      "tracking_count": 8,
       "win_rate": 0,
-      "last_update": "2026-05-09",
-      "json_file": "a_stock_top100_all_20260509_220509.json",
-      "pending_count": 53
+      "last_update": "2026-06-19",
+      "json_file": "all_2026-06-19.json",
+      "archived": false,
+      "pending_count": 8
     }
-  ]
+  ],
+  "archived_scans": []
 }

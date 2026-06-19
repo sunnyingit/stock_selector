@@ -1,0 +1,42 @@
+{
+  "scans": [
+    {
+      "scan_id": "a_stock_top100_all_20260518_235314",
+      "scan_date": "2026-05-18",
+      "pool": "a_stock_top100",
+      "strategy": "all",
+      "total_signals": 9,
+      "new_signals": 9,
+      "merged_signals": 0,
+      "signal_expire_days": 15,
+      "verified": false,
+      "fully_verified": false,
+      "completed_count": 0,
+      "tracking_count": 9,
+      "win_rate": null,
+      "last_update": null,
+      "json_file": "a_stock_top100_all_20260518_235314.json",
+      "archived": false
+    },
+    {
+      "scan_id": "a_stock_top100_all_20260526_075646",
+      "scan_date": "2026-05-26",
+      "pool": "a_stock_top100",
+      "strategy": "all",
+      "total_signals": 11,
+      "new_signals": 11,
+      "merged_signals": 0,
+      "signal_expire_days": 15,
+      "verified": false,
+      "fully_verified": false,
+      "completed_count": 0,
+      "tracking_count": 11,
+      "win_rate": null,
+      "last_update": null,
+      "json_file": "a_stock_top100_all_20260526_075646.json",
+      "archived": false
+    }
+  ],
+  "archived_scans": [],
+  "last_archive_check": "2026-05-27 07:53:43"
+}

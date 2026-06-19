@@ -314,7 +314,7 @@ def get_stock_moneyflow_analysis(ts_code, save_json=True, print_report=True):
 
     # 3. 分析各周期
     analyses = {}
-    for period in [1, 3, 7, 15]:
+    for period in [1, 3, 5, 7, 10, 15]:
         result = analyze_period_moneyflow(df, period)
         if result:
             analyses[period] = result

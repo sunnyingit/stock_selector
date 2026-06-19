@@ -1,0 +1,490 @@
+{
+  "ts_code": "002925.SZ",
+  "generated_at": "2026-06-19T18:03:50.417073",
+  "stock_name": "盈趣科技",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 28.9243,
+    "pe_ttm": 28.1147,
+    "pb": 3.2304,
+    "total_mv": 166.9120047,
+    "circ_mv": 158.12570403,
+    "dv_ratio": 1.3712,
+    "dv_ttm": 1.0499,
+    "turnover_rate": 3.3187,
+    "volume_ratio": 1.52,
+    "roe": 1.8207,
+    "roe_ttm": null,
+    "latest_price": 21.63,
+    "change": -0.22,
+    "pct_chg": -1.0069,
+    "pre_close": 21.85,
+    "high_52w": 24.3,
+    "low_52w": 15.3,
+    "pct_from_high": -10.98765432098766,
+    "pct_from_low": 41.37254901960783,
+    "volume": 242609.33,
+    "amount": 522963.4167,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002925.SZ",
+      "name": "盈趣科技",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 18:03:16",
+    "business": {
+      "description": "公司以自主创新的UDM模式(也称为ODM智能制造模式)为基础,主要为客户提供智能控制部件、创新消费电子等产品的研发、生产,并为中小型企业提供智能制造解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260430",
+          "holder_name": "杨明",
+          "in_de": "DE",
+          "change_vol": 430000.0,
+          "change_ratio": 0.0588
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 8351
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 21.63,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260528",
+          "open": 20.2,
+          "high": 20.27,
+          "low": 19.3,
+          "close": 19.87,
+          "vol": 133689.02,
+          "amount": 264027.349
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260529",
+          "open": 19.87,
+          "high": 20.08,
+          "low": 18.98,
+          "close": 19.06,
+          "vol": 116184.28,
+          "amount": 223377.444
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260601",
+          "open": 19.07,
+          "high": 20.97,
+          "low": 18.98,
+          "close": 20.97,
+          "vol": 173951.41,
+          "amount": 353502.681
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260602",
+          "open": 21.38,
+          "high": 22.08,
+          "low": 20.68,
+          "close": 22.06,
+          "vol": 348736.41,
+          "amount": 752129.663
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260603",
+          "open": 21.6,
+          "high": 22.89,
+          "low": 21.59,
+          "close": 22.46,
+          "vol": 335213.95,
+          "amount": 746090.202
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260604",
+          "open": 22.21,
+          "high": 23.06,
+          "low": 22.09,
+          "close": 22.6,
+          "vol": 231904.74,
+          "amount": 527552.586
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260605",
+          "open": 22.61,
+          "high": 22.97,
+          "low": 22.2,
+          "close": 22.51,
+          "vol": 226464.17,
+          "amount": 511568.813
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260608",
+          "open": 21.83,
+          "high": 22.82,
+          "low": 21.56,
+          "close": 21.85,
+          "vol": 173015.56,
+          "amount": 381615.621
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260609",
+          "open": 21.97,
+          "high": 22.18,
+          "low": 21.42,
+          "close": 21.85,
+          "vol": 129927.95,
+          "amount": 282958.59416
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260610",
+          "open": 21.61,
+          "high": 22.0,
+          "low": 21.0,
+          "close": 21.3,
+          "vol": 135090.6,
+          "amount": 289420.27315
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260611",
+          "open": 21.1,
+          "high": 21.66,
+          "low": 20.55,
+          "close": 21.08,
+          "vol": 123247.64,
+          "amount": 259693.21932
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260612",
+          "open": 21.21,
+          "high": 22.0,
+          "low": 20.76,
+          "close": 20.91,
+          "vol": 128699.81,
+          "amount": 274126.89004
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260615",
+          "open": 21.01,
+          "high": 21.75,
+          "low": 20.98,
+          "close": 21.65,
+          "vol": 188223.69,
+          "amount": 403759.19443
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260616",
+          "open": 21.4,
+          "high": 21.72,
+          "low": 21.01,
+          "close": 21.44,
+          "vol": 152478.56,
+          "amount": 325853.53143
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260617",
+          "open": 21.51,
+          "high": 22.0,
+          "low": 21.3,
+          "close": 21.85,
+          "vol": 207737.62,
+          "amount": 450576.44235
+        },
+        {
+          "ts_code": "002925.SZ",
+          "trade_date": "20260618",
+          "open": 21.83,
+          "high": 22.02,
+          "low": 21.03,
+          "close": 21.63,
+          "vol": 242609.33,
+          "amount": 522963.4167
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 19.06,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 22.51,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 20.91,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 21.63,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260430",
+          "holder_name": "杨明",
+          "in_de": "DE",
+          "change_vol": 430000.0,
+          "change_ratio": 0.0588
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "盈趣科技",
+    "ts_code": "002925.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智能控制部件",
+          "revenue_contribution": "约55%-65%（估算）",
+          "characteristics": "以UDM模式为客户提供智能控制器ODM/OEM，应用于家用电子、汽车电子等领域"
+        },
+        {
+          "name": "创新消费电子产品",
+          "revenue_contribution": "约25%-35%（估算）",
+          "characteristics": "包括智能家居、健康管理设备等ODM产品，深度参与客户产品设计"
+        },
+        {
+          "name": "智能制造解决方案",
+          "revenue_contribution": "约5%-10%（估算）",
+          "characteristics": "为中小企业提供智能化改造服务，贡献收入较小但符合政策方向"
+        }
+      ],
+      "business_model": "UDM（联合设计制造）模式，即深度参与客户前端研发设计的ODM，以B2B为主，面向品牌商客户",
+      "market_rank": "国内智能控制部件ODM领域第二梯队龙头",
+      "market_share_estimate": "细分领域约5%-8%（估算）",
+      "brand_strength": "中",
+      "regional_coverage": "以国内为主，逐步拓展东南亚及欧美客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "嵌入式智能控制技术",
+          "description": "面向家电、汽车电子的MCU+传感器融合控制方案",
+          "patent_count": 0
+        },
+        {
+          "name": "IoT无线通信模块",
+          "description": "WiFi/BLE/Zigbee等无线连接技术，用于智能家居产品",
+          "patent_count": 0
+        },
+        {
+          "name": "SMT精密制造工艺",
+          "description": "高精度表面贴装生产线，支撑多品种小批量柔性生产",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "大部分自主完成，核心芯片仍依赖高通、TI、意法半导体等进口品牌，软件算法自主",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "UDM模式具备一定差异化，但底层技术路线与拓邦股份、和而泰等ODM同行趋同，未形成绝对技术壁垒",
+      "rnd_personnel_ratio": "约15%-20%（估算）",
+      "rnd_positioning": "与同行研发强度相当，布局方向偏应用层"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/品牌商",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "约15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "以框架协议和长期合作为主，通常可见未来1-2个季度订单，部分大客户订单周期更长",
+      "order_acquisition_mode": "战略合作/框架协议为主，部分招投标",
+      "repeat_purchase_rate": "较高，UDM模式客户粘性强",
+      "key_customers": [
+        "未披露具体客户名称，但推测为国际知名消费电子/家电品牌ODM客户"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游依赖半导体芯片（MCU、射频、PMIC）、PCB、被动元器件等，芯片供应受海外大厂产能影响",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "芯片供应周期波动可能影响交付节奏",
+      "outsourcing_ratio": "约10%-20%（估算，部分结构件及PCB外采）",
+      "key_talent_dependence": "UDM业务高度依赖研发及NPI工程师，核心人才流失将影响新品导入能力",
+      "ecosystem_dependence": "对下游品牌商生态有一定依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "智能制造",
+        "国产替代",
+        "数字经济"
+      ],
+      "policy_support_signals": [
+        "智能制造解决方案业务符合国家推动制造业转型升级方向",
+        "智能控制部件作为物联网核心器件，受益于数字经济政策"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "所处行业监管相对宽松，以市场化竞争为主，无明显政策收紧风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "未充分披露，需补充年报实控人信息",
+      "pledge_ratio_estimate": "需进一步查询，当前数据未提供",
+      "recent_trading": "近半年高管杨明减持43万股（占总股本约0.0588%），属于小额减持，信号偏谨慎",
+      "governance_violations": [
+        "无重大违规记录（基于当前提供数据）"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "UDM模式持续深耕，未出现频繁跨界或主业变更"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "技术以应用层集成为主，底层芯片依赖进口，存在被替代或追赶风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心MCU及射频芯片依赖高通/TI/ST等，若供应受限将影响部分产品交付"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "若少数大客户转移ODM订单，将显著影响收入规模"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业市场化程度高，监管压力较小"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "UDM模式依赖研发及NPI工程师，若核心团队流失将影响产品创新和客户响应"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "ODM行业存在客户产品设计知识产权纠纷可能，但历史记录较少"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日价格从19元一线快速拉升至23元附近后有所回落至21.63元，呈现冲高后高位震荡整理态势",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "近3日成交量较6月初明显萎缩，显示市场追涨意愿减弱",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格21.63元，估算7周均线约在20.5-21元区间，股价仍在均线上方运行，中期趋势尚未转弱",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "高管杨明近期减持43万股，虽规模不大但需关注后续是否有进一步减持计划",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "短期快速上涨后有获利回吐压力，量能萎缩表明资金追高谨慎，但中期均线支撑未破，趋势中性"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新客户UDM项目量产",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "智能制造政策加码",
+        "timeline": "未来12个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "UDM模式客户粘性强，深度参与品牌商产品设计构筑转换成本",
+        "智能控制部件+消费电子双轮驱动，具备一定业务弹性"
+      ],
+      "top_risks": [
+        "核心芯片依赖进口，供应链自主可控度不足",
+        "近期高管减持及量价背离显示市场短期分歧加大"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司在ODM领域具备一定差异化，但技术壁垒有限且近期市场行为偏中性，减持信号需警惕。建议关注后续订单落地及股东增减持变化"
+    }
+  }
+}

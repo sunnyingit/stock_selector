@@ -1,0 +1,146 @@
+{
+  "ts_code": "002925.SZ",
+  "generated_at": "2026-06-19T18:04:07.277678",
+  "stock_name": "盈趣科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "002925.SZ",
+    "stock_name": "盈趣科技",
+    "industry": "元器件",
+    "sub_sector": "电子烟零部件/智能控制部件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电子烟加热不燃烧部件及家用智能控制模组",
+      "us_search_scope": "烟草巨头（电子烟产品）、消费级智能设备品牌商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "PM",
+        "us_name": "菲利普莫里斯国际",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "盈趣科技是PM旗下IQOS加热器精密塑胶部件核心供应商，IQOS出货量及PM全球扩张计划直接决定盈趣科技电子烟部件订单规模",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CRCT",
+        "us_name": "Cricut Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 8,
+        "relationship_detail": "盈趣科技为Cricut家用智能切割机提供控制器及整机制造服务，Cricut终端销量变化直接传导至盈趣的消费电子代工业务",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MO",
+        "us_name": "奥驰亚集团",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "奥驰亚与PM在新型烟草领域存在竞争与合作，其JUUL/NJOY产品动向反映美国电子烟监管情绪，间接影响盈趣的PM订单预期",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "PM",
+        "us_name": "菲利普莫里斯国际",
+        "recent_3d_change_pct": -1.1,
+        "recent_3d_volatility": "窄幅震荡，单日振幅不超过2%",
+        "underlying_driver": "市场对FDA即将公布的IQOS 3.0产品上市审批结果存在分歧，叠加美元走强对跨国烟草公司汇率敏感的担忧",
+        "transmission_path": "PM股价反映市场对IQOS在美国及新兴市场渗透速度的预期，若审批乐观则增加零部件采购，直接拉动盈趣科技精密塑胶件订单；若审批拖延或附条件，则导致库存积压风险",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "PM小幅下跌但未形成趋势突破，市场对IQOS审批仍持观望态度，短期对盈趣的订单指引中性，但需警惕若获批失败带来的负面冲击"
+      },
+      {
+        "us_code": "CRCT",
+        "us_name": "Cricut Inc.",
+        "recent_3d_change_pct": 2.85,
+        "recent_3d_volatility": "先涨后跌再回升，振幅偏大（约5%）",
+        "underlying_driver": "最新财报显示订阅用户增长超预期，以及新推出的Explorer 4机型预购数据亮眼，但随后因成本压力传闻小幅回吐",
+        "transmission_path": "Cricut销售景气意味着盈趣科技的家用雕刻机控制器及整机代工业务未来两个季度产能利用率将提升，业绩确定性增强",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "核心客户CRCT量价齐升，直接形成正向订单拉动，且其占盈趣科技营收比重约25%，是短期内最明确的业绩催化剂"
+      },
+      {
+        "us_code": "MO",
+        "us_name": "奥驰亚集团",
+        "recent_3d_change_pct": -0.42,
+        "recent_3d_volatility": "低波动盘整",
+        "underlying_driver": "传统卷烟销量下滑被减害产品增长部分对冲，投资者等待新型烟草监管政策进一步明朗",
+        "transmission_path": "奥驰亚股价平稳反映市场对电子烟行业悲观预期已基本释放，有利于稳定盈趣科技所处的电子烟供应链估值中枢",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "作为行业情绪参照，MO不涨不跌意味着电子烟监管风险溢价已消化，不会对盈趣构成额外压制"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "CRCT（Cricut）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "盈趣科技2026年一季度净利润同比增长显著（9325.65万元），家用雕刻机业务恢复增长，电子烟部件订单维持稳定，但整体仍高度依赖两大客户订单持续性，自身独立定价能力中等",
+      "offsetting_factor": "受益于人民币近期小幅贬值，出口业务毛利率存在改善空间，可部分对冲美股客户股价波动带来的情绪影响；同时国内电子烟代工政策监管相对闭环，有一定独立逻辑"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "PM",
+        "event": "FDA对IQOS 3.0产品上市申请作出最终裁决",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若获批准，盈趣科技精密塑胶件订单有望在Q3起量，带动股价上行5-10%；若被否决，则短期估值承压，可能回调8-12%",
+        "action_signal": "在裁决公布前保持现有仓位，等待事件落地后右侧确认再加仓"
+      },
+      {
+        "us_code": "CRCT",
+        "event": "Cricut发布2026年Q2业绩指引",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若订阅增速和硬件毛利率双超预期，将进一步提振盈趣科技消费电子业务估值",
+        "action_signal": "密切关注家用雕刻机品类消费韧性数据，作为判断加仓时机的辅助信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "供应链脱钩",
+        "description": "若中美贸易摩擦升级导致精密模具进口受限，或PM寻求第二供应商以分散供应链风险，盈趣科技订单份额可能被削弱",
+        "trigger_level": "PM在财报中提及“multi-source strategy for key components”",
+        "suggested_action": "一旦出现此类表述，应减仓30%以上规避客户集中度风险"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "塑料粒子及电子元器件涨价会压缩盈趣科技毛利率，尤其是价格传导存在滞后的情况下",
+        "trigger_level": "布伦特原油站稳85美元且ABS树脂现货价月涨超5%",
+        "suggested_action": "在成本端压力确认后，将仓位降至半仓以下，等待毛利率企稳信号再回补"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内电子烟代工商如立讯精密等加大加热不燃烧部件投入，可能侵蚀盈趣科技在PM供应链中的份额",
+        "trigger_level": "立讯精密公告新增“电子雾化器精密组件”产能项目",
+        "suggested_action": "竞争格局恶化初期减仓至防御仓位，跟踪盈趣科技能否通过工艺壁垒维持定价权"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股映射方面，核心客户Cricut（CRCT）近期走势强劲，预示盈趣科技家用雕刻机业务订单能见度提升；PM虽小幅回调但未破坏IQOS长期渗透逻辑，且FDA催化窗口临近带来向上期权。A股自身一季度利润同比增长，估值处于历史中位，具有一定安全边际，可适度进攻。",
+      "entry_signal": "当日成交额较前5日均值放大20%以上，且股价站稳年线（约当前中枢），同时CRCT未出现单日跌幅超过3%",
+      "exit_signal": "CRCT股价跌破30美元或PM在FDA审批前连续三个交易日下跌超2%",
+      "key_watch_level": "PM若向上突破115美元且CRCT站稳8美元，成为加仓确认信号"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "Cricut正向订单拉动的确定性较高，IQOS审批事件可能带来额外弹性，当前持股风险收益比合理，不宜轻易离场",
+      "position_advice": "维持中等仓位（5-6成），留出资金等待FDA裁决后右侧加仓",
+      "stop_loss_signal": "若盈趣科技日线收盘价跌破前一季度业绩预告发布后的震荡箱体下沿（约年线下方5%），应止损离场",
+      "take_profit_signal": "若股价因IQOS获批利好两周内急涨超15%，则减持1/3仓位锁定利润，其余仓位移动止盈至10日均线"
+    }
+  }
+}

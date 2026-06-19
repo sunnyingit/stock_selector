@@ -1,0 +1,196 @@
+{
+  "ts_code": "002925.SZ",
+  "generated_at": "2026-06-19T18:04:16.829004",
+  "stock_name": "盈趣科技",
+  "industry": "元器件",
+  "current_price": 21.63,
+  "raw_analysis_time": "2026-06-19 18:03:20",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 28.9243,
+    "pe_ttm": 28.1147,
+    "pb": 3.2304,
+    "total_mv": 166.9120047,
+    "circ_mv": 158.12570403,
+    "dv_ratio": 1.3712,
+    "dv_ttm": 1.0499,
+    "turnover_rate": 3.3187,
+    "volume_ratio": 1.52,
+    "roe": 1.8207,
+    "roe_ttm": null,
+    "latest_price": 21.63,
+    "change": -0.22,
+    "pct_chg": -1.0069,
+    "pre_close": 21.85,
+    "high_52w": 24.3,
+    "low_52w": 15.3,
+    "pct_from_high": -10.98765432098766,
+    "pct_from_low": 41.37254901960783,
+    "volume": 242609.33,
+    "amount": 522963.4167,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 11.37,
+      "operate_profit_yi": 1.14,
+      "net_profit_yi": 0.96,
+      "net_profit_parent_yi": 0.93,
+      "basic_eps": 0.12,
+      "diluted_eps": 0.12
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-11",
+        "days_from_end": 101
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-16",
+        "days_from_end": 47
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "盈趣科技",
+    "ts_code": "002925.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-19",
+    "current_price": 21.63,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "一季度盈利偏低但研发投入比例高，当前PE处于历史中位区间，需关注后续季度利润恢复，建议观望。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 28.11,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~32倍",
+        "pe_conclusion": "合理偏贵",
+        "pe_interpretation": "当前28.1倍PE处于行业均值中位，但高于历史中位估值，反映市场对其未来盈利改善有一定预期，但安全边际不足。"
+      },
+      "pb_analysis": {
+        "current_pb": 3.23,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "PB 3.23倍对应TTM ROE约12%，PB-ROE匹配程度尚可，但单季ROE极低，显示盈利波动大，PB估值存在不确定性。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "无法评估",
+        "peg_interpretation": "由于缺乏历史净利润增速数据，无法计算PEG，需后续季报验证成长性。"
+      },
+      "dcf_logic": "无自由现金流数据，无法进行DCF定量分析；但研发投入高，若转化为产品竞争力，未来现金流有望改善。",
+      "target_price_range": {
+        "low": 19.24,
+        "high": 23.1,
+        "basis": "基于最近四个季度（TTM）归母净利润5.94亿元，给予25~30倍PE（与行业及历史匹配），对应目标价区间。"
+      },
+      "safety_margin": "当前股价21.63元处于目标价区间中上位置，距下限19.2元存在约11%的潜在下行空间，安全边际一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入11.37亿元，同比增长情况未披露，需关注后续半年报同比数据。",
+        "net_profit": "归母净利润9325.65万元，净利率约8.2%，盈利水平较弱，可能是季节性低谷。",
+        "gross_margin": "毛利率数据未披露，无法点评。",
+        "cash_flow_quality": "无现金流数据，无法判断利润含金量。",
+        "roe_trend": "一季度年化ROE仅1.82%，TTM ROE约12%，显示盈利季节性波动大，需跟踪后续季度ROE回升情况。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026年一季度研发费用1.04亿元，占营收比重高达9.1%，显示公司重视技术创新，为产品升级和新业务拓展提供支撑。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用1.04亿，营业收入11.37亿"
+      },
+      {
+        "signal": "公司股息率约1.05%，在元器件行业中具有一定的分红回报，对长期资金有吸引力。",
+        "category": "股东回报",
+        "impact": "低",
+        "data_support": "dv_ttm=1.0499%"
+      },
+      {
+        "signal": "当前股价较52周低点已回升41.4%，显示市场悲观情绪有所修复。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "pct_from_low=41.37%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026年一季度归母净利润仅0.93亿元，若无法在后续季度显著提升，全年净利润可能低于TTM水平，导致PE被动抬高。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "一季度归母净利9326万，TTM净利5.94亿"
+      },
+      {
+        "signal": "报表数据不完整，缺乏资产负债表和现金流量表，无法评估应收账款、负债和现金流质量，存在信息不对称风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "无可用数据"
+      },
+      {
+        "signal": "ROE单季极低，若全年盈利低于预期，PB估值可能面临下修压力。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "ROE=1.82%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 55,
+      "dimensions": {
+        "profitability": "15/25 盈利能力偏弱：一季度净利率8.2%，ROE仅1.82%，虽可能是季节性因素，但绝对值偏低，得分中等偏下。",
+        "growth": "10/25 成长性未知：缺乏同比增速数据，无法评估，暂给低分。",
+        "cash_flow": "10/25 无现金流数据，无法评估，给最低可得分。",
+        "balance_sheet": "20/25 资产负债表不可见，基于PB水平和行业经验，假设资产质量尚可，给中等分。"
+      },
+      "conclusion": "因数据缺失，财务质量评估受限，整体评分仅为55分，需补充完整财报后再评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度归属净利润是否恢复至1.5亿元以上",
+        "current_value": "0.93亿（2026Q1）",
+        "threshold": "1.5亿/季度",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否维持在合理水平并披露",
+        "current_value": "未披露",
+        "threshold": ">25%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流是否为正且覆盖净利润",
+        "current_value": "未披露",
+        "threshold": "经营现金流>净利润",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值合理但缺乏足够安全边际，一季度盈利偏弱且缺少关键财务数据支撑。建议等待半年报披露，验证营收增长趋势、毛利率水平和现金流质量后再做决策。",
+      "position_advice": "暂不配置，或已持仓者维持现有仓位不超过总仓位10%。",
+      "stop_loss": "若半年报显示营收同比下滑或毛利率低于20%，建议离场。"
+    },
+    "risk_disclaimer": "本分析基于有限的历史财务数据，存在数据不完整的局限性，不构成投资建议，市场有风险，投资需谨慎。"
+  }
+}

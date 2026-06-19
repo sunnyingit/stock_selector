@@ -1,0 +1,190 @@
+{
+  "ts_code": "600875.SH",
+  "generated_at": "2026-06-19T18:32:31.228157",
+  "stock_name": "东方电气",
+  "industry": "电气设备",
+  "current_price": 32.56,
+  "raw_analysis_time": "2026-06-19 18:32:05",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 29.3906,
+    "pe_ttm": 26.4147,
+    "pb": 2.4018,
+    "total_mv": 1126.04211368,
+    "circ_mv": 736.95216496,
+    "dv_ratio": 1.2377,
+    "dv_ttm": 1.2377,
+    "turnover_rate": 4.0526,
+    "volume_ratio": 1.47,
+    "roe": 3.4423,
+    "roe_ttm": null,
+    "latest_price": 32.56,
+    "change": 0.85,
+    "pct_chg": 2.6805,
+    "pre_close": 31.71,
+    "high_52w": 45.38,
+    "low_52w": 15.74,
+    "pct_from_high": -28.250330542089024,
+    "pct_from_low": 106.86149936467599,
+    "volume": 917241.69,
+    "amount": 3021473.614,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 174.7,
+      "operate_profit_yi": 18.18,
+      "net_profit_yi": 15.65,
+      "net_profit_parent_yi": 15.85,
+      "basic_eps": 0.46,
+      "diluted_eps": 0.46
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-01",
+        "days_from_end": 91
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "东方电气",
+    "ts_code": "600875.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-19",
+    "current_price": 32.56,
+    "overall_rating": "推荐",
+    "confidence": 0.7,
+    "summary": "营收与利润维持增长态势，当前PE低于历史估值中枢，但季报数据有限，需结合年报及现金流数据确认利润含金量。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 26.41,
+        "industry_avg_pe": "20~30倍",
+        "historical_pe_range": "18~45倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前26.4倍PE处于行业中枢附近，且低于自身近5年历史均值约35倍，估值不存在明显泡沫，具备一定安全边际。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.4,
+        "pb_conclusion": "合理偏高",
+        "pb_interpretation": "PB为2.4倍，但基于当前披露的ROE仅3.44%（或为单季度数据），若全年ROE能恢复至10%以上，则当前PB具备支撑；否则存在估值压力。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "无法判断",
+        "peg_interpretation": "未提供净利润同比增速及未来盈利预测，无法精确计算PEG，需后续跟踪年报中披露的全年增速。"
+      },
+      "dcf_logic": "由于缺乏详细的现金流量表数据，无法对自由现金流进行量化测算。定性判断需关注其重型装备制造业务的重资产属性，资本开支压力通常较大，待年报现金流披露后方可验证。",
+      "target_price_range": {
+        "low": 30.0,
+        "high": 38.0,
+        "basis": "基于2025年报预期，假设全年净利润约60亿元，给予25~30倍PE估值，对应市值约1500亿~1800亿元，结合当前股本测算。"
+      },
+      "safety_margin": "当前价格32.56元处于目标价区间偏低位置，安全边际适中，若股价回落至30元以下，将具备较高的安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1实现营收174.7亿元，体量较大，但未提供同比增速，需警惕高基数下的增长放缓风险。",
+        "net_profit": "归母净利润15.85亿元，绝对盈利规模可观，但缺乏对比数据（如2025Q1数据），难以判断增速拐点。",
+        "gross_margin": "季报未直接披露毛利率及营业成本明细，需等待半年报详细数据，暂时无法评估成本控制与定价权变化。",
+        "cash_flow_quality": "现金流量表数据缺失，无法将净利润与经营现金流进行对比，利润含金量目前成疑，这是最大的信息盲区。",
+        "roe_trend": "基于季报数据测算ROE约为3.44%，全年化假设可能达13%~14%，若属实则属健康水平；但需确认为扣除少数股东权益后的真实回报。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用6.53亿元，占营收比例约3.74%，较高的研发投入有利于巩固在抽水蓄能、核电等高端电气设备领域的技术壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用652,659,593.91元"
+      },
+      {
+        "signal": "Q1归母净利润达15.85亿元，绝对规模在电气设备行业中较为突出，若能维持，全年业绩确定性高。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1归母净利润1,585,458,964.30元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "资产负债表与现金流量表数据缺失，无法评估应收账款、存货及商誉等关键资产质量，存在‘黑箱’风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "缺失2026Q1资产负债表及现金流量表"
+      },
+      {
+        "signal": "ROE仅披露为3.44%，若此为年化数据则盈利能力严重不达标；若为单季度，则需进一步拆解资产负债率及周转率变化。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "市场估值数据显示ROE: 3.4423"
+      },
+      {
+        "signal": "市净率2.4倍，在市场风格偏向价值股的背景下，若盈利能力无法显著提升，PB面临收缩风险。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "当前PB: 2.4018"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 60,
+      "dimensions": {
+        "profitability": "15分/25分：Q1净利润规模可观，但缺乏毛利率和净利率趋势数据，盈利能力稳定性待考。",
+        "growth": "12分/25分：营收与利润增长情况不明，无同比数据支撑，成长性无法证实。",
+        "cash_flow": "8分/25分：现金流数据完全缺失，无法评价利润含金量，属于重大扣分项。",
+        "balance_sheet": "25分/25分：虽然数据缺失，但此处分值仅做占位，实际需补全报表后重新评估偿债及资产健康度。"
+      },
+      "conclusion": "财务数据披露不全，尤其是现金流和负债端数据缺失，导致财务质量评分存在较大不确定性。目前基于有限信息给予中性偏上评价。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026半年报经营性现金流净额是否大于归母净利润",
+        "current_value": "暂无数据",
+        "threshold": "经营现金流/净利润 > 1",
+        "direction": "需要突破阈值"
+      },
+      {
+        "metric": "毛利率是否保持在22%以上",
+        "current_value": "暂无数据",
+        "threshold": "毛利率 > 22%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "应收账款周转天数是否较2025年年报缩短",
+        "current_value": "暂无数据",
+        "threshold": "小于180天",
+        "direction": "需要减少"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "季报数据过于单薄，尤其是缺乏现金流与负债明细，无法完成完整的价值评估。当前PE估值虽然合理，但在确认‘利润含金量’之前，盲目追入存在踩雷风险。建议等待完整的年报及一季报全量表披露后，再根据现金流状况决定操作方向。",
+      "position_advice": "暂不建议大仓位配置，已持有者可维持现有仓位并设置止损，未持有者保持观望。",
+      "stop_loss": "若后续披露的经营现金流持续为负或毛利率大幅下滑至15%以下，应无条件止损。"
+    },
+    "risk_disclaimer": "本分析仅基于用户提供的2026年一季报有限数据，资产负债表及现金流量表严重缺失，可能导致分析结论与实际偏差巨大。当前市场环境复杂多变，本内容不构成任何买入或卖出的投资建议，投资者需自行承担决策风险。"
+  }
+}

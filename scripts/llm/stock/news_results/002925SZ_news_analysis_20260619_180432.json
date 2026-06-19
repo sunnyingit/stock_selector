@@ -1,0 +1,331 @@
+{
+  "ts_code": "002925.SZ",
+  "stock_name": "盈趣科技",
+  "generated_at": "2026-06-19T18:04:32.866414",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "盈趣科技",
+    "ts_code": "002925.SZ",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "18:03:00",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "valid_news_count": 17,
+    "expired_news_count": 3,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "中性",
+    "sentiment_basis": "当前时效内(T1~T3)新闻多为已消化或轻微影响事件，定增获批已充分反映，成立子公司及资金流数据参考价值有限，市场缺乏新增催化，整体多空力量平衡，过期新闻(T4)已排除。",
+    "confidence": 0.4,
+    "bullish_count": 2,
+    "bearish_count": 1,
+    "neutral_count": 14,
+    "sentiment_score": {
+      "bullish_weighted_score": 2,
+      "bearish_weighted_score": 1,
+      "net_score": 1,
+      "bull_bear_ratio": "2:1",
+      "score_note": "定增获批利好(经时效降级后仅★)与成立智能家居(降级后★)构成轻微利好，股价连续下跌消息为滞后描述不计入利空加权，主力资金数据已过期，过期新闻(收购、担保等)均排除在外。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "中性",
+      "reference_range_pct": "-2%~+2%，若大盘平稳，个股缺乏独立催化，波动有限",
+      "upside_condition": "出现新的实质利好(如大额订单、业绩预增)，且大盘配合，可能推动小幅反弹",
+      "downside_condition": "若大盘走弱或存量定增担忧发酵，股价或小幅承压",
+      "max_upside_pct": 3,
+      "max_downside_pct": 3,
+      "risk_reward_ratio": "1:1",
+      "time_window": "T+0~T+3日内",
+      "limit_up_signal": "无",
+      "limit_down_signal": "无",
+      "key_uncertainty_factors": [
+        "大盘整体情绪与流动性",
+        "定增发行节奏与市场接受度",
+        "智能家居子公司实质业务进展待考证",
+        "未展示的8条新闻可能包含未分析信息"
+      ]
+    },
+    "summary": "中性信号：近期新闻多为定增获批、成立子公司等已消化事件，时效降级后冲击力微弱，股价缺乏明确方向，建议观望，关注后续催化及大盘环境。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "盈趣科技向特定对象发行股票获证监会同意注册批复",
+        "source": "集微网/新浪财经/搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-12 07:29",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今已7天，超过充分消化期(5个交易日)，市场已有足够时间反应，短线参考价值有限，冲击力下调2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "定增",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "利好已充分消化，若无新增信息，对当前股价无明显额外推动，参考幅度0%~+2%",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "定增获批是再融资进展，长期有利于公司项目发展，但短期存在股本稀释预期。原评为★★★中等冲击，因已过7天且经历了5个交易日，市场充分反应，降级至★，对当前走势几乎无边际影响。"
+      },
+      {
+        "rank": 2,
+        "title": "盈趣科技成立智能家居科技公司 注册资本1000万元",
+        "source": "观点网/中金在线/搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-10 02:38",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今9天，市场或已消化，冲击力下调2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "子公司设立",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "消息已定价，无明显新增驱动，参考幅度0%~+1%",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "设立子公司拓展智能家居是常规业务布局，1000万注册资本规模较小，实质贡献有待观察。原评级★★一般冲击，时效降级后仅余轻微利好，且为9天前消息，已无短线催化作用。"
+      },
+      {
+        "rank": 3,
+        "title": "盈趣科技伦交所ESG评级维持C+，位居A股同行业21家公司第13名",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-14 23:55",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间5天，市场部分消化，冲击力下调1档。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "ESG评级",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "对股价无显著影响，参考幅度-0.5%~+0.5%",
+        "impact_time_window": "短线可忽略",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "ESG评级维持C+属中性信息，排名中游，不构成实质性利好或利空，A股市场对ESG评级敏感度较低，降级后参考价值微弱。"
+      },
+      {
+        "rank": 4,
+        "title": "股票行情快报：盈趣科技6月17日主力资金净买入5282.10万元",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 13:33",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间刚过48小时，市场已交易一天(18日)，冲击力下调1档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金流向",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "资金数据已反映在当日股价，历史资金流无预测力，参考幅度0%",
+        "impact_time_window": "已过时",
+        "limit_up_down_risk": "无",
+        "reason": "主力资金单日净买入是滞后数据，仅反映6月17日情况，次日即可消化，对当前短线操作无指示意义。"
+      },
+      {
+        "rank": 5,
+        "title": "盈趣科技：做AI系统的监督员和复核员",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-10 00:25",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间9天，市场或已消化，冲击力下调2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "业务动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "概念性利好，缺乏订单或收入支撑，对股价影响微弱，参考0~1%",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无",
+        "reason": "涉及AI业务定位，属于偏正面宣传，但无具体财务数据或合作协议，叠加时效衰减，仅可作为背景认知，不宜作为交易依据。"
+      },
+      {
+        "rank": 6,
+        "title": "盈趣科技股价连续3天下跌累计跌幅4.3%，中加基金旗下1只基金持4.33万股",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-12 07:00",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "描述6月12日前三天跌势，距今已7天，市场已反应该段下跌，冲击力降2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "市场表现",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "已过时的跌势描述，不影响后续走势",
+        "impact_time_window": "已反映",
+        "limit_up_down_risk": "无",
+        "reason": "该新闻仅为记录此前回调，并非新增利空，且基金持仓数量极小(4.33万股)，无实质影响。降级后仅余微弱偏空信号，可忽略。"
+      },
+      {
+        "rank": 7,
+        "title": "其他过期及重复新闻",
+        "source": "多来源",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-14至2026-06-12",
+        "fetched_at": "2026-06-19 18:03",
+        "timeliness_level": "T4/T3",
+        "timeliness_label": "已过期/重复",
+        "timeliness_note": "包括5月15日收购股权、5月18日无逾期担保、多条重复主力资金流向及重复定增获批报道，均已过期或为重复，不计入有效评分。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "多条定增获批、成立子公司、主力资金流向为重复报道",
+        "event_type": "混合",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无影响",
+        "impact_time_window": "无",
+        "limit_up_down_risk": "无",
+        "reason": "过期或重复消息，不纳入当前投资决策。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "定增获批（T3降级）：体现再融资能力，但已充分定价",
+        "设立智能家居子公司（T3降级）：业务边界拓展，注册资本1000万规模较小"
+      ],
+      "negative_factors": [
+        "股价连续下跌4.3%（6月12日前段，T3）：已消化，无新增抛压"
+      ],
+      "neutral_factors": [
+        "ESG评级维持C+（T2降级）：中性评级，不影响短期股价",
+        "AI业务定位宣传（T3降级）：缺乏数据支撑",
+        "主力资金净买入/卖出数据（多日）：均已过期"
+      ],
+      "expired_factors": [
+        "收购发斯特精密科技51%股权（5月15日公告）：已充分消化",
+        "公司无逾期担保声明（5月18日）：无实际影响",
+        "5月~6月上旬主力资金流向：参考价值丧失"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [],
+        "signal": "无明确催化，中性震荡"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [],
+        "signal": "若无新增公告，股价或随大盘波动"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "定增募资后续项目落地情况",
+          "智能家居子公司业务进展",
+          "收购发斯特精密科技整合效果（背景参考）"
+        ],
+        "signal": "偏中性，需跟踪定增发行及业务进展"
+      }
+    },
+    "risk_assessment": {
+      "level": "低",
+      "main_risks": [
+        {
+          "risk": "定增发行后股本扩张稀释每股收益",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "若发行价较低或市场情绪悲观，可能短期压制股价"
+        },
+        {
+          "risk": "大盘系统性回调",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "若整体市场走弱，个股缺乏独立利好对冲"
+        }
+      ],
+      "tail_risk": "极端情景：若公司出现未预见的重大利空（如业绩暴雷），可能触发快速下跌，但当前消息面无此迹象。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）无足够新增信息支撑明确方向。定增获批等主要催化已充分反映，设立子公司等消息冲击力微弱，建议观望，等待新的业绩预告或订单公告。如已持仓，可持有观察；空仓则不宜入场。",
+      "entry_strategy": "暂无介入策略，若后市放量突破近期整理平台且有利好配合，可轻仓试探，止损设于近期低点下方3%。",
+      "position_size": "当前不建议新开仓，已有仓位建议控制在5%以内，注意整体市场风险。",
+      "key_watch_points": [
+        "公司定增发行进度及价格公告",
+        "智能家居子公司后续业务合同或合作",
+        "即将披露的中报业绩预告",
+        "大盘情绪及电子制造行业板块走势"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 18:03:16",
+      "news_time_range": "Fri, 05 Ju 至 Wed, 27 Ma"
+    }
+  }
+}
