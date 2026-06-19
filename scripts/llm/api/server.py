@@ -76,8 +76,8 @@ def _resolve(query: str) -> str | None:
     return _stock_map.get(query)
 
 
-def _latest_cache(ts_code: str) -> tuple[dict, str] | None:
-    """读取该股票最新的本地缓存分析文件，返回 (ai_analysis, cache_file_name)"""
+def _latest_cache(ts_code: str) -> tuple[dict, str, float] | None:
+    """读取该股票最新的本地缓存分析文件，返回 (ai_analysis, cache_file_name, age_seconds)"""
     code = ts_code.replace(".", "")
     files = sorted(
         glob.glob(os.path.join(RESULTS_DIR, f"{code}_ai_moneyflow_*.json")),
@@ -85,10 +85,12 @@ def _latest_cache(ts_code: str) -> tuple[dict, str] | None:
     )
     if not files:
         return None
-    with open(files[0], "r", encoding="utf-8") as f:
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
     ai_result = data.get("ai_analysis", data)
-    return ai_result, os.path.basename(files[0])
+    return ai_result, os.path.basename(filepath), age
 
 
 # ── Flask app ─────────────────────────────────────────────────────────────────
@@ -144,6 +146,20 @@ def moneyflow():
     if not ts_code:
         return jsonify({"error": f"未找到股票: {query}"}), 404
 
+    # 优先返回 6 小时内的缓存
+    cache = _latest_cache(ts_code)
+    if cache:
+        ai_result, cache_file, age = cache
+        if age < _FLOW_CACHE_TTL:
+            return jsonify({
+                "status": "cached",
+                "source": "cache",
+                "ts_code": ts_code,
+                "cache_file": cache_file,
+                "cache_age_seconds": int(age),
+                "data": ai_result,
+            })
+
     try:
         result = analyze_moneyflow_ai(ts_code)
         return jsonify({
@@ -153,14 +169,14 @@ def moneyflow():
             "data": result,
         })
     except Exception as exc:
-        cache = _latest_cache(ts_code)
         if cache:
-            ai_result, cache_file = cache
+            ai_result, cache_file, age = cache
             return jsonify({
                 "status": "cached",
                 "source": "cache",
                 "ts_code": ts_code,
                 "cache_file": cache_file,
+                "cache_age_seconds": int(age),
                 "live_error": str(exc),
                 "data": ai_result,
             })
@@ -194,7 +210,8 @@ def list_cache():
     return jsonify({"count": len(items), "files": items})
 
 
-_FIN_CACHE_TTL = 6 * 3600  # 财务分析缓存有效期：6小时
+_FLOW_CACHE_TTL = 6 * 3600  # 资金流缓存有效期：6小时
+_FIN_CACHE_TTL  = 6 * 3600  # 财务分析缓存有效期：6小时
 
 
 def _latest_financial_cache(ts_code: str) -> tuple[dict, str, float] | None:
@@ -360,7 +377,7 @@ def news():
         }), 500
 
 
-_IND_CACHE_TTL = 1 * 3600  # 行业分析缓存有效期：1小时
+_IND_CACHE_TTL = 6 * 3600  # 行业分析缓存有效期：6小时
 
 
 def _latest_industry_cache(ts_code: str) -> tuple[dict, str, float] | None:
@@ -442,7 +459,7 @@ def industry():
         }), 500
 
 
-_FUND_CACHE_TTL = 2 * 3600  # 基本面缓存有效期：2小时
+_FUND_CACHE_TTL = 6 * 3600  # 基本面缓存有效期：6小时
 
 
 def _latest_base_cache(ts_code: str) -> tuple[dict, str, float] | None:
