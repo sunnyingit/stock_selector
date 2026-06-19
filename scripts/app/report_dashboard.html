@@ -2419,10 +2419,10 @@ ${discRows?`<div class="ai-sec">历史披露记录</div>
   let heroHtml='';
   if(lo!=null&&hi!=null){
     const cur=ai.current_price??raw.current_price;
-    const curHtml='';
-    const smPct=ct.safety_margin_pct??ct.safety_margin;
-    const smComment=ct.safety_margin_comment||ct.safety_margin||val.safety_margin||'';
-    const smColor=smPct!=null?(+smPct>10?'var(--green)':+smPct<-10?'var(--red)':'var(--amber)'):'var(--text3)';
+    // 根据当前价与目标区间的相对位置决定颜色（低于下限=低估=绿，高于上限=高估=红，居中=橙）
+    const smColor=cur==null?'var(--text3)':cur<=lo?'var(--green)':cur>=hi?'var(--red)':'var(--amber)';
+    const smComment=ct.safety_margin_comment||val.safety_margin||'';
+    const basis=ct.basis||ct.weight_rationale||'';
     heroHtml=`<div class="ai-fin-hero">
   <div class="ai-fin-hero-lbl">AI 财务估值 · 综合目标价区间</div>
   <div class="ai-fin-price-row">
@@ -2432,8 +2432,8 @@ ${discRows?`<div class="ai-sec">历史披露记录</div>
     </div>
     <div class="ai-fin-bar-wrap">
       ${mid!=null?`<div style="text-align:center;font-size:13px;color:var(--text3);margin-bottom:4px">中枢 <b style="color:var(--text);font-family:var(--mono)">¥${mid}</b></div>`:''}
+      ${cur!=null?`<div style="text-align:center;font-size:13px;color:var(--text3);margin-bottom:4px">当前 <b style="color:var(--text);font-family:var(--mono)">¥${cur}</b></div>`:''}
       <div class="ai-fin-bar-track"><div class="ai-fin-bar-fill" style="width:100%"></div></div>
-      ${curHtml}
     </div>
     <div class="ai-fin-pbound" style="text-align:right">
       <div class="ai-fin-pb-label">估值上限</div>
@@ -2441,29 +2441,34 @@ ${discRows?`<div class="ai-sec">历史披露记录</div>
     </div>
   </div>
   ${smComment?`<div class="ai-fin-safety" style="color:${smColor}">${smComment}</div>`:''}
-  ${ct.weight_rationale?`<div class="ai-fin-basis">${ct.weight_rationale}</div>`:''}
+  ${basis?`<div class="ai-fin-basis">${basis}</div>`:''}
 </div>`;
   }
 
   // ══ 四、四维估值拆解 ═════════════════════════════════
-  const pe=val.pe_analysis||{},pb=val.pb_analysis||{},peg=val.peg_analysis||{},dcf=val.dcf_analysis||{};
+  const pe=val.pe_analysis||{},pb=val.pb_analysis||{},peg=val.peg_analysis||{};
+  const dcfText=val.dcf_logic||''; // dcf_logic 是字符串，不是对象
 
-  const mkValCard=(lbl,num,numSuffix,concl,interp,tpLow,tpHigh)=>
+  const mkValCard=(lbl,num,numSuffix,concl,interp,extra)=>
     interp?`<div class="ai-fin-val-card">
       <div class="ai-fin-val-hd"><span class="ai-fin-val-lbl">${lbl}</span>${concl?`<span class="tag ${conclCls[concl]||'tag-x'}">${concl}</span>`:''}</div>
       ${num!=null?`<div class="ai-fin-val-num">${num}${numSuffix||''}</div>`:''}
       <div class="ai-fin-val-txt">${interp}</div>
-      ${(tpLow!=null||tpHigh!=null)?`<div style="margin-top:7px;padding-top:7px;border-top:1px solid var(--border);font-size:13px;color:var(--text3)">目标价：<span style="font-family:var(--mono);color:var(--text);font-weight:500">${tpLow!=null?'¥'+tpLow:''}${tpLow!=null&&tpHigh!=null?' ~ ':''}${tpHigh!=null?'¥'+tpHigh:''}</span></div>`:''}
+      ${extra?`<div style="margin-top:7px;padding-top:7px;border-top:1px solid var(--border)">${extra}</div>`:''}
     </div>`:null;
 
+  const peExtra=[
+    pe.industry_avg_pe?`<div style="font-size:12px;color:var(--text3)">行业PE区间：${pe.industry_avg_pe}</div>`:'',
+    pe.historical_pe_range?`<div style="font-size:12px;color:var(--text3)">历史PE区间：${pe.historical_pe_range}</div>`:'',
+  ].join('');
+
   const valCards=[
-    mkValCard('PE 市盈率', pe.current_pe, 'x', pe.pe_conclusion, pe.pe_interpretation, pe.pe_target_price_low, pe.pe_target_price_high),
-    mkValCard('PB 市净率', pb.current_pb, 'x', pb.pb_conclusion, pb.pb_interpretation, pb.pb_target_price, null),
-    mkValCard('PEG',       peg.actual_peg??peg.estimated_peg, '', peg.peg_conclusion, peg.peg_interpretation, peg.peg_target_price, null),
-    dcf.dcf_interpretation?`<div class="ai-fin-val-card">
-      <div class="ai-fin-val-hd"><span class="ai-fin-val-lbl">DCF 折现现金流</span>${dcf.cashflow_quality?`<span class="tag tag-x">现金流${dcf.cashflow_quality}</span>`:''}</div>
-      <div class="ai-fin-val-txt">${dcf.dcf_interpretation}</div>
-      ${(dcf.dcf_target_price_low!=null)?`<div style="margin-top:7px;padding-top:7px;border-top:1px solid var(--border);font-size:13px;color:var(--text3)">目标价区间：<span style="font-family:var(--mono);color:var(--text);font-weight:500">¥${dcf.dcf_target_price_low} ~ ¥${dcf.dcf_target_price_high}</span>  中枢 <span style="font-family:var(--mono);color:var(--text);font-weight:500">¥${dcf.dcf_target_price_mid}</span></div>`:''}
+    mkValCard('PE 市盈率', pe.current_pe!=null?pe.current_pe+'x':null, '', pe.pe_conclusion, pe.pe_interpretation, peExtra),
+    mkValCard('PB 市净率', pb.current_pb!=null?pb.current_pb+'x':null, '', pb.pb_conclusion, pb.pb_interpretation, ''),
+    mkValCard('PEG', peg.actual_peg??peg.estimated_peg, '', peg.peg_conclusion, peg.peg_interpretation, ''),
+    dcfText?`<div class="ai-fin-val-card">
+      <div class="ai-fin-val-hd"><span class="ai-fin-val-lbl">DCF 折现现金流</span></div>
+      <div class="ai-fin-val-txt">${dcfText}</div>
     </div>`:null,
   ].filter(Boolean);
 
@@ -2497,9 +2502,9 @@ ${hlPairs.map(([l,t])=>`<div class="ai-fin-hl-card"><div class="ai-fin-hl-lbl">$
   const signalsHtml=(bulls.length||bears.length)?`<div class="ai-sec">财报信号</div>
 <div class="ai-bbg" style="margin-bottom:13px">
   <div class="ai-bbl"><div class="ai-bbh">▲ 利好信号 (${bulls.length})</div>
-    ${bulls.map(b=>`<div class="ai-bbi"><b style="color:var(--red)">${impactIcon[b.impact]||'●'}</b> <span style="color:var(--text3)">[${b.category||''}]</span> ${b.signal}</div>`).join('')}</div>
+    ${bulls.map(b=>`<div class="ai-bbi"><b style="color:var(--red)">${impactIcon[b.impact]||'●'}</b> <span style="color:var(--text3)">[${b.category||''}]</span> ${b.signal}${b.data_support?`<div style="font-size:12px;color:var(--text3);margin-top:2px;font-family:var(--mono)">数据：${b.data_support}</div>`:''}</div>`).join('')}</div>
   <div class="ai-bbr"><div class="ai-bbh">▼ 利空信号 (${bears.length})</div>
-    ${bears.map(b=>`<div class="ai-bbi"><b style="color:var(--green)">${impactIcon[b.impact]||'●'}</b> <span style="color:var(--text3)">[${b.category||''}]</span> ${b.signal}</div>`).join('')}</div>
+    ${bears.map(b=>`<div class="ai-bbi"><b style="color:var(--green)">${impactIcon[b.impact]||'●'}</b> <span style="color:var(--text3)">[${b.category||''}]</span> ${b.signal}${b.data_support?`<div style="font-size:12px;color:var(--text3);margin-top:2px;font-family:var(--mono)">数据：${b.data_support}</div>`:''}</div>`).join('')}</div>
 </div>`:'';
 
   // ══ 八、财务质量评分 ═════════════════════════════════
@@ -2523,8 +2528,8 @@ ${hlPairs.map(([l,t])=>`<div class="ai-fin-hl-card"><div class="ai-fin-hl-lbl">$
   const metrics=ai.key_tracking_metrics||[];
   const metricsHtml=metrics.length?`<div class="ai-sec">关键跟踪指标</div>
 <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:13px">
-${metrics.map(m=>`<div class="ai-fin-metric"><div class="ai-fin-metric-txt">${m.metric}${m.significance?`<div style="font-size:13px;color:var(--text3);margin-top:2px">${m.significance}</div>`:''}</div>
-  <div class="ai-fin-metric-num"><div class="ai-fin-metric-val">${m.current_value||''}</div><div class="ai-fin-metric-th">${m.threshold||''}</div></div></div>`).join('')}
+${metrics.map(m=>`<div class="ai-fin-metric"><div class="ai-fin-metric-txt">${m.metric}${m.direction?`<div style="font-size:12px;color:var(--text3);margin-top:2px">${m.direction}</div>`:''}</div>
+  <div class="ai-fin-metric-num"><div class="ai-fin-metric-val">${m.current_value||'—'}</div><div class="ai-fin-metric-th">${m.threshold||''}</div></div></div>`).join('')}
 </div>`:'';
 
   // ══ 十、操作建议 ═════════════════════════════════════
@@ -2533,15 +2538,17 @@ ${metrics.map(m=>`<div class="ai-fin-metric"><div class="ai-fin-metric-txt">${m.
   <div class="ai-aihdr"><span class="ai-aibadge">操作建议</span><span class="ai-verd ${actionCls[sugg.action]||'ai-vhold'}" style="margin-left:auto">${sugg.action}</span></div>
   <div class="ai-aibody">
     ${sugg.reason?`<div style="font-size:14px;color:var(--text2);line-height:1.8;margin-bottom:9px">${sugg.reason}</div>`:''}
-    ${sugg.entry_price_reference?`<div style="font-size:13px;color:var(--text3);margin-bottom:4px">参考介入价：${sugg.entry_price_reference}</div>`:''}
     ${sugg.position_advice?`<div style="font-size:13px;color:var(--text3);margin-bottom:4px">仓位建议：${sugg.position_advice}</div>`:''}
     ${sugg.stop_loss?`<div style="font-size:13px;color:var(--text3)">止损信号：${sugg.stop_loss}</div>`:''}
   </div>
 </div>`:'';
 
+  // ══ 十一、风险提示 ════════════════════════════════════
+  const disclaimerHtml=ai.risk_disclaimer?`<div style="margin-top:4px;padding:10px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:7px;font-size:12px;color:var(--text3);line-height:1.65">${ai.risk_disclaimer}</div>`:'';
+
   const srcHtml=`<div class="ai-mf-src">${resp.source==='cached'?`⚠ 缓存数据 · ${resp.cache_file||''}`:`实时数据 · ${ai.analysis_date||''} · 置信度 ${ai.confidence!=null?Math.round(ai.confidence*100)+'%':''}`}</div>`;
 
-  panel.innerHTML=headerHtml+heroHtml+valHtml+bizHtml+reportHtml+signalsHtml+scoreHtml+metricsHtml+suggHtml+rawFinHtml+srcHtml;
+  panel.innerHTML=headerHtml+heroHtml+valHtml+bizHtml+reportHtml+signalsHtml+scoreHtml+metricsHtml+suggHtml+disclaimerHtml+rawFinHtml+srcHtml;
 }
 
 sel('ai-si').addEventListener('keydown',e=>{if(e.key==='Enter')aiRun();});
