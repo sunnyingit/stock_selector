@@ -29,7 +29,6 @@ cd "$PICKER_DIR"
 # ── Step 1: 扫描选股 ──────────────────────────────────────────
 log "Step 1/3  运行 save_signals.py（扫描全市场）"
 if "$PYTHON" save_signals.py \
-    --pool a_stock_top100 \
     --strategy all \
     --max-stocks 4000 \
     --period 6mo \
@@ -161,9 +160,14 @@ fi
 
 # ── Step 3: 生成看板报告 ──────────────────────────────────────
 # --report-all 包含追踪中的信号；--all 和 --force 在 report 模式下无效，不传
-run_step "Step 3/3  verify_returns.py --report-all（生成报告）" \
+run_step "Step 3/4  verify_returns.py --report-all（生成报告）" \
     "$PYTHON" verify_returns.py \
       --report-all || true   # 报告生成失败不影响整体退出码
+
+# ── Step 4: AI 批量诊断 ───────────────────────────────────────
+run_step "Step 4/4  ai_batch_analyze.py（AI 批量诊断）" \
+    "$PYTHON" ai_batch_analyze.py \
+      --modules fund fin flow news ind || true   # AI 分析失败不影响整体退出码
 
 log "========================================"
 log "每日任务全部完成"
