@@ -1878,21 +1878,32 @@ function _buildEtf(resp) {
   function fmtRet(v)   { return v == null ? '—' : (v>=0?'+':'')+v.toFixed(2)+'%'; }
   function fmtVol(v)   { return v == null ? '<span style="color:var(--text3);font-size:11px">无数据</span>' : Number(v).toFixed(2)+'x'; }
 
+  // 国家队信号：量比>2 + 今日不跌 = 进场；量比>2 + 今日下跌 = 撤退
+  function gjdSignal(volRatio, todayPct) {
+    if (volRatio == null) return '<span style="color:var(--text3);font-size:11px">无量数据</span>';
+    if (volRatio >= 2.0 && todayPct >= 0) return '🔴 进场';
+    if (volRatio >= 2.0 && todayPct < 0)  return '🟢 撤退';
+    if (volRatio >= 1.5) return '⚡ 关注';
+    return '<span style="color:var(--text3)">⚪ 无信号</span>';
+  }
+
   const tblRows = rows.map(([name, sig]) => {
-    const vf  = sig.volume_factor  || {};
-    const tf  = sig.trend_factor   || {};
-    const af  = sig.alpha_factor   || {};
-    const r   = vf.vol_ratio;
-    const a   = af.alpha_5d;
-    const ret = tf.ret_5d;
+    const vf      = sig.volume_factor  || {};
+    const tf      = sig.trend_factor   || {};
+    const af      = sig.alpha_factor   || {};
+    const r       = vf.vol_ratio;
+    const a       = af.alpha_5d;
+    const ret     = tf.ret_5d;
+    const todayPct = sig.latest_pct_chg ?? 0;
     return `<tr style="border-bottom:1px solid var(--border)">
       <td style="padding:6px 10px;color:var(--text);font-weight:500">${heatIcon(r,a)} ${name}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3);font-family:var(--mono)">${sig.etf_code||''}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${volColor(r)}">${fmtVol(r)}</td>
+      <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(todayPct)}">${fmtRet(todayPct)}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(ret)}">${fmtRet(ret)}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(a)}">${fmtRet(a)}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
-      <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${vf.signal||'—'}</td>
+      <td style="padding:6px 10px;font-size:13px;font-weight:500">${gjdSignal(r, todayPct)}</td>
     </tr>`;
   }).join('');
 
@@ -1907,10 +1918,11 @@ function _buildEtf(resp) {
       <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">板块</th>
       <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">代码</th>
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">量比</th>
+      <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">今日涨跌</th>
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">5日收益</th>
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">vs大盘超额</th>
       <th style="padding:6px 10px;font-weight:400;font-size:12px">均线</th>
-      <th style="padding:6px 10px;font-weight:400;font-size:12px">量能</th>
+      <th style="padding:6px 10px;font-weight:400;font-size:12px">国家队信号</th>
     </tr></thead>
     <tbody>${tblRows}</tbody>
   </table></div>
