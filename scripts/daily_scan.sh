@@ -167,7 +167,8 @@ run_step "Step 3/4  verify_returns.py --report-all（生成报告）" \
 # ── Step 4: AI 批量诊断 ───────────────────────────────────────
 run_step "Step 4/4  ai_batch_analyze.py（AI 批量诊断）" \
     "$PYTHON" ai_batch_analyze.py \
-      --modules fund fin flow news ind || true   # AI 分析失败不影响整体退出码
+      --modules fund fin flow news ind \
+      --workers 3 || true   # AI 分析失败不影响整体退出码
 
 log "========================================"
 log "每日任务全部完成"

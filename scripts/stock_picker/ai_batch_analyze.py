@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-AI 批量诊断脚本 v1.0
+AI 批量诊断脚本 v2.0
 
 verify_signals.py 执行后调用，对本次扫描到的股票列表逐一运行 AI 分析，
 获取综合诊断结论并输出汇总报告（JSON + 控制台摘要）。
 
 用法（在 scripts/stock_picker/ 目录下运行）：
-  python ai_batch_analyze.py                      # 分析最新扫描批次的股票
-  python ai_batch_analyze.py --all                # 分析所有批次的股票（去重）
-  python ai_batch_analyze.py --scan-id scan_xxx   # 指定批次
-  python ai_batch_analyze.py --modules fund fin   # 指定分析模块（默认仅 fund）
-  python ai_batch_analyze.py --delay 2.0          # 调用间隔秒数，默认 1.5
-  python ai_batch_analyze.py --force              # 忽略缓存，强制重新分析
+  python ai_batch_analyze.py                          # 分析最新扫描批次的股票
+  python ai_batch_analyze.py --all                    # 分析所有批次的股票（去重）
+  python ai_batch_analyze.py --scan-id scan_xxx       # 指定批次
+  python ai_batch_analyze.py --modules fund fin       # 指定分析模块（默认仅 fund）
+  python ai_batch_analyze.py --delay 2.0              # 模块间调用间隔秒数，默认 1.5
+  python ai_batch_analyze.py --workers 3              # 并发进程数，默认 3
+  python ai_batch_analyze.py --force                  # 忽略缓存，强制重新分析
 
 可用模块：
   fund  公司基本面分析（非财务维度），输出 看好 / 中性 / 谨慎 结论
@@ -27,6 +28,7 @@ import json
 import os
 import sys
 import time
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import datetime
 from typing import Optional
 
@@ -262,6 +264,48 @@ def _collect_stocks(scan_metas: list) -> list:
 
 # ── 主分析流程 ────────────────────────────────────────────────────────────────
 
+def _analyze_stock_worker(args: tuple) -> tuple[dict, list[str]]:
+    """
+    子进程工作函数（顶层，可 pickle）。
+    返回 (result_dict, log_lines)，主进程负责打印和写文件。
+    """
+    stock, modules, force, delay = args
+    ts_code    = stock["ts_code"]
+    stock_name = stock["stock_name"] or ts_code
+    logs: list[str] = []
+
+    analyses: dict[str, dict] = {}
+    for j, module in enumerate(modules):
+        if _should_skip(module, ts_code, force):
+            age     = _cache_age(module, ts_code)
+            minutes = int(age // 60) if age is not None else 0
+            conclusion = _read_cached_conclusion(module, ts_code)
+            label = _conclusion_label(module, conclusion)
+            logs.append(f"  [{module}] ⚡ 缓存命中（{minutes}分钟前）  {label}")
+            analyses[module] = conclusion
+        else:
+            t0 = time.time()
+            try:
+                raw = _run_module(module, ts_code, stock_name)
+                conclusion = _extract_conclusion(module, raw)
+            except Exception as exc:
+                conclusion = {"status": "error", "detail": str(exc)}
+            elapsed = time.time() - t0
+            label = _conclusion_label(module, conclusion)
+            logs.append(f"  [{module}] ✓ ({elapsed:.1f}s)  {label}")
+            analyses[module] = conclusion
+
+        if delay > 0 and j < len(modules) - 1:
+            time.sleep(delay)
+
+    result = {
+        **stock,
+        "analyses":    analyses,
+        "analyzed_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+    }
+    return result, logs
+
+
 def _flush_latest(results: list, scan_ids: list) -> None:
     """每完成一只股票就更新 latest.json，合并历史模块数据，只覆盖本次运行的模块"""
     os.makedirs(DIAG_DIR, exist_ok=True)
@@ -305,65 +349,48 @@ def batch_analyze(
     modules: list,
     delay: float = 1.5,
     force: bool = False,
+    workers: int = 3,
 ) -> list:
     scan_ids = [s["scan_id"] for s in scan_metas]
-    stocks = _collect_stocks(scan_metas)
+    stocks   = _collect_stocks(scan_metas)
     if not stocks:
         print("⚠️  没有找到需要分析的股票")
         return []
 
     print(f"\n{'='*70}")
-    print(f"🤖 AI 批量诊断  共 {len(stocks)} 只股票  模块: {' + '.join(modules)}")
+    print(f"🤖 AI 批量诊断  共 {len(stocks)} 只股票  模块: {' + '.join(modules)}  并发: {workers}")
     print(f"{'='*70}")
 
-    results = []
-    for i, stock in enumerate(stocks, 1):
-        ts_code    = stock["ts_code"]
-        stock_name = stock["stock_name"] or ts_code
-        pnl        = stock["latest_pnl"]
-        pnl_str    = f"{pnl:+.2%}" if pnl is not None else "N/A"
+    results: list[dict | None] = [None] * len(stocks)
+    done = 0
 
-        print(f"\n[{i}/{len(stocks)}] {ts_code} {stock_name}  策略:{stock['strategy']}  盈亏:{pnl_str}")
+    args_list = [(stock, modules, force, delay) for stock in stocks]
 
-        analyses: dict[str, dict] = {}
-        for j, module in enumerate(modules):
-            if _should_skip(module, ts_code, force):
-                age = _cache_age(module, ts_code)
-                minutes = int(age // 60) if age is not None else 0
-                conclusion = _read_cached_conclusion(module, ts_code)
-                label = _conclusion_label(module, conclusion)
-                print(f"  [{module}] ⚡ 缓存命中（{minutes}分钟前）  {label}")
-                analyses[module] = conclusion
-                continue
+    with ProcessPoolExecutor(max_workers=workers) as executor:
+        future_to_idx = {
+            executor.submit(_analyze_stock_worker, args): i
+            for i, args in enumerate(args_list)
+        }
+        for future in as_completed(future_to_idx):
+            i     = future_to_idx[future]
+            stock = stocks[i]
+            done += 1
+            try:
+                result, logs = future.result()
+                results[i]   = result
+                pnl = stock["latest_pnl"]
+                print(f"\n[{done}/{len(stocks)}] {stock['ts_code']} {stock['stock_name']}"
+                      f"  盈亏:{f'{pnl:+.2%}' if pnl is not None else 'N/A'}")
+                for line in logs:
+                    print(line)
+            except Exception as exc:
+                print(f"\n[{done}/{len(stocks)}] {stock['ts_code']} ✗ 失败: {exc}")
 
-            print(f"  [{module}] 分析中...", end="", flush=True)
-            t0 = time.time()
-            raw = _run_module(module, ts_code, stock_name)
-            elapsed = time.time() - t0
-            conclusion = _extract_conclusion(module, raw)
-            analyses[module] = conclusion
+            # 主进程写文件，无竞争
+            completed = [r for r in results if r is not None]
+            _flush_latest(completed, scan_ids)
 
-            label = _conclusion_label(module, conclusion)
-            print(f" ({elapsed:.1f}s)  {label}")
-
-            # 模块间加间隔，最后一个模块不等
-            if delay > 0 and j < len(modules) - 1:
-                time.sleep(delay)
-
-        results.append({
-            **stock,
-            "analyses":    analyses,
-            "analyzed_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        })
-
-        # 每完成一只立即覆写 latest.json，前端可实时看到进度
-        _flush_latest(results, scan_ids)
-
-        # 股票间加间隔，最后一只不等
-        if delay > 0 and i < len(stocks):
-            time.sleep(delay)
-
-    return results
+    return [r for r in results if r is not None]
 
 
 # ── 输出 ──────────────────────────────────────────────────────────────────────
@@ -433,7 +460,9 @@ def main():
                         choices=ALL_MODULES, metavar="MODULE",
                         help=f"分析模块，可多选，默认 fund。可选: {ALL_MODULES}")
     parser.add_argument("--delay",    type=float, default=1.5,
-                        help="相邻调用间隔秒数（默认 1.5）")
+                        help="模块间调用间隔秒数（默认 1.5）")
+    parser.add_argument("--workers",  type=int,   default=3,
+                        help="并发进程数（默认 3）")
     parser.add_argument("--force",    action="store_true",
                         help="忽略缓存，强制重新分析")
     args = parser.parse_args()
@@ -456,7 +485,7 @@ def main():
     scan_ids = [s["scan_id"] for s in scan_metas]
     print(f"📂 扫描批次: {', '.join(scan_ids)}")
 
-    results = batch_analyze(scan_metas, args.modules, delay=args.delay, force=args.force)
+    results = batch_analyze(scan_metas, args.modules, delay=args.delay, force=args.force, workers=args.workers)
     if not results:
         return
 
