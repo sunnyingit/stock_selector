@@ -263,15 +263,33 @@ def _collect_stocks(scan_metas: list) -> list:
 # ── 主分析流程 ────────────────────────────────────────────────────────────────
 
 def _flush_latest(results: list, scan_ids: list) -> None:
-    """每完成一只股票就覆写 latest.json，供前端实时读取"""
+    """每完成一只股票就更新 latest.json，合并历史模块数据，只覆盖本次运行的模块"""
     os.makedirs(DIAG_DIR, exist_ok=True)
     latest_path = os.path.join(DIAG_DIR, "latest.json")
+
+    # 读取现有数据，按 ts_code 建索引
+    prev_analyses: dict[str, dict] = {}
+    if os.path.exists(latest_path):
+        try:
+            with open(latest_path, "r", encoding="utf-8") as f:
+                prev = json.load(f)
+            for s in prev.get("stocks", []):
+                prev_analyses[s["ts_code"]] = s.get("analyses", {})
+        except Exception:
+            pass
+
+    # 合并：保留旧模块结论，新模块覆盖同名字段
+    merged = []
+    for r in results:
+        merged_analyses = {**prev_analyses.get(r["ts_code"], {}), **r["analyses"]}
+        merged.append({**r, "analyses": merged_analyses})
+
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump({
             "generated_at": datetime.now().isoformat(),
             "scan_ids":     scan_ids,
-            "total":        len(results),
-            "stocks":       results,
+            "total":        len(merged),
+            "stocks":       merged,
         }, f, ensure_ascii=False, indent=2)
 
 
