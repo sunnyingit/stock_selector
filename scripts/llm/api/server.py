@@ -293,7 +293,7 @@ def financial():
         }), 500
 
 
-_NEWS_CACHE_TTL = 5 * 60  # 新闻分析缓存有效期：5分钟
+_NEWS_CACHE_TTL = 1 * 3600  # 新闻分析缓存有效期：1小时
 
 
 def _latest_news_cache(ts_code: str, stock_name: str) -> tuple[dict, str, float] | None:

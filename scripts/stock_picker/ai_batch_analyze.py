@@ -60,7 +60,7 @@ _CACHE_TTL: dict[str, int] = {
     "fund": 6 * 3600,
     "fin":  6 * 3600,
     "flow": 6 * 3600,
-    "news": 5 * 60,
+    "news": 1 * 3600,
     "ind":  6 * 3600,
 }
 
