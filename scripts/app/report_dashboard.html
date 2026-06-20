@@ -1216,7 +1216,7 @@ function renderTable() {
     const _diag = _diagMap.get((r['股票代码']||'').replace('.SS','.SH')) || {};
     cells += `<td>${flowCell((_diag.flow||{}).rating||'')}</td>`;
     cells += `<td>${newsCell((_diag.news||{}).sentiment||'')}</td>`;
-    cells += `<td>${finCell((_diag.fin||{}).action||'')}</td>`;
+    cells += `<td>${finCell((_diag.fin||{}).overall_rating||'')}</td>`;
     cells += `<td>${fundCell((_diag.fund||{}).investment_suggestion||'')}</td>`;
     const _dt=r['股票名称']||r['股票代码']||'';
     const _de=_dt.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
@@ -1250,14 +1250,14 @@ function newsCell(sentiment) {
   return `<span class="flow-nil">${sentiment}</span>`;
 }
 
-function finCell(action) {
-  if (!action || action === '—') return '<span class="flow-nil">—</span>';
-  if (action === '买入' || action === '加仓') return `<span class="flow-tag flow-strong-buy">${action}</span>`;
-  if (action === '持有')                      return `<span class="flow-tag flow-buy">${action}</span>`;
-  if (action === '观望')                      return `<span class="flow-tag flow-watch">${action}</span>`;
-  if (action === '减仓')                      return `<span class="flow-tag flow-reduce">${action}</span>`;
-  if (action === '卖出')                      return `<span class="flow-tag flow-sell">${action}</span>`;
-  return `<span class="flow-nil">${action}</span>`;
+function finCell(rating) {
+  if (!rating || rating === '—') return '<span class="flow-nil">—</span>';
+  if (rating.includes('强烈推荐') || rating.includes('强烈买入')) return `<span class="flow-tag flow-strong-buy">${rating}</span>`;
+  if (rating.includes('推荐') || rating.includes('买入') || rating.includes('加仓')) return `<span class="flow-tag flow-buy">${rating}</span>`;
+  if (rating.includes('中性') || rating.includes('持有') || rating.includes('观望')) return `<span class="flow-tag flow-watch">${rating}</span>`;
+  if (rating.includes('强烈回避') || rating.includes('强烈卖出')) return `<span class="flow-tag flow-sell">${rating}</span>`;
+  if (rating.includes('回避') || rating.includes('减仓') || rating.includes('卖出')) return `<span class="flow-tag flow-reduce">${rating}</span>`;
+  return `<span class="flow-nil">${rating}</span>`;
 }
 
 function fundCell(suggestion) {

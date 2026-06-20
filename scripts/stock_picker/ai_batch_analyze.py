@@ -213,7 +213,7 @@ def _conclusion_label(module: str, conclusion: dict) -> str:
     if module == "fund":
         return conclusion.get("investment_suggestion", "—")
     if module == "fin":
-        return conclusion.get("action", conclusion.get("overall_rating", "—"))
+        return conclusion.get("overall_rating", conclusion.get("action", "—"))
     if module == "flow":
         return conclusion.get("rating", "—")
     if module == "news":
