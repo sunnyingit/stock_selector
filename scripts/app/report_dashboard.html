@@ -852,20 +852,66 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 
   <!-- ── 市场观察 view ── -->
   <div class="main-view" id="view-market">
-    <div id="mkt-loading" style="display:none;text-align:center;padding:60px 0">
-      <div class="ai-lring"></div>
-      <div style="font-size:14px;color:var(--text3);margin-top:12px">正在获取大盘数据…</div>
+    <!-- tab 导航 -->
+    <div class="ai-tabs" id="mkt-tabs" style="margin-bottom:14px">
+      <div class="ai-tab active" id="mkt-tab-dapan" onclick="mktSwitchTab('dapan')">大盘资金</div>
+      <div class="ai-tab"        id="mkt-tab-etf"   onclick="mktSwitchTab('etf')">ETF板块</div>
+      <div class="ai-tab"        id="mkt-tab-news"  onclick="mktSwitchTab('news')">新闻搜索</div>
     </div>
-    <div id="mkt-error"   style="display:none"></div>
-    <div id="mkt-content" style="display:none"></div>
-    <div id="mkt-init" class="placeholder-view">
-      <div class="pv-icon pv-icon-mkt">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M2 17l5-6 4 4 5-7 6 7"/><path d="M2 21h20"/>
-        </svg>
+
+    <!-- 大盘 tab -->
+    <div id="mkt-pane-dapan">
+      <div id="mkt-loading" style="display:none;text-align:center;padding:60px 0">
+        <div class="ai-lring"></div>
+        <div style="font-size:14px;color:var(--text3);margin-top:12px">正在获取大盘数据…</div>
       </div>
-      <div class="pv-title">大盘资金分析</div>
-      <div class="pv-desc">由 AI 解读北向资金、两融余额、量能、指数位置等多维度数据</div>
+      <div id="mkt-error"   style="display:none"></div>
+      <div id="mkt-content" style="display:none"></div>
+      <div id="mkt-init" class="placeholder-view">
+        <div class="pv-icon pv-icon-mkt">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 17l5-6 4 4 5-7 6 7"/><path d="M2 21h20"/>
+          </svg>
+        </div>
+        <div class="pv-title">大盘资金分析</div>
+        <div class="pv-desc">由 AI 解读北向资金、两融余额、量能、指数位置等多维度数据</div>
+      </div>
+    </div>
+
+    <!-- ETF tab -->
+    <div id="mkt-pane-etf" style="display:none">
+      <div id="etf-loading" style="display:none;text-align:center;padding:60px 0">
+        <div class="ai-lring"></div>
+        <div style="font-size:14px;color:var(--text3);margin-top:12px">正在获取ETF数据…</div>
+      </div>
+      <div id="etf-error"   style="display:none"></div>
+      <div id="etf-content" style="display:none"></div>
+      <div id="etf-init" class="placeholder-view">
+        <div class="pv-icon pv-icon-mkt">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <div class="pv-title">ETF板块走势</div>
+        <div class="pv-desc">量能 · 趋势 · 相对强弱三因子分析各板块ETF动向</div>
+      </div>
+    </div>
+
+    <!-- 新闻搜索 tab（预留）-->
+    <div id="mkt-pane-news" style="display:none">
+      <div class="placeholder-view">
+        <div class="pv-icon pv-icon-mkt">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </div>
+        <div class="pv-title">新闻搜索</div>
+        <div class="pv-desc">搜索特定主题、板块或公司的最新新闻与舆情分析</div>
+        <div class="pv-grid" style="margin-top:8px">
+          <div class="pv-card"><div class="pv-badge pv-badge-soon">即将上线</div><div class="pv-card-title">主题搜索</div><div class="pv-card-desc">按关键词搜索全网最新新闻</div></div>
+          <div class="pv-card"><div class="pv-badge pv-badge-soon">即将上线</div><div class="pv-card-title">舆情分析</div><div class="pv-card-desc">AI 自动汇总利好/利空信号</div></div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -1461,6 +1507,17 @@ init();
 
 // ══ Market Watch ══════════════════════════════
 let _mktLoaded = false, _mktGen = 0;
+let _etfLoaded = false, _etfGen = 0;
+let _mktTab = 'dapan';
+
+function mktSwitchTab(tab) {
+  _mktTab = tab;
+  ['dapan','etf','news'].forEach(t => {
+    sel(`mkt-tab-${t}`).classList.toggle('active', t === tab);
+    sel(`mkt-pane-${t}`).style.display = t === tab ? 'block' : 'none';
+  });
+  if (tab === 'etf') loadEtfData();
+}
 
 async function loadMarketData(force = false) {
   if (_mktLoaded && !force) return;
@@ -1760,6 +1817,134 @@ ${dimCardsHtml}
 ${scoreHtml}
 ${rawDataHtml}
 ${bottomHtml}`;
+}
+
+// ══ ETF Analysis ══════════════════════════════
+async function loadEtfData(force = false) {
+  if (_etfLoaded && !force) return;
+  _etfGen++;
+  const gen = _etfGen;
+  sel('etf-init').style.display    = 'none';
+  sel('etf-loading').style.display = 'block';
+  sel('etf-content').style.display = 'none';
+  sel('etf-error').style.display   = 'none';
+  const base = location.protocol === 'file:' ? 'http://localhost:8080' : '';
+  try {
+    const r    = await fetch(base + '/api/dapan/etf' + (force ? '?force=1' : ''));
+    if (gen !== _etfGen) return;
+    const resp = await r.json();
+    if (resp.status === 'error') throw new Error(resp.error || '接口返回错误');
+    _etfLoaded = true;
+    sel('etf-loading').style.display = 'none';
+    sel('etf-content').innerHTML     = _buildEtf(resp);
+    sel('etf-content').style.display = 'block';
+  } catch(e) {
+    if (gen !== _etfGen) return;
+    sel('etf-loading').style.display = 'none';
+    sel('etf-error').style.display   = 'block';
+    sel('etf-error').innerHTML = `<div class="ai-empty">
+      <div class="ai-et">ETF数据获取失败</div>
+      <div style="font-size:14px;color:var(--text3);margin-top:6px">${e.message}</div>
+      <div style="margin-top:14px"><button class="ai-sbtn" onclick="loadEtfData(true)" style="font-size:13px;padding:6px 16px">重试</button></div>
+    </div>`;
+  }
+}
+
+function _buildEtf(resp) {
+  const data     = resp.data || {};
+  const text     = data.analysis || '';
+  const ctx      = data.raw_context || {};
+  const signals  = ctx.etf_signals || {};
+  const bench    = ctx.benchmark   || {};
+  const meta     = ctx.meta        || {};
+  const tradeDate = data.trade_date || resp.trade_date || meta.export_date || '';
+  const srcLabel  = resp.source === 'cached' ? `缓存 · ${resp.cache_file||''}` : `实时 · ${tradeDate}`;
+
+  // ── ETF 信号表格（按量比降序）──────────────────────
+  const rows = Object.entries(signals).sort((a,b) =>
+    (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0)
+  );
+
+  function heatIcon(volRatio, alpha) {
+    if (volRatio >= 2.5 || alpha >= 4) return '🔥';
+    if (volRatio >= 1.5 || alpha >= 2) return '⬆';
+    if (volRatio < 0.8 || alpha <= -2) return '⬇';
+    return '➡';
+  }
+  function volColor(r) {
+    return r >= 2 ? 'color:var(--red);font-weight:600' : r >= 1.2 ? 'color:var(--amber)' : r < 0.8 ? 'color:var(--green)' : '';
+  }
+  function retColor(v) { return v == null ? '' : v >= 0 ? 'color:var(--red)' : 'color:var(--green)'; }
+  function fmtRet(v)   { return v == null ? '—' : (v>=0?'+':'')+v.toFixed(2)+'%'; }
+  function fmtVol(v)   { return v == null ? '—' : Number(v).toFixed(2)+'x'; }
+
+  const tblRows = rows.map(([name, sig]) => {
+    const vf  = sig.volume_factor  || {};
+    const tf  = sig.trend_factor   || {};
+    const af  = sig.alpha_factor   || {};
+    const r   = vf.vol_ratio;
+    const a   = af.alpha_5d;
+    const ret = tf.ret_5d;
+    return `<tr style="border-bottom:1px solid var(--border)">
+      <td style="padding:6px 10px;color:var(--text);font-weight:500">${heatIcon(r,a)} ${name}</td>
+      <td style="padding:6px 10px;font-size:12px;color:var(--text3);font-family:var(--mono)">${sig.etf_code||''}</td>
+      <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${volColor(r)}">${fmtVol(r)}</td>
+      <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(ret)}">${fmtRet(ret)}</td>
+      <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(a)}">${fmtRet(a)}</td>
+      <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
+      <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${vf.signal||'—'}</td>
+    </tr>`;
+  }).join('');
+
+  const signalTbl = `<div class="mkt-section fadein" style="margin-bottom:14px">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+    <div class="mkt-section-ttl" style="margin-bottom:0">板块信号总览</div>
+    <div style="font-size:12px;color:var(--text3)">基准：上证5日 ${bench.ret_5d!=null?(bench.ret_5d>=0?'+':'')+bench.ret_5d.toFixed(2)+'%':'—'}</div>
+  </div>
+  <div style="overflow-x:auto">
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="border-bottom:1px solid var(--border2);color:var(--text3)">
+      <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">板块</th>
+      <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">代码</th>
+      <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">量比</th>
+      <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">5日收益</th>
+      <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">vs大盘超额</th>
+      <th style="padding:6px 10px;font-weight:400;font-size:12px">均线</th>
+      <th style="padding:6px 10px;font-weight:400;font-size:12px">量能</th>
+    </tr></thead>
+    <tbody>${tblRows}</tbody>
+  </table></div>
+</div>`;
+
+  // ── AI 分析文本（按段落拆分）────────────────────────
+  const secs  = _mktSections(text);
+  const secNames = ['核心结论','主线板块详析','宽基信号','资金轮动判断','操作参考'];
+  const aiHtml = secNames.filter(n => secs[n]).map(n => `
+<div class="mkt-section fadein">
+  <div class="mkt-section-ttl">${n}</div>
+  <div class="mkt-dim-body" style="white-space:pre-line;line-height:1.85">${_mktBold(secs[n])}</div>
+</div>`).join('');
+
+  // 热度总览（从文本或数据）
+  const overviewSec = secs['板块热度总览'] || '';
+  const overviewHtml = overviewSec ? `<div class="mkt-section fadein">
+  <div class="mkt-section-ttl">板块热度总览</div>
+  <div class="mkt-dim-body" style="white-space:pre-line">${overviewSec}</div>
+</div>` : '';
+
+  return `
+<div class="page-header fadein">
+  <div>
+    <div class="page-title">ETF板块走势分析</div>
+    <div class="page-meta">${tradeDate} · ${srcLabel}</div>
+  </div>
+  <div class="header-right">
+    <button class="mkt-reload" onclick="loadEtfData(true)">↻ 重新分析</button>
+  </div>
+</div>
+${signalTbl}
+${overviewHtml}
+${aiHtml}`;
 }
 
 // ══ AI Diagnosis ══════════════════════════════

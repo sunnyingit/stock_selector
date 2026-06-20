@@ -32,6 +32,7 @@ from llm.stock.industry_analysis import RESULTS_DIR as IND_RESULTS_DIR, analyze_
 from llm.stock.base_analysis import RESULTS_DIR as BASE_RESULTS_DIR, analyze_company_fundamental  # noqa: E402
 from llm.stock.us_tracker import RESULTS_DIR as US_RESULTS_DIR, analyze_us_mapping_ai           # noqa: E402
 from llm.dapan.diting import RESULTS_DIR as DAPAN_RESULTS_DIR, CONTEXT_DIR, analyze_dapan       # noqa: E402
+from llm.dapan.etf import RESULTS_DIR as ETF_RESULTS_DIR, analyze_etf                            # noqa: E402
 
 _STOCK_LIST_PATH = os.path.join(_SCRIPTS_DIR, "stock_picker", "a_stock_list_basic.json")
 _APP_DIR = os.path.join(_SCRIPTS_DIR, "app")
@@ -724,6 +725,72 @@ def dapan():
         }), 500
 
 
+_ETF_CACHE_TTL = 6 * 3600  # ETF分析缓存有效期：6小时
+
+
+def _latest_etf_cache() -> tuple[dict, str, float] | None:
+    files = sorted(glob.glob(os.path.join(ETF_RESULTS_DIR, "etf_*.json")), reverse=True)
+    # 排除联合分析文件
+    files = [f for f in files if "combined" not in os.path.basename(f)]
+    if not files:
+        return None
+    filepath = files[0]
+    age = time.time() - os.path.getmtime(filepath)
+    with open(filepath, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data, os.path.basename(filepath), age
+
+
+@app.route("/api/dapan/etf", methods=["GET", "POST"])
+def dapan_etf():
+    """
+    ETF板块走势分析接口。
+    GET  /api/dapan/etf          → 分析最新数据（6h 内命中缓存）
+    GET  /api/dapan/etf?force=1  → 强制重新分析
+    """
+    force = request.args.get("force", "0") not in ("0", "", "false", "False")
+    if request.method == "POST":
+        body  = request.get_json(silent=True) or {}
+        force = bool(body.get("force", force))
+
+    if not force:
+        cache = _latest_etf_cache()
+        if cache:
+            data, cache_file, age = cache
+            if age < _ETF_CACHE_TTL:
+                return jsonify({
+                    "status":            "cached",
+                    "source":            "cache",
+                    "trade_date":        data.get("trade_date"),
+                    "cache_file":        cache_file,
+                    "cache_age_seconds": int(age),
+                    "data":              data,
+                })
+
+    try:
+        result = analyze_etf()
+        return jsonify({
+            "status":     "ok",
+            "source":     "live",
+            "trade_date": result["trade_date"],
+            "data":       result,
+        })
+    except Exception as exc:
+        cache = _latest_etf_cache()
+        if cache:
+            data, cache_file, age = cache
+            return jsonify({
+                "status":            "cached",
+                "source":            "cache",
+                "trade_date":        data.get("trade_date"),
+                "cache_file":        cache_file,
+                "cache_age_seconds": int(age),
+                "live_error":        str(exc),
+                "data":              data,
+            })
+        return jsonify({"status": "error", "error": str(exc)}), 500
+
+
 if __name__ == "__main__":
     print("✅ 股票看板服务启动中...")
     print(f"   看板页面:   http://localhost:8080/")
@@ -735,6 +802,7 @@ if __name__ == "__main__":
     print(f"   公司基本面: http://localhost:8080/api/fundamental?q=宁德时代")
     print(f"   美股跟踪:   http://localhost:8080/api/ustracker?q=宁德时代")
     print(f"   大盘分析:   http://localhost:8080/api/dapan")
+    print(f"   ETF板块:    http://localhost:8080/api/dapan/etf")
     print(f"   大盘分析:   http://localhost:8080/api/dapan?date=20260619")
     print(f"   缓存目录:   {RESULTS_DIR}")
     app.run(host="0.0.0.0", port=8080, debug=False)
