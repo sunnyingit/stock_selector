@@ -1883,20 +1883,28 @@ function _buildEtf(resp) {
 
   // 国家队信号：量比>2 + 今日不跌 = 进场；量比>2 + 今日下跌 = 撤退
   function gjdSignal(volRatio, todayPct) {
-    if (volRatio == null) return '<span style="color:var(--text3);font-size:11px">无量数据</span>';
-    if (volRatio >= 2.0 && todayPct >= 0) return '🔴 进场';
-    if (volRatio >= 2.0 && todayPct < 0)  return '🟢 撤退';
-    if (volRatio >= 1.5) return '⚡ 关注';
-    return '<span style="color:var(--text3)">⚪ 无信号</span>';
+    if (volRatio == null)
+      return `<div style="font-size:11px;color:var(--text3)">— 无量数据</div>`;
+    if (volRatio >= 2.0 && todayPct >= 0)
+      return `<div style="color:var(--red);font-weight:600">🔴 进场</div>
+              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)} 且价格上涨</div>`;
+    if (volRatio >= 2.0 && todayPct < 0)
+      return `<div style="color:var(--green);font-weight:600">🟢 撤退</div>
+              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)} 但价格下跌</div>`;
+    if (volRatio >= 1.5)
+      return `<div style="color:var(--amber);font-weight:600">⚡ 观察</div>
+              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)}，未达2倍</div>`;
+    return `<div style="color:var(--text3)">⚪ 无信号</div>
+            <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)}，正常范围</div>`;
   }
 
   const tblRows = rows.map(([name, sig]) => {
-    const vf      = sig.volume_factor  || {};
-    const tf      = sig.trend_factor   || {};
-    const af      = sig.alpha_factor   || {};
-    const r       = vf.vol_ratio;
-    const a       = af.alpha_5d;
-    const ret     = tf.ret_5d;
+    const vf       = sig.volume_factor  || {};
+    const tf       = sig.trend_factor   || {};
+    const af       = sig.alpha_factor   || {};
+    const r        = vf.vol_ratio;
+    const a        = af.alpha_5d;
+    const ret      = tf.ret_5d;
     const todayPct = sig.latest_pct_chg ?? 0;
     return `<tr style="border-bottom:1px solid var(--border)">
       <td style="padding:6px 10px;color:var(--text);font-weight:500">${heatIcon(r,a)} ${name}</td>
@@ -1906,9 +1914,28 @@ function _buildEtf(resp) {
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(ret)}">${fmtRet(ret)}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(a)}">${fmtRet(a)}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
-      <td style="padding:6px 10px;font-size:13px;font-weight:500">${gjdSignal(r, todayPct)}</td>
+      <td style="padding:8px 10px;line-height:1.3">${gjdSignal(r, todayPct)}</td>
     </tr>`;
   }).join('');
+
+  const legendHtml = `<div class="fadein" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px">
+  <div style="background:var(--red-dim);border:1px solid rgba(232,82,106,.25);border-radius:8px;padding:10px 12px">
+    <div style="font-size:15px;font-weight:600;color:var(--red);margin-bottom:5px">🔴 进场</div>
+    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">> 2倍</b><br>且今日价格 <b style="color:var(--text2)">不跌</b><br>→ 国家队主动买入</div>
+  </div>
+  <div style="background:var(--green-dim);border:1px solid rgba(37,201,154,.25);border-radius:8px;padding:10px 12px">
+    <div style="font-size:15px;font-weight:600;color:var(--green);margin-bottom:5px">🟢 撤退</div>
+    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">> 2倍</b><br>且今日价格 <b style="color:var(--text2)">下跌</b><br>→ 卖盘为主，可能出货</div>
+  </div>
+  <div style="background:var(--amber-dim);border:1px solid rgba(232,160,32,.25);border-radius:8px;padding:10px 12px">
+    <div style="font-size:15px;font-weight:600;color:var(--amber);margin-bottom:5px">⚡ 观察</div>
+    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">1.5~2倍</b><br>放量但不显著<br>→ 值得持续关注</div>
+  </div>
+  <div style="background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:10px 12px">
+    <div style="font-size:15px;font-weight:600;color:var(--text3);margin-bottom:5px">⚪ 无信号</div>
+    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">< 1.5倍</b><br>成交量正常<br>→ 国家队未见异动</div>
+  </div>
+</div>`;
 
   const signalTbl = `<div class="mkt-section fadein" style="margin-bottom:14px">
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
@@ -1954,6 +1981,7 @@ function _buildEtf(resp) {
   </div>
 </div>
 ${concludeHtml}
+${legendHtml}
 ${signalTbl}
 ${aiHtml}`;
 }
