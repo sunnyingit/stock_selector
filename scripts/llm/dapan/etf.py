@@ -128,6 +128,19 @@ def _safe_float(v, default=0.0) -> float:
         return default
 
 
+def _vol_ratio_at(data: list, idx: int) -> Optional[float]:
+    """计算 data[idx] 当日量比 = 当日成交量 / 之前20个交易日均量（剔除0值）"""
+    if idx < 1:
+        return None
+    today_vol = _safe_float(data[idx].get("vol"))
+    prev = [_safe_float(r.get("vol")) for r in data[max(0, idx - 20):idx]]
+    prev = [v for v in prev if v > 0]
+    if not prev or today_vol <= 0:
+        return None
+    mv = statistics.mean(prev)
+    return round(today_vol / mv, 3) if mv > 0 else None
+
+
 def _compute_signals(plates_data: dict) -> dict:
     """
     从 plates_data.json 的原始 OHLCV 数据计算三因子信号。
@@ -173,6 +186,22 @@ def _compute_signals(plates_data: dict) -> dict:
             mean_vol  = 0.0
             vol_ratio = None  # 无真实成交量数据（来自 fund_nav 降级）
 
+        # 近N日量比趋势：每日量比取均值，看量能是放大还是萎缩
+        n = len(data)
+        daily_vr = [_vol_ratio_at(data, i) for i in range(max(1, n - 5), n)]
+        daily_vr_valid = [v for v in daily_vr if v is not None]
+        vr_3d = round(statistics.mean([v for v in daily_vr[-3:] if v is not None]), 3) \
+            if any(v is not None for v in daily_vr[-3:]) else None
+        vr_5d = round(statistics.mean(daily_vr_valid), 3) if daily_vr_valid else None
+
+        # 量比趋势：今日 vs 近5日均
+        if vol_ratio is not None and vr_5d is not None:
+            if   vol_ratio > vr_5d * 1.15: vol_trend = "放大"
+            elif vol_ratio < vr_5d * 0.85: vol_trend = "萎缩"
+            else:                          vol_trend = "平稳"
+        else:
+            vol_trend = "—"
+
         if vol_ratio is None:
             vol_signal = "无成交量数据"
         elif vol_ratio >= 3.0: vol_signal = "异常放量（国家队可能介入）"
@@ -214,7 +243,10 @@ def _compute_signals(plates_data: dict) -> dict:
             "latest_close":   round(close_now, 3),
             "latest_pct_chg": _safe_float(latest.get("pct_chg")),
             "volume_factor": {
-                "vol_ratio":    vol_ratio,
+                "vol_ratio":    vol_ratio,   # 今日量比
+                "vol_ratio_3d": vr_3d,       # 近3日均量比
+                "vol_ratio_5d": vr_5d,       # 近5日均量比
+                "vol_trend":    vol_trend,   # 放大 / 平稳 / 萎缩
                 "mean_20d_vol": round(mean_vol, 0),
                 "signal":       vol_signal,
             },
