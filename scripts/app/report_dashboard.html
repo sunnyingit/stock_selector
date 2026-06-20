@@ -1117,10 +1117,10 @@ function getFixedCols() {
   if (hasScanPrice) cols.push({k:'扫描价', l:'扫描价', w:64});
   cols.push({k:'最新价',   l:'最新价', w:62});
   cols.push({k:'最新盈亏', l:'盈亏',   w:76});
+  cols.push({k:'_fund',   l:'基本面', w:68});
+  cols.push({k:'_fin',    l:'财报',   w:68});
   cols.push({k:'_flow',   l:'资金流', w:68});
   cols.push({k:'_news',   l:'新闻',   w:68});
-  cols.push({k:'_fin',    l:'财报',   w:68});
-  cols.push({k:'_fund',   l:'基本面', w:68});
   cols.push({k:'_diag',   l:'',       w:52});
   return cols;
 }
@@ -1214,10 +1214,10 @@ function renderTable() {
     cells += `<td class="c-num">${r['最新价']||'—'}</td>`;
     cells += `<td>${pc(r['最新盈亏'])}</td>`;
     const _diag = _diagMap.get((r['股票代码']||'').replace('.SS','.SH')) || {};
+    cells += `<td>${fundCell((_diag.fund||{}).investment_suggestion||'')}</td>`;
+    cells += `<td>${finCell((_diag.fin||{}).overall_rating||'')}</td>`;
     cells += `<td>${flowCell((_diag.flow||{}).rating||'')}</td>`;
     cells += `<td>${newsCell((_diag.news||{}).sentiment||'')}</td>`;
-    cells += `<td>${finCell((_diag.fin||{}).overall_rating||'')}</td>`;
-    cells += `<td>${fundCell((_diag.fund||{}).investment_suggestion||'')}</td>`;
     const _dt=r['股票名称']||r['股票代码']||'';
     const _de=_dt.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
     cells += `<td onclick="event.stopPropagation()"><button class="diag-btn" onclick="aiSetT('${_de}')" title="AI诊断 ${_dt}">AI</button></td>`;
