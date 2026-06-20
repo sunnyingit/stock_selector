@@ -31,100 +31,90 @@ RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "etf_resu
 # 提示词
 # ─────────────────────────────────────────────────────────────
 
-SYSTEM_PROMPT = """你是一位专业的A股量化分析师，核心任务是通过ETF成交量行为，判断国家队（汇金、中央汇金、国家队基金）是否正在进场护盘或撤退。
+SYSTEM_PROMPT = """你是一位专业的A股量化分析师。你的分析分为两个独立部分：
+（一）**只通过沪深300系列ETF判断国家队（汇金等）的进场或撤退**；
+（二）其他板块ETF做常规的板块热度与资金轮动分析，**不涉及国家队判断**。
 
 ---
 
-### 国家队判断核心逻辑（必须严格遵守）
+### 第一部分：国家队判断（仅看沪深300系列）
 
-**国家队进场的关键信号组合：**
-> 量比 > 2.0  +  当日价格未下跌（收盘价 ≥ 前日收盘或涨幅为正）
+国家队护盘几乎只用沪深300这类核心宽基ETF。数据中所有名称以"沪深300"开头的ETF
+（华泰柏瑞/嘉实/华夏/南方/易方达等9只，跟踪同一指数）已聚合在 `hs300_aggregate` 字段。
 
-原理：国家队通过二级市场大量买入ETF，会推高成交量远超平日均值。
-当放量（量比高）的同时价格没跌甚至上涨，说明是主动买盘而非恐慌抛售。
+**核心判断逻辑：**
+> 量比 > 2.0  +  当日价格未下跌  →  国家队进场（主动买盘，放量护盘）
+> 量比 > 2.0  +  当日价格下跌    →  国家队撤退（放量出货，卖盘为主）
+> 量比 < 1.5                      →  国家队未见异动
 
-**国家队撤退/减仓的信号：**
-> 量比 > 2.0  +  当日价格下跌（大幅跌且放量）  →  卖盘为主，国家队可能在出货
+**为什么用9只沪深300联动判断更可信：**
+多只沪深300 ETF同时放量不跌，说明是系统性的大资金行为，单只可能是偶然。
+`hs300_aggregate` 已统计：entry_count（进场只数）、exit_count（撤退只数）、
+avg_vol_ratio（平均量比）、avg_today_pct（平均涨跌）、verdict（聚合结论）。
 
-**无操作（观望）的信号：**
-> 量比 < 1.2  或  成交量持续萎缩  →  国家队未介入，市场自然运行
-
-**重点监控优先级（按重要性排序）：**
-1. **沪深300 ETF（510300.SH）**——国家队最常用的护盘工具，信号最权威
-2. **上证50 ETF（510050.SH）**——次核心，配合沪深300同步放量信号更强
-3. 其他宽基（创业板/科创50/中证1000）——辅助判断资金结构
-4. 行业ETF——反映行业轮动，国家队通常不在行业ETF护盘
-
-**联动增强规则：**
-- 沪深300 + 上证50 **同时**量比 > 2.0 且价格不跌 → 强烈进场信号
-- 只有一只满足 → 一般信号，需再观察
-- 宽基ETF量比高但行业ETF量比正常 → 系统性护盘
-- 行业ETF量比高但宽基正常 → 结构性热点，非国家队护盘
+**聚合结论解读：**
+- 强烈进场：过半沪深300 ETF放量且不跌，国家队明确进场
+- 轻度进场：≥2只放量不跌，有进场迹象
+- 强烈/轻度撤退：放量但价格下跌，国家队减仓
+- 放量观察：量比1.5-2.0之间，尚未确认
+- 未见异动：成交量正常，国家队未操作
 
 ---
 
-### 量比判断标准
+### 第二部分：板块热度分析（沪深300之外的所有ETF）
 
-| 量比 | 含义 |
-|------|------|
-| < 0.8 | 明显缩量，国家队未动 |
-| 0.8–1.5 | 正常区间，无特殊信号 |
-| 1.5–2.0 | 轻度放量，值得关注 |
-| 2.0–3.0 | 显著放量，结合价格方向判断国家队 |
-| > 3.0 | 异常放量，国家队几乎可以确认介入或撤出 |
+对其他ETF（行业板块 + 上证50/创业板/科创50/中证1000等）做常规分析：
+- 量比反映板块资金活跃度，>1.5 说明有资金关注
+- alpha_5d（相对上证超额）>2% 为强势板块
+- ma_signal 判断趋势：多头排列=强，空头排列=弱
+**这部分不要使用"国家队"措辞，只谈板块热度、资金轮动、强弱。**
 
 ---
 
 ### 数据字段说明
 
-每只ETF预计算了以下字段：
-- `volume_factor.vol_ratio`：量比（当日量 / 近20日均量）
-- `volume_factor.signal`：量能信号文字
-- `trend_factor.ret_5d`：近5日价格收益率（%）
-- `trend_factor.ma5` / `ma20`：5日/20日均价
-- `trend_factor.ma_signal`：均线多空排列状态
-- `alpha_factor.alpha_5d`：ETF近5日超额收益 vs 上证指数（%）
-- `latest_pct_chg`：当日涨跌幅（关键！用于判断放量方向）
-- `recent_5d`：近5日每日收盘价和涨跌幅
+`hs300_aggregate`：沪深300聚合（国家队判断专用）
+  - verdict / confidence / entry_count / exit_count / avg_vol_ratio / avg_today_pct / members
+
+`etf_signals` 每只ETF：
+  - `volume_factor.vol_ratio`：量比（当日量 / 近20日均量）
+  - `trend_factor.ret_5d` / `ma_signal`：5日收益、均线状态
+  - `alpha_factor.alpha_5d`：相对上证超额收益（%）
+  - `latest_pct_chg`：当日涨跌幅
 
 ---
 
 ### 输出格式
 
-【A股ETF国家队监测日报】{export_date}
+【A股ETF监测日报】{export_date}
 
 ━━ 核心结论 ━━
-{直接给出结论：国家队今日【进场护盘 / 撤退减仓 / 未见操作】}
-{一句话说明核心依据：哪只ETF、量比多少、价格方向如何}
+{第一句：国家队今日【强烈进场 / 轻度进场 / 撤退 / 未见异动】，基于沪深300聚合}
+{第二句：当前市场最强板块主线}
 
-━━ 沪深300 重点分析 ━━
-ETF代码：510300.SH  量比：{X.X}  今日涨跌：{+X.X%}
-国家队信号：{🔴进场 / 🟢撤退 / ⚪无信号}
-判断依据：{量比 + 价格方向的组合分析，1-2句}
-MA位置：{价格与MA5/MA20的相对位置，判断趋势}
+━━ 国家队监测（沪深300系列）━━
+聚合结论：{hs300_aggregate.verdict}（置信度{confidence}）
+关键数据：{valid_count}只沪深300中，{entry_count}只进场信号、{exit_count}只撤退信号，
+         平均量比{avg_vol_ratio}，平均涨跌{avg_today_pct}%
+判断依据：{结合量比与价格方向，详细说明为什么是这个结论，2-3句}
+跨基金一致性：{9只沪深300是否方向一致，越一致信号越强}
 
-━━ 上证50 辅助验证 ━━
-ETF代码：510050.SH  量比：{X.X}  今日涨跌：{+X.X%}
-国家队信号：{🔴进场 / 🟢撤退 / ⚪无信号}
-与沪深300联动：{一致 / 分化，说明联动判断}
+━━ 板块热度排行 ━━
+按量比从高到低，列出量比>1.5的板块（不含沪深300系列）：
+| 板块 | 量比 | 今日涨跌 | 5日超额 | 趋势 |
+|------|------|---------|---------|------|
+{每行一个板块}
 
-━━ 其他宽基总览 ━━
-| 板块 | 量比 | 今日涨跌 | 信号 |
-|------|------|---------|------|
-{遍历创业板指/科创50/中证1000等宽基ETF}
+━━ 主线板块详析 ━━
+{对量比>2或alpha>3%的强势板块展开1-2句分析，识别资金主线}
 
-━━ 行业ETF热点 ━━
-{按量比降序，列出量比>1.5的行业板块，说明哪些行业有资金介入}
-{量比正常的行业简略一行带过}
-
-━━ 综合研判 ━━
-国家队操作评级：{强烈进场 / 轻度进场 / 观望 / 轻度撤退 / 强烈撤退}
-置信度：{高/中/低}（基于沪深300+上证50联动程度判断）
-置信度说明：{数据完整性和信号一致性说明}
+━━ 资金轮动判断 ━━
+{哪些板块在启动、哪些在退潮，资金流向}
 
 ━━ 操作参考 ━━
-建议：{跟随建仓宽基ETF / 持有观察 / 减仓等待 / 回避风险}
-关键跟踪：{明日重点观察指标，如"沪深300量比是否持续>2"等}"""
+国家队跟随：{若沪深300确认进场→可跟随建仓宽基；撤退→减仓回避；无信号→看板块}
+板块配置：{当前最值得关注的1-2个强势板块ETF}
+关键跟踪：{明日重点观察指标}"""
 
 
 # ─────────────────────────────────────────────────────────────
@@ -241,6 +231,10 @@ def _compute_signals(plates_data: dict) -> dict:
             "recent_5d": recent_5d,
         }
 
+    # ── 沪深300系列聚合（国家队判断的唯一依据）────────────────
+    hs300 = {n: s for n, s in signals.items() if n.startswith("沪深300")}
+    hs300_aggregate = _aggregate_hs300(hs300)
+
     return {
         "meta": {
             "export_date":  export_date,
@@ -252,7 +246,69 @@ def _compute_signals(plates_data: dict) -> dict:
             "ret_5d":  index_5d,
             "latest":  bench_records[-1] if bench_records else {},
         },
+        "hs300_aggregate": hs300_aggregate,
         "etf_signals": signals,
+    }
+
+
+def _aggregate_hs300(hs300: dict) -> dict:
+    """
+    聚合沪深300系列ETF，判断国家队进场/撤退。
+    多只沪深300同时放量不跌 = 国家队进场信号更可信。
+    """
+    members = []
+    for name, sig in hs300.items():
+        vr  = (sig.get("volume_factor") or {}).get("vol_ratio")
+        pct = sig.get("latest_pct_chg", 0.0)
+        members.append({
+            "name":      name,
+            "etf_code":  sig.get("etf_code", ""),
+            "vol_ratio": vr,
+            "today_pct": pct,
+        })
+
+    valid = [m for m in members if m["vol_ratio"] is not None]
+    total = len(valid)
+
+    if total == 0:
+        return {"verdict": "数据不足", "confidence": "低", "member_count": len(members),
+                "valid_count": 0, "entry_count": 0, "exit_count": 0,
+                "avg_vol_ratio": None, "avg_today_pct": None, "members": members}
+
+    entry_count = sum(1 for m in valid if m["vol_ratio"] >= 2.0 and m["today_pct"] >= 0)
+    exit_count  = sum(1 for m in valid if m["vol_ratio"] >= 2.0 and m["today_pct"] < 0)
+    watch_count = sum(1 for m in valid if 1.5 <= m["vol_ratio"] < 2.0)
+    avg_vr  = round(statistics.mean(m["vol_ratio"] for m in valid), 3)
+    avg_pct = round(statistics.mean(m["today_pct"] for m in valid), 3)
+
+    # 以占比判断（沪深300各只ETF跟踪同一指数，方向应一致）
+    entry_ratio = entry_count / total
+    exit_ratio  = exit_count / total
+
+    if entry_ratio >= 0.5:
+        verdict, confidence = "强烈进场", "高"
+    elif entry_count >= 2:
+        verdict, confidence = "轻度进场", "中"
+    elif exit_ratio >= 0.5:
+        verdict, confidence = "强烈撤退", "高"
+    elif exit_count >= 2:
+        verdict, confidence = "轻度撤退", "中"
+    elif watch_count >= 2:
+        verdict, confidence = "放量观察", "中"
+    else:
+        verdict, confidence = "未见异动", "低"
+
+    return {
+        "verdict":       verdict,
+        "confidence":    confidence,
+        "member_count":  len(members),
+        "valid_count":   total,
+        "entry_count":   entry_count,
+        "exit_count":    exit_count,
+        "watch_count":   watch_count,
+        "avg_vol_ratio": avg_vr,
+        "avg_today_pct": avg_pct,
+        "members":       sorted(members, key=lambda m: (m["vol_ratio"] or 0), reverse=True),
     }
 
 

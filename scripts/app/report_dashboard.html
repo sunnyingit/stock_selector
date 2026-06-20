@@ -1860,13 +1860,9 @@ function _buildEtf(resp) {
   const signals  = ctx.etf_signals || {};
   const bench    = ctx.benchmark   || {};
   const meta     = ctx.meta        || {};
+  const hs300    = ctx.hs300_aggregate || {};
   const tradeDate = data.trade_date || resp.trade_date || meta.export_date || '';
   const srcLabel  = resp.source === 'cached' ? `缓存 · ${resp.cache_file||''}` : `实时 · ${tradeDate}`;
-
-  // ── ETF 信号表格（按量比降序）──────────────────────
-  const rows = Object.entries(signals).sort((a,b) =>
-    (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0)
-  );
 
   function heatIcon(volRatio, alpha) {
     if (volRatio >= 2.5 || alpha >= 4) return '🔥';
@@ -1881,31 +1877,81 @@ function _buildEtf(resp) {
   function fmtRet(v)   { return v == null ? '—' : (v>=0?'+':'')+v.toFixed(2)+'%'; }
   function fmtVol(v)   { return v == null ? '<span style="color:var(--text3);font-size:11px">无数据</span>' : Number(v).toFixed(2)+'x'; }
 
-  // 国家队信号：量比>2 + 今日不跌 = 进场；量比>2 + 今日下跌 = 撤退
-  function gjdSignal(volRatio, todayPct) {
-    if (volRatio == null)
-      return `<div style="font-size:11px;color:var(--text3)">— 无量数据</div>`;
-    if (volRatio >= 2.0 && todayPct >= 0)
-      return `<div style="color:var(--red);font-weight:600">🔴 进场</div>
-              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)} 且价格上涨</div>`;
-    if (volRatio >= 2.0 && todayPct < 0)
-      return `<div style="color:var(--green);font-weight:600">🟢 撤退</div>
-              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)} 但价格下跌</div>`;
-    if (volRatio >= 1.5)
-      return `<div style="color:var(--amber);font-weight:600">⚡ 观察</div>
-              <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)}，未达2倍</div>`;
-    return `<div style="color:var(--text3)">⚪ 无信号</div>
-            <div style="font-size:11px;color:var(--text3);margin-top:2px">量比${volRatio.toFixed(2)}，正常范围</div>`;
+  // ══ 沪深300 国家队监测卡片（突出展示）══════════════
+  const verdictStyle = {
+    '强烈进场': {c:'var(--red)',   bg:'var(--red-dim)',   bd:'rgba(232,82,106,.3)', icon:'🔴'},
+    '轻度进场': {c:'var(--red)',   bg:'rgba(232,82,106,.07)', bd:'rgba(232,82,106,.18)', icon:'🔴'},
+    '强烈撤退': {c:'var(--green)', bg:'var(--green-dim)', bd:'rgba(37,201,154,.3)', icon:'🟢'},
+    '轻度撤退': {c:'var(--green)', bg:'rgba(37,201,154,.07)', bd:'rgba(37,201,154,.18)', icon:'🟢'},
+    '放量观察': {c:'var(--amber)', bg:'var(--amber-dim)', bd:'rgba(232,160,32,.25)', icon:'⚡'},
+    '未见异动': {c:'var(--text3)', bg:'var(--bg3)',       bd:'var(--border)', icon:'⚪'},
+    '数据不足': {c:'var(--text3)', bg:'var(--bg3)',       bd:'var(--border)', icon:'—'},
+  };
+  const vs = verdictStyle[hs300.verdict] || verdictStyle['数据不足'];
+
+  // 沪深300各成员表格
+  const memberRows = (hs300.members || []).map(m => {
+    const vr  = m.vol_ratio;
+    const pct = m.today_pct ?? 0;
+    let sig;
+    if (vr == null)              sig = '<span style="color:var(--text3);font-size:11px">无量</span>';
+    else if (vr >= 2.0 && pct>=0) sig = '<span style="color:var(--red);font-weight:600">🔴 进场</span>';
+    else if (vr >= 2.0 && pct<0)  sig = '<span style="color:var(--green);font-weight:600">🟢 撤退</span>';
+    else if (vr >= 1.5)           sig = '<span style="color:var(--amber)">⚡ 观察</span>';
+    else                          sig = '<span style="color:var(--text3)">⚪ —</span>';
+    return `<tr style="border-bottom:1px solid var(--border)">
+      <td style="padding:5px 10px;color:var(--text2)">${m.name.replace('沪深300','').replace(/[()]/g,'')||'沪深300'}</td>
+      <td style="padding:5px 10px;font-size:12px;color:var(--text3);font-family:var(--mono)">${m.etf_code||''}</td>
+      <td style="padding:5px 10px;text-align:right;font-family:var(--mono);${volColor(vr)}">${fmtVol(vr)}</td>
+      <td style="padding:5px 10px;text-align:right;font-family:var(--mono);${retColor(pct)}">${fmtRet(pct)}</td>
+      <td style="padding:5px 10px;font-size:13px">${sig}</td>
+    </tr>`;
+  }).join('');
+
+  const hs300Html = `<div class="fadein" style="background:${vs.bg};border:1px solid ${vs.bd};border-radius:12px;padding:18px 20px;margin-bottom:14px">
+  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px">
+    <div style="font-size:13px;letter-spacing:.1em;color:var(--text3);text-transform:uppercase">国家队监测 · 沪深300系列</div>
+    <span style="font-size:24px;font-weight:600;color:${vs.c}">${vs.icon} ${hs300.verdict||'—'}</span>
+    <span style="font-size:13px;color:var(--text3)">置信度 ${hs300.confidence||'—'}</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px">
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">进场信号</div><div style="font-size:20px;font-weight:600;font-family:var(--mono);color:var(--red)">${hs300.entry_count??'—'} <span style="font-size:13px;color:var(--text3);font-weight:400">/ ${hs300.valid_count??'—'}只</span></div></div>
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">撤退信号</div><div style="font-size:20px;font-weight:600;font-family:var(--mono);color:var(--green)">${hs300.exit_count??'—'} <span style="font-size:13px;color:var(--text3);font-weight:400">/ ${hs300.valid_count??'—'}只</span></div></div>
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">平均量比</div><div style="font-size:20px;font-weight:600;font-family:var(--mono);${volColor(hs300.avg_vol_ratio)}">${hs300.avg_vol_ratio!=null?hs300.avg_vol_ratio.toFixed(2)+'x':'—'}</div></div>
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:3px">平均涨跌</div><div style="font-size:20px;font-weight:600;font-family:var(--mono);${retColor(hs300.avg_today_pct)}">${fmtRet(hs300.avg_today_pct)}</div></div>
+  </div>
+  <div style="font-size:12px;color:var(--text3);line-height:1.6;padding:8px 10px;background:rgba(0,0,0,.04);border-radius:6px;margin-bottom:12px">
+    💡 判断逻辑：量比&gt;2倍 且 价格不跌 = 国家队进场护盘；量比&gt;2倍 但 价格下跌 = 国家队撤退出货。多只沪深300同向，信号越可信。
+  </div>
+  <div style="overflow-x:auto">
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="border-bottom:1px solid var(--border2);color:var(--text3)">
+      <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">基金</th>
+      <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">代码</th>
+      <th style="padding:5px 10px;text-align:right;font-weight:400;font-size:12px">量比</th>
+      <th style="padding:5px 10px;text-align:right;font-weight:400;font-size:12px">今日涨跌</th>
+      <th style="padding:5px 10px;font-weight:400;font-size:12px">信号</th>
+    </tr></thead>
+    <tbody>${memberRows}</tbody>
+  </table></div>
+</div>`;
+
+  // ══ 其他板块热度表（排除沪深300系列）══════════════
+  const others = Object.entries(signals)
+    .filter(([name]) => !name.startsWith('沪深300'))
+    .sort((a,b) => (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0));
+
+  function heatLevel(r, a) {
+    if (r == null) return '<span style="color:var(--text3);font-size:11px">无量</span>';
+    if (r >= 2.5 || a >= 4) return '<span style="color:var(--red);font-weight:600">🔥 极热</span>';
+    if (r >= 1.5 || a >= 2) return '<span style="color:var(--amber);font-weight:500">⬆ 强势</span>';
+    if (r < 0.8 || a <= -2) return '<span style="color:var(--green)">⬇ 偏弱</span>';
+    return '<span style="color:var(--text3)">➡ 正常</span>';
   }
 
-  const tblRows = rows.map(([name, sig]) => {
-    const vf       = sig.volume_factor  || {};
-    const tf       = sig.trend_factor   || {};
-    const af       = sig.alpha_factor   || {};
-    const r        = vf.vol_ratio;
-    const a        = af.alpha_5d;
-    const ret      = tf.ret_5d;
-    const todayPct = sig.latest_pct_chg ?? 0;
+  const otherRows = others.map(([name, sig]) => {
+    const vf = sig.volume_factor || {}, tf = sig.trend_factor || {}, af = sig.alpha_factor || {};
+    const r = vf.vol_ratio, a = af.alpha_5d, ret = tf.ret_5d, todayPct = sig.latest_pct_chg ?? 0;
     return `<tr style="border-bottom:1px solid var(--border)">
       <td style="padding:6px 10px;color:var(--text);font-weight:500">${heatIcon(r,a)} ${name}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3);font-family:var(--mono)">${sig.etf_code||''}</td>
@@ -1914,32 +1960,13 @@ function _buildEtf(resp) {
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(ret)}">${fmtRet(ret)}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(a)}">${fmtRet(a)}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
-      <td style="padding:8px 10px;line-height:1.3">${gjdSignal(r, todayPct)}</td>
+      <td style="padding:6px 10px;font-size:13px">${heatLevel(r, a)}</td>
     </tr>`;
   }).join('');
 
-  const legendHtml = `<div class="fadein" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px">
-  <div style="background:var(--red-dim);border:1px solid rgba(232,82,106,.25);border-radius:8px;padding:10px 12px">
-    <div style="font-size:15px;font-weight:600;color:var(--red);margin-bottom:5px">🔴 进场</div>
-    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">> 2倍</b><br>且今日价格 <b style="color:var(--text2)">不跌</b><br>→ 国家队主动买入</div>
-  </div>
-  <div style="background:var(--green-dim);border:1px solid rgba(37,201,154,.25);border-radius:8px;padding:10px 12px">
-    <div style="font-size:15px;font-weight:600;color:var(--green);margin-bottom:5px">🟢 撤退</div>
-    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">> 2倍</b><br>且今日价格 <b style="color:var(--text2)">下跌</b><br>→ 卖盘为主，可能出货</div>
-  </div>
-  <div style="background:var(--amber-dim);border:1px solid rgba(232,160,32,.25);border-radius:8px;padding:10px 12px">
-    <div style="font-size:15px;font-weight:600;color:var(--amber);margin-bottom:5px">⚡ 观察</div>
-    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">1.5~2倍</b><br>放量但不显著<br>→ 值得持续关注</div>
-  </div>
-  <div style="background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:10px 12px">
-    <div style="font-size:15px;font-weight:600;color:var(--text3);margin-bottom:5px">⚪ 无信号</div>
-    <div style="font-size:12px;color:var(--text3);line-height:1.6">量比 <b style="color:var(--text2)">< 1.5倍</b><br>成交量正常<br>→ 国家队未见异动</div>
-  </div>
-</div>`;
-
-  const signalTbl = `<div class="mkt-section fadein" style="margin-bottom:14px">
+  const otherTbl = `<div class="mkt-section fadein" style="margin-bottom:14px">
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
-    <div class="mkt-section-ttl" style="margin-bottom:0">板块信号总览</div>
+    <div class="mkt-section-ttl" style="margin-bottom:0">板块热度排行</div>
     <div style="font-size:12px;color:var(--text3)">基准：上证5日 ${bench.ret_5d!=null?(bench.ret_5d>=0?'+':'')+bench.ret_5d.toFixed(2)+'%':'—'}</div>
   </div>
   <div style="overflow-x:auto">
@@ -1952,16 +1979,16 @@ function _buildEtf(resp) {
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">5日收益</th>
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">vs大盘超额</th>
       <th style="padding:6px 10px;font-weight:400;font-size:12px">均线</th>
-      <th style="padding:6px 10px;font-weight:400;font-size:12px">国家队信号</th>
+      <th style="padding:6px 10px;font-weight:400;font-size:12px">热度</th>
     </tr></thead>
-    <tbody>${tblRows}</tbody>
+    <tbody>${otherRows}</tbody>
   </table></div>
 </div>`;
 
-  // ── AI 分析文本（核心结论置顶，去掉热度总览）──────
+  // ── AI 分析文本（核心结论置顶）──────
   const secs     = _mktSections(text);
   const conclude = secs['核心结论'] || '';
-  const secNames = ['主线板块详析','宽基信号','资金轮动判断','操作参考'];
+  const secNames = ['国家队监测（沪深300系列）','主线板块详析','资金轮动判断','操作参考'];
   const aiHtml   = secNames.filter(n => secs[n]).map(n => `
 <div class="mkt-section fadein">
   <div class="mkt-section-ttl">${n}</div>
@@ -1981,8 +2008,8 @@ function _buildEtf(resp) {
   </div>
 </div>
 ${concludeHtml}
-${legendHtml}
-${signalTbl}
+${hs300Html}
+${otherTbl}
 ${aiHtml}`;
 }
 
