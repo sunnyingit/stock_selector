@@ -1506,8 +1506,6 @@ document.addEventListener('keydown', e => {
   }
 });
 
-init();
-
 // ══ Market Watch ══════════════════════════════
 let _mktLoaded = false, _mktGen = 0;
 let _etfLoaded = false, _etfGen = 0, _etfLoadedAt = 0;
@@ -3410,6 +3408,9 @@ let taskInited = false;
 document.getElementById('nav-task').addEventListener('click', () => {
   if (!taskInited) { taskInit(); taskInited = true; }
 });
+
+// 所有变量与函数声明完成后再启动，避免 let 变量的暂时性死区(TDZ)问题
+init();
 </script>
 </body>
 </html>
