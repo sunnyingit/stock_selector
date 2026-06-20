@@ -102,7 +102,7 @@ def _should_skip(module: str, ts_code: str, force: bool) -> bool:
 
 
 def _read_cached_conclusion(module: str, ts_code: str) -> dict:
-    """从已有缓存文件中提取结论，缓存命中时也能保留完整结论字段"""
+    """从已有缓存文件中提取结论，并 touch 文件以重置 server 端的 TTL 计时"""
     results_dir, suffix = _CACHE_META[module]
     code = ts_code.replace(".", "")
     files = sorted(
@@ -114,6 +114,8 @@ def _read_cached_conclusion(module: str, ts_code: str) -> dict:
     try:
         with open(files[0], "r", encoding="utf-8") as f:
             data = json.load(f)
+        # touch 文件，让 server 的 TTL 从现在重新计算，避免二次调 LLM
+        os.utime(files[0], None)
         conclusion = _extract_conclusion(module, data)
         conclusion["status"] = "cached"
         return conclusion
