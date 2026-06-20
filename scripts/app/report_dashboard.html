@@ -646,7 +646,16 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 
   <!-- nav -->
   <nav class="sb-nav">
-    <div class="sb-nav-item active" id="nav-scan" onclick="switchNav('scan')">
+    <div class="sb-nav-item active" id="nav-market" onclick="switchNav('market')">
+      <div class="sb-nav-icon">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1 11l4-5 3 3 3-4.5 4 5"/>
+          <path d="M1 14h14"/>
+        </svg>
+      </div>
+      <span class="sb-nav-label">市场观察</span>
+    </div>
+    <div class="sb-nav-item" id="nav-scan" onclick="switchNav('scan')">
       <div class="sb-nav-icon">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
           <rect x="1.5" y="2.5" width="13" height="11" rx="2"/>
@@ -663,15 +672,6 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
         </svg>
       </div>
       <span class="sb-nav-label">AI 诊断</span>
-    </div>
-    <div class="sb-nav-item" id="nav-market" onclick="switchNav('market')">
-      <div class="sb-nav-icon">
-        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M1 11l4-5 3 3 3-4.5 4 5"/>
-          <path d="M1 14h14"/>
-        </svg>
-      </div>
-      <span class="sb-nav-label">市场观察</span>
     </div>
     <div class="sb-nav-item" id="nav-task" onclick="switchNav('task')">
       <div class="sb-nav-icon">
@@ -718,7 +718,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 <main class="main">
 
   <!-- ── 每日扫描 view ── -->
-  <div class="main-view" id="view-scan">
+  <div class="main-view hidden" id="view-scan">
 
     <div class="state-screen" id="stateLoading">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="spin">
@@ -851,7 +851,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
   </div>
 
   <!-- ── 市场观察 view ── -->
-  <div class="main-view hidden" id="view-market">
+  <div class="main-view" id="view-market">
     <div id="mkt-loading" style="display:none;text-align:center;padding:60px 0">
       <div class="ai-lring"></div>
       <div style="font-size:14px;color:var(--text3);margin-top:12px">正在获取大盘数据…</div>
@@ -899,7 +899,7 @@ const STRAT_TAG   = {'强势突破':'tag-b','V型反转':'tag-g','突破平台':
 let allRows = [], filteredRows = [], currentFile = '', fileIndex = [];
 let availDDays = [], hasScanPrice = false, hasStockInfo = false;
 let toastTimer = null;
-let currentNav = 'scan';
+let currentNav = 'market';
 let _diagMap = new Map(); // ts_code → { flow, news, fin, fund } analyses 对象
 
 // ── Nav switching ────────────────────────────
@@ -947,6 +947,7 @@ async function loadFlowDiagnosis() {
 // ── Bootstrap ────────────────────────────────
 async function init() {
   loadFlowDiagnosis(); // 非阻塞，后台加载
+  loadMarketData();    // 首页即市场观察，提前触发
   try {
     fileIndex = await fetchIndex();
     renderSidebar();
