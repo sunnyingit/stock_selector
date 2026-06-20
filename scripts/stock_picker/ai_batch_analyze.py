@@ -99,6 +99,26 @@ def _should_skip(module: str, ts_code: str, force: bool) -> bool:
     return age is not None and age < ttl
 
 
+def _read_cached_conclusion(module: str, ts_code: str) -> dict:
+    """从已有缓存文件中提取结论，缓存命中时也能保留完整结论字段"""
+    results_dir, suffix = _CACHE_META[module]
+    code = ts_code.replace(".", "")
+    files = sorted(
+        glob.glob(os.path.join(results_dir, f"{code}_{suffix}_*.json")),
+        reverse=True,
+    )
+    if not files:
+        return {"status": "cached"}
+    try:
+        with open(files[0], "r", encoding="utf-8") as f:
+            data = json.load(f)
+        conclusion = _extract_conclusion(module, data)
+        conclusion["status"] = "cached"
+        return conclusion
+    except Exception:
+        return {"status": "cached"}
+
+
 # ── 运行单个模块 ──────────────────────────────────────────────────────────────
 
 def _run_module(module: str, ts_code: str, stock_name: str) -> dict:
@@ -272,8 +292,10 @@ def batch_analyze(
             if _should_skip(module, ts_code, force):
                 age = _cache_age(module, ts_code)
                 minutes = int(age // 60) if age is not None else 0
-                print(f"  [{module}] ⚡ 缓存命中（{minutes}分钟前），跳过")
-                analyses[module] = {"status": "cached"}
+                conclusion = _read_cached_conclusion(module, ts_code)
+                label = _conclusion_label(module, conclusion)
+                print(f"  [{module}] ⚡ 缓存命中（{minutes}分钟前）  {label}")
+                analyses[module] = conclusion
                 continue
 
             print(f"  [{module}] 分析中...", end="", flush=True)
