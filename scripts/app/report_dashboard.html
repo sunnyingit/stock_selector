@@ -1876,7 +1876,7 @@ function _buildEtf(resp) {
   }
   function retColor(v) { return v == null ? '' : v >= 0 ? 'color:var(--red)' : 'color:var(--green)'; }
   function fmtRet(v)   { return v == null ? '—' : (v>=0?'+':'')+v.toFixed(2)+'%'; }
-  function fmtVol(v)   { return v == null ? '—' : Number(v).toFixed(2)+'x'; }
+  function fmtVol(v)   { return v == null ? '<span style="color:var(--text3);font-size:11px">无数据</span>' : Number(v).toFixed(2)+'x'; }
 
   const tblRows = rows.map(([name, sig]) => {
     const vf  = sig.volume_factor  || {};
@@ -1916,21 +1916,17 @@ function _buildEtf(resp) {
   </table></div>
 </div>`;
 
-  // ── AI 分析文本（按段落拆分）────────────────────────
-  const secs  = _mktSections(text);
-  const secNames = ['核心结论','主线板块详析','宽基信号','资金轮动判断','操作参考'];
-  const aiHtml = secNames.filter(n => secs[n]).map(n => `
+  // ── AI 分析文本（核心结论置顶，去掉热度总览）──────
+  const secs     = _mktSections(text);
+  const conclude = secs['核心结论'] || '';
+  const secNames = ['主线板块详析','宽基信号','资金轮动判断','操作参考'];
+  const aiHtml   = secNames.filter(n => secs[n]).map(n => `
 <div class="mkt-section fadein">
   <div class="mkt-section-ttl">${n}</div>
   <div class="mkt-dim-body" style="white-space:pre-line;line-height:1.85">${_mktBold(secs[n])}</div>
 </div>`).join('');
 
-  // 热度总览（从文本或数据）
-  const overviewSec = secs['板块热度总览'] || '';
-  const overviewHtml = overviewSec ? `<div class="mkt-section fadein">
-  <div class="mkt-section-ttl">板块热度总览</div>
-  <div class="mkt-dim-body" style="white-space:pre-line">${overviewSec}</div>
-</div>` : '';
+  const concludeHtml = conclude ? `<div class="mkt-conclusion fadein">${conclude.replace(/\*\*/g,'')}</div>` : '';
 
   return `
 <div class="page-header fadein">
@@ -1942,8 +1938,8 @@ function _buildEtf(resp) {
     <button class="mkt-reload" onclick="loadEtfData(true)">↻ 重新分析</button>
   </div>
 </div>
+${concludeHtml}
 ${signalTbl}
-${overviewHtml}
 ${aiHtml}`;
 }
 

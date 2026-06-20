@@ -145,12 +145,19 @@ def _compute_signals(plates_data: dict) -> dict:
 
         # ── 量能因子 ──
         vols = [_safe_float(r.get("vol")) for r in data[:-1]]
-        recent_vols = vols[-20:] if len(vols) >= 20 else vols
-        mean_vol  = statistics.mean(recent_vols) if recent_vols else 1.0
-        today_vol = _safe_float(latest.get("vol"))
-        vol_ratio = round(today_vol / mean_vol, 3) if mean_vol > 0 else 1.0
+        recent_vols = [v for v in vols[-20:] if v > 0]  # 过滤 fund_nav 降级时的 0 值
+        today_vol   = _safe_float(latest.get("vol"))
 
-        if   vol_ratio >= 3.0: vol_signal = "异常放量"
+        if recent_vols and today_vol > 0:
+            mean_vol  = statistics.mean(recent_vols)
+            vol_ratio = round(today_vol / mean_vol, 3) if mean_vol > 0 else None
+        else:
+            mean_vol  = 0.0
+            vol_ratio = None  # 无真实成交量数据（来自 fund_nav 降级）
+
+        if vol_ratio is None:
+            vol_signal = "无成交量数据"
+        elif vol_ratio >= 3.0: vol_signal = "异常放量（国家队可能介入）"
         elif vol_ratio >= 2.0: vol_signal = "显著放量"
         elif vol_ratio >= 1.2: vol_signal = "温和放量"
         elif vol_ratio >= 0.8: vol_signal = "量能正常"

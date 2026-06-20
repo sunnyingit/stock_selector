@@ -11,48 +11,79 @@ ts.set_token('474912a1549b5d7e04acd729ba06cb5880a9e3624e1eaea0f301ecee')
 pro = ts.pro_api()
 
 # ===== 板块配置 =====
+# ===== 板块ETF配置（完整版）=====
+# 选取每个赛道规模最大、流动性最好的ETF作为代表
 KEY_PLATES_ETF = {
-    '半导体': {'etf': '512480.SH'},
-    '新能源': {'etf': '515030.SH'},
-    '算力/AI': {'etf': '159851.SZ'},
-    '机器人': {'etf': '159770.SZ'},
-    '科创50': {'etf': '588000.SH'},
-    '银行': {'etf': '512800.SH'},
-    '消费': {'etf': '159928.SZ'},
-    '医药': {'etf': '512010.SH'},
-    '创业板指': {'etf': '159915.SZ'},
-    '上证50': {'etf': '510050.SH'},
-    '中证1000': {'etf': '512100.SH'},
-    '沪深300': {'etf': '510300.SH'},
+    # ── 宽基指数 ──
+    '沪深300':  {'etf': '510300.SH', 'type': '宽基'},
+    '上证50':   {'etf': '510050.SH', 'type': '宽基'},
+    '创业板指': {'etf': '159915.SZ', 'type': '宽基'},
+    '科创50':   {'etf': '588000.SH', 'type': '宽基'},
+    '中证1000': {'etf': '512100.SH', 'type': '宽基'},
+
+    # ── 科技主线 ──
+    '半导体':   {'etf': '512480.SH', 'type': '科技'},   # 国联安中证全指半导体ETF，规模最大
+    '通信':     {'etf': '515880.SH', 'type': '科技'},   # 国泰中证全指通信ETF，规模287亿居同类第一
+    '算力/AI':  {'etf': '159851.SZ', 'type': '科技'},   # 华夏中证人工智能ETF
+    '机器人':   {'etf': '159770.SZ', 'type': '科技'},   # 华安中证机器人ETF
+
+    # ── 资源/周期 ──
+    '稀土':     {'etf': '516780.SH', 'type': '资源'},   # 华泰柏瑞中证稀土产业ETF，规模最大
+    '有色金属': {'etf': '512400.SH', 'type': '资源'},   # 南方中证申万有色金属ETF
+
+    # ── 传统行业 ──
+    '新能源':   {'etf': '515030.SH', 'type': '新能源'}, # 华夏中证新能源汽车ETF
+    '银行':     {'etf': '512800.SH', 'type': '金融'},   # 华宝中证银行ETF
+    '消费':     {'etf': '159928.SZ', 'type': '消费'},   # 易方达中证消费ETF
+    '医药':     {'etf': '512010.SH', 'type': '医药'},   # 华宝中证医疗ETF
+     # 大金融
+    '证券': {'etf': '512880.SH', 'type': '证券'},
+    '保险': {'etf': '167301.SZ', 'type': '保险'},
 }
 
 
 def get_etf_data(etf_code, start_date, end_date):
-    """使用 fund_nav 获取ETF净值数据"""
+    """使用 fund_daily 获取ETF二级市场行情（含真实成交量）"""
     try:
-        df = pro.fund_nav(ts_code=etf_code, start_date=start_date, end_date=end_date)
+        df = pro.fund_daily(
+            ts_code=etf_code, start_date=start_date, end_date=end_date,
+            fields='ts_code,trade_date,open,high,low,close,vol,amount,pct_chg'
+        )
 
-        if df.empty:
-            return pd.DataFrame()
+        if df is None or df.empty:
+            print(f"  ⚠️ {etf_code} fund_daily 无数据，尝试 fund_nav 降级...")
+            return _get_etf_nav_fallback(etf_code, start_date, end_date)
 
-        df = df.sort_values('nav_date')
-        df['trade_date'] = df['nav_date'].astype(str)
-
-        # 使用 unit_nav 作为净值
-        df['close'] = df['unit_nav']
-        df['open'] = df['unit_nav']
-        df['high'] = df['unit_nav']
-        df['low'] = df['unit_nav']
-        df['vol'] = 0
-        df['amount'] = 0
-
-        # 计算涨跌幅
-        df['pct_chg'] = round(df['unit_nav'].pct_change() * 100, 3)
+        df = df.sort_values('trade_date').reset_index(drop=True)
+        df['trade_date'] = df['trade_date'].astype(str)
+        for col in ['open', 'high', 'low', 'close', 'vol', 'amount', 'pct_chg']:
+            df[col] = pd.to_numeric(df[col], errors='coerce').fillna(0)
 
         return df[['trade_date', 'open', 'high', 'low', 'close', 'vol', 'amount', 'pct_chg']]
 
     except Exception as e:
         print(f"  ⚠️ {etf_code} 获取失败: {e}")
+        return pd.DataFrame()
+
+
+def _get_etf_nav_fallback(etf_code, start_date, end_date):
+    """降级：用 fund_nav 净值数据（无成交量）"""
+    try:
+        df = pro.fund_nav(ts_code=etf_code, start_date=start_date, end_date=end_date)
+        if df is None or df.empty:
+            return pd.DataFrame()
+        df = df.sort_values('nav_date').reset_index(drop=True)
+        df['trade_date'] = df['nav_date'].astype(str)
+        df['close']      = pd.to_numeric(df['unit_nav'], errors='coerce')
+        df['open']       = df['close']
+        df['high']       = df['close']
+        df['low']        = df['close']
+        df['vol']        = 0.0   # 无成交量数据
+        df['amount']     = 0.0
+        df['pct_chg']    = round(df['close'].pct_change() * 100, 3)
+        return df[['trade_date', 'open', 'high', 'low', 'close', 'vol', 'amount', 'pct_chg']]
+    except Exception as e:
+        print(f"  ⚠️ {etf_code} fund_nav 降级也失败: {e}")
         return pd.DataFrame()
 
 
