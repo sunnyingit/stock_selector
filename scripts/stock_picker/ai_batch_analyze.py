@@ -179,11 +179,10 @@ def _extract_conclusion(module: str, result: dict) -> dict:
         }
 
     if module == "news":
-        sent = ai.get("sentiment_overview", ai.get("overall_sentiment_analysis", {}))
         return {
             "status":    "ok",
-            "sentiment": sent.get("overall_sentiment", "—"),
-            "summary":   sent.get("summary",           ""),
+            "sentiment": ai.get("sentiment", ai.get("overall_sentiment", "—")),
+            "summary":   ai.get("sentiment_basis", ai.get("summary", "")),
         }
 
     if module == "ind":

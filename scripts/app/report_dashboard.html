@@ -1244,9 +1244,9 @@ function flowCell(rating) {
 
 function newsCell(sentiment) {
   if (!sentiment || sentiment === '—') return '<span class="flow-nil">—</span>';
-  if (sentiment.includes('看涨') || sentiment.includes('利好')) return `<span class="flow-tag flow-strong-buy">${sentiment}</span>`;
-  if (sentiment.includes('看跌') || sentiment.includes('利空')) return `<span class="flow-tag flow-sell">${sentiment}</span>`;
-  if (sentiment.includes('中性')) return `<span class="flow-tag flow-watch">${sentiment}</span>`;
+  if (sentiment.includes('看涨') || sentiment.includes('利好') || sentiment.includes('偏多') || sentiment.includes('强多')) return `<span class="flow-tag flow-strong-buy">${sentiment}</span>`;
+  if (sentiment.includes('看跌') || sentiment.includes('利空') || sentiment.includes('偏空') || sentiment.includes('强空')) return `<span class="flow-tag flow-sell">${sentiment}</span>`;
+  if (sentiment.includes('中性') || sentiment.includes('中立')) return `<span class="flow-tag flow-watch">${sentiment}</span>`;
   return `<span class="flow-nil">${sentiment}</span>`;
 }
 
