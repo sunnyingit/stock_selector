@@ -815,4 +815,5 @@ if __name__ == "__main__":
     print(f"   ETF板块:    http://localhost:8080/api/dapan/etf")
     print(f"   大盘分析:   http://localhost:8080/api/dapan?date=20260619")
     print(f"   缓存目录:   {RESULTS_DIR}")
-    app.run(host="0.0.0.0", port=8080, debug=False)
+    # threaded=True：允许并发处理请求，避免首页多个接口同时请求时被排队阻塞
+    app.run(host="0.0.0.0", port=8080, debug=False, threaded=True)
