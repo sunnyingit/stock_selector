@@ -263,12 +263,26 @@ def _collect_stocks(scan_metas: list) -> list:
 
 # ── 主分析流程 ────────────────────────────────────────────────────────────────
 
+def _flush_latest(results: list, scan_ids: list) -> None:
+    """每完成一只股票就覆写 latest.json，供前端实时读取"""
+    os.makedirs(DIAG_DIR, exist_ok=True)
+    latest_path = os.path.join(DIAG_DIR, "latest.json")
+    with open(latest_path, "w", encoding="utf-8") as f:
+        json.dump({
+            "generated_at": datetime.now().isoformat(),
+            "scan_ids":     scan_ids,
+            "total":        len(results),
+            "stocks":       results,
+        }, f, ensure_ascii=False, indent=2)
+
+
 def batch_analyze(
     scan_metas: list,
     modules: list,
     delay: float = 1.5,
     force: bool = False,
 ) -> list:
+    scan_ids = [s["scan_id"] for s in scan_metas]
     stocks = _collect_stocks(scan_metas)
     if not stocks:
         print("⚠️  没有找到需要分析的股票")
@@ -318,6 +332,9 @@ def batch_analyze(
             "analyzed_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         })
 
+        # 每完成一只立即覆写 latest.json，前端可实时看到进度
+        _flush_latest(results, scan_ids)
+
         # 股票间加间隔，最后一只不等
         if delay > 0 and i < len(stocks):
             time.sleep(delay)
@@ -328,21 +345,17 @@ def batch_analyze(
 # ── 输出 ──────────────────────────────────────────────────────────────────────
 
 def save_summary(results: list, scan_ids: list) -> str:
+    """写带时间戳的归档文件；latest.json 已由 _flush_latest 实时维护"""
     os.makedirs(DIAG_DIR, exist_ok=True)
-    ts  = datetime.now().strftime("%Y%m%d_%H%M%S")
-    output = {
-        "generated_at": datetime.now().isoformat(),
-        "scan_ids":     scan_ids,
-        "total":        len(results),
-        "stocks":       results,
-    }
+    ts   = datetime.now().strftime("%Y%m%d_%H%M%S")
     path = os.path.join(DIAG_DIR, f"ai_diagnosis_{ts}.json")
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-    # 覆写 latest.json，供前端直接读取，无需遍历目录
-    latest_path = os.path.join(DIAG_DIR, "latest.json")
-    with open(latest_path, "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+        json.dump({
+            "generated_at": datetime.now().isoformat(),
+            "scan_ids":     scan_ids,
+            "total":        len(results),
+            "stocks":       results,
+        }, f, ensure_ascii=False, indent=2)
     return path
 
 
@@ -425,8 +438,9 @@ def main():
 
     print_summary(results)
 
+    # save_summary 只写带时间戳的归档文件；latest.json 在分析过程中已实时更新
     path = save_summary(results, scan_ids)
-    print(f"\n  📁 汇总报告: {path}")
+    print(f"\n  📁 归档报告: {path}")
 
 
 if __name__ == "__main__":
