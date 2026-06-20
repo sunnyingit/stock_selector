@@ -1624,16 +1624,97 @@ function _buildDapan(resp) {
 </div>`;
   }).join('')}</div>`;
 
-  // ── 综合评分 ──────────────────────────────────
+  // ── 综合评分（解析 markdown 表格 → HTML 表格）──────
+  const _scoreRows = [];
+  for (const line of scoreSec.split('\n')) {
+    if (!line.includes('|')) continue;
+    const cells = line.split('|').map(c => c.trim()).filter(c => c && !/^[-─]+$/.test(c));
+    if (cells.length >= 4) _scoreRows.push(cells);
+  }
+  const confBasisM = scoreSec.match(/置信度依据[：:]\s*([\s\S]+?)(?=\n━━|$)/m);
+  const confBasis = confBasisM ? confBasisM[1].replace(/\*\*/g,'').trim() : '';
+
+  const scoreTblHtml = _scoreRows.length > 1 ? `
+<div style="overflow-x:auto;margin-bottom:12px">
+<table class="ai-fint">
+  <thead><tr>${_scoreRows[0].map(h=>`<th style="text-align:${/分|重|分数|加权/.test(h)?'right':'left'}">${h}</th>`).join('')}</tr></thead>
+  <tbody>${_scoreRows.slice(1).map(row=>{
+    const sig = row[1]||'';
+    const isTotal = /合计/.test(row[0]||'');
+    const scoreVal = parseFloat((row[4]||'').replace('+',''));
+    return `<tr${isTotal?` style="font-weight:600;border-top:1px solid var(--border2)"`:''}>
+      <td style="color:var(--text2)">${row[0]||''}</td>
+      <td>${sig?`<span class="mkt-tag ${_mktTagCls(sig)}">${sig}</span>`:''}</td>
+      <td style="text-align:right;font-family:var(--mono)">${row[2]||''}</td>
+      <td style="text-align:right;font-family:var(--mono)">${row[3]||''}</td>
+      <td style="text-align:right;font-family:var(--mono);font-weight:500;${_mktColor(scoreVal)}">${row[4]||''}</td>
+    </tr>`;
+  }).join('')}</tbody>
+</table></div>` : '';
+
   const scoreHtml = scoreSec ? `<div class="mkt-section fadein">
   <div class="mkt-section-ttl">综合评分</div>
-  <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;flex-wrap:wrap">
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap">
     <span class="mkt-tag mkt-tag-lg ${_mktTagCls(verdict)}">${verdict}</span>
     ${totalScore != null ? `<span style="font-size:30px;font-weight:500;font-family:var(--mono);${_mktColor(totalScore)}">${totalScore > 0 ? '+' : ''}${totalScore}</span>` : ''}
-    <span style="font-size:13px;color:var(--text3)">置信度：${confidence}</span>
+    <div><div style="font-size:12px;color:var(--text3);margin-bottom:2px">置信度</div><span style="font-size:15px;font-weight:500;color:var(--text2)">${confidence}</span></div>
   </div>
-  <div class="mkt-score-pre">${scoreSec.replace(/\*\*/g,'').replace(/\|/g,'│')}</div>
+  ${scoreTblHtml}
+  ${confBasis ? `<div style="font-size:13px;color:var(--text3);line-height:1.7;padding:10px 12px;background:var(--bg3);border-radius:6px;border:1px solid var(--border)">${confBasis}</div>` : ''}
 </div>` : '';
+
+  // ── 原始数据详情 ──────────────────────────────
+  const volDetail = (ctx.volume?.daily_detail || []).slice(-15);
+  const volTblHtml = volDetail.length ? `
+<div style="overflow-x:auto">
+<table class="ai-fint" style="font-size:12px">
+  <thead><tr><th>日期</th><th style="text-align:right">上证收盘</th><th style="text-align:right">沪深成交(亿)</th><th style="text-align:right">量比</th><th style="text-align:right">5日均量(亿)</th></tr></thead>
+  <tbody>${[...volDetail].reverse().map(r=>{
+    const up = r.vol_ratio != null && r.vol_ratio >= 1;
+    return`<tr>
+      <td style="font-family:var(--mono)">${(r.trade_date||'').replace(/(\d{4})(\d{2})(\d{2})/,'$1-$2-$3')}</td>
+      <td style="text-align:right;font-family:var(--mono)">${r.close_sh!=null?Number(r.close_sh).toFixed(2):'—'}</td>
+      <td style="text-align:right;font-family:var(--mono);font-weight:500;${r.amount_total_yi<5000?'color:var(--green)':r.amount_total_yi>15000?'color:var(--red)':''}">${r.amount_total_yi!=null?Number(r.amount_total_yi).toFixed(0):'—'}</td>
+      <td style="text-align:right;font-family:var(--mono);${up?'color:var(--red)':'color:var(--green)'}">${r.vol_ratio!=null?Number(r.vol_ratio).toFixed(2):'—'}</td>
+      <td style="text-align:right;font-family:var(--mono);color:var(--text3)">${r.vol_ma5!=null?Number(r.vol_ma5).toFixed(0):'—'}</td>
+    </tr>`;
+  }).join('')}</tbody>
+</table></div>` : '<div class="flow-nil" style="padding:8px">暂无数据</div>';
+
+  const rawDataHtml = `<div class="fadein" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px">
+  <div class="mkt-section">
+    <div class="mkt-section-ttl">指数详情</div>
+    <table class="ai-fint" style="font-size:13px">
+      <tbody>
+        <tr><td style="color:var(--text3)">上证收盘</td><td style="text-align:right;font-family:var(--mono);font-weight:500">${_mktFmt(idx.close)}</td></tr>
+        <tr><td style="color:var(--text3)">MA5</td><td style="text-align:right;font-family:var(--mono)">${_mktFmt(idx.close_ma5)}</td></tr>
+        <tr><td style="color:var(--text3)">MA20</td><td style="text-align:right;font-family:var(--mono)">${_mktFmt(idx.close_ma20)}</td></tr>
+        <tr><td style="color:var(--text3)">5日涨跌</td><td style="text-align:right;font-family:var(--mono);${_mktColor(chg5d)}">${_mktSign(chg5d)}%</td></tr>
+        <tr><td style="color:var(--text3)">20日涨跌</td><td style="text-align:right;font-family:var(--mono);${_mktColor(chg20d)}">${_mktSign(chg20d)}%</td></tr>
+        <tr><td style="color:var(--text3)">MA5 位置</td><td style="text-align:right">${idxSum.above_ma5!=null?(idxSum.above_ma5?'<span style="color:var(--red)">站上</span>':'<span style="color:var(--green)">跌破</span>'):'—'}</td></tr>
+        <tr><td style="color:var(--text3)">MA20 位置</td><td style="text-align:right">${idxSum.above_ma20!=null?(idxSum.above_ma20?'<span style="color:var(--red)">站上</span>':'<span style="color:var(--green)">跌破</span>'):'—'}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="mkt-section">
+    <div class="mkt-section-ttl">两融详情</div>
+    <table class="ai-fint" style="font-size:13px">
+      <tbody>
+        <tr><td style="color:var(--text3)">融资余额</td><td style="text-align:right;font-family:var(--mono);font-weight:500">${_mktFmt(rzye)} 万亿</td></tr>
+        <tr><td style="color:var(--text3)">5日均值</td><td style="text-align:right;font-family:var(--mono)">${_mktFmt(mg5d)} 万亿</td></tr>
+        <tr><td style="color:var(--text3)">20日均值</td><td style="text-align:right;font-family:var(--mono)">${_mktFmt(mg20d)} 万亿</td></tr>
+        <tr><td style="color:var(--text3)">趋势</td><td style="text-align:right">${mg5d!=null&&mg20d!=null?(mg5d>mg20d?'<span style="color:var(--red)">↑ 扩张</span>':'<span style="color:var(--green)">↓ 收缩</span>'):'—'}</td></tr>
+        <tr><td style="color:var(--text3)">北向当日</td><td style="text-align:right;font-family:var(--mono);${_mktColor(northYi)}">${northYi!=null?_mktSign(northYi)+' 亿':'—'}</td></tr>
+        <tr><td style="color:var(--text3)">北向5日均</td><td style="text-align:right;font-family:var(--mono)">${nb5d!=null?_mktSign(nb5d)+' 亿':'—'}</td></tr>
+        <tr><td style="color:var(--text3)">北向20日均</td><td style="text-align:right;font-family:var(--mono)">${nb20d!=null?_mktSign(nb20d)+' 亿':'—'}</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="mkt-section fadein">
+  <div class="mkt-section-ttl">近15日成交明细</div>
+  ${volTblHtml}
+</div>`;
 
   // ── 风险 + 操作 ───────────────────────────────
   const riskSec = secs['风险提示'] || '';
@@ -1676,6 +1757,7 @@ function _buildDapan(resp) {
 ${kpiHtml}
 ${dimCardsHtml}
 ${scoreHtml}
+${rawDataHtml}
 ${bottomHtml}`;
 }
 
