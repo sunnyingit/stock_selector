@@ -1939,11 +1939,7 @@ function _buildEtf(resp) {
   </table></div>
 </div>`;
 
-  // ══ 其他板块热度表（排除沪深300系列）══════════════
-  const others = Object.entries(signals)
-    .filter(([name]) => !name.startsWith('沪深300'))
-    .sort((a,b) => (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0));
-
+  // ══ 其他板块热度表（按赛道分类）══════════════
   function heatLevel(r, a) {
     if (r == null) return '<span style="color:var(--text3);font-size:11px">无量</span>';
     if (r >= 2.5 || a >= 4) return '<span style="color:var(--red);font-weight:600">🔥 极热</span>';
@@ -1952,7 +1948,18 @@ function _buildEtf(resp) {
     return '<span style="color:var(--text3)">➡ 正常</span>';
   }
 
-  const otherRows = others.map(([name, sig]) => {
+  // 板块 → 赛道分类映射
+  const CATEGORIES = [
+    ['🚀 成长进攻', ['半导体','新能源','算力/AI','机器人','科创50','通信','军工','人工智能']],
+    ['🏦 大金融',   ['证券','保险','银行']],
+    ['🛡 价值防守', ['消费','医药','红利']],
+    ['⚡ 电力',     ['电力','电力设备']],
+    ['⛏ 周期资源', ['煤炭','有色']],
+    ['🌏 港股跨境', ['恒生科技']],
+    ['📊 风格基准', ['创业板指','上证50','中证1000']],
+  ];
+
+  function rowHtml(name, sig) {
     const vf = sig.volume_factor || {}, tf = sig.trend_factor || {}, af = sig.alpha_factor || {};
     const r = vf.vol_ratio, a = af.alpha_5d, ret = tf.ret_5d, todayPct = sig.latest_pct_chg ?? 0;
     return `<tr style="border-bottom:1px solid var(--border)">
@@ -1965,7 +1972,28 @@ function _buildEtf(resp) {
       <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
       <td style="padding:6px 10px;font-size:13px">${heatLevel(r, a)}</td>
     </tr>`;
+  }
+
+  const usedNames = new Set();
+  const catGroups = CATEGORIES.map(([catName, members]) => {
+    // 组内按量比降序
+    const items = members
+      .filter(n => signals[n])
+      .map(n => { usedNames.add(n); return [n, signals[n]]; })
+      .sort((a,b) => (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0));
+    if (!items.length) return '';
+    return `<tr style="background:var(--bg3)"><td colspan="8" style="padding:7px 10px;font-size:12px;font-weight:600;color:var(--text2);letter-spacing:.04em">${catName}</td></tr>
+      ${items.map(([n,s]) => rowHtml(n,s)).join('')}`;
   }).join('');
+
+  // 未归类的板块兜底
+  const ungrouped = Object.entries(signals)
+    .filter(([name]) => !name.startsWith('沪深300') && !usedNames.has(name))
+    .sort((a,b) => (b[1].volume_factor?.vol_ratio||0) - (a[1].volume_factor?.vol_ratio||0));
+  const ungroupedHtml = ungrouped.length
+    ? `<tr style="background:var(--bg3)"><td colspan="8" style="padding:7px 10px;font-size:12px;font-weight:600;color:var(--text2)">其他</td></tr>
+       ${ungrouped.map(([n,s]) => rowHtml(n,s)).join('')}`
+    : '';
 
   const otherTbl = `<div class="mkt-section fadein" style="margin-bottom:14px">
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
@@ -1984,7 +2012,7 @@ function _buildEtf(resp) {
       <th style="padding:6px 10px;font-weight:400;font-size:12px">均线</th>
       <th style="padding:6px 10px;font-weight:400;font-size:12px">热度</th>
     </tr></thead>
-    <tbody>${otherRows}</tbody>
+    <tbody>${catGroups}${ungroupedHtml}</tbody>
   </table></div>
 </div>`;
 
