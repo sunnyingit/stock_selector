@@ -933,7 +933,7 @@ function toggleTheme(){
 async function loadFlowDiagnosis() {
   try {
     const base = location.protocol === 'file:' ? 'http://localhost:8080' : '';
-    const r = await fetch(base + '/stock_picker/ai_diagnoses/latest.json');
+    const r = await fetch(base + '/stock_picker/ai_diagnoses/latest.json?_=' + Date.now());
     if (!r.ok) return;
     const data = await r.json();
     _diagMap = new Map();
