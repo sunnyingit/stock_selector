@@ -278,10 +278,17 @@ def _flush_latest(results: list, scan_ids: list) -> None:
         except Exception:
             pass
 
-    # 合并：保留旧模块结论，新模块覆盖同名字段
+    # 合并：先从本地缓存文件补全所有模块，再用本次结果覆盖同名字段
     merged = []
     for r in results:
-        merged_analyses = {**prev_analyses.get(r["ts_code"], {}), **r["analyses"]}
+        base = {**prev_analyses.get(r["ts_code"], {})}
+        # 对本次未运行的模块，尝试从本地缓存文件读取结论
+        for mod in _CACHE_META:
+            if mod not in r["analyses"] and mod not in base:
+                cc = _read_cached_conclusion(mod, r["ts_code"])
+                if len(cc) > 1:  # 有实际字段（不止 status）
+                    base[mod] = cc
+        merged_analyses = {**base, **r["analyses"]}
         merged.append({**r, "analyses": merged_analyses})
 
     with open(latest_path, "w", encoding="utf-8") as f:
