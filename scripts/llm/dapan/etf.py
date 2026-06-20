@@ -15,6 +15,7 @@ import os
 import statistics
 import sys
 from datetime import datetime
+from typing import Optional
 
 _SCRIPTS_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, _SCRIPTS_DIR)
