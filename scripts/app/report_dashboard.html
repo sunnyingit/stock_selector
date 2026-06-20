@@ -1034,7 +1034,8 @@ function parseDate(name) {
 async function loadReport(name, isInit = false) {
   if (currentFile === name && !isInit) return;
   currentFile = name;
-  if (currentNav !== 'scan') switchNav('scan');
+  // 初始化加载时不抢占导航（首页默认停在市场观察）；用户主动选报告时才切到扫描
+  if (!isInit && currentNav !== 'scan') switchNav('scan');
   renderSidebar();
   show('stateLoading');
   try {
