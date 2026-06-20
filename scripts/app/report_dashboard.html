@@ -1507,7 +1507,8 @@ init();
 
 // ══ Market Watch ══════════════════════════════
 let _mktLoaded = false, _mktGen = 0;
-let _etfLoaded = false, _etfGen = 0;
+let _etfLoaded = false, _etfGen = 0, _etfLoadedAt = 0;
+const _ETF_STALE_MS = 5 * 60 * 1000; // 5分钟后自动重新拉取
 let _mktTab = 'dapan';
 
 function mktSwitchTab(tab) {
@@ -1821,7 +1822,8 @@ ${bottomHtml}`;
 
 // ══ ETF Analysis ══════════════════════════════
 async function loadEtfData(force = false) {
-  if (_etfLoaded && !force) return;
+  const stale = Date.now() - _etfLoadedAt > _ETF_STALE_MS;
+  if (_etfLoaded && !force && !stale) return;
   _etfGen++;
   const gen = _etfGen;
   sel('etf-init').style.display    = 'none';
@@ -1835,6 +1837,7 @@ async function loadEtfData(force = false) {
     const resp = await r.json();
     if (resp.status === 'error') throw new Error(resp.error || '接口返回错误');
     _etfLoaded = true;
+    _etfLoadedAt = Date.now();
     sel('etf-loading').style.display = 'none';
     sel('etf-content').innerHTML     = _buildEtf(resp);
     sel('etf-content').style.display = 'block';
