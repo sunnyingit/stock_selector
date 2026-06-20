@@ -728,14 +728,24 @@ def dapan():
 _ETF_CACHE_TTL = 6 * 3600  # ETF分析缓存有效期：6小时
 
 
+_PLATES_FILE = os.path.join(_SCRIPTS_DIR, "dapan", "capital_raw_data", "plates_data.json")
+
+
 def _latest_etf_cache() -> tuple[dict, str, float] | None:
     files = sorted(glob.glob(os.path.join(ETF_RESULTS_DIR, "etf_*.json")), reverse=True)
-    # 排除联合分析文件
     files = [f for f in files if "combined" not in os.path.basename(f)]
     if not files:
         return None
     filepath = files[0]
     age = time.time() - os.path.getmtime(filepath)
+
+    # 如果源数据 plates_data.json 比分析缓存更新，让缓存失效，强制重新分析
+    if os.path.exists(_PLATES_FILE):
+        plates_mtime = os.path.getmtime(_PLATES_FILE)
+        cache_mtime  = os.path.getmtime(filepath)
+        if plates_mtime > cache_mtime:
+            return None
+
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
     return data, os.path.basename(filepath), age
