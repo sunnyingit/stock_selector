@@ -243,7 +243,17 @@ def analyze_dapan(trade_date: str | None = None) -> dict:
     :param trade_date: 日期字符串，如 '20260619'；None 时取最新文件
     :return: {"trade_date", "analysis", "raw_context", "save_path"}
     """
-    ctx_path, trade_date = _find_context_file(trade_date)
+    try:
+        ctx_path, trade_date = _find_context_file(trade_date)
+    except FileNotFoundError:
+        print("[大盘分析] 未找到 context 文件，自动调用数据采集...")
+        try:
+            from dapan.diting import run_daily  # noqa: E402
+            run_daily()
+        except Exception as e:
+            raise RuntimeError(f"数据采集失败，无法生成 context 文件: {e}") from e
+        # 采集完成后重新查找
+        ctx_path, trade_date = _find_context_file(trade_date)
     print(f"\n[大盘分析] 读取 {os.path.basename(ctx_path)}...")
 
     with open(ctx_path, "r", encoding="utf-8") as f:
