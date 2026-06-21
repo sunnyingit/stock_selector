@@ -1884,6 +1884,12 @@ function _buildEtf(resp) {
     if (t === '平稳') return '<span style="color:var(--text3)">→平稳</span>';
     return '<span style="color:var(--text3)">—</span>';
   }
+  function retTrendTag(t) {
+    if (t === '走强') return '<span style="color:var(--red);font-weight:600">↗走强</span>';
+    if (t === '走弱') return '<span style="color:var(--green)">↘走弱</span>';
+    if (t === '平稳') return '<span style="color:var(--text3)">→平稳</span>';
+    return '<span style="color:var(--text3)">—</span>';
+  }
   // 量比多周期序列：今日加粗着色，其余灰显
   function volSeq(vf) {
     const v0 = vf.vol_ratio;
@@ -1938,6 +1944,7 @@ function _buildEtf(resp) {
       <td style="padding:5px 10px;min-width:170px">${volSeq(vf)}</td>
       <td style="padding:5px 10px;text-align:center;font-size:12px">${trendTag(vf.vol_trend)}</td>
       <td style="padding:5px 10px;min-width:185px">${retSeq(tf)}</td>
+      <td style="padding:5px 10px;text-align:center;font-size:12px">${retTrendTag(tf.ret_trend)}</td>
       <td style="padding:5px 10px;font-size:13px">${sig}</td>
     </tr>`;
   }).join('');
@@ -1963,8 +1970,9 @@ function _buildEtf(resp) {
       <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">基金</th>
       <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">代码</th>
       <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">量比 今/3/5/15日</th>
-      <th style="padding:5px 10px;text-align:center;font-weight:400;font-size:12px">趋势</th>
+      <th style="padding:5px 10px;text-align:center;font-weight:400;font-size:12px">量能趋势</th>
       <th style="padding:5px 10px;text-align:left;font-weight:400;font-size:12px">收益 1/3/5/15日</th>
+      <th style="padding:5px 10px;text-align:center;font-weight:400;font-size:12px">收益趋势</th>
       <th style="padding:5px 10px;font-weight:400;font-size:12px">信号</th>
     </tr></thead>
     <tbody>${memberRows}</tbody>
@@ -2000,13 +2008,14 @@ function _buildEtf(resp) {
       <td style="padding:6px 10px;min-width:170px">${volSeq(vf)}</td>
       <td style="padding:6px 10px;text-align:center;font-size:12px">${trendTag(vf.vol_trend)}</td>
       <td style="padding:6px 10px;min-width:185px">${retSeq(tf)}</td>
+      <td style="padding:6px 10px;text-align:center;font-size:12px">${retTrendTag(tf.ret_trend)}</td>
       <td style="padding:6px 10px;text-align:right;font-family:var(--mono);${retColor(a)}">${fmtRet(a)}</td>
       <td style="padding:6px 10px;font-size:12px;color:var(--text3)">${tf.ma_signal||'—'}</td>
       <td style="padding:6px 10px;font-size:13px">${heatLevel(r, a)}</td>
     </tr>`;
   }
 
-  const COLSPAN = 8;
+  const COLSPAN = 9;
   const usedNames = new Set();
   const catGroups = CATEGORIES.map(([catName, members]) => {
     // 组内按量比降序
@@ -2041,6 +2050,7 @@ function _buildEtf(resp) {
       <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">量比 今/3/5/15日</th>
       <th style="padding:6px 10px;text-align:center;font-weight:400;font-size:12px">量能趋势</th>
       <th style="padding:6px 10px;text-align:left;font-weight:400;font-size:12px">收益 1/3/5/15日</th>
+      <th style="padding:6px 10px;text-align:center;font-weight:400;font-size:12px">收益趋势</th>
       <th style="padding:6px 10px;text-align:right;font-weight:400;font-size:12px">vs大盘超额</th>
       <th style="padding:6px 10px;font-weight:400;font-size:12px">均线</th>
       <th style="padding:6px 10px;font-weight:400;font-size:12px">热度</th>

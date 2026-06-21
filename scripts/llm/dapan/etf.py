@@ -230,6 +230,16 @@ def _compute_signals(plates_data: dict) -> dict:
         ret_5d  = _ret_over(data, 5)
         ret_15d = _ret_over(data, 15)
 
+        # 收益趋势：近5日日均涨速 vs 近15日日均涨速，判断动能加速/衰减
+        pace_5d  = ret_5d / 5   if ret_5d  is not None else None
+        pace_15d = ret_15d / 15 if ret_15d is not None else None
+        if pace_5d is not None and pace_15d is not None:
+            if   pace_5d > pace_15d + 0.1: ret_trend = "走强"   # 近期涨速快于长期
+            elif pace_5d < pace_15d - 0.1: ret_trend = "走弱"   # 近期涨速慢于长期
+            else:                          ret_trend = "平稳"
+        else:
+            ret_trend = "—"
+
         closes = [_safe_float(r.get("close")) for r in data]
         ma5  = round(statistics.mean(closes[-5:]),  3) if len(closes) >= 5  else None
         ma20 = round(statistics.mean(closes[-20:]), 3) if len(closes) >= 20 else None
@@ -272,6 +282,7 @@ def _compute_signals(plates_data: dict) -> dict:
                 "ret_3d":    ret_3d,          # 近3日收益
                 "ret_5d":    ret_5d,          # 近5日收益
                 "ret_15d":   ret_15d,         # 近15日收益
+                "ret_trend": ret_trend,       # 走强 / 平稳 / 走弱
                 "ma5":       ma5,
                 "ma20":      ma20,
                 "ma_signal": ma_signal,
