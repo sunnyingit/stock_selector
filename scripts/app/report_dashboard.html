@@ -636,25 +636,36 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 .chat-avatar.ai{background:var(--accent-dim);color:var(--accent)}
 .chat-avatar.user{background:var(--bg4);color:var(--text2)}
 .chat-bubble{padding:11px 14px;border-radius:10px;font-size:14px;line-height:1.75;max-width:76%;white-space:pre-wrap;word-break:break-word}
-.chat-bubble.ai{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-top-left-radius:3px;white-space:normal}
+.chat-bubble.ai{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-top-left-radius:3px;white-space:normal;max-width:88%;padding:14px 18px;line-height:1.8;font-size:14px}
 .chat-bubble.user{background:var(--accent-dim);border:1px solid rgba(79,124,255,.2);color:var(--text);border-top-right-radius:3px}
 /* markdown 元素 */
-.chat-bubble .md-p{margin:0 0 8px}
+.chat-bubble .md-p{margin:0 0 10px}
 .chat-bubble .md-p:last-child{margin-bottom:0}
-.chat-bubble .md-h{font-weight:600;color:var(--text);margin:12px 0 6px;line-height:1.4}
+.chat-bubble .md-h{font-weight:600;color:var(--text);margin:16px 0 8px;line-height:1.4}
+.chat-bubble .md-h:first-child{margin-top:0}
 .chat-bubble .md-h1{font-size:18px}.chat-bubble .md-h2{font-size:16px}.chat-bubble .md-h3{font-size:15px}
 .chat-bubble .md-h4,.chat-bubble .md-h5,.chat-bubble .md-h6{font-size:14px}
-.chat-bubble .md-list{margin:4px 0 8px;padding-left:22px}
-.chat-bubble .md-list li{margin:2px 0;line-height:1.7}
+/* 中文编号章节标题 */
+.chat-bubble .md-sec{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--text);margin:18px 0 10px;padding-left:10px;border-left:3px solid var(--accent)}
+.chat-bubble .md-sec:first-child{margin-top:0}
+.chat-bubble .md-sec-no{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:5px;background:var(--accent-dim);color:var(--accent);font-size:12px;font-weight:600;flex-shrink:0}
+.chat-bubble .md-list{margin:6px 0 10px;padding-left:20px}
+.chat-bubble .md-list li{margin:4px 0;line-height:1.75}
+.chat-bubble .md-list li::marker{color:var(--accent)}
 .chat-bubble .md-ic{background:var(--bg4);border-radius:4px;padding:1px 5px;font-family:var(--mono);font-size:12px;color:var(--accent)}
 .chat-bubble .md-cb{background:var(--bg4);border:1px solid var(--border);border-radius:7px;padding:10px 12px;margin:8px 0;font-family:var(--mono);font-size:12px;line-height:1.6;overflow-x:auto;white-space:pre}
-.chat-bubble .md-bq{border-left:3px solid var(--border2);padding:2px 0 2px 12px;margin:6px 0;color:var(--text3)}
-.chat-bubble .md-hr{border:none;border-top:1px solid var(--border);margin:10px 0}
-.chat-bubble .md-tbl{border-collapse:collapse;margin:8px 0;font-size:13px;width:100%}
-.chat-bubble .md-tbl th,.chat-bubble .md-tbl td{border:1px solid var(--border);padding:5px 9px;text-align:left}
-.chat-bubble .md-tbl th{background:var(--bg3);color:var(--text3);font-weight:500}
-.chat-bubble .md-tbl tr:nth-child(even) td{background:var(--bg3)}
+.chat-bubble .md-bq{border-left:3px solid var(--accent);background:var(--accent-dim);border-radius:0 6px 6px 0;padding:8px 12px;margin:8px 0;color:var(--text2)}
+.chat-bubble .md-hr{border:none;border-top:1px solid var(--border);margin:14px 0}
+.chat-bubble .md-tbl-wrap{overflow-x:auto;margin:10px 0}
+.chat-bubble .md-tbl{border-collapse:separate;border-spacing:0;font-size:13px;width:100%;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.chat-bubble .md-tbl th,.chat-bubble .md-tbl td{border-bottom:1px solid var(--border);border-right:1px solid var(--border);padding:7px 11px;text-align:left;line-height:1.6}
+.chat-bubble .md-tbl th:last-child,.chat-bubble .md-tbl td:last-child{border-right:none}
+.chat-bubble .md-tbl tbody tr:last-child td{border-bottom:none}
+.chat-bubble .md-tbl th{background:var(--bg3);color:var(--text2);font-weight:600;white-space:nowrap}
+.chat-bubble .md-tbl tbody tr:nth-child(even) td{background:var(--bg3)}
+.chat-bubble .md-tbl tbody tr:hover td{background:var(--accent-dim)}
 .chat-bubble b{color:var(--text);font-weight:600}
+.chat-bubble i{color:var(--text2)}
 .chat-loading{display:flex;gap:5px;padding:4px 0}
 .chat-loading span{width:7px;height:7px;border-radius:50%;background:var(--text3);animation:chatdot 1.2s infinite ease-in-out}
 .chat-loading span:nth-child(2){animation-delay:.2s}
@@ -3781,10 +3792,16 @@ function _mdRender(src) {
         body += '<tr>' + head.map((_, k) => `<td>${inline(row[k] || '')}</td>`).join('') + '</tr>';
       }
       i--;
-      html += `<table class="md-tbl"><thead><tr>${head.map(h => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table>`;
+      html += `<div class="md-tbl-wrap"><table class="md-tbl"><thead><tr>${head.map(h => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>`;
       continue;
     }
     if (m = line.match(/^(#{1,6})\s*(.+)$/)) { flushPara(); closeList(); const lv = m[1].length; html += `<div class="md-h md-h${lv}">${inline(m[2])}</div>`; continue; }
+    // 中文编号章节标题：一、 / 二、 / （一） / 1、
+    if (m = t.match(/^([一二三四五六七八九十]+[、.，]|（[一二三四五六七八九十]+）|\d+[、，])\s*(.+)$/)) {
+      flushPara(); closeList();
+      html += `<div class="md-sec"><span class="md-sec-no">${m[1].replace(/[、.，]/g,'')}</span>${inline(m[2])}</div>`;
+      continue;
+    }
     if (/^([-*_])\1{2,}$/.test(t)) { flushPara(); closeList(); html += '<hr class="md-hr">'; continue; }
     if (m = line.match(/^&gt;\s*(.+)$/)) { flushPara(); closeList(); html += `<blockquote class="md-bq">${inline(m[1])}</blockquote>`; continue; }
     if (m = line.match(/^\s*[-*+]\s+(.+)$/)) { flushPara(); if (listType !== 'ul') { closeList(); html += '<ul class="md-list">'; listType = 'ul'; } html += `<li>${inline(m[1])}</li>`; continue; }
