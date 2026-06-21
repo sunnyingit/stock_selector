@@ -625,6 +625,31 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 .mkt-reload{background:transparent;border:1px solid var(--border2);color:var(--text3);padding:5px 12px;border-radius:6px;cursor:pointer;font-size:13px;transition:all .15s;font-family:var(--sans)}
 .mkt-reload:hover{border-color:var(--accent);color:var(--accent)}
 [data-theme="light"] .mkt-kpi,[data-theme="light"] .mkt-dim-card,[data-theme="light"] .mkt-section{box-shadow:var(--card-shadow-sm)}
+
+/* ── AI 咨询 ──────────────────────────────────── */
+#view-task{height:calc(100vh - 40px)}
+.chat-msgs{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding:4px 2px 14px}
+.chat-empty{margin:auto;text-align:center;max-width:420px}
+.chat-row{display:flex;gap:10px;max-width:100%}
+.chat-row.user{flex-direction:row-reverse}
+.chat-avatar{width:30px;height:30px;border-radius:8px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px}
+.chat-avatar.ai{background:var(--accent-dim);color:var(--accent)}
+.chat-avatar.user{background:var(--bg4);color:var(--text2)}
+.chat-bubble{padding:11px 14px;border-radius:10px;font-size:14px;line-height:1.75;max-width:76%;white-space:pre-wrap;word-break:break-word}
+.chat-bubble.ai{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-top-left-radius:3px}
+.chat-bubble.user{background:var(--accent-dim);border:1px solid rgba(79,124,255,.2);color:var(--text);border-top-right-radius:3px}
+.chat-bubble b{color:var(--text);font-weight:600}
+.chat-loading{display:flex;gap:5px;padding:4px 0}
+.chat-loading span{width:7px;height:7px;border-radius:50%;background:var(--text3);animation:chatdot 1.2s infinite ease-in-out}
+.chat-loading span:nth-child(2){animation-delay:.2s}
+.chat-loading span:nth-child(3){animation-delay:.4s}
+@keyframes chatdot{0%,60%,100%{opacity:.25}30%{opacity:1}}
+.chat-input-bar{display:flex;gap:8px;align-items:flex-end;padding-top:10px;border-top:1px solid var(--border);flex-shrink:0}
+.chat-input{flex:1;background:var(--bg2);border:1px solid var(--border2);border-radius:10px;color:var(--text);font-size:14px;font-family:var(--sans);padding:10px 12px;outline:none;resize:none;max-height:140px;line-height:1.6;transition:border-color .15s}
+.chat-input:focus{border-color:var(--accent)}
+.chat-send{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:0 20px;height:42px;font-size:14px;font-weight:500;cursor:pointer;flex-shrink:0;transition:opacity .15s}
+.chat-send:hover{opacity:.88}
+.chat-send:disabled{background:var(--bg4);color:var(--text3);cursor:default}
 </style>
 </head>
 <body>
@@ -676,12 +701,10 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
     <div class="sb-nav-item" id="nav-task" onclick="switchNav('task')">
       <div class="sb-nav-icon">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="1.5" y="1.5" width="13" height="13" rx="2"/>
-          <path d="M5 5h6M5 8h6M5 11h3"/>
-          <circle cx="12" cy="11.5" r="2" fill="currentColor" stroke="none" opacity=".5"/>
+          <path d="M14 7.5c0 3-2.7 5.5-6 5.5-.9 0-1.8-.2-2.6-.5L2 13.5l1.1-2.8C2.4 9.8 2 8.7 2 7.5 2 4.5 4.7 2 8 2s6 2.5 6 5.5z"/>
         </svg>
       </div>
-      <span class="sb-nav-label">扫描策略</span>
+      <span class="sb-nav-label">AI 咨询</span>
     </div>
   </nav>
 
@@ -917,18 +940,25 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 
   <!-- ── 定时任务 view ── -->
   <div class="main-view hidden" id="view-task">
-    <div class="task-header">
-      <div class="task-htitle">策略扫描任务</div>
-      <div class="task-hsub">选择策略，调整参数后点击运行，命令将自动复制到剪贴板</div>
-    </div>
-    <div class="task-stabs" id="task-stabs"></div>
-    <div id="task-panels"></div>
-    <div class="task-log-wrap">
-      <div class="task-log-hd">
-        <span>运行日志</span>
-        <span class="task-log-clr" onclick="taskClearLog()">清空</span>
+    <div class="page-header fadein">
+      <div>
+        <div class="page-title">AI 投顾咨询</div>
+        <div class="page-meta">个股 · 板块 · 大盘 · 策略 — 随便问</div>
       </div>
-      <div class="task-log" id="task-log"><span class="task-log-ph">运行策略后日志将显示在这里…</span></div>
+      <div class="header-right">
+        <button class="mkt-reload" onclick="chatClear()">清空对话</button>
+      </div>
+    </div>
+    <div id="chat-msgs" class="chat-msgs">
+      <div class="chat-empty" id="chat-empty">
+        <div style="font-size:15px;color:var(--text2);margin-bottom:8px">💬 AI 投顾咨询</div>
+        <div style="font-size:13px;color:var(--text3);line-height:1.8">问点什么吧，比如：<br>
+          “当前大盘适合进场吗？” · “帮我分析下半导体板块” · “贵州茅台现在估值贵不贵？”</div>
+      </div>
+    </div>
+    <div class="chat-input-bar">
+      <textarea id="chat-input" class="chat-input" rows="1" placeholder="输入你的问题，Enter 发送，Shift+Enter 换行…"></textarea>
+      <button class="chat-send" id="chat-send" onclick="chatAsk()">发送</button>
     </div>
   </div>
 
@@ -3676,10 +3706,84 @@ async function taskRun(key) {
   btn.innerHTML = `<svg viewBox="0 0 16 16" fill="none"><polygon points="4,2 14,8 4,14" fill="currentColor" opacity=".9"/></svg> 运行 ${def.name} 策略`;
 }
 
-let taskInited = false;
-document.getElementById('nav-task').addEventListener('click', () => {
-  if (!taskInited) { taskInit(); taskInited = true; }
-});
+// ══ AI 咨询 ══════════════════════════════════
+let _chatBusy = false;
+
+function chatClear() {
+  sel('chat-msgs').innerHTML = `<div class="chat-empty" id="chat-empty">
+    <div style="font-size:15px;color:var(--text2);margin-bottom:8px">💬 AI 投顾咨询</div>
+    <div style="font-size:13px;color:var(--text3);line-height:1.8">问点什么吧，比如：<br>
+      “当前大盘适合进场吗？” · “帮我分析下半导体板块” · “贵州茅台现在估值贵不贵？”</div>
+  </div>`;
+}
+
+function _chatEsc(s) {
+  return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function _chatFmt(s) {
+  // 轻量 markdown：**加粗** + 保留换行（白底 pre-wrap）
+  return _chatEsc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+}
+
+function _chatAppend(role, html) {
+  const empty = sel('chat-empty');
+  if (empty) empty.remove();
+  const wrap = sel('chat-msgs');
+  const row = document.createElement('div');
+  row.className = `chat-row ${role}`;
+  row.innerHTML = `<div class="chat-avatar ${role}">${role==='user'?'我':'AI'}</div>
+    <div class="chat-bubble ${role}">${html}</div>`;
+  wrap.appendChild(row);
+  wrap.scrollTop = wrap.scrollHeight;
+  return row;
+}
+
+async function chatAsk() {
+  if (_chatBusy) return;
+  const input = sel('chat-input');
+  const q = input.value.trim();
+  if (!q) return;
+
+  _chatBusy = true;
+  sel('chat-send').disabled = true;
+  input.value = '';
+  input.style.height = 'auto';
+
+  _chatAppend('user', _chatEsc(q));
+  const aiRow = _chatAppend('ai', '<div class="chat-loading"><span></span><span></span><span></span></div>');
+  const bubble = aiRow.querySelector('.chat-bubble');
+
+  const base = location.protocol === 'file:' ? 'http://localhost:8080' : '';
+  try {
+    const r = await fetch(base + '/api/chat', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({ q }),
+    });
+    const resp = await r.json();
+    if (resp.status === 'error') throw new Error(resp.error || '接口返回错误');
+    bubble.innerHTML = _chatFmt(resp.answer || '（无返回）');
+  } catch(e) {
+    bubble.innerHTML = `<span style="color:var(--red)">请求失败：${_chatEsc(e.message)}</span>`;
+  } finally {
+    _chatBusy = false;
+    sel('chat-send').disabled = false;
+    sel('chat-msgs').scrollTop = sel('chat-msgs').scrollHeight;
+  }
+}
+
+// 输入框：Enter 发送 / Shift+Enter 换行 / 自动高度
+(function(){
+  const input = sel('chat-input');
+  if (!input) return;
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); chatAsk(); }
+  });
+  input.addEventListener('input', () => {
+    input.style.height = 'auto';
+    input.style.height = Math.min(input.scrollHeight, 140) + 'px';
+  });
+})();
 
 // 所有变量与函数声明完成后再启动，避免 let 变量的暂时性死区(TDZ)问题
 init();

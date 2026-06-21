@@ -808,6 +808,37 @@ def dapan_etf():
         return jsonify({"status": "error", "error": str(exc)}), 500
 
 
+_CHAT_SYSTEM = """你是一位专业的A股投资顾问，擅长个股分析、板块研判、大盘趋势、投资策略与风险管理。
+回答要点：
+- 专业、客观、有数据支撑，不夸大不承诺收益
+- 涉及个股时分析基本面/技术面/资金面，给出逻辑而非简单买卖指令
+- 结构清晰，重点突出，适当使用分点
+- 必要时提示风险，强调投资决策需独立判断
+- 不构成投资建议，仅供参考"""
+
+
+@app.route("/api/chat", methods=["POST", "GET"])
+def chat_api():
+    """通用 AI 投顾对话接口。"""
+    from llm.model.deepseek import chat as _chat  # noqa: E402
+
+    if request.method == "POST":
+        body   = request.get_json(silent=True) or {}
+        prompt = body.get("q") or body.get("prompt") or body.get("message", "")
+    else:
+        prompt = request.args.get("q") or request.args.get("prompt") or request.args.get("message", "")
+
+    prompt = (prompt or "").strip()
+    if not prompt:
+        return jsonify({"status": "error", "error": "请输入咨询内容"}), 400
+
+    try:
+        answer = _chat(prompt, system=_CHAT_SYSTEM)
+        return jsonify({"status": "ok", "answer": answer})
+    except Exception as exc:
+        return jsonify({"status": "error", "error": str(exc)}), 500
+
+
 if __name__ == "__main__":
     print("✅ 股票看板服务启动中...")
     print(f"   看板页面:   http://localhost:8080/")
