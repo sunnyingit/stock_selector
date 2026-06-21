@@ -1,0 +1,283 @@
+{
+  "ts_code": "688385.SH",
+  "stock_name": "复旦微电",
+  "generated_at": "2026-06-20T10:26:33.729761",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "复旦微电",
+    "ts_code": "688385.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "10:25:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 5,
+    "expired_news_count": 15,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": "业绩大幅预减",
+      "severity": "严重",
+      "timeliness": "T4",
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "新闻20（2026-05-06）报道公司2025年净利润同比减少50.58%至66.82%，该事件属于严重业绩利空，但发布时间已超过30天，市场已有足够时间反应，不作为当前操作依据。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "T1/T2时效层内无极端冲击新闻；T2层有国产替代战略（偏多）、产品提价（利好）等偏多信号，但新闻时效已有所衰减；T3层仅机构调研等中性偏多信息，影响有限；T4过期新闻已排除，其中业绩大幅预减等利空已充分消化。综合来看，近期（48小时至7天内）偏多信号略占主导。",
+    "confidence": 0.55,
+    "bullish_count": 2,
+    "bearish_count": 0,
+    "neutral_count": 3,
+    "sentiment_score": {
+      "bullish_weighted_score": 3.1,
+      "bearish_weighted_score": 0.0,
+      "net_score": 3.1,
+      "bull_bear_ratio": "∞:0（实际利空新闻均已被排除或中性化）",
+      "score_note": "新闻20（业绩大幅预减）因T4过期被排除，不计入利空分；新闻9（主力资金净卖出1.5亿元）因T4过期被排除；其余T4新闻均不参与评分。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，但动能较弱。48小时内无重大驱动新闻；T2有效新闻（国产替代战略、产品提价）提供温和支撑，但时效已有所衰减，市场或已部分反映；T3新闻（机构调研）仅为中性偏多。整体缺乏突破性驱动力。",
+      "upside_condition": "若后续有实质性订单公告或机构进一步上调评级，短线或有温和上行机会。",
+      "downside_condition": "若大盘环境转弱或半导体板块整体回调，温和偏多信号易被压制。",
+      "time_window": "T+1~T+3短线温和偏多，但幅度有限",
+      "limit_up_signal": "无（当前有效新闻不足以触发涨停）",
+      "limit_down_signal": "无",
+      "key_uncertainty_factors": [
+        "大盘整体情绪与资金面",
+        "半导体板块景气度变化",
+        "公司实际订单落地情况（战略布局仍属远期叙事）",
+        "业绩利空（T4已过期）虽然消化但仍构成中期估值压制"
+      ]
+    },
+    "summary": "偏多（弱信号）：近7天内国产替代战略布局与部分产品提价提供温和支撑，但时效已开始衰减；无新增极端冲击事件；T4过期业绩利空虽排除但不构成短期驱动，整体动能有限，需警惕大盘及板块拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "科创创业人工智能ETF中金（588480）开盘跌1.86%，重仓股新易盛跌0.60%，复旦微电跌0.75%",
+        "source": "新浪网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 10:49",
+        "fetched_at": "2026-06-20 10:25",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布于6月17日，距今约3天，市场已部分消化当日波动信息。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★☆☆☆☆",
+        "impact_stars_adjusted": "★☆☆☆☆",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性，仅为盘中价格波动记录，无新增驱动信息。",
+        "impact_time_window": "参考价值有限（T2）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻为当日ETF价格波动与成分股涨跌的常规市场报道，不含有公司基本面新增信息，对股价无独立驱动作用。"
+      },
+      {
+        "rank": 2,
+        "title": "复旦微电：未来重点布局国产化率低、国产替代空间大赛道",
+        "source": "集微网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-15 04:35",
+        "fetched_at": "2026-06-20 10:25",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布于6月15日，距今约5天，市场已有数个交易日消化该信息。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T2时效衰减，市场或已部分反映，但中长期战略方向偏积极。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司明确战略聚焦国产替代大赛道，属于中长期基本面利好，提升公司想象空间与估值中枢。但为定性描述，缺少具体量化目标或订单支撑，短期直接驱动有限。"
+      },
+      {
+        "rank": 3,
+        "title": "复旦微电诉上海紫途电子商务有限公司承揽合同纠纷案2026年6月23日在上海市闵行区人民法院开庭",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-15 00:39",
+        "fetched_at": "2026-06-20 10:25",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布于6月15日，距今约5天，开庭日为6月23日（未来），市场仍有不确定性。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "诉讼",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★☆☆☆☆",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性偏空信号微弱，合同纠纷通常涉案金额有限，对基本面影响轻微。",
+        "impact_time_window": "T+1~T+3短线（开庭前后）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "承揽合同纠纷一般涉及金额较小，且开庭不等于败诉，对上市公司整体经营影响轻微，需关注判决结果。当前市场对该类小额诉讼敏感度低。"
+      },
+      {
+        "rank": 4,
+        "title": "复旦微电：国泰海通证券、开源证券等多家机构于6月9日调研我司",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-12 11:32",
+        "fetched_at": "2026-06-20 10:25",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布于6月12日，距今8天，处于T3衰减期。该事件发生后已过6个交易日，市场已有充分时间消化。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★☆☆☆☆",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性，机构调研属常规投资者关系活动，T3衰减后基本无独立驱动价值。",
+        "impact_time_window": "参考价值有限（T3）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "机构调研反映市场对公司关注度，属于中性偏正面的常规活动，但无具体重大信息披露，T3时效后参考价值已很低。"
+      },
+      {
+        "rank": 5,
+        "title": "复旦微电：部分产品如工业级非挥发性存储器等价格有所上升",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-12 10:09",
+        "fetched_at": "2026-06-20 10:25",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布于6月12日，距今8天，处于T3衰减期，市场已有多个交易日消化。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T3衰减显著，产品提价直接增厚利润，但市场已有部分反映，短线余热有限。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "产品价格上涨直接改善公司盈利预期，属于较强的基本面利好。但时效已进入T3衰减期，短期刺激动能不足，更倾向于中期盈利改善逻辑。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "国产替代战略布局（T2，新闻2）：公司明确聚焦国产化率低、空间大的赛道，为中长期增长提供方向",
+        "部分产品价格上升（T3，新闻5）：工业级非易失性存储器等产品提价，直接利好盈利能力"
+      ],
+      "negative_factors": [],
+      "neutral_factors": [
+        "日常价格波动报道（T2，新闻1）：无实质信息增量",
+        "合同纠纷开庭（T2，新闻3）：小额承揽合同纠纷，对基本面影响微弱",
+        "机构调研（T3，新闻4）：常规投资者关系活动"
+      ],
+      "expired_factors": [
+        "2025年净利润同比减少50.58%-66.82%（T4，新闻20，2026-05-06）：业绩大幅下滑，已充分消化",
+        "主力资金净卖出1.50亿元（T4，新闻9，2026-06-02）：流动性数据，已过期",
+        "百度团队走访（T4，新闻7，2026-06-10）：业务合作想象，已过时效",
+        "临时股东会决议（T4，新闻8，2026-06-08）：常规公司治理，已过期",
+        "可编程逻辑芯片领先地位（T4，新闻14，2026-05-25）：公司基本面信息，非新增催化",
+        "与复旦大学、国盛投资共建技术中心（T4，新闻19，2026-05-11）：中长期布局，短期影响已褪去",
+        "多款创新产品即将发布（T4，新闻10，2026-05-29）：预期类信息，需持续跟踪落地情况"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "合同纠纷开庭（6月23日）为未来潜在不确定因素，但影响极小"
+        ],
+        "signal": "中性偏弱，无重大即时催化"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "国产替代战略布局持续推进（T2，6月15日）",
+          "产品提价效应逐步释放（T3，6月12日）"
+        ],
+        "signal": "偏多，国产替代叙事与产品提价提供温和支撑"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "国产替代大赛道布局（T2/T3）",
+          "技术中心共建（T4，已过期，仅背景参考）",
+          "业绩大幅下滑（T4，已过期，构成估值压制背景）"
+        ],
+        "signal": "方向不确定，中长期看国产替代进展与业绩修复能力"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "业绩大幅下滑的估值压制",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，业绩下滑虽已过期，但基本面转弱背景下，一旦大盘或行业回调，股价或弱势加大",
+          "trigger_condition": "大盘调整或半导体板块转弱时，基本面弱势将被放大"
+        },
+        {
+          "risk": "合同纠纷判决不利风险",
+          "signal": "中性",
+          "potential_impact_signal": "中性偏空，小额合同纠纷若败诉，影响极小，市场反应预计平淡",
+          "trigger_condition": "6月23日开庭后若出现不利判决"
+        }
+      ],
+      "tail_risk": "极端情景：若公司后续爆出未预见的重大财务问题或核心技术流失，结合当前已较弱的业绩基础，可能触发恐慌性连续抛售，但当前无任何公开信息支持该情景。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）无足够新增信息支撑明确操作方向。T2新闻以定性战略为主，T3新闻时效已明显衰减，整体动能不足；业绩利空虽已过期但构成中期估值压制。建议观望，持续跟踪后续实质性订单或业绩修复信号。",
+      "entry_strategy": "暂无明确介入点，若后续有实质性大额订单公告或季度盈利环比显著改善，可考虑分批试探性建仓。",
+      "position_size": "当前不建议建立新仓位，维持观望。若后期介入，建议轻仓为主，控制风险敞口。",
+      "key_watch_points": [
+        "2026年半年报业绩预告（关注盈利修复情况）",
+        "实质性大额订单或合作公告（需有具体金额）",
+        "6月23日合同纠纷开庭结果",
+        "半导体板块整体景气度变化及政策动向"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 10:25:46",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 27 Ma"
+    }
+  }
+}

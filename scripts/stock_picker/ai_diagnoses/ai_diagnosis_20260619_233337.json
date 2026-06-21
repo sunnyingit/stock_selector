@@ -1,0 +1,1164 @@
+{
+  "generated_at": "2026-06-19T23:33:37.588418",
+  "scan_ids": [
+    "all_2026-06-19"
+  ],
+  "total": 75,
+  "stocks": [
+    {
+      "ts_code": "688981.SH",
+      "stock_name": "中芯国际",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:45"
+    },
+    {
+      "ts_code": "688008.SH",
+      "stock_name": "澜起科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:46"
+    },
+    {
+      "ts_code": "688235.SH",
+      "stock_name": "百济神州",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:48"
+    },
+    {
+      "ts_code": "688795.SH",
+      "stock_name": "摩尔线程",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:49"
+    },
+    {
+      "ts_code": "688521.SH",
+      "stock_name": "芯原股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:51"
+    },
+    {
+      "ts_code": "600875.SH",
+      "stock_name": "东方电气",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:52"
+    },
+    {
+      "ts_code": "600026.SH",
+      "stock_name": "中远海能",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:54:54"
+    },
+    {
+      "ts_code": "301638.SZ",
+      "stock_name": "南网数字",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "中期派发阶段尚未结束。15日与7日主力资金持续流出，3日内主力严重依赖大单，超大单动能衰竭，当前1日/3日上涨为派发过程中的拉高诱多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:55:18"
+    },
+    {
+      "ts_code": "603893.SH",
+      "stock_name": "瑞芯微",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:55:20"
+    },
+    {
+      "ts_code": "601126.SH",
+      "stock_name": "四方股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:55:21"
+    },
+    {
+      "ts_code": "300782.SZ",
+      "stock_name": "卓胜微",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于派发末期向新吸筹阶段转换，近3日主力资金大幅流入6.15亿的同时散户净流出4.86亿，筹码交换信号明确，短期看多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:56:10"
+    },
+    {
+      "ts_code": "000066.SZ",
+      "stock_name": "中国长城",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "拉升初期，超大单主导连续流入，3日共振看涨，小单持续卖出，筹码集中度提升。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:56:58"
+    },
+    {
+      "ts_code": "688385.SH",
+      "stock_name": "复旦微电",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于吸筹末期向拉升过渡阶段，主力资金近7日持续回流，小单大幅流出完成筹码换手，最强信号为3日连续放量净流入与散户卖压衰竭。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:57:47"
+    },
+    {
+      "ts_code": "603308.SH",
+      "stock_name": "应流股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "坐庄阶段由派发末期转向吸筹/拉升初期，近3日主力资金大幅流入，股价放量上涨，散户恐慌性抛售，形成筹码转移，短期看多信号强烈。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:59:09"
+    },
+    {
+      "ts_code": "001267.SZ",
+      "stock_name": "汇绿生态",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "经历中期派发后进入反转吸筹拉升期，主力近7日持续大幅买入，散户恐慌出逃，价量共振信号强烈",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 22:59:57"
+    },
+    {
+      "ts_code": "301018.SZ",
+      "stock_name": "申菱环境",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期，7日/3日/1日主力资金趋势共振向上，散户持续抛售，主力吸筹与拉升动作明确，最强信号为7日净流入9.36亿且机构资金主导。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:00:21"
+    },
+    {
+      "ts_code": "688001.SH",
+      "stock_name": "华兴源创",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升加速期，主力连续3日大幅净买入，价量共振但7日层面有初期派发迹象，需关注冲高后的主力动向。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:00:46"
+    },
+    {
+      "ts_code": "688127.SH",
+      "stock_name": "蓝特光学",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升初期向中期过渡阶段，主力连续5日净流入、散户持续抛售，7日内主力回补完成，1日/3日/7日趋势共振共振，方向高度一致。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:01:10"
+    },
+    {
+      "ts_code": "688807.SH",
+      "stock_name": "优迅股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "坐庄周期处于拉升加速期，主力（超大单+大单）连续3日加速抢筹，同期散户（中单+小单）持续净流出，筹码高度集中。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:01:37"
+    },
+    {
+      "ts_code": "688301.SH",
+      "stock_name": "奕瑞科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "坐庄周期处于吸筹后期，近7日主力资金大幅净流入3.31亿，且3日连续放量流入，散户筹码被收集，短期有望进入拉升阶段。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:02:23"
+    },
+    {
+      "ts_code": "688400.SH",
+      "stock_name": "凌云光",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "处于派发末期，短期主力回流拉高但中期超大单持续流出，警惕拉高出货风险。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:03:22"
+    },
+    {
+      "ts_code": "688018.SH",
+      "stock_name": "乐鑫科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "股价从派发末期转入短期反弹，近3日主力资金持续流入，散户撤退，流出动能收窄，坐庄周期可能切换至吸筹初期，中期超大单流出压力尚存。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:04:32"
+    },
+    {
+      "ts_code": "600517.SH",
+      "stock_name": "国网英大",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:04:34"
+    },
+    {
+      "ts_code": "688333.SH",
+      "stock_name": "铂力特",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "中期处于派发阶段，短线暴力拉升疑似诱多，散户接盘特征显著，警惕高位回落风险。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:05:52"
+    },
+    {
+      "ts_code": "603127.SH",
+      "stock_name": "昭衍新药",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:05:53"
+    },
+    {
+      "ts_code": "301338.SZ",
+      "stock_name": "凯格精机",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "派发末期，7日主力出货背离强烈，价涨主力出，散户接盘；3日虽有反弹但未确认反转，建议减持。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:06:52"
+    },
+    {
+      "ts_code": "301369.SZ",
+      "stock_name": "联动科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于7日派发末期至二次拉升初期的换挡阶段，近3日主力与超大单共振大幅流入，散户加速出逃，筹码正在向主力集中，短期趋势强烈看多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:07:22"
+    },
+    {
+      "ts_code": "002044.SZ",
+      "stock_name": "美年健康",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于派发中期向反弹过渡的博弈区，7日趋势向下但3日出现动量修复，需观察主力回流能否持续化解中期派发压力。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:07:45"
+    },
+    {
+      "ts_code": "603950.SH",
+      "stock_name": "长源东谷",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "吸筹末期向拉升过渡阶段，3日和1日主力资金大幅回流，但7日超大单净流出0.27亿与大单净流入0.57亿出现分歧，需观察顶级机构能否转向持续流入",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:08:39"
+    },
+    {
+      "ts_code": "301392.SZ",
+      "stock_name": "汇成真空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升中期，主力资金连续7日/3日/1日共振净流入，散户持续卖出，筹码高度集中，无派发迹象。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:09:16"
+    },
+    {
+      "ts_code": "301150.SZ",
+      "stock_name": "中一科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "强势拉升期，主力（超大单+大单）与股价共振上行，散户持续恐慌抛售，筹码向主力集中，短期动能极强。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:09:44"
+    },
+    {
+      "ts_code": "688516.SH",
+      "stock_name": "奥特维",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期，主力连续5日大幅净流入，价涨量升，散户持续卖出，7日/3日/1日趋势共振强烈，无背离信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:10:30"
+    },
+    {
+      "ts_code": "301489.SZ",
+      "stock_name": "思泉新材",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升中期，7日/3日/1日主力资金共振大幅流入，价涨量增，散户持续离场，典型吸筹-拉升推进结构。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:10:57"
+    },
+    {
+      "ts_code": "002158.SZ",
+      "stock_name": "汉钟精机",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于主升拉升期，主力持续放量抢筹，价量共振，筹码快速集中，短期无背离信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:11:42"
+    },
+    {
+      "ts_code": "603052.SH",
+      "stock_name": "可川科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升初期，超大单主导做多，但大单减持与散户接盘并存，短期共振偏多，中期需防派发演变",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:12:31"
+    },
+    {
+      "ts_code": "002929.SZ",
+      "stock_name": "润建股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "中期派发大跌趋势未改，短期虽有1日主力大幅回流带动弱反弹，但3日动量尚未确认连续净流入，视为下跌中继，需等待右侧信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:13:22"
+    },
+    {
+      "ts_code": "688158.SH",
+      "stock_name": "优刻得",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "已结束前期派发进入新一轮拉升初期：7日净流入但包含前期流出尾巴，3日主力加速流入且价格共振向上，1日量价齐升，主力建仓信号明确。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:13:47"
+    },
+    {
+      "ts_code": "603698.SH",
+      "stock_name": "航天工程",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于主力二次吸筹后拉升初期阶段，7日内主力资金（超大单+大单）持续流入，散户筹码被清洗出局，形成趋势共振，看多信号强烈。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:14:13"
+    },
+    {
+      "ts_code": "301316.SZ",
+      "stock_name": "慧博云通",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "短期拉升动能强劲但中期（7/15日）超大单已持续流出，呈现拉高派发初期特征，主力边拉边撤概率大，需警惕诱多陷阱。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:14:38"
+    },
+    {
+      "ts_code": "605389.SH",
+      "stock_name": "长龄液压",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升初期，主力连续7日净流入0.46亿，小单持续流出，筹码向机构集中，量价共振看多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:15:20"
+    },
+    {
+      "ts_code": "000697.SZ",
+      "stock_name": "炼石航空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于拉升初期向中期过渡阶段，主力7日净流入但单日出现大额流出，短期分歧加大，需密切关注散户接盘与主力撤退的博弈结果。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:15:53"
+    },
+    {
+      "ts_code": "301363.SZ",
+      "stock_name": "美好医疗",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于下跌企稳后的反弹吸筹阶段，7日主力净流入0.47亿，价涨量增，小单持续流出，主力与散户分化明显，短线趋势向上。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:16:25"
+    },
+    {
+      "ts_code": "002906.SZ",
+      "stock_name": "华阳集团",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期，超大单连续3日大幅净流入，主力积极吸筹，散户抛售，筹码向机构集中。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:17:20"
+    },
+    {
+      "ts_code": "002208.SZ",
+      "stock_name": "合肥城建",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升期，7日与3日主力持续放量流入共振，散户恐慌出逃，筹码加速向机构集中，趋势强劲。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:17:42"
+    },
+    {
+      "ts_code": "603868.SH",
+      "stock_name": "飞科电器",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "派发末期阶段，超7日连续净流出（7/7天），今日5.97%大涨伴随主力流出为典型拉高出货，强烈看空。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:18:05"
+    },
+    {
+      "ts_code": "301232.SZ",
+      "stock_name": "飞沃科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期初期，7日/3日/1日主力资金共振大幅流入，散户持续净流出，筹码向主力集中，多头动能极强。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:18:39"
+    },
+    {
+      "ts_code": "002990.SZ",
+      "stock_name": "盛视科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升期，主力连续7日净流入2.2亿，超大单主导吸筹，散户持续抛售，筹码高度集中，趋势强劲。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:19:34"
+    },
+    {
+      "ts_code": "301589.SZ",
+      "stock_name": "诺瓦星云",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于吸筹末期/拉升初期，主力资金整体净流入推动反弹，但超大单有小幅流出形成内部分歧，散户持续卖出有利于后市拉升。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:20:10"
+    },
+    {
+      "ts_code": "300739.SZ",
+      "stock_name": "明阳电路",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期，主力资金7日与3日连续共振流入，散户持续卖出筹码，短期动能极强。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:20:36"
+    },
+    {
+      "ts_code": "605060.SH",
+      "stock_name": "联德股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期，主力连续净买入，散户持续交出筹码，7日/3日/1日形成趋势共振，股价突破前期高点。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:21:19"
+    },
+    {
+      "ts_code": "002373.SZ",
+      "stock_name": "千方科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "短期3日连续净流入呈现吸筹特征，但中期15日派发结构未破坏，超大单仍谨慎，暂处超跌反弹博弈中。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:22:13"
+    },
+    {
+      "ts_code": "002885.SZ",
+      "stock_name": "京泉华",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于主力拉升初期，7日与3日正向共振，大单主导流入，散户持续离场，形成健康的筹码集中形态。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:22:39"
+    },
+    {
+      "ts_code": "300900.SZ",
+      "stock_name": "广联航空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "中期派发背景下的短期反弹，7日趋势仍为净流出，但3日主力吸筹与1日价格上涨形成动量冲突，散户接盘信号明显，当前位置多空分歧，需审慎观望。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:23:46"
+    },
+    {
+      "ts_code": "605168.SH",
+      "stock_name": "三人行",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期中期加速阶段：主力（超大单+大单）7日净流入2.33亿，3日全部净流入形成强动量，且价格连续大涨共振，小单持续流出显示散户踏空、筹码高度集中。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:24:11"
+    },
+    {
+      "ts_code": "603556.SH",
+      "stock_name": "海兴电力",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于中期派发分歧阶段。7日价格下跌但主力超大单逆势净流入，形成背离；但15日净流入天数不足半数，中期资金生态偏空。1日虽放量流入，但被定性为短期资金博弈，非趋势反转信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:24:35"
+    },
+    {
+      "ts_code": "300731.SZ",
+      "stock_name": "科创新源",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "拉升初期，主力（超大单+大单）连续7日净流入吸筹，散户持续抛售，1日放量大涨确认突破，趋势共振看多；中期15日存在早期主力流出，但近期已逆转",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:25:22"
+    },
+    {
+      "ts_code": "301015.SZ",
+      "stock_name": "百洋医药",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "派发初期特征明显，7日净流入但流出天数占优（4/7天），15日超大单持续撤退，短期3日拉升由大单主导，散户小幅流出，警惕诱多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:25:49"
+    },
+    {
+      "ts_code": "301191.SZ",
+      "stock_name": "菲菱科思",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "派发末期，主力持续出货散户接盘，7日价格与主力资金严重背离，强烈卖出信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:26:14"
+    },
+    {
+      "ts_code": "688486.SH",
+      "stock_name": "龙迅股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "除权后主力（大单）持续吸筹，小单割肉离场，短期趋势共振向上，坐庄处于吸筹阶段。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:26:59"
+    },
+    {
+      "ts_code": "300337.SZ",
+      "stock_name": "银邦股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "处于派发中后期，主力利用价格反弹拉高出货，超大单与散户对手盘明确，背离强度高，建议卖出避险。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:27:58"
+    },
+    {
+      "ts_code": "002392.SZ",
+      "stock_name": "北京利尔",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期，主力资金连续净流入，涨停板放量扫货，趋势共振强烈看多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:28:39"
+    },
+    {
+      "ts_code": "000917.SZ",
+      "stock_name": "电广传媒",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "7日派发中期与3日短期动量反转形成冲突，主力内部超大单与大单分歧显著，1日虽强势反弹但未能改变中期谨慎格局，需继续验证3日动量持续性。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:29:09"
+    },
+    {
+      "ts_code": "600110.SH",
+      "stock_name": "诺德股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:29:10"
+    },
+    {
+      "ts_code": "000032.SZ",
+      "stock_name": "深桑达A",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:29:12"
+    },
+    {
+      "ts_code": "002171.SZ",
+      "stock_name": "楚江新材",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升中期，主力7日净流入1.83亿且3日加速流入2.98亿，散户持续流出，形成典型的价涨量增、筹码集中结构，1日微幅流出为正常洗盘。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:29:35"
+    },
+    {
+      "ts_code": "001696.SZ",
+      "stock_name": "宗申动力",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升期共振加速：7/3/1日三周期主力净流入同向，超大单主导吸筹，价格与资金高度同步，未见派发信号。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:30:05"
+    },
+    {
+      "ts_code": "688256.SH",
+      "stock_name": "寒武纪",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:30:07"
+    },
+    {
+      "ts_code": "300024.SZ",
+      "stock_name": "机器人",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期初期，7日、3日、1日主力资金与股价形成强烈共振，超大单主导净流入，散户持续出局，筹码结构健康。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:30:40"
+    },
+    {
+      "ts_code": "002741.SZ",
+      "stock_name": "光华科技",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升中期，主力（超大单）7日/3日持续净流入主导行情，今日（1日）净流出为正常洗盘，未改变上升趋势。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:31:09"
+    },
+    {
+      "ts_code": "688729.SH",
+      "stock_name": "屹唐股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "拉升期加速启动，顶级机构（超大单）连续3日净流入主导格局，1日涨停放量确认趋势，筹码仍在主控手中。但大单同期反向流出，注意结构性分歧。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:31:42"
+    },
+    {
+      "ts_code": "600392.SH",
+      "stock_name": "盛和资源",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:31:43"
+    },
+    {
+      "ts_code": "600259.SH",
+      "stock_name": "中稀有色",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升中期，超大单主导7日净流入3.97亿，1日、3日、7日趋势共振强势，高置信度看多。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:32:10"
+    },
+    {
+      "ts_code": "600397.SH",
+      "stock_name": "江钨装备",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升阶段，主力资金（超大单+大单）7日净流入7.07亿，散户净流出7.07亿，筹码快速集中，趋势共振强烈。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:32:45"
+    },
+    {
+      "ts_code": "688598.SH",
+      "stock_name": "金博股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于主升浪拉升期，7日/3日/1日主力资金共振大幅流入，散户持续大幅流出，呈现典型的主力吸筹后快速拉升特征。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:33:06"
+    },
+    {
+      "ts_code": "600366.SH",
+      "stock_name": "宁波韵升",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升初期，主力资金连续抢筹，散户交出筹码，量价齐升，趋势共振强烈。",
+          "risk_level": "—"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:33:37"
+    }
+  ]
+}

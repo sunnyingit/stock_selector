@@ -1,0 +1,35 @@
+{
+  "ts_code": "600259.SH",
+  "stock_name": "中稀有色",
+  "generated_at": "2026-06-20T09:16:52.513780",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "中稀有色",
+    "ts_code": "600259.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "09:15:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 18,
+    "expired_news_count": 2,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": true
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 09:15:17",
+      "news_time_range": "Fri, 10 Ap 至 Wed, 27 Ma"
+    }
+  }
+}

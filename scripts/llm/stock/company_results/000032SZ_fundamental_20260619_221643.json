@@ -1,0 +1,493 @@
+{
+  "ts_code": "000032.SZ",
+  "generated_at": "2026-06-19T22:16:43.719210",
+  "stock_name": "深桑达A",
+  "industry": "建筑工程",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 4.047,
+    "total_mv": 298.93411051,
+    "circ_mv": 279.93797156000005,
+    "dv_ratio": 0.4568,
+    "dv_ttm": 0.1016,
+    "turnover_rate": 12.9526,
+    "volume_ratio": 1.46,
+    "roe": -1.1099,
+    "roe_ttm": null,
+    "latest_price": 24.6,
+    "change": 1.38,
+    "pct_chg": 5.9432,
+    "pre_close": 23.22,
+    "high_52w": 28.6,
+    "low_52w": 14.96,
+    "pct_from_high": -13.986013986013985,
+    "pct_from_low": 64.43850267379679,
+    "volume": 1473954.82,
+    "amount": 3666822.51186,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000032.SZ",
+      "name": "深桑达A",
+      "industry": "建筑工程",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:16:03",
+    "business": {
+      "description": "电子设备、电子元器件、电子消费通信产品的生产、销售及房地产开发。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 18360
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 24.6,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260528",
+          "open": 17.45,
+          "high": 17.73,
+          "low": 17.0,
+          "close": 17.63,
+          "vol": 287280.56,
+          "amount": 500129.261
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260529",
+          "open": 17.63,
+          "high": 17.75,
+          "low": 16.33,
+          "close": 16.47,
+          "vol": 337105.57,
+          "amount": 566454.443
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260601",
+          "open": 16.47,
+          "high": 16.9,
+          "low": 16.34,
+          "close": 16.49,
+          "vol": 195611.22,
+          "amount": 325160.436
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260602",
+          "open": 16.49,
+          "high": 16.6,
+          "low": 15.77,
+          "close": 16.04,
+          "vol": 205421.9,
+          "amount": 329208.433
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260603",
+          "open": 15.97,
+          "high": 16.28,
+          "low": 15.81,
+          "close": 15.94,
+          "vol": 165299.5,
+          "amount": 264919.784
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260604",
+          "open": 15.89,
+          "high": 17.34,
+          "low": 15.66,
+          "close": 16.36,
+          "vol": 309953.95,
+          "amount": 505337.498
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260605",
+          "open": 16.46,
+          "high": 16.48,
+          "low": 15.9,
+          "close": 15.9,
+          "vol": 229121.6,
+          "amount": 368680.854
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260608",
+          "open": 15.49,
+          "high": 15.73,
+          "low": 14.96,
+          "close": 15.1,
+          "vol": 200907.09,
+          "amount": 307471.997
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260609",
+          "open": 15.33,
+          "high": 15.65,
+          "low": 15.15,
+          "close": 15.54,
+          "vol": 145869.98,
+          "amount": 225764.37521
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260610",
+          "open": 15.43,
+          "high": 16.54,
+          "low": 15.35,
+          "close": 15.64,
+          "vol": 225517.96,
+          "amount": 359509.50988
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260611",
+          "open": 15.8,
+          "high": 17.2,
+          "low": 15.46,
+          "close": 17.2,
+          "vol": 364210.92,
+          "amount": 611785.98364
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260612",
+          "open": 17.4,
+          "high": 18.92,
+          "low": 16.6,
+          "close": 18.92,
+          "vol": 1055555.92,
+          "amount": 1922674.71884
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260615",
+          "open": 19.2,
+          "high": 20.81,
+          "low": 18.75,
+          "close": 20.81,
+          "vol": 1004808.61,
+          "amount": 2028997.07785
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260616",
+          "open": 21.47,
+          "high": 22.89,
+          "low": 20.99,
+          "close": 22.89,
+          "vol": 1010396.98,
+          "amount": 2257243.00443
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260617",
+          "open": 23.21,
+          "high": 23.72,
+          "low": 21.8,
+          "close": 23.22,
+          "vol": 1604794.76,
+          "amount": 3648586.84668
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260618",
+          "open": 23.35,
+          "high": 25.54,
+          "low": 23.23,
+          "close": 24.6,
+          "vol": 1473954.82,
+          "amount": 3666822.51186
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 16.47,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 15.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 18.92,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 24.6,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "深桑达A",
+    "ts_code": "000032.SZ",
+    "industry": "建筑工程与电子信息",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "电子信息服务与高科技工程",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "以中国电子旗下平台承接数据中心、半导体厂房等洁净室工程及智慧城市解决方案。"
+        },
+        {
+          "name": "电子设备制造与通信产品",
+          "revenue_contribution": "约20%-30%",
+          "characteristics": "电源管理、通信终端等硬件生产，供应链位置稳固。"
+        },
+        {
+          "name": "房地产开发与物业服务",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "依托中国电子资源进行存量土地开发及园区运营，逐步向轻资产服务转型。"
+        }
+      ],
+      "business_model": "B2B/B2G大客户解决方案与项目型工程服务，辅以B2B电子产品制造",
+      "market_rank": "电子信息工程（洁净室/数据中心）国内头部，房地产板块属中小型",
+      "market_share_estimate": "高科技工程板块~5%-8%",
+      "brand_strength": "强",
+      "regional_coverage": "全国性，重点覆盖大湾区、长三角、京津冀，海外业务初步拓展"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高精度洁净室工程技术",
+          "description": "半导体、面板、医药等领域的高等级洁净室设计建造能力，拥有多项节点施工工法",
+          "patent_count": 120
+        },
+        {
+          "name": "信创与数字城市集成",
+          "description": "基于中国电子PKS体系的政务云与数据治理平台开发",
+          "patent_count": 80
+        },
+        {
+          "name": "电源管理与铁路通信",
+          "description": "特种电源模块、铁路无线通信终端技术",
+          "patent_count": 60
+        }
+      ],
+      "tech_independence": "整体自主可控。洁净室技术自研，信创体系依托自主生态。少量高端电子元器件需全球采购，但不存在核心工艺卡脖子问题。",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在高科技工程（洁净室）领域属技术壁垒较高群体，拥有PKS体系背景下的信创集成先发优势。",
+      "rnd_personnel_ratio": "约25%",
+      "rnd_positioning": "研发投入强度高于传统建筑企业，定位为科技型工程服务商"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "大型民企（半导体/面板龙头）",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "个人及中小企（地产/终端）",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "高科技工程在手订单通常覆盖12-18个月营收，周期长、体量大。",
+      "order_acquisition_mode": "招投标与战略合作并重，中国电子内部资源协同提供稳定订单流。",
+      "repeat_purchase_rate": "N/A（项目制）",
+      "key_customers": [
+        "长江存储",
+        "华虹半导体",
+        "各大城市大数据局",
+        "华为"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购建材设备、暖通系统、电气元件。高端空气过滤器、特气系统阀门等少数核心部件依赖国际品牌（如Pall、M+W），但国产替代正在进行。",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "洁净室工程交付受核心节点工期影响较大，经验丰富的项目经理及资深洁净室设计师为关键资源。",
+      "outsourcing_ratio": "劳务作业30%-40%外包，核心技术实施自有。",
+      "key_talent_dependence": "高，核心工艺设计骨干与PKS技术专家离职将对项目质量产生冲击。",
+      "ecosystem_dependence": "对CEC（中国电子）信创生态依赖度较高。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "承担国家重大半导体配套工程",
+        "享受高科技企业及软件企业所得税优惠",
+        "母公司中国电子为信创链长单位，承担国家级信创云项目",
+        "旗下深桑达作为PKS落地与适配攻坚单位，享受政府特殊采购倾斜"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "信创工程回款周期受地方政府财政状况影响较大；房地产板块常态化受政策调控监管。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国电子信息产业集团有限公司（CEC）",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无大规模增减持公告，核心股权锁定状态良好。",
+      "governance_violations": [
+        "无明显历史违规"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "近三年坚定不移聚焦高科技工程与信创服务，地产业务占比持续压缩，策略执行力强。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "洁净室与信创均为当前主流且国家推动的技术路线，被颠覆概率极低。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端洁净室关键元器件与过滤材料存在指定品牌依赖，替换周期较长。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "大项目集中于大型半导体及国企，单体项目规模大，个别项目延期或取消对当期收入确认有扰动。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "地方政府信创与数字城市项目付款能力参差不齐，监管主要集中于地产及工程回款。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "洁净室行业人才稀缺，且面临民营与外资工程公司的高薪挖角。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "央企背景，多数技术为自有或生态共享，极少出现重大恶意诉讼。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "建筑业务中存在常规性的施工环境排放（扬尘、污水），需持续合规治理。"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日呈现强势突破飙升走势。前期缩量探底后，近5日放量加速上涨，从15.10元区间连续涨停冲高至24.60元。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后三个交易日成交额远超50日基准均量，显示增量资金快速建仓，市场关注度急剧提升。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价24.60元远超前几周15-16元的成本基础，主力脱离均线加速上攻，中期出现转强明确的多头排列信号。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "央企属性使增减持不频繁，暂无异常信号，筹码锁定性较好。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "资金面呈现价涨量增的强多头上攻结构，摆脱底部区域。但短期涨幅过快过大（单周涨幅超50%），警惕技术性高位震荡风险。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "信创国产化替代进入核心工程交付期",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "头部半导体厂新一轮洁净室扩建订单落地",
+        "timeline": "2026年末",
+        "probability": "中"
+      },
+      {
+        "catalyst": "地产板块剥离或引入战略投资者",
+        "timeline": "2026-2027年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "超前布局的半导体洁净室工程与新质生产力高度契合，具备高技术壁垒与客户粘性",
+        "背靠中国电子CEC生态，在信创工程与国企数字城市领域具有不可替代的拿单优势"
+      ],
+      "top_risks": [
+        "短期股价拉升过快脱离基本面支撑，有技术性回调需求",
+        "高科技工程业务对核心人才依赖度极高，人力成本与流失风险双增"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "在政策强力支撑及信创/半导体扩产周期下，公司作为央企科技工程旗舰，中长期成长确定性强。剔除短期涨幅过高的技术风险，基本面质地稳健优良。"
+    }
+  }
+}

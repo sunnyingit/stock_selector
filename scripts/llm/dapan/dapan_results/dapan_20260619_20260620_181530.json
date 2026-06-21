@@ -1,0 +1,289 @@
+{
+  "trade_date": "20260619",
+  "generated_at": "2026-06-20T18:15:30.718035",
+  "analysis": "【A股大盘资金日报】20260619\n\n━━ 核心结论 ━━\n外资强势涌入与内资缩量博弈形成背离，市场呈现“外热内冷”的存量分歧格局。\n\n━━ 北向资金 ━━  [20260618]\n信号：偏多\n当日净流入：42.93亿（沪股通20.23亿 + 深股通22.70亿）\n近期趋势：近20日净流入20天（满分），5日均值41.96亿 vs 20日均值39.39亿（加速流入）\n\n━━ 两融余额 ━━  [20260617]\n信号：中性偏多\n融资余额：2.92万亿，当日净加仓280.85亿\n趋势：5日均值2.874万亿 vs 20日均值2.878万亿（近乎持平，略有抬头）\n\n━━ 量能 ━━  [20260618]\n信号：萎缩\n沪深合计：3310.09亿，量比1.05（与5日均量持平）\n量价配合：放量下跌（做空信号，卖压较重），近5日趋势：量能温和扩张但绝对值偏低\n\n━━ 指数位置 ━━  [20260618]\n上证收盘：4090.48点，站上 MA5（4083.69点）和 MA20（4067.11点）\n5日涨幅：1.46%，20日涨幅：-0.55%（短线反弹，中线承压）\n\n━━ 产业资本 ━━  [近7日/30日]\n信号：数据缺失\n近7日：增持0笔 vs 减持0笔（数据抓取异常，不纳入评估）\n\n━━ 综合评分 ━━\n| 维度       | 信号     | 分数 | 权重  | 加权分 |\n|------------|----------|------|-------|--------|\n| 北向资金   | 偏多     | +2   | 36.84%| +0.737 |\n| 量能       | 中性偏空  | -1   | 26.32%| -0.263 |\n| 两融余额   | 中性偏多 | +1   | 21.05%| +0.211 |\n| 指数位置   | 中性     | 0    | 15.79%| 0.000  |\n| 产业资本   | 数据缺失 | -    | 剔除  | -      |\n| **合计**   |          |      | 100%  | **0.685** |\n\n综合倾向：中性偏多\n置信度：中\n置信度依据：核心维度信号清晰（北向强多、量能偏空），但成交额萎缩至三千亿级别与外资流入形成背离，叠加产业资本数据缺失，降低综合预判置信度。\n\n━━ 风险提示 ━━\n1. 量价背离风险：今日出现“放量下跌”，成交额放大至3300亿但指数收跌，为明确的短期做空信号，需警惕获利盘兑现。\n2. 存量博弈极限：连续多日3000亿级别成交量显示增量资金有限，若北向流入放缓，市场将失去主要买盘支撑。\n\n━━ 操作参考 ━━\n仓位建议：半仓（30-50%）\n关键观察指标：北向资金明日能否维持净流入（外资持续性）；实际成交额能否重回8000亿放量突破（内资跟进意愿）。",
+  "raw_context": {
+    "meta": {
+      "export_date": "20260619",
+      "lookback_days": 60,
+      "data_time": "2026-06-20 11:40:27",
+      "data_source": "Tushare Pro"
+    },
+    "data": {
+      "northbound": {
+        "latest": {
+          "trade_date": "20260618",
+          "hgt": "202318.27",
+          "sgt": "227025.29",
+          "ggt_ss": "31015.88",
+          "ggt_sz": "22976.09",
+          "north_money": 429343.56,
+          "south_money": "53991.97"
+        },
+        "summary": {
+          "mean_5d": 419628.08,
+          "mean_20d": 393934.55,
+          "sum_20d": 7878690.95,
+          "positive_days_20d": 20,
+          "max": 491027.71,
+          "min": 332577.01,
+          "sample_count": 21
+        }
+      },
+      "margin": {
+        "latest": {
+          "trade_date": "20260617",
+          "rzye_sh": "1488211916696.0",
+          "rqye_sh": "14288404012.0",
+          "rzrqye_sh": "1502500320708.0",
+          "rzmre_sh": "164063037807.0",
+          "rzche_sh": "149491425639.0",
+          "rqmcl_sh": "47524002.0",
+          "rzye_sz": "1433639152915.0",
+          "rqye_sz": "7631187003.0",
+          "rzrqye_sz": "1441270339918.0",
+          "rzmre_sz": "166476286758.0",
+          "rzche_sz": "152962347270.0",
+          "rqmcl_sz": "23358661.0",
+          "rzye": 2921851069611.0,
+          "rqye": 21919591015.0,
+          "rzrqye": 2943770660626.0
+        },
+        "summary": {
+          "mean_5d": 2874078969277.2,
+          "mean_20d": 2878205056195.85,
+          "max": 2921851069611.0,
+          "min": 2843413920944.0,
+          "sample_count": 21
+        }
+      },
+      "volume": {
+        "daily_detail": [
+          {
+            "trade_date": "20260522",
+            "close_sh": 4112.9,
+            "amount_total_yi": 2903.32,
+            "vol_ma5": null,
+            "vol_ma20": null,
+            "vol_ratio": null
+          },
+          {
+            "trade_date": "20260525",
+            "close_sh": 4152.57,
+            "amount_total_yi": 3205.73,
+            "vol_ma5": null,
+            "vol_ma20": null,
+            "vol_ratio": null
+          },
+          {
+            "trade_date": "20260526",
+            "close_sh": 4145.37,
+            "amount_total_yi": 3243.69,
+            "vol_ma5": 3157.61,
+            "vol_ma20": null,
+            "vol_ratio": 1.027
+          },
+          {
+            "trade_date": "20260527",
+            "close_sh": 4093.73,
+            "amount_total_yi": 3238.56,
+            "vol_ma5": 3214.58,
+            "vol_ma20": null,
+            "vol_ratio": 1.007
+          },
+          {
+            "trade_date": "20260528",
+            "close_sh": 4098.64,
+            "amount_total_yi": 2968.15,
+            "vol_ma5": 3111.89,
+            "vol_ma20": null,
+            "vol_ratio": 0.954
+          },
+          {
+            "trade_date": "20260529",
+            "close_sh": 4068.57,
+            "amount_total_yi": 3319.03,
+            "vol_ma5": 3195.03,
+            "vol_ma20": null,
+            "vol_ratio": 1.039
+          },
+          {
+            "trade_date": "20260601",
+            "close_sh": 4057.74,
+            "amount_total_yi": 2877.49,
+            "vol_ma5": 3129.39,
+            "vol_ma20": null,
+            "vol_ratio": 0.92
+          },
+          {
+            "trade_date": "20260602",
+            "close_sh": 4075.1,
+            "amount_total_yi": 2792.99,
+            "vol_ma5": 3039.25,
+            "vol_ma20": null,
+            "vol_ratio": 0.919
+          },
+          {
+            "trade_date": "20260603",
+            "close_sh": 4083.97,
+            "amount_total_yi": 3130.28,
+            "vol_ma5": 3017.59,
+            "vol_ma20": null,
+            "vol_ratio": 1.037
+          },
+          {
+            "trade_date": "20260604",
+            "close_sh": 4057.78,
+            "amount_total_yi": 2757.67,
+            "vol_ma5": 2975.49,
+            "vol_ma20": null,
+            "vol_ratio": 0.927
+          },
+          {
+            "trade_date": "20260605",
+            "close_sh": 4027.74,
+            "amount_total_yi": 3069.19,
+            "vol_ma5": 2925.52,
+            "vol_ma20": null,
+            "vol_ratio": 1.049
+          },
+          {
+            "trade_date": "20260608",
+            "close_sh": 3959.34,
+            "amount_total_yi": 2792.74,
+            "vol_ma5": 2908.57,
+            "vol_ma20": null,
+            "vol_ratio": 0.96
+          },
+          {
+            "trade_date": "20260609",
+            "close_sh": 4010.03,
+            "amount_total_yi": 2640.3,
+            "vol_ma5": 2878.03,
+            "vol_ma20": null,
+            "vol_ratio": 0.917
+          },
+          {
+            "trade_date": "20260610",
+            "close_sh": 3993.23,
+            "amount_total_yi": 2619.24,
+            "vol_ma5": 2775.83,
+            "vol_ma20": null,
+            "vol_ratio": 0.944
+          },
+          {
+            "trade_date": "20260611",
+            "close_sh": 3987.01,
+            "amount_total_yi": 2552.02,
+            "vol_ma5": 2734.7,
+            "vol_ma20": null,
+            "vol_ratio": 0.933
+          },
+          {
+            "trade_date": "20260612",
+            "close_sh": 4031.51,
+            "amount_total_yi": 3214.95,
+            "vol_ma5": 2763.85,
+            "vol_ma20": null,
+            "vol_ratio": 1.163
+          },
+          {
+            "trade_date": "20260615",
+            "close_sh": 4096.47,
+            "amount_total_yi": 3031.2,
+            "vol_ma5": 2811.54,
+            "vol_ma20": null,
+            "vol_ratio": 1.078
+          },
+          {
+            "trade_date": "20260616",
+            "close_sh": 4091.89,
+            "amount_total_yi": 3064.7,
+            "vol_ma5": 2896.42,
+            "vol_ma20": 2992.83,
+            "vol_ratio": 1.058
+          },
+          {
+            "trade_date": "20260617",
+            "close_sh": 4108.08,
+            "amount_total_yi": 3091.76,
+            "vol_ma5": 2990.93,
+            "vol_ma20": 2999.73,
+            "vol_ratio": 1.034
+          },
+          {
+            "trade_date": "20260618",
+            "close_sh": 4090.48,
+            "amount_total_yi": 3310.09,
+            "vol_ma5": 3142.54,
+            "vol_ma20": 2991.16,
+            "vol_ratio": 1.053
+          }
+        ],
+        "latest": {
+          "trade_date": "20260618",
+          "sh_close": 4090.48,
+          "amount_sh_yi": 1560.47,
+          "amount_sz_yi": 1749.62,
+          "amount_total_yi": 3310.09,
+          "vol_ratio": 1.053,
+          "vol_ma5_yi": 3142.54,
+          "vol_ma10_yi": 2938.62,
+          "vol_ma20_yi": 2991.16
+        },
+        "summary": {
+          "mean_5d_yi": 3142.54,
+          "mean_20d_yi": 2991.16,
+          "max_60d_yi": 3481.6,
+          "min_60d_yi": 2552.02,
+          "max_5d_yi": 3310.09,
+          "min_5d_yi": 3031.2,
+          "vol_5d_trend": "量能温和扩张",
+          "vol_signal": "明显萎缩（3310亿，市场冷淡）；量比1.05（与5日均量持平）",
+          "vol_price_match": "放量下跌（做空信号，卖压较重）",
+          "days_above_1w_yi": 0,
+          "sample_count": 22
+        }
+      },
+      "index": {
+        "latest": {
+          "trade_date": 20260618.0,
+          "close": 4090.48,
+          "open": 4094.23,
+          "high": 4117.45,
+          "low": 4080.29,
+          "close_ma5": 4083.69,
+          "close_ma20": 4067.11
+        },
+        "summary": {
+          "change_5d": 1.46,
+          "change_20d": -0.55,
+          "above_ma5": true,
+          "above_ma20": true,
+          "sample_count": 22
+        }
+      },
+      "insider": {
+        "last_7d": {
+          "buy": 0,
+          "sell": 0,
+          "total": 371,
+          "unique_values": [
+            "IN",
+            "DE"
+          ]
+        },
+        "last_30d": {
+          "buy": 0,
+          "sell": 0,
+          "total": 1228
+        }
+      },
+      "fund": {
+        "report_date": "20260331",
+        "stock_count": 1441,
+        "sample_count": 8000
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "ts_code": "688598.SH",
+  "generated_at": "2026-06-20T09:23:11.094549",
+  "stock_name": "金博股份",
+  "industry": "矿物制品",
+  "current_price": 59.75,
+  "raw_analysis_time": "2026-06-20 09:22:28",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 3.2135,
+    "total_mv": 124.02492724999999,
+    "circ_mv": 121.636421,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 14.9922,
+    "volume_ratio": 1.16,
+    "roe": -2.0199,
+    "roe_ttm": null,
+    "latest_price": 59.75,
+    "change": 9.96,
+    "pct_chg": 20.004,
+    "pre_close": 49.79,
+    "high_52w": 59.75,
+    "low_52w": 21.1,
+    "pct_from_high": 0.0,
+    "pct_from_low": 183.17535545023696,
+    "volume": 305204.37,
+    "amount": 1774749.784,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.11,
+      "operate_profit_yi": -0.75,
+      "net_profit_yi": -0.78,
+      "net_profit_parent_yi": -0.79,
+      "basic_eps": -0.38,
+      "diluted_eps": -0.38
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "金博股份",
+    "ts_code": "688598.SH",
+    "industry": "矿物制品（新材料）",
+    "analysis_date": "2026-06-20",
+    "current_price": 59.75,
+    "overall_rating": "强烈回避",
+    "confidence": 0.3,
+    "summary": "公司持续亏损，ROE为负，PB高达3.21倍严重偏离基本面；一季度营收低迷，业绩恶化，且财务数据不完整，利润质量无法评估，存在较大风险，建议回避。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PB",
+      "secondary_method": "PS",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "公司亏损，PE无意义"
+        },
+        {
+          "method": "PEG",
+          "reason": "公司无正利润，无法计算PEG"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺乏自由现金流数据且持续亏损，未来现金流高度不确定"
+        }
+      ],
+      "selection_rationale": "企业属新材料行业，具有周期成长特征，当前陷入亏损，盈利能力和现金流不稳定，适合以PB评估资产价值，PS辅助衡量营收规模。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "假设行业未显著复苏，全年营收约8~10亿元（仅一季度2.11亿参考），同比可能下滑。",
+      "net_profit_growth_assumption": "一季度净亏损0.79亿，考虑研发费用刚性及行业压力，预计全年归母净亏损约1.0~1.5亿元，无法给出正增长。",
+      "forecast_net_profit": -1.2,
+      "forecast_basis": "仅有一季度数据，无同比，假设亏损幅度与一季度年化大致相当，并考虑季节性因素略作压缩。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "无意义",
+        "historical_pe_range": "不适用",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "公司亏损，PE不适用。"
+      },
+      "pb_analysis": {
+        "current_pb": 3.2135,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 3.21倍对应ROE为-2.02%，净资产收益率为负，理论上PB应低于1倍；即使考虑新材料行业成长性，当前估值缺乏盈利支撑，偏高估。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "无正利润，无法计算。"
+      },
+      "dcf_logic": "缺乏自由现金流数据，且公司持续亏损，难以进行可靠DCF估值。",
+      "target_price_range": {
+        "low": 18.6,
+        "high": 37.2,
+        "basis": "按每股净资产约18.61元（由价格/PB反推），给予亏损的新材料企业PB 1.0~2.0倍，对应目标价18.6~37.2元。"
+      },
+      "safety_margin": "当前价格59.75元，较目标价上限37.2元溢价60.6%，安全边际极低。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收2.11亿元，绝对规模较小，缺乏同比数据，难以判断趋势。",
+        "net_profit": "归母净利润-0.79亿元，经营亏损明显。",
+        "gross_margin": "利润表未披露营业成本，无法计算毛利率。",
+        "cash_flow_quality": "无现金流量表，无法评估利润含金量。",
+        "roe_trend": "ROE为-2.02%，盈利持续为负。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "缺乏明细，无法判断。",
+      "cash_profit_ratio": "缺乏经营现金流数据，无法计算。",
+      "related_party_ratio": "无法评估。",
+      "revenue_recognition_risk": "无法评估。",
+      "quality_conclusion": "存疑，需关注（数据不全）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度研发费用0.44亿元，占营收20.8%，技术投入保持高位，长期可能构筑竞争壁垒。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用4396万元，营收2.11亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "2026年一季度营收2.11亿，归母净亏0.79亿，业绩大幅恶化。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "营收2.11亿，净利润-0.79亿"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE为负且PB高达3.21倍，资产回报能力极弱，估值泡沫明显。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PB 3.21，ROE -2.02%"
+      },
+      {
+        "rank": 3,
+        "signal": "财务报表数据缺失，无法评估现金流和资产负债状况，透明度低。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "无现金流量表及资产负债表"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发投入保持高位，但短期难以扭转亏损。",
+      "most_important_bear": "一季度营收低迷且持续亏损，基本面严重承压。",
+      "decisive_factor": "行业景气度能否回升并带动订单增长，是扭转亏损的关键，但当前无积极信号。"
+    },
+    "financial_quality_score": {
+      "score": 10,
+      "dimensions": {
+        "profitability": "0分：亏损，无盈利能力",
+        "growth": "0分：缺乏增长依据，营收规模小",
+        "cash_flow": "0分：无数据",
+        "balance_sheet": "10分：未发现明显资不抵债风险（仅从PB反推净资产尚在）"
+      },
+      "earnings_quality_adjustment": "数据缺失，无法调整，综合给予极低分。",
+      "conclusion": "财务质量极差，存在重大不确定性。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收",
+        "current_value": "2.11亿元（2026Q1）",
+        "threshold": "需环比增长30%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "归母净利润",
+        "current_value": "-0.79亿元",
+        "threshold": "需扭亏为盈",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "PB估值",
+        "current_value": "3.21倍",
+        "threshold": "合理区间1~2倍",
+        "direction": "不能继续高企，需业绩改善或估值下修",
+        "verify_timing": "年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "一季度营收2.11亿、净亏0.79亿，基本面恶化；PB 3.21倍对应ROE为负，安全边际极低。财务数据不完整，风险高企，建议卖出规避。",
+      "position_advice": "不持有，若持有应逐步减仓。",
+      "stop_loss": "若下季度营收继续萎缩或亏损扩大，须果断离场；业绩若未能明显改善，估值将面临进一步下修压力。"
+    },
+    "risk_disclaimer": "本分析基于有限的2026年一季报利润表及市场估值数据，缺少完整三张表及历史对比，可能存在偏差。市场有风险，不构成投资建议。"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "ts_code": "301316.SZ",
+  "generated_at": "2026-06-20T10:43:24.702598",
+  "stock_name": "慧博云通",
+  "industry": "软件服务",
+  "ai_analysis": {
+    "stock_code": "301316.SZ",
+    "stock_name": "慧博云通",
+    "industry": "软件服务",
+    "sub_sector": "IT服务/人工智能数据服务",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "IT服务（含AI数据服务、软件外包）",
+      "us_search_scope": "美股IT服务及AI软件服务（Accenture/Cognizant/EPAM等）",
+      "mapping_gap": "直接可比美股（如ACN, CTSH）走势数据未提供；现以提供的AI产业链间接标NVDA、VRT作为参考，但映射强度显著弱于直接同业对标。TSLA已被强制排除。",
+      "excluded_stocks": [
+        "TSLA",
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 1,
+        "relationship_detail": "特斯拉为电动车制造商，与慧博云通所处软件服务行业无业务关联，仅因市场热钱流动可能带来短暂情绪波动，不符合行业逻辑映射。",
+        "invalid_mapping": true
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "英伟达为AI算力核心芯片龙头，慧博云通提供AI数据标注、模型训练等IT服务，处于AI产业链下游应用层。英伟达走势影响AI板块整体估值情绪，进而传导至A股AI服务类公司，但无直接业务或客户关系。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "间接映射",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv为数据中心关键基础设施供应商（电源/热管理），其走势反映全球AI数据中心资本开支景气度。资本开支扩张最终传导至下游AI应用与软件服务需求，慧博云通作为AI服务提供商间接受益，但传导链条较长。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先跌后涨再回落，振幅约4.4%，整体波动温和",
+        "underlying_driver": "AI芯片需求预期小幅修正，市场对近期财报季AI支出持谨慎乐观态度，无重大利好或利空",
+        "transmission_path": "AI芯片龙头走势→全球AI板块估值情绪→A股AI服务/软件外包公司投机情绪，慧博云通作为创业板AI概念股，短线受情绪驱动",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA累计仅微跌-0.23%，对AI服务板块不构成方向性指引，情绪传导中性"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上涨后小幅回调，累计正收益，走势相对稳健",
+        "underlying_driver": "数据中心基础设施资本开支持续增长预期，Vertiv作为关键供应商受益，反映AI算力建设景气度",
+        "transmission_path": "数据中心资本开支→AI算力基础设施景气→下游AI应用落地预期提升→慧博云通所从事的AI数据服务需求预期改善，属于中长期预期传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT正收益传递算力建设景气信号，对AI服务类标的形成局部正向预期"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "大幅震荡，涨跌交替",
+        "underlying_driver": "市场对销量与竞争格局的博弈，与软件服务无关联",
+        "transmission_path": "无行业逻辑传导，仅可能通过纳斯达克整体情绪轻微影响，但影响可忽略",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "特斯拉走势与慧博云通业务无联动，已强制排除"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "VRT（数据中心景气度指标）",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "慧博云通2026Q1营收仅6.15亿、净利766万，体量小、盈利能力薄弱，缺乏内生增长强力驱动；AI服务业务尚处发展初期，业绩确定性低，股价易受外部情绪左右",
+      "offsetting_factor": "内资主导的AI主题炒作可能短暂脱离美股；A股创业板散户化特征带来脉冲式波动"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "Vertiv季度订单数据发布",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若订单超预期将强化AI算力资本开支逻辑，有利慧博云通等AI服务股情绪；低于预期则反向施压",
+        "action_signal": "关注VRT财报前市场预热，A股AI服务板块若提前拉升可考虑减仓回避不及预期风险"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若NVDA跌破前低370美元引发AI板块系统性回调，慧博云通将面临情绪杀跌",
+        "trigger_level": "NVDA收盘价 < 370",
+        "suggested_action": "若触发，慧博云通持仓应无条件减仓或清仓，等待情绪企稳"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内AI数据服务外包行业壁垒低，竞争激烈，公司利润率可能进一步压缩",
+        "trigger_level": "单季净利率跌破1%",
+        "suggested_action": "持续跟踪财报，净利率恶化则需重新评估中长期持有逻辑"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "仅有的间接映射VRT提供微弱正向，但NVDA中性且直接对标缺失，美股情绪无法形成明确方向。同时，慧博云通自身基本面薄弱，难以走出独立行情，短期大概率跟随创业板AI板块波动，缺乏高确信度交易机会。",
+      "entry_signal": "无明确介入信号；若VRT连续走强+国内AI政策催化共振，可小仓位试探",
+      "exit_signal": "NVDA跌破380或VRT跌破120，或A股AI板块整体退潮",
+      "key_watch_level": "慧博云通股价放量突破近期平台则需重新评估（例如突破20日高点）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射信号混杂（VRT偏正、NVDA中性），且核心直接映射缺失，慧博云通自身业绩不足以支撑独立行情，风险收益比不佳，宜等待更明确的行业催化",
+      "position_advice": "当前持仓建议控制在5%以内或空仓，仓位较重者应借反弹降低至观察仓",
+      "stop_loss_signal": "若建仓，慧博云通跌破本轮AI情绪反弹启动点（例如前低附近）或NVDA逼近370美元，即无条件止损",
+      "take_profit_signal": "短期若受情绪推动上涨10-15%且无量能配合，即应止盈"
+    }
+  }
+}

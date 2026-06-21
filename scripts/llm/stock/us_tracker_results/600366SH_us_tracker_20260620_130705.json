@@ -1,0 +1,140 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-20T13:07:05.667526",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "ai_analysis": {
+    "stock_code": "600366.SH",
+    "stock_name": "宁波韵升",
+    "industry": "矿物制品",
+    "sub_sector": "稀土永磁材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土永磁材料",
+      "us_search_scope": "美股市场中稀土开采、稀土加工、稀土战略金属ETF等与钕铁硼永磁产业链直接相关的标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "mapping_type": "供应商",
+        "mapping_strength": 8,
+        "relationship_detail": "MP Materials是美国最大的稀土氧化物生产商，掌握Mountain Pass矿，直接为全球钕铁硼永磁企业提供镨钕等关键原料。宁波韵升作为钕铁硼磁材制造商，其原材料稀土金属的价格与MP的产品挂钩，MP的业绩和股价波动直接反映稀土上游供需，进而传导至宁波韵升的成本端和库存价值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "LYSDY",
+        "us_name": "Lynas Rare Earths Ltd. (ADR)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Lynas是除中国外全球最大的稀土生产商，在澳大利亚开采、马来西亚加工，产品覆盖整个稀土价值链。其经营状况和股价既是全球稀土行业景气度的风向标，也通过国际稀土定价间接影响宁波韵升的出口竞争力和原材料成本。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 3,
+        "relationship_detail": "REMX跟踪全球稀土和战略金属企业，包含MP、Lynas等，反映整体板块情绪。其走势可辅助判断海外资金对稀土资产的配置意愿，对宁波韵升产生一定的情绪映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "recent_3d_change_pct": -0.52,
+        "recent_3d_volatility": "窄幅震荡，先跌后涨再回落，日内波动温和",
+        "underlying_driver": "稀土氧化物价格（尤其是氧化镨钕）近期横盘整理，市场等待二季度新能源汽车订单数据；同时美国国防部对稀土供应链的补贴政策预期波动。",
+        "transmission_path": "MP股价变化隐含稀土价格预期。若MP走弱，意味着海外稀土原料需求疲软或价格下行，将直接降低宁波韵升的原材料成本，短期利好利润，但可能暗示下游需求不振；若MP走强，反映原料涨价预期，将推高成本，但对高端磁材企业可能也意味着需求旺盛。当前MP微跌，对宁波韵升影响中性。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "MP小幅下跌对应稀土价格稳定偏弱，对宁波韵升成本端略偏正面，但因波动不大，影响有限。"
+      },
+      {
+        "us_code": "LYSDY",
+        "us_name": "Lynas Rare Earths Ltd.",
+        "recent_3d_change_pct": 0.23,
+        "recent_3d_volatility": "小幅上涨，波动极窄",
+        "underlying_driver": "Lynas马来西亚工厂获得运营许可延期，市场情绪偏积极；同时公司宣布扩大镨钕产能计划。",
+        "transmission_path": "Lynas作为海外产能代表，其扩张计划将增加全球轻稀土供应，中长期对稀土价格形成压力，但短期产能释放有限。对宁波韵升意味着未来竞争格局可能变化，但当前对成本端影响较小。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Lynas股价微涨，反映海外供给端温和扩张，对稀土永磁行业整体中性，不构成显著利空。"
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "recent_3d_change_pct": -0.31,
+        "recent_3d_volatility": "跟随成分股窄幅波动，无异常放量",
+        "underlying_driver": "行业ETF整体跟随MP和Lynas等权重股，没有新的行业催化事件。",
+        "transmission_path": "REMX微跌进一步确认海外资金对稀土板块短期缺乏方向性偏好，不会引发北向资金对稀土磁材股的集中进出。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "纯粹的情绪指标，无独立驱动逻辑，影响微弱。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "MP",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宁波韵升2026年一季度营收14.98亿元、净利润1.17亿元，均实现同比增长，显示下游新能源汽车、风电等永磁需求旺盛，公司订单饱满且可能受益于稀土价格低位锁价，自身业绩支撑强。",
+      "offsetting_factor": "公司为A股稀土永磁龙头，订单以内需为主，政策受益于国内新能源产业链，与海外稀土矿商股价的关联度有限；同时一季度业绩增长已在股价中部分消化，内资主导定价权较强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials Q1 2026 财报发布",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若财报显示稀土销量和价格超预期，将提振全球稀土价格预期，对宁波韵升成本端形成压力（负面），但也可能带动板块情绪（正面），综合影响偏中性至小幅正面；若不及预期，则有利于成本端。",
+        "action_signal": "关注MP财报后氧化镨钕价格走势，若现货价格跳涨3%以上，宁波韵升短期可能承压，可考虑高抛低吸。"
+      },
+      {
+        "us_code": "LYSDY",
+        "event": "Lynas 2026年产能扩张进展更新",
+        "expected_date": "2026-06-30",
+        "potential_impact": "若扩产计划确定性提高，市场对中长期稀土供给过剩担忧加剧，可能抑制稀土永磁板块估值。",
+        "action_signal": "若LYSDY单日涨超5%伴随放量，需警惕供给端逻辑对板块的压制，宁波韵升持仓可适当减配。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "氧化镨钕价格超预期下跌（如跌破40万元/吨），将冲击公司库存价值和产品售价，尽管成本同步下降，但高成本库存减值风险上升。",
+        "trigger_level": "氧化镨钕现货价跌破42万元/吨并持续一周",
+        "suggested_action": "若触发，应减仓宁波韵升，规避库存跌价损失预期。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若MP股价短期内暴跌超10%，可能引发全球稀土资产恐慌性抛售，联动情绪传导至A股稀土板块。",
+        "trigger_level": "MP单周跌幅超10%或跌破25美元",
+        "suggested_action": "MP破位下跌时，宁波韵升应至少降低一半仓位，等待情绪释放。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股稀土上游标的近期窄幅波动，对宁波韵升无显著方向性指引；公司自身一季报业绩增长强劲，下游需求扎实，具备独立行情基础。当前海外情绪中性叠加内资主导，适合以自身基本面为主积极布局。",
+      "entry_signal": "宁波韵升股价回踩20日均线且成交量萎缩至地量，同时氧化镨钕价格企稳在45万元/吨上方。",
+      "exit_signal": "公司股价跌破60日均线或氧化镨钕价格跌破42万元/吨关键位。",
+      "key_watch_level": "宁波韵升股价关键支撑位为前低平台；MP股价关注30美元关口；氧化镨钕关注45万元/吨。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射标的整体中性，未构成下行压力；公司一季度业绩验证成长逻辑，稀土价格处于合理区间，当前是逢低加仓窗口。",
+      "position_advice": "总仓位可提升至7成，分批在均线支撑位介入。",
+      "stop_loss_signal": "若MP股价单日暴跌超8%或氧化镨钕价格单日下跌超3%，需无条件止损减仓至半仓。",
+      "take_profit_signal": "宁波韵升股价突破前高且放量，可逐步止盈2成仓位，留底仓跟随趋势。"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "ts_code": "002407.SZ",
+  "generated_at": "2026-06-20T16:56:09.865071",
+  "stock_name": "多氟多",
+  "industry": "化工原料",
+  "ai_analysis": {
+    "stock_code": "002407.SZ",
+    "stock_name": "多氟多",
+    "industry": "化工原料",
+    "sub_sector": "锂电池电解液材料（六氟磷酸锂）/氟化工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "锂电池电解液材料（六氟磷酸锂）/氟化工",
+      "us_search_scope": "美股锂电池上游材料（锂化学品）、锂电池/电动车产业链ETF、氟化工相关（重点关注电解液原料供应链）",
+      "mapping_gap": "美股无纯粹的六氟磷酸锂或电解液单独上市公司，最接近的替代为全球锂化学品龙头Albemarle（ALB）及锂电池ETF（LIT），它们通过锂价和行业景气度间接影响六氟磷酸锂定价与需求预期。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ALB",
+        "us_name": "Albemarle Corp",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "Albemarle是全球最大的锂化学品生产商，其股价与锂盐价格高度正相关。多氟多的六氟磷酸锂以锂盐为核心原料，锂价波动直接传导至六氟磷酸锂成本与售价，进而影响多氟多利润。ALB为锂电上游材料风向标，映射行业景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "LIT",
+        "us_name": "Global X Lithium & Battery Tech ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 3,
+        "relationship_detail": "LIT覆盖全球锂电池产业链龙头，其走势反映资金对锂电板块的整体情绪。多氟多作为六氟磷酸锂主供应商，处于该产业链核心环节，板块情绪波动会通过估值联动影响A股表现。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ALB",
+        "us_name": "Albemarle Corp",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "窄幅震荡，累计跌幅0.8%，波动温和",
+        "underlying_driver": "锂价在需求淡季出现小幅回调，加上ALB最新季度产量指引略低于市场乐观预期，拖累股价。",
+        "transmission_path": "ALB下跌→锂盐价格预期转弱→六氟磷酸锂成本支撑下移，同时下游电池厂可能推迟高价库存采购→多氟多产品售价及利润空间承压。情绪上，锂电材料板块估值联动走弱。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "锂价下跌对多氟多毛利率形成一定挤压，但多氟多自供部分氢氟酸可部分对冲成本，影响幅度中等。"
+      },
+      {
+        "us_code": "LIT",
+        "us_name": "Global X Lithium & Battery Tech ETF",
+        "recent_3d_change_pct": 0.3,
+        "recent_3d_volatility": "微幅上涨，盘整状态",
+        "underlying_driver": "ETF整体持稳，因部分锂矿股微跌但电池制造环节个股小幅上涨，多空平衡。",
+        "transmission_path": "LIT微涨显示锂电板块情绪未明显恶化，但缺乏方向。对多氟多的传导以中性偏稳为主，不足以抵消ALB的负面信号。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "ETF小幅波动，对A股情绪指引有限，无法形成明确多空方向。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.4,
+      "confidence": "中",
+      "key_driver_us": "ALB",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "多氟多最新季度营收32.16亿、净利润3.76亿，显示成长仍在。公司是六氟磷酸锂国内龙头，具备一定规模优势和氢氟酸自给能力，可对冲部分成本压力。但行业整体估值仍受锂电板块情绪主导，独立行情能力中等。",
+      "offsetting_factor": "内资对锂电材料龙头的配置需求可能对冲部分外资情绪流出；国内电解液需求旺季临近或带来基本面支撑。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ALB",
+        "event": "Albemarle下季度锂矿合同价谈判结果",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若锂价企稳反弹，多氟多成本端将获得支撑，股价有望跟随板块修复（正向+3~5%）；若继续下行，则加大A股调整压力。",
+        "action_signal": "关注ALB股价能否在现价企稳，若再跌超3%需警惕A股跟跌。"
+      },
+      {
+        "us_code": "LIT",
+        "event": "美国新能源车补贴政策投票",
+        "expected_date": "2026-05-20",
+        "potential_impact": "政策加码将提振整个锂电池板块，LIT若短线跳涨2%以上，多氟多A股可能次日高开。",
+        "action_signal": "留意政策落地后LIT当晚走势，作为短线介入参考。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "锂价超预期下跌，导致六氟磷酸锂价格战加剧，多氟多毛利率超预期收窄。",
+        "trigger_level": "ALB股价跌破前低120美元（当前约125美元）",
+        "suggested_action": "若ALB有效跌破120美元，对应锂价进一步下台阶，A股应果断减仓至低配。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美股系统性地回调拖累ALB及LIT均大幅下跌，A股锂电板块受情绪冲击。",
+        "trigger_level": "ALB单日跌幅超5%且LIT跌幅超3%",
+        "suggested_action": "出现该组合信号，次日A股开盘若低开可暂观望，尾盘若无法回升则减仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股锂化学品龙头ALB近期走弱，显示锂价预期边际转差，对多氟多形成成本与情绪双压制；但LIT尚且稳定，且多氟多自身业绩未恶化，未到清仓时点。综合考虑，美股映射偏空但幅度有限，A股尚无独立上攻动能，应等待更明确信号。",
+      "entry_signal": "ALB连续两日企稳且LIT站上5日均线，同时A股大盘与锂电板块情绪回暖，可试探性介入。",
+      "exit_signal": "ALB单日放量下跌超过4%，或六氟磷酸锂现货周报价持续下调，考虑退场。",
+      "key_watch_level": "关注ALB股价125美元支撑及LIT的50美元关口。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏负面但未成强趋势，多氟多自身基本面对冲能力中等，不宜追涨或杀跌，等待锂价预期明朗。",
+      "position_advice": "维持现有仓位3-4成，暂不加仓不减仓。",
+      "stop_loss_signal": "ALB跌破120美元，或多氟多A股放量跌破年线（假设为22元），执行止损。",
+      "take_profit_signal": "若ALB反弹至130美元以上且锂价指数反弹3%，考虑分批止盈部分仓位。"
+    }
+  }
+}

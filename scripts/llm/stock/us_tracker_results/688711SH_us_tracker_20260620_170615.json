@@ -1,0 +1,102 @@
+{
+  "ts_code": "688711.SH",
+  "generated_at": "2026-06-20T17:06:15.077645",
+  "stock_name": "宏微科技",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688711.SH",
+    "stock_name": "宏微科技",
+    "industry": "半导体",
+    "sub_sector": "功率半导体（IGBT/SiC）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "功率半导体（IGBT/SiC器件与模块）",
+      "us_search_scope": "美股半导体-功率器件（IGBT/SiC）制造商及其核心下游应用基础设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA —— 电动汽车整车厂，不直接映射功率半导体细分赛道，属终端应用而非产业链同环节",
+        "NVDA —— GPU/AI加速器厂商，工艺与功率半导体有本质差异，无直接行业关联"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "下游应用/基础设施需求",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv提供关键电源管理、热管理及基础设施解决方案，服务于数据中心、工业、通信等领域，是IGBT/SiC功率器件的重要下游应用场景。其订单与营收趋势反映终端资本开支强度，对宏微科技等功率器件供应商形成需求预期传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ON",
+        "us_name": "ON Semiconductor",
+        "mapping_type": "行业龙头/技术对标",
+        "mapping_strength": 9,
+        "relationship_detail": "安森美是全球功率半导体龙头，产品覆盖IGBT、SiC MOSFET等，与宏微科技处于同一细分赛道，其股价走势与估值水平对全球功率半导体板块情绪有直接映射效果。因缺乏2026年5月8-10日实际行情数据，暂不纳入本次定量分析，仅作为核心情绪标尺。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先震荡上行后小幅回落，5月9日涨幅2.51%后5月10日回吐1.28%，振幅温和",
+        "underlying_driver": "AI数据中心资本开支高景气延续，工业自动化需求稳健，市场对电源及热管理基础设施的持续投入预期支撑股价，短期回调属正常获利盘消化",
+        "transmission_path": "VRT作为功率器件下游基础设施服务商，其订单与出货增长意味着对IGBT、SiC功率模块的采购需求增加，通过供应链传导至宏微科技等器件供应商，影响未来季度营收展望及行业估值情绪",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT三日累计上涨1.72%，释放下游需求积极信号，有利于提升A股功率半导体板块的风险偏好，但传导存在滞后且A股有自身独立驱动因素，因此影响幅度中等"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026年一季度净利润同比增长90.91%，营收稳步增长，显示公司处于高速放量期，新能源车、工控国产替代需求强劲，业绩支撑坚实",
+      "offsett_factor": "内资主导交易、国内新能源政策独立、公司客户以国内市场为主，美股情绪冲击易被自身业绩高增对冲"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "下一季度订单或收入指引更新",
+        "expected_date": "2026-07-25",
+        "potential_impact": "若指引超预期，将强化功率器件需求逻辑，对宏微科技构成正向催化，幅度中高",
+        "action_signal": "关注VRT季报前交易量及隐含波动率变化，若提前抢跑需警惕短期情绪透支"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT因宏观风险（利率、经济衰退担忧）出现连续大跌（单日跌幅>5%），可能引发全球工业板块估值收缩，间接拖累A股功率半导体情绪",
+        "trigger_level": "VRT跌破120美元",
+        "suggested_action": "若宏微科技同步放量跌破关键技术位，应降低仓位至半仓以下"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国际功率器件龙头（如英飞凌、安森美）加大中国市场投入，或价格战加剧，可能侵蚀宏微科技毛利率",
+        "trigger_level": "宏微科技单季毛利率环比下降超过3个百分点",
+        "suggested_action": "重新评估市场份额与成本控制能力，若趋势不可逆则清仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "下游基础设施需求指标VRT维持正增长，映射行业景气度未破；宏微科技自身业绩爆发，净利润增速超90%，具备穿越短期情绪扰动的能力；美股影响程度中等，A股独立性突出，宜积极把握主营增长主升浪。",
+      "entry_signal": "宏微科技缩量回踩20日均线不破，或发布重大客户订单公告时",
+      "exit_signal": "连续两个季度净利润增速下滑至30%以下，或VRT单周跌幅超8%同时宏微科技放量跌破60日均线",
+      "key_watch_level": "宏微科技股价50.00元（假设参考整数关）及VRT 125美元支撑位"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射情绪中性偏正，自身业绩高增长构成核心驱动力，短期波动提供低吸机会",
+      "position_advice": "可将总仓位提升至6-7成，剩余现金应对美股黑天鹅",
+      "stop_loss_signal": "宏微科技收盘价跌破前低支撑或VRT连续两日低于120美元",
+      "take_profit_signal": "动态止盈：下一期财报前若累计涨幅超40%，可分批兑现1/3仓位"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-06-19T23:16:41.274426",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002050.SZ",
+    "stock_name": "三花智控",
+    "industry": "家用电器",
+    "sub_sector": "制冷控制元器件及汽车热管理零部件",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "制冷控制元器件与汽车热管理",
+      "us_search_scope": "汽车热管理系统供应商、新能源车核心客户、数据中心热管理相关标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "特斯拉为三花智控汽车热管理业务核心客户，三花为其供应电子膨胀阀、水冷板等热泵关键部件。特斯拉车型销量及热管理方案迭代直接拉动三花订单与营收，两者存在强产业供需传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业下游/情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv是数据中心电源与热管理基础设施龙头，其三花智控可为其液冷系统提供微通道换热器等零部件。数据中心液冷概念热度会通过供应链预期间接影响三花估值，但直接业务敞口仍有限。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先涨后跌，振幅较大（5月9日涨3.03%，5月10日跌2.11%），成交量放大",
+        "underlying_driver": "北美超级工厂产能爬坡与FSD新版本预期推动短期反弹，但高位获利回吐与电动皮卡Cybertruck质量争议扰动情绪。",
+        "transmission_path": "特斯拉是三花汽车热管理核心客户，其股价和交付预期波动直接映射三花未来季度配套订单可见度。若特斯拉销量指引稳健，三花与特斯拉绑定的热泵模块出货确定性增高；若TSLA承压，市场对三花汽车板块增长预期将折价。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "近3日TSLA微跌且波动加剧，削弱短期情绪，但尚未形成趋势性下行，对三花形成温和压制。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步反弹，9日涨幅较大后10日小幅回落，整体温和走高",
+        "underlying_driver": "全球AI算力投资驱动数据中心液冷需求增长，Vertiv订单及业绩预期上修，带动股价强势。",
+        "transmission_path": "数据中心液冷概念升温使市场对三花微通道换热器及热管理零部件在该领域的潜在增长给予更高估值弹性，形成情绪映射与远期订单预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT走强可提供边际正面叙事，但三花当前数据中心业务占比小，映射偏概念，推动力有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收同比大增77.7%，表明在手订单充沛，但净利仅增长9.3%，原材料及运费挤压毛利，利润弹性不足；内资机构主导股价，具备一定脱离美股波动的能力。",
+      "offsetting_factor": "内资定价主导，汽车热管理订单以内销及欧洲客户为主，且国内以旧换新政策托底空调阀件需求，可部分对冲特斯拉单一客户波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年股东大会及Q2交付指引",
+        "expected_date": "2026-06-10",
+        "potential_impact": "若交付指引超预期，三花将获正向带动，幅度约2-4%；若低于预期，可能造成5%-8%回调。",
+        "action_signal": "密切关注特斯拉Q2交付预估及4680电池良率消息，作为三花短期加减仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若TSLA跌破关键支撑位370美元（即较5月10日再跌超7%），可能引发三花A股情绪化抛售。",
+        "trigger_level": "TSLA收盘价<370美元",
+        "suggested_action": "三花仓位缩减至半仓以下，并下移止损位至近期箱体下沿。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内外热管理企业扩产，可能导致三花单车配套价值量下降及份额稀释，若毛利率持续低于25%将压制估值。",
+        "trigger_level": "单季毛利率跌破25%",
+        "suggested_action": "降低中期配置权重，等待毛利率企稳信号再加仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "核心客户TSLA走势震荡未提供明确方向，VRT液冷概念仅提供弱支撑；三花自身收入高增但利润增速滞后，无法形成独立上攻动力。",
+      "entry_signal": "特斯拉股价放量站稳420美元或三花放量突破前期平台且净利润率改善迹象出现",
+      "exit_signal": "特斯拉跌破370美元或三花单日放量下跌超5%",
+      "key_watch_level": "三花智控A股关键支撑位于前低区域，重点关注特斯拉420美元压力位与370美元支撑"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射多空交织，自身利润弹性不足，等待更明确的订单盈利催化信号",
+      "position_advice": "维持现有仓位3-4成，不宜加仓",
+      "stop_loss_signal": "若三花日收盘跌破近期窄幅平台下沿（约21元附近，按历史区间估算）或TSLA单日跌幅超5%",
+      "take_profit_signal": "若TSLA突破420美元并连续3日站稳，则可加仓至5成以上；三花若因液冷概念急拉超8%可部分止盈"
+    }
+  }
+}

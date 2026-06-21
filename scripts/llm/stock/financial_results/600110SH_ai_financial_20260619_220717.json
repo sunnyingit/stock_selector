@@ -1,0 +1,196 @@
+{
+  "ts_code": "600110.SH",
+  "generated_at": "2026-06-19T22:07:17.663268",
+  "stock_name": "诺德股份",
+  "industry": "电气设备",
+  "current_price": 17.57,
+  "raw_analysis_time": "2026-06-19 22:06:46",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 5.4062,
+    "total_mv": 304.87128413,
+    "circ_mv": 304.87128413,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 28.4031,
+    "volume_ratio": 4.48,
+    "roe": 0.7113,
+    "roe_ttm": null,
+    "latest_price": 17.57,
+    "change": 0.35,
+    "pct_chg": 2.0325,
+    "pre_close": 17.22,
+    "high_52w": 18.42,
+    "low_52w": 3.23,
+    "pct_from_high": -4.614549402823026,
+    "pct_from_low": 443.9628482972136,
+    "volume": 4928456.25,
+    "amount": 8656454.158,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 25.43,
+      "operate_profit_yi": 0.51,
+      "net_profit_yi": 0.42,
+      "net_profit_parent_yi": 0.4,
+      "basic_eps": 0.0233,
+      "diluted_eps": 0.0233
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "诺德股份",
+    "ts_code": "600110.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-19",
+    "current_price": 17.57,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "一季报营收规模可观，但净利润微薄，当前估值已透支短期业绩，待后续财报验证盈利拐点。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~40倍（电气设备细分新材料）",
+        "historical_pe_range": "数据不足",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "基于年化净利润估算PE超90倍，远高于行业平均，即使考虑新材料成长溢价，当前估值缺乏安全边际。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.41,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达5.4倍，但ROE仅0.71%，净资产盈利能力极弱，市净率缺乏基本面支撑，存在估值回归风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "缺乏可比净利润增速数据，但以当前微利状态推算，PEG将远超合理水平，成长性溢价不足。"
+      },
+      "dcf_logic": "一季报利润表显示经营利润仅5146万元，自由现金流创造能力薄弱，且研发费用（8667万元）超净利润，DCF内在价值有限，难以支撑当前市值。",
+      "target_price_range": {
+        "low": 4.5,
+        "high": 8.0,
+        "basis": "基于企业处于周期底部，给予2~3倍PB（对应净资产收益率修复至5~8%），或按2025年预期净利润2~3亿元给予30~40倍PE，对应目标价区间。"
+      },
+      "safety_margin": "当前价格已远超目标价上限，安全边际严重不足，高换手率（28.4%）显示投机资金主导。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收25.43亿元，对于电气设备企业属中等规模，但同比/环比趋势缺失，无法判断增长动力。",
+        "net_profit": "归母净利润仅4009万元，净利率1.58%，利润极其微薄，盈利能力亟待改善。",
+        "gross_margin": "利润表未提供营业成本，无法计算毛利率，但经营利润比率极低（2.02%），暗示毛利率承压。",
+        "cash_flow_quality": "未提供现金流量表，无法判断利润含金量，若应收账款增加则利润质量堪忧。",
+        "roe_trend": "年化ROE仅0.71%，远低于资金成本，资本回报效率极低，不具备复利增长基础。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "一季度营收突破25亿元，若后续确认行业需求复苏，营收体量或成为盈利弹性的基础。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "总营收25.43亿元"
+      },
+      {
+        "signal": "研发费用8667万元，占营收3.4%，持续高研发投入可能为产品结构升级储备动能。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用86,672,725.57元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "一季度归母净利润仅4009万元，净利率1.58%，利润规模与市值（304.87亿）严重不匹配，估值泡沫显著。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "净利润40,089,718.43元，净利率1.58%"
+      },
+      {
+        "signal": "ROE仅0.71%，远低于电气设备行业平均水平（约8~12%），资产运营效率极差。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "ROE 0.7113%"
+      },
+      {
+        "signal": "52周股价从3.23元飙升至17.57元，涨幅超440%，短期换手率28.4%，投机过热，追高风险极大。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "52周低点3.23，换手率28.4%"
+      },
+      {
+        "signal": "年报与一季报同日披露，存在财务数据粉饰或延迟暴雷风险，需警惕后续补充披露的资产负债表质量。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "2025年报与2026一季报均在20260423披露"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 35,
+      "dimensions": {
+        "profitability": "盈利能力极弱（8分），净利率1.58%，ROE不足1%，盈利几乎可忽略。",
+        "growth": "成长性不明（12分），单季度营收规模尚可，但缺乏趋势数据，无法确认增长路径。",
+        "cash_flow": "现金流无法评估（5分），缺少现金流量表，利润含金量存疑。",
+        "balance_sheet": "资产负债表未知（10分），未提供资产负债表，无法判断杠杆与资产质量。"
+      },
+      "conclusion": "财务质量薄弱，盈利能力低下，信息不透明，在提供完整财务报表前难以吸引长线资金。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度净利润能否突破1亿元",
+        "current_value": "4009万元",
+        "threshold": "1亿元",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否回升至20%以上",
+        "current_value": "未知",
+        "threshold": "20%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流是否持续为正并超过净利润",
+        "current_value": "未知",
+        "threshold": "经营现金流>净利润",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前PE/PB估值极高，一季报盈利微薄，且关键财务数据缺失，股价处历史高位，追涨风险远大于机遇。建议等待后续财报确认利润拐点（如单季利润过亿、毛利率超20%）及估值回归后再评估。",
+      "position_advice": "已持仓者建议减仓至观察仓位（5%以内）；未持仓者坚决不追高。",
+      "stop_loss": "若下季度净利润仍低于5000万元或毛利率低于10%，应清仓离场；股价跌破15元也应止损。"
+    },
+    "risk_disclaimer": "本分析基于有限的2026年一季报数据，缺少资产负债表和现金流量表，财务全貌评估受限。市场存在不确定性，股价已大幅上涨，不构成投资建议，请投资者审慎决策。"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "300739.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260529",
+        "open": 38.45,
+        "high": 41.8,
+        "low": 33.41,
+        "close": 34.51,
+        "vol": 567167.6,
+        "amount": 2170421.941
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260601",
+        "open": 34.65,
+        "high": 35.57,
+        "low": 31.41,
+        "close": 31.6,
+        "vol": 428402.51,
+        "amount": 1416931.256
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260602",
+        "open": 31.58,
+        "high": 32.54,
+        "low": 30.5,
+        "close": 31.56,
+        "vol": 325815.44,
+        "amount": 1029072.044
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260603",
+        "open": 32.01,
+        "high": 32.43,
+        "low": 29.75,
+        "close": 30.33,
+        "vol": 366441.1,
+        "amount": 1147908.391
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260604",
+        "open": 29.8,
+        "high": 30.77,
+        "low": 29.3,
+        "close": 30.22,
+        "vol": 240611.34,
+        "amount": 723586.983
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260605",
+        "open": 29.3,
+        "high": 30.49,
+        "low": 28.29,
+        "close": 29.46,
+        "vol": 244240.14,
+        "amount": 719412.197
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260608",
+        "open": 27.94,
+        "high": 28.56,
+        "low": 26.94,
+        "close": 27.33,
+        "vol": 203574.36,
+        "amount": 565065.472
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260609",
+        "open": 27.82,
+        "high": 28.42,
+        "low": 27.32,
+        "close": 28.36,
+        "vol": 159450.97,
+        "amount": 446955.65285
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260610",
+        "open": 27.89,
+        "high": 28.15,
+        "low": 26.18,
+        "close": 26.71,
+        "vol": 176661.17,
+        "amount": 479184.79781
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260611",
+        "open": 26.32,
+        "high": 27.09,
+        "low": 26.1,
+        "close": 26.82,
+        "vol": 134118.16,
+        "amount": 357066.60173
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260612",
+        "open": 27.47,
+        "high": 30.41,
+        "low": 27.39,
+        "close": 27.91,
+        "vol": 305883.33,
+        "amount": 889694.06079
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260615",
+        "open": 28.48,
+        "high": 29.68,
+        "low": 28.08,
+        "close": 29.65,
+        "vol": 223560.27,
+        "amount": 655988.93216
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260616",
+        "open": 29.66,
+        "high": 30.6,
+        "low": 29.25,
+        "close": 30.51,
+        "vol": 275220.27,
+        "amount": 824130.07277
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260617",
+        "open": 30.0,
+        "high": 32.77,
+        "low": 29.9,
+        "close": 32.37,
+        "vol": 371289.78,
+        "amount": 1180305.92674
+      },
+      {
+        "ts_code": "300739.SZ",
+        "trade_date": "20260618",
+        "open": 32.3,
+        "high": 34.54,
+        "low": 31.45,
+        "close": 33.99,
+        "vol": 341814.33,
+        "amount": 1121073.84041
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 33.99
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 34.51,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 29.46,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 27.91,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 33.99,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "深圳明阳电路科技股份有限公司",
+      "main_business": "印制电路板(PCB)研发、生产和销售",
+      "business_scope": "一般经营项目：从事信息、通讯产品的技术开发。增加：货物及技术进出口。许可经营项目：生产经营层压多层线路板；增加：生产经营精密在线测量仪器；增加：生产经营柔性线路板。增加：载板、类载板、高密度互联积层板、高频高速板的设计、生产和销售。",
+      "introduction": "深圳明阳电路科技股份有限公司坐落于深圳市宝安区新桥街道上星第二工业区,其前身“深圳明阳电路科技有限公司”(简称“明阳有限公司”)成立于2001年7月,于2016年1月改制为股份有限公司。,公司主营业务为印制电路板(PCB)研发、生产和销售,拥有PCB全制程的生产能力,产品以小批量PCB为主。公司主要产品包括单/双面板和多层板,产品以定制化小批量刚性印制电路板为主。",
+      "employees": 2718
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 07:45:36"
+  }
+}

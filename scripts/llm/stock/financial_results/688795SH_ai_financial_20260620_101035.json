@@ -1,0 +1,250 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-20T10:10:35.255821",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "current_price": 669.0,
+  "raw_analysis_time": "2026-06-20 10:10:03",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 27.2971,
+    "total_mv": 3144.4886579999998,
+    "circ_mv": 202.208595,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.3166,
+    "volume_ratio": 1.55,
+    "roe": 0.2555,
+    "roe_ttm": null,
+    "latest_price": 669.0,
+    "change": 30.0,
+    "pct_chg": 4.6948,
+    "pre_close": 639.0,
+    "high_52w": 941.08,
+    "low_52w": 503.06,
+    "pct_from_high": -28.911463425001067,
+    "pct_from_low": 32.98612491551703,
+    "volume": 40250.18,
+    "amount": 2661487.575,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 7.38,
+      "operate_profit_yi": 0.31,
+      "net_profit_yi": 0.29,
+      "net_profit_parent_yi": 0.29,
+      "basic_eps": 0.06,
+      "diluted_eps": 0.06
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-27",
+        "days_from_end": 27
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-27",
+        "days_from_end": 117
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-11-14",
+        "days_from_end": 45
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-11-14",
+        "days_from_end": 137
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-09-05",
+        "days_from_end": 67
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "摩尔线程",
+    "ts_code": "688795.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 669.0,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "国产GPU龙头享受高估值溢价，但短期利润极薄，当前PE与PEG均处于极高区域；研发投入巨大导致经营性现金流承压，利润质量存疑，需等待营收规模拐点确认。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "当期盈利极低，PE倍数失真，无法反映真实估值水平"
+        },
+        {
+          "method": "PB",
+          "reason": "轻资产芯片设计公司，账面资产主要是现金与研发投入，PB参考意义有限"
+        },
+        {
+          "method": "股息率",
+          "reason": "公司处于高速成长期，未进行股利分配"
+        }
+      ],
+      "selection_rationale": "公司处于半导体-国产GPU赛道，营收增速极快但利润极薄，适用以成长性为核心的PEG框架，并辅以远期DCF推演终局价值。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026全年营收增速120%，基于Q1单季营收7.38亿，同比高增，且国产算力需求持续井喷，公司在手订单及客户导入加速。",
+      "net_profit_growth_assumption": "预计2026全年净利润增速200%，由低基数驱动，规模化效应初显，但研发费用率仍将维持高位（50%左右），限制利润弹性。",
+      "forecast_net_profit": 3.5,
+      "forecast_basis": "基于2025年报（含Q1-Q4）推算2025全年营收约15亿，净利润约1.1亿；2026Q1单季营收7.38亿呈现加速态势，假设季度环比温和增长，全年营收35亿，净利润率由5%渐进提升至10%，对应净利润3.5亿。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "120~180倍（基于预期增速）",
+        "historical_pe_range": "不适用（上市时间不足1年）",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "2026Q1净利仅2936万，年化不足1.2亿，对应PE超2600倍，静态PE完全失真，无法评判。"
+      },
+      "pb_analysis": {
+        "current_pb": 27.3,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达27.3倍，对应ROE 25.5%。虽然高ROE提供支撑，但需持续保持该水平才能消化当前溢价，一旦利润波动或行业景气下行，杀估值压力巨大。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 200.0,
+        "estimated_peg": 13.3,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于2026年预测净利润3.5亿，当前市值3144亿对应预测PE约900倍；即使净利润增速高达200%，PEG仍高达4.5。若按PEG=1的乐观基准反推，需给予30亿以上净利润，短期难以实现。"
+      },
+      "dcf_logic": "以高增长终局推演：假设2029年营收突破200亿，净利润率提升至25%，实现50亿净利润，给予成熟期PE 30倍，终值1500亿；按15%折现率折现至2026年，合理估值约600-700亿。当前近3150亿市值已透支未来3-5年乐观预期。",
+      "target_price_range": {
+        "low": 200.0,
+        "high": 400.0,
+        "basis": "基于预测2026年净利润3.5亿，给予成长股乐观PEG 2.0（匹配200%增速），对应PE 400倍，合理市值1400亿；下限给予PE 200倍（PEG 1.0），对应市值700亿。对应目标价区间200-400元。"
+      },
+      "safety_margin": "当前价格669元远超目标价上限400元，溢价67%；极度缺乏安全边际，股价已充分甚至过度计价国产GPU自主可控的远期叙事。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收7.38亿，同比增速超70%（参考2025年Q1基数），环比2025Q4持续增长，显示产品放量加速。",
+        "net_profit": "归母净利润2936万，同比扭亏或微增，但绝对额极低；核心盈利能力尚未体现。",
+        "gross_margin": "未披露，但参考行业水平及研发投入，推测毛利约45%-50%区间。",
+        "cash_flow_quality": "未提供现金流量表，但研发费用3.69亿已远超净利润，推断经营现金流为净流出，利润含金量弱。",
+        "roe_trend": "年化ROE约2.5%（基于Q1），相比2025年报的25.5%大幅下降，因Q1为淡季且研发吞噬利润，季节性波动极大，能否全年维持高位存疑。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "推测约占利润30%以上，科技公司常有大额政府补贴计入其他收益，Q1非经常性损益占比可能较高，需等待半年报详细披露。",
+      "cash_profit_ratio": "预计<0.5（经营现金流为负），因研发支出远高于账面利润，利润无法转化为现金，属于典型的‘纸面利润’。",
+      "related_party_ratio": "未披露详细关联交易数据，鉴于国资背景及产业链投资关系，需警惕与战略客户间交易公允性。",
+      "revenue_recognition_risk": "营收增速极快，需警惕通过放宽信用期突击确认收入；若无详细应收及预收数据，暂判定为‘中等风险’。",
+      "quality_conclusion": "存疑，需关注：经营现金流持续为负，净利润由非经常损益支撑，实际造血能力尚未跑通。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1营收7.38亿，同比增速超预期，单季营收接近2025年全年50%，放量迹象显著。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收7.38亿 vs 2025年全年约15亿"
+      },
+      {
+        "rank": 2,
+        "signal": "研发投入3.69亿，占营收50%，极度重视技术护城河构建，是AI算力芯片的必由之路。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3.69亿，持续高位投入"
+      },
+      {
+        "rank": 3,
+        "signal": "市值突破3000亿，换手率13%，高关注度下流动性溢价显著，利于后续融资。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "换手率13.3%，总市值3144亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "盈利能力极弱，Q1净利率仅4%，一旦营收增速放缓，将面临巨大经营杠杆负反馈。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "净利润2936万 vs 营收7.38亿，销售净利率3.98%"
+      },
+      {
+        "rank": 2,
+        "signal": "估值严重脱离基本面，PEG远超1，市值已透支未来多年高增长。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "预测PE 900倍，PEG 4.5"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用是净利润的12.6倍，现金流预计严重失血，依赖外部融资。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "研发费用3.69亿 vs 净利润0.29亿"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1营收7.38亿，同比增速超预期，单季营收接近2025年全年50%，放量迹象显著。",
+      "most_important_bear": "盈利能力极弱，Q1净利率仅4%，一旦营收增速放缓，将面临巨大经营杠杆负反馈。",
+      "decisive_factor": "营收能否保持100%以上增速并持续3个季度，是决定当前估值是否崩塌的唯一缓冲垫。"
+    },
+    "financial_quality_score": {
+      "score": 55,
+      "dimensions": {
+        "profitability": "10/25分：净利率不足4%，极度依赖规模效应实现，目前盈利能力孱弱。",
+        "growth": "22/25分：营收爆发式增长，暂处于行业红利与技术突破期，确定性尚可。",
+        "cash_flow": "5/25分：研发支出远超利润，经营现金血流血严重，仅靠融资维持。",
+        "balance_sheet": "18/25分：推测上市后现金充裕，轻资产无大额负债，但商誉与无形资产需关注。"
+      },
+      "earnings_quality_adjustment": "因利润含金量低（现金利润比预计<0.5，非经常损益占比高），综合下调10分。",
+      "conclusion": "财务质量处于‘中等偏低’水平，高成长性掩盖了脆弱的利润结构，仅适合风险偏好极高的投资者。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季营收增速",
+        "current_value": "70%+ (同比预估)",
+        "threshold": "50%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报 & 三季报"
+      },
+      {
+        "metric": "扣非净利润",
+        "current_value": "未披露，推测极低或亏损",
+        "threshold": "扭亏且环比提升",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营性现金流净额",
+        "current_value": "未披露，推测大额净流出",
+        "threshold": "净流出缩窄",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前669元对应预测PE 900倍，极度高估。营收虽放量但利润极薄，现金流差。仅适合作为观察国产GPU进展的指标，无安全边际。建议等待价格回调至400元以下，或等待半年报验证营收持续高增及亏损收窄后再评估。",
+      "position_advice": "暂不建议配置。若因配置需求强制买入，仓位不超过总资金5%，作为风投式观察仓。",
+      "stop_loss": "若Q2营收环比下滑超过10%，或半年报毛利率跌破40%，无条件止损。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026年Q1历史财报数据及预测，半导体行业迭代极快，国产替代政策存在变数，公司短期无法盈利风险极高，本报告不构成投资建议。"
+  }
+}

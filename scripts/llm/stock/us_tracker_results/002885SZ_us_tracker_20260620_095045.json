@@ -1,0 +1,112 @@
+{
+  "ts_code": "002885.SZ",
+  "generated_at": "2026-06-20T09:50:45.628809",
+  "stock_name": "京泉华",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "002885.SZ",
+    "stock_name": "京泉华",
+    "industry": "元器件",
+    "sub_sector": "磁性元器件/电源元器件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "磁性元器件（电感、变压器等）制造，主要应用于新能源车、光伏储能、数据中心电源等领域",
+      "us_search_scope": "数据中心电源管理方案商、新能源汽车终端及关键电源设备供应商、功率磁性元件同行",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "核心客户",
+        "mapping_strength": 7,
+        "relationship_detail": "Vertiv是全球数据中心基础设施及精密电源管理龙头，京泉华为其供应服务器电源所需的变压器、电感等磁性器件，属直接供应链关系。VRT的资本开支与需求景气度直接传导至京泉华数据中心电源业务订单。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc",
+        "mapping_type": "核心客户",
+        "mapping_strength": 5,
+        "relationship_detail": "特斯拉为新能源汽车终端巨头，京泉华通过其OBC/DCDC充电机一级供应商间接为特斯拉供应磁性元器件，属二级供应商。TSLA产销预期及资本开支变化将沿产业链传导至京泉华新能源车电源器件业务。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上涨后小幅回吐，整体振幅较窄，成交维持活跃",
+        "underlying_driver": "乐观的AI数据中心资本开支指引和强劲的电源管理需求预期，市场对业绩上调的提前反应",
+        "transmission_path": "VRT作为数据中心电源基础设施商，其订单增长直接拉动上游磁性元器件采购量。VRT股价强势反映行业景气，预示京泉华数据中心相关营收有望持续走高。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT数据中心业务与京泉华服务器电源磁性器件直接相关，正向股价动能提升供应链订单可见度，预计提振市场对京泉华数据中心线成长的定价信心。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，日内振幅较大，多空博弈激烈",
+        "underlying_driver": "短期受北美新能源车补贴政策不确定性及季度交付数据博弈影响，市场情绪摇摆不定",
+        "transmission_path": "TSLA走弱可能抑制一级供应商加快备货意愿，进而削弱对京泉华车载磁性器件的短期拉货动能，但中长期定点项目影响有限。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "京泉华对特斯拉的间接供应占比不算极高，且车载项目周期较长，股价小幅波动对订单实质冲击有限，更多是情绪层面的边际压力。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "公司2026Q1营收同比增长8.42%，净利润大幅改善至3077.89万元，自身基本面有支撑；光伏储能及数据中心业务占比提升，对冲新能源车波动能力增强。",
+      "offsetting_factor": "内资主导的A股储能和IDC政策独立行情可能部分抵消美股新能源车情绪扰动；公司已切入多家国内头部储能客户，内循环需求旺盛。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "下一季度财报及数据中心资本开支指引（预计2026年7月公布）",
+        "expected_date": "2026-07-25",
+        "potential_impact": "若指引超预期，将大幅提升京泉华数据中心电源器件估值天花板，正向推动股价波段。",
+        "action_signal": "财报前可轻仓布局，关注订单公告。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT因整体科技股估值收缩出现急跌，会短期压制A股数据中心产业链情绪，导致京泉华承压。",
+        "trigger_level": "VRT跌破120日均线（约112美元）",
+        "suggested_action": "若有效跌破，建议将数据中心相关持仓减半，等待情绪企稳。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜价快速上涨将推升京泉华磁性元器件原材料成本，侵蚀毛利率，可能部分抵消收入增长。",
+        "trigger_level": "LME铜价突破每吨12,000美元",
+        "suggested_action": "需关注公司套保措施及调价能力，若毛利率连续两季下滑，应降低配置。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "核心映射标的VRT走势强劲，数据中心需求传导路径清晰，且京泉华自身业绩改善、储能业务放量提供安全垫；TSLA扰动有限，整体美股情绪偏正面，适合逢低建仓。",
+      "entry_signal": "VRT股价维持5日线上方且A股自身量能温和放大时，沿20日均线附近介入。",
+      "exit_signal": "若VRT连续两日跌幅超3%且京泉华同步跌破30日均线，应执行止盈或减仓。",
+      "key_watch_level": "重点关注VRT前高130美元是否有效突破，以及京泉华2026Q2业绩预告。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射标的VRT提供正面动能，数据中心电源高景气延续，京泉华估值修复空间仍在；自身基本面向好，可适度增加仓位博弈业绩兑现。",
+      "position_advice": "总仓位可提至总资金的40%~50%，其中数据中心逻辑仓位占60%，新能源车仓位控制在20%以内。",
+      "stop_loss_signal": "京泉华股价跌破60日均线或VRT单日跌幅超过5%。",
+      "take_profit_signal": "短线上冲20%以上且VRT出现放量滞涨时，可分批锁定利润，底仓保留。"
+    }
+  }
+}

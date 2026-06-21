@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-19 22:16:03",
+    "expires_at": "2026-06-26 22:16:03",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "000032.SZ",
+    "symbol": "000032",
+    "name": "深桑达A",
+    "industry": "建筑工程",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "19931028"
+  }
+}

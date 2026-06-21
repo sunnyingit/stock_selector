@@ -1,0 +1,126 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-21T10:56:45.361957",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "ai_analysis": {
+    "stock_code": "600366.SH",
+    "stock_name": "宁波韵升",
+    "industry": "矿物制品",
+    "sub_sector": "稀土永磁/钕铁硼磁性材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土永磁/钕铁硼磁性材料",
+      "us_search_scope": "美股中稀土上游矿企、磁材制造商、新能源汽车电机驱动系统（产业链下游核心应用）相关标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "MP Materials是美国最大的稀土矿商和在建的磁材制造商，业务涵盖稀土开采、分离和金属/磁材生产，与宁波韵升同处稀土永磁产业链，其稀土氧化物价格波动直接传导至国内钕铁硼原料成本，且其磁材战略直接竞争全球钕铁硼供应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "下游核心客户（间接映射）",
+        "mapping_strength": 5,
+        "relationship_detail": "特斯拉是新能源汽车龙头，其稀土永磁电机需求直接影响钕铁硼磁材全球景气度，其销量预期和股价走势会通过新能源车产业链情绪影响上游磁材企业的估值。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "recent_3d_change_pct": 0.29,
+        "recent_3d_volatility": "先跌后涨再小幅回落，振幅约4%",
+        "underlying_driver": "稀土价格小幅回升，美国本土稀土供应链政策利好持续，但市场对高利率环境下原材料需求仍有担忧，整体维持震荡。",
+        "transmission_path": "MP的稀土氧化物售价及磁材业务利润率直接反映稀土永磁原料成本趋势，通过稀土价格联动影响宁波韵升的原料成本与产品定价能力；美股市场对稀土板块的情绪通过估值锚向A股磁材板块传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "MP稳步筑底，有利于缓解对稀土价格下行的担忧，稳定磁材企业毛利率预期。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后大幅反弹再回落，振幅约5%",
+        "underlying_driver": "特斯拉受交付数据博弈和FSD监管消息扰动，股价波动剧烈，整体小幅收跌，反映市场对电动车短期需求分歧。",
+        "transmission_path": "特斯拉作为钕铁硼磁材最大单一终端应用领域代表，其股价和销量预期影响全球新能源车电机需求情绪，进而间接影响磁材企业的订单能见度和估值。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "特斯拉小幅走弱但波动较大，对宁波韵升的情绪压制有限，因磁材订单更多由整体新能源车渗透率决定，单一品牌影响权重较低。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "MP",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "宁波韵升一季度营收同比增长14.98%，净利润增长1.17%（推测为正增长），自身基本面稳健；但稀土价格受国内政策与下游风电/空调需求扰动，独立行情能力中等。",
+      "offsetting_factor": "国内稀土集团供应管控政策、中国稀土行业协会价格调节机制可能对冲美股稀土板块波动；内资定价权较强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials磁材一期工厂投产进度更新",
+        "expected_date": "2026-Q2",
+        "potential_impact": "若投产顺利，将提升全球磁材供应竞争预期，对宁波韵升构成中长期竞争压力，但短期可能刺激稀土板块热度。",
+        "action_signal": "关注MP最新公告，若消息利空则适当减仓观望，若利好板块则持有。"
+      },
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉年度股东大会/电池日",
+        "expected_date": "2026-06",
+        "potential_impact": "下一代电机方案是否减少稀土用量直接影响钕铁硼长期需求结构性预期。",
+        "action_signal": "密切关注技术路线图，若出现无稀土电机工程化时间表，需立刻评估仓位风险。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "MP Materials若因财报不及预期或稀土价格回落大幅下跌，可能拖累A股稀土永磁板块。",
+        "trigger_level": "MP股价跌破32美元（对应前低）",
+        "suggested_action": "宁波韵升跟随跌破20日均线则减仓。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "MP磁材产能释放加速，全球钕铁硼供给侧竞争加剧，可能压缩国内厂商出口份额。",
+        "trigger_level": "MP公布磁材产能达到5000吨/年以上",
+        "suggested_action": "若出口数据连续两季下滑，降仓位至低配。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "稀土价格受国内环保督查或收储政策影响，若氧化镨钕价格跌破关键支撑，将直接压缩盈利。",
+        "trigger_level": "氧化镨钕跌破40万元/吨",
+        "suggested_action": "产品均价承压时转为防守配置，设置8%止损。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股核心映射MP维持震荡偏强，TSLA小幅拖累但权重有限，综合影响偏正面；宁波韵升自身业绩稳健，但稀土永磁板块缺乏强力独立驱动，宜等待美股催化明确或国内政策落地。",
+      "entry_signal": "MP放量突破前高38美元或国内稀土价格指数连续3日上涨，配合宁波韵升放量站上60日均线。",
+      "exit_signal": "MP跌破32美元，同时宁波韵升放量跌破近期整理平台下沿。",
+      "key_watch_level": "MP 35美元，宁波韵升对应前期压力区。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射信号偏正向但强度不足，自身基本面改善但行业贝塔尚未明确转强，当前建议观望等待更清晰的联动买入信号。",
+      "position_advice": "已有仓位持有不超过30%，总仓位控制在半仓以内，等待右侧信号。",
+      "stop_loss_signal": "宁波韵升收盘价跌破10.2元（或前期低点），或MP跌破32美元。",
+      "take_profit_signal": "短期目标12元，若MP强势突破并稀土价格快速上行可上调至13元一线。"
+    }
+  }
+}

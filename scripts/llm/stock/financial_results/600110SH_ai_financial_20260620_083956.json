@@ -1,0 +1,233 @@
+{
+  "ts_code": "600110.SH",
+  "generated_at": "2026-06-20T08:39:56.943084",
+  "stock_name": "诺德股份",
+  "industry": "电气设备",
+  "current_price": 17.57,
+  "raw_analysis_time": "2026-06-20 08:39:35",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 5.4062,
+    "total_mv": 304.87128413,
+    "circ_mv": 304.87128413,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 28.4031,
+    "volume_ratio": 4.48,
+    "roe": 0.7113,
+    "roe_ttm": null,
+    "latest_price": 17.57,
+    "change": 0.35,
+    "pct_chg": 2.0325,
+    "pre_close": 17.22,
+    "high_52w": 18.42,
+    "low_52w": 3.23,
+    "pct_from_high": -4.614549402823026,
+    "pct_from_low": 443.9628482972136,
+    "volume": 4928456.25,
+    "amount": 8656454.158,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 25.43,
+      "operate_profit_yi": 0.51,
+      "net_profit_yi": 0.42,
+      "net_profit_parent_yi": 0.4,
+      "basic_eps": 0.0233,
+      "diluted_eps": 0.0233
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "诺德股份",
+    "ts_code": "600110.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-20",
+    "current_price": 17.57,
+    "overall_rating": "中性",
+    "confidence": 0.45,
+    "summary": "估值处于历史极高水平（PB超5倍），仅基于一季报数据盈利预测基础薄弱，无法完成可靠估值，利润质量待年报完整数据验证。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PB",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "现金流数据缺失，无法计算自由现金流"
+        },
+        {
+          "method": "股息率",
+          "reason": "未提供分红数据，且科技股通常不以股息率为主要估值锚"
+        }
+      ],
+      "selection_rationale": "公司属于新能源材料（铜箔）赛道，具有成长属性，PEG为合理主导方法；但缺乏完整年报数据，需参考PB辅助评估资产溢价。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "无法基于单一季度数据做出可靠预测。2026年Q1营收25.43亿元，假设全年营收100亿元（基于年化简单推算），但此假设极不可靠。",
+      "net_profit_growth_assumption": "无法基于单一季度数据做出可靠预测。Q1归母净利润4008.97万元，假设全年净利润1.6亿元（基于年化简单推算），但业绩季节性波动大，此假设极不可靠。",
+      "forecast_net_profit": 1.6,
+      "forecast_basis": "基于2026年Q1数据年化推算，缺乏历史对比和年度数据支撑，置信度极低。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍（新能源材料行业）",
+        "historical_pe_range": "未提供历史PE数据",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "无法计算当前PE（TTM），因缺乏2025年全年及2026年Q1之前的滚动净利润数据。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.41,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB高达5.41倍，ROE仅0.71%（年化Q1的ROE 0.71%*4=2.84%），PB-ROE极度不匹配。若ROE无法大幅提升，高PB难以维系。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "缺乏可比的净利润增速数据，无法计算PEG。"
+      },
+      "dcf_logic": "不适用（现金流数据缺失）。",
+      "target_price_range": {
+        "low": null,
+        "high": null,
+        "basis": "因盈利预测置信度极低且缺乏可靠估值锚（PE/PB行业中枢未提供足够支撑），无法给出可靠目标价。"
+      },
+      "safety_margin": "无法计算。当前价格处于52周高点（18.42元）下方4.6%处，但自52周低点（3.23元）已上涨444%，获利盘巨大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026年Q1营收25.43亿元，年化推算超100亿，但缺乏同比数据，无法判断增长趋势。",
+        "net_profit": "Q1归母净利润4008.97万元，年化推算1.6亿，净利率仅1.58%，盈利能力偏弱。",
+        "gross_margin": "毛利率数据缺失，无法点评。",
+        "cash_flow_quality": "现金流量表数据缺失，无法评估利润含金量。",
+        "roe_trend": "Q1的ROE仅0.71%（年化约2.84%），处于极低水平，资本回报效率低下。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失，无法计算。",
+      "cash_profit_ratio": "数据缺失，无法计算。",
+      "related_party_ratio": "数据缺失，无法计算。",
+      "revenue_recognition_risk": "无法评估，资产负债表和现金流数据缺失。",
+      "quality_conclusion": "警示：数据严重不足，无法评估利润质量。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "股价技术面强劲，处于52周高点附近，换手率28.4%显示市场关注度极高。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "最新价17.57元，距52周高点18.42元仅差4.6%。"
+      },
+      {
+        "rank": 2,
+        "signal": "Q1研发费用8667万元，占营收比3.4%，显示公司在研发上持续投入。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用/营收 = 8667万/25.43亿 = 3.41%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "核心盈利指标缺失或极弱：ROE年化仅2.84%，净利率1.58%，与高达5.4倍的PB严重不匹配。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PB=5.41, ROE(TTM推算)=2.84%。"
+      },
+      {
+        "rank": 2,
+        "signal": "数据披露严重不全，仅有一季报数据，无法进行有效的财务分析，存在信息不对称风险。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "资产负债表、现金流量表全部缺失。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周低点3.23元飙升至17.57元，累计涨幅444%，积累了大量获利盘，存在回调压力。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "pct_from_low = 443.96%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "股价技术面强劲，市场关注度极高，研发投入占比尚可。",
+      "most_important_bear": "核心盈利指标极弱（年化ROE仅2.84%），与高估值（PB 5.4倍）严重不匹配。",
+      "decisive_factor": "后续财报能否证实高成长性以消化当前极度高估的PB，是决定股价走向的关键。"
+    },
+    "financial_quality_score": {
+      "score": 30,
+      "dimensions": {
+        "profitability": "10分。净利率和ROE极低，盈利能力严重不足。",
+        "growth": "10分。缺乏历史数据，无法判断增长趋势，单一季度数据不具说服力。",
+        "cash_flow": "0分。数据完全缺失。",
+        "balance_sheet": "10分。数据缺失，但基于PB=5.4倍与ROE=2.84%的对比，资产溢价极高，隐含着巨大的资产质量风险。"
+      },
+      "earnings_quality_adjustment": "因核心利润质量指标全部缺失，财务状况不明，评分已处于极低水平，无法进一步调整。",
+      "conclusion": "财务数据严重缺失，现有指标显示盈利能力极弱而估值极高，存在显著泡沫风险。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE（净资产收益率）",
+        "current_value": "0.71%（Q1,年化2.84%）",
+        "threshold": "10%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报、年报"
+      },
+      {
+        "metric": "毛利率及净利率",
+        "current_value": "净利率1.58%",
+        "threshold": "净利率>5%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "自由现金流/净利润比率",
+        "current_value": "缺失",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "年报、半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前仅有2026年一季报数据，无法进行完整估值分析。公司年化ROE仅2.84%，却对应5.4倍PB，估值泡沫嫌疑极大。建议等待完整年报及中报数据，验证其盈利能力和成长性后再做决策。",
+      "position_advice": "不建议当前价位介入。若已持有，应考虑分批止盈；空仓投资者需保持观望，等待数据明朗。",
+      "stop_loss": "若股价跌破15.5元（当前价格下方约12%）或后续财报ROE及净利率无显著改善，应作为止损/止盈信号。"
+    },
+    "risk_disclaimer": "本分析基于极度有限的一季报数据（数据严重缺失），市场存在巨大不确定性。当前估值水平极高，信息不对称风险显著，不构成任何投资建议。"
+  }
+}

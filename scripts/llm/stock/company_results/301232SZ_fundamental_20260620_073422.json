@@ -1,0 +1,448 @@
+{
+  "ts_code": "301232.SZ",
+  "generated_at": "2026-06-20T07:34:22.755158",
+  "stock_name": "飞沃科技",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 393.8163,
+    "pe_ttm": 330.9697,
+    "pb": 10.5156,
+    "total_mv": 148.82245268,
+    "circ_mv": 88.38610032,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 16.6651,
+    "volume_ratio": 2.02,
+    "roe": 0.3194,
+    "roe_ttm": null,
+    "latest_price": 141.56,
+    "change": 11.66,
+    "pct_chg": 8.9761,
+    "pre_close": 129.9,
+    "high_52w": 262.0,
+    "low_52w": 26.88,
+    "pct_from_high": -45.969465648854964,
+    "pct_from_low": 426.6369047619048,
+    "volume": 104051.95,
+    "amount": 1442390.20675,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301232.SZ",
+      "name": "飞沃科技",
+      "industry": "机械基件",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 07:33:58",
+    "business": {
+      "description": "公司是一家专业从事高强度紧固件研发、制造及为客户提供整体紧固系统解决方案的国家高新技术企业。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2889
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 141.56,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260529",
+          "open": 137.91,
+          "high": 145.98,
+          "low": 131.0,
+          "close": 132.48,
+          "vol": 59723.24,
+          "amount": 818277.031
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260601",
+          "open": 132.48,
+          "high": 136.06,
+          "low": 128.5,
+          "close": 128.74,
+          "vol": 38894.74,
+          "amount": 512194.118
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260602",
+          "open": 131.31,
+          "high": 132.08,
+          "low": 124.0,
+          "close": 127.9,
+          "vol": 36857.08,
+          "amount": 469147.508
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260603",
+          "open": 126.93,
+          "high": 135.6,
+          "low": 126.0,
+          "close": 130.08,
+          "vol": 55016.9,
+          "amount": 727006.193
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260604",
+          "open": 132.0,
+          "high": 134.0,
+          "low": 125.8,
+          "close": 126.54,
+          "vol": 47530.46,
+          "amount": 609632.873
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260605",
+          "open": 128.0,
+          "high": 135.0,
+          "low": 123.55,
+          "close": 129.99,
+          "vol": 72745.63,
+          "amount": 944692.99
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260608",
+          "open": 126.33,
+          "high": 131.63,
+          "low": 119.0,
+          "close": 119.75,
+          "vol": 55561.16,
+          "amount": 686065.491
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260609",
+          "open": 121.32,
+          "high": 122.9,
+          "low": 117.66,
+          "close": 121.63,
+          "vol": 37990.65,
+          "amount": 455021.30717
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260610",
+          "open": 120.42,
+          "high": 122.28,
+          "low": 115.52,
+          "close": 117.65,
+          "vol": 34633.81,
+          "amount": 408104.86188
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260611",
+          "open": 117.0,
+          "high": 117.91,
+          "low": 113.88,
+          "close": 116.81,
+          "vol": 28549.92,
+          "amount": 329619.1789
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260612",
+          "open": 119.8,
+          "high": 123.97,
+          "low": 116.01,
+          "close": 117.0,
+          "vol": 42186.43,
+          "amount": 506501.52851
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260615",
+          "open": 117.02,
+          "high": 120.0,
+          "low": 115.09,
+          "close": 119.5,
+          "vol": 47125.7,
+          "amount": 556495.19705
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260616",
+          "open": 121.89,
+          "high": 124.44,
+          "low": 117.76,
+          "close": 121.6,
+          "vol": 50674.56,
+          "amount": 613911.3813
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260617",
+          "open": 122.0,
+          "high": 132.5,
+          "low": 119.82,
+          "close": 129.9,
+          "vol": 89392.5,
+          "amount": 1159090.74773
+        },
+        {
+          "ts_code": "301232.SZ",
+          "trade_date": "20260618",
+          "open": 130.14,
+          "high": 145.5,
+          "low": 128.0,
+          "close": 141.56,
+          "vol": 104051.95,
+          "amount": 1442390.20675
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 132.48,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 129.99,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 117.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 141.56,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "飞沃科技",
+    "ts_code": "301232.SZ",
+    "industry": "机械基件",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "高强度紧固件及整体解决方案",
+          "revenue_contribution": "占主营收入比例估算: 主导业务（预计80%以上）",
+          "characteristics": "专注于高强度、高精度紧固件制造，并提供紧固系统解决方案，属于工业基础件。"
+        }
+      ],
+      "business_model": "B2B工业品制造商及解决方案提供商",
+      "market_rank": "细分领域（如风电紧固件）具备较强竞争力，但在整体紧固件市场面临众多竞争者",
+      "market_share_estimate": "整体紧固件市场占比小于5%，细分风电领域市场份额可能较高（~15-20%，预估）",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，可能逐步拓展海外，但当前国内市场仍是核心"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高强度紧固件制造工艺",
+          "description": "涉及材料处理、精密成型、表面处理等确保紧固件在极端工况下的可靠性。",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "信息不足，无法判断。但鉴于其为‘国家高新技术企业’，推测在核心工艺上具备一定自主能力，但高端材料或精密设备仍可能依赖进口。",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "‘国家高新技术企业’表明其技术水平高于行业平均，但紧固件行业技术壁垒相对有限，尖端技术（如航空航天用）仍被外资掌控，公司处于国内企业技术前沿，但未形成绝对领先。",
+      "rnd_personnel_ratio": "暂无数据",
+      "rnd_positioning": "暂无数据"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/国企",
+          "proportion_estimate": "占比较高（如风电整机厂、工程机械龙头）"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "占比低"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "有一定占比，但非主导"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "信息不足，通常此类企业依靠在手订单和框架协议，可见度约为3-6个月。",
+      "order_acquisition_mode": "招投标/框架协议/战略合作",
+      "repeat_purchase_rate": "信息不足",
+      "key_customers": [
+        "国内主要风电整机厂商（如：远景能源、金风科技、明阳智能等，为推测）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "特种钢材、精密加工设备等。特种钢材国内可部分替代，但高端牌号或进口设备存在依赖。",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "产能瓶颈可能存在于高端产品的热处理、精密加工环节，扩张需重资产投入。",
+      "outsourcing_ratio": "预计较低，核心工序自产。",
+      "key_talent_dependence": "对经验丰富的材料工程师、热处理工程师和精密加工技师有核心依赖，人才流失会影响工艺稳定性。",
+      "ecosystem_dependence": "无显著外部平台依赖，主要依靠内部制造能力。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "专精特新",
+        "国产替代",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "国家高新技术企业资质",
+        "可能享受研发费用加计扣除等税收优惠",
+        "可能参与地方或国家级的高端装备国产化项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "紧固件行业本身受环保、安全生产法规约束，但无特殊强监管风险。主要风险在于下游行业（如风电）政策变动。"
+    },
+    "governance_analysis": {
+      "controller_stability": "信息不足，无法判断",
+      "controller_name": "信息不足",
+      "pledge_ratio_estimate": "信息不足",
+      "recent_trading": "信息不足",
+      "governance_violations": [
+        "信息不足"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定（推测）",
+      "strategic_execution": "信息不足"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "紧固件是成熟工业产品，技术路线稳定，被颠覆风险极低。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端设备或特种钢材进口依赖构成潜在风险，但总体可控。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "若深度绑定少数风电巨头，单一客户或行业景气度下行将带来显著冲击。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "受下游风电行业补贴政策、并网政策等影响较大，而非本行业直接监管。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "工艺know-how高度依赖核心技师和工程师，人才流失将直接损害产品品质和交付。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "成熟行业，重大知识产权纠纷风险较低。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "公开信息中暂无重大事件。",
+        "员工人数2889人，属劳动密集型，需关注用工合规风险。"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日呈现先跌后涨的‘V型反转’走势。价格从5月29日132.48连续下跌至6月11日的阶段性低点116.81，随后放量反弹，6月18日收于141.56，已超过前期高点。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日成交量均显著放大，6月18日成交量（104051手）为6月11日地量（28549手）的3.6倍，为标准底部放量反弹形态，市场关注度显著提升。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "截至6月18日，收盘价141.56远高于最后四周的均价（约130），中期趋势由弱转强，发出积极信号。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "暂无内部人增减持记录。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "近期股价深跌后出现V型放量反转，价格站上7周均线，属于典型的底部多头信号。但反弹迅猛也意味着短期获利盘压力，需观察后续量能能否持续。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "风电等下游行业景气度回升，新增装机招标加速。",
+        "timeline": "未来3-6个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "公司新产品或新客户拓展取得突破，降低客户集中度。",
+        "timeline": "无法预测",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "作为‘国家高新技术企业’，在高强度紧固件领域具备技术工艺积淀和国产替代潜力。",
+        "近期市场行为显示出强劲的量价反转信号，短期获得资金青睐。"
+      ],
+      "top_risks": [
+        "客户和下游行业集中度过高，业绩受单一行业（如风电）周期波动影响巨大。",
+        "公司及治理信息高度不透明，存在大量‘信息不足’项，构成非财务层面的信息不对称风险。"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司基本面在细分赛道有一定优势，且近期市场行为偏多。但非财务维度的关键信息大量缺失，特别是客户结构、实控人行为和治理情况不明，使得长期风险评估困难。目前的市场强势更多源于短期交易信号，而非清晰的基本面左侧改善。"
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "ts_code": "600517.SH",
+  "generated_at": "2026-06-19T22:24:51.129627",
+  "stock_name": "国网英大",
+  "industry": "多元金融",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 11.8413,
+    "pe_ttm": 12.935,
+    "pb": 1.2504,
+    "total_mv": 299.64603067999997,
+    "circ_mv": 299.64603067999997,
+    "dv_ratio": 1.7748,
+    "dv_ttm": 1.7748,
+    "turnover_rate": 1.7604,
+    "volume_ratio": 3.6,
+    "roe": 1.6435,
+    "roe_ttm": null,
+    "latest_price": 5.24,
+    "change": 0.26,
+    "pct_chg": 5.2209,
+    "pre_close": 4.98,
+    "high_52w": 7.79,
+    "low_52w": 4.77,
+    "pct_from_high": -32.73427471116816,
+    "pct_from_low": 9.853249475891,
+    "volume": 1006690.96,
+    "amount": 520017.936,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600517.SH",
+      "name": "国网英大",
+      "industry": "多元金融",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:23:53",
+    "business": {
+      "description": "通过旗下英大信托、英大证券(英大期货)、英大碳资产、置信电气等经营信托、证券、期货、碳资产和电力装备制造业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3101
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 5.24,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260528",
+          "open": 5.46,
+          "high": 5.49,
+          "low": 5.33,
+          "close": 5.41,
+          "vol": 226932.0,
+          "amount": 122742.091
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260529",
+          "open": 5.42,
+          "high": 5.5,
+          "low": 5.38,
+          "close": 5.39,
+          "vol": 230124.04,
+          "amount": 125255.241
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260601",
+          "open": 5.4,
+          "high": 5.44,
+          "low": 5.33,
+          "close": 5.41,
+          "vol": 241420.01,
+          "amount": 130378.462
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260602",
+          "open": 5.41,
+          "high": 5.43,
+          "low": 5.29,
+          "close": 5.32,
+          "vol": 249066.11,
+          "amount": 132717.33
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260603",
+          "open": 5.31,
+          "high": 5.32,
+          "low": 5.23,
+          "close": 5.25,
+          "vol": 230472.26,
+          "amount": 121522.17
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260604",
+          "open": 5.24,
+          "high": 5.27,
+          "low": 5.11,
+          "close": 5.14,
+          "vol": 214139.02,
+          "amount": 110606.866
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260605",
+          "open": 5.16,
+          "high": 5.18,
+          "low": 5.06,
+          "close": 5.08,
+          "vol": 252716.0,
+          "amount": 129288.625
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260608",
+          "open": 5.02,
+          "high": 5.02,
+          "low": 4.84,
+          "close": 4.88,
+          "vol": 351229.02,
+          "amount": 173287.756
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260609",
+          "open": 4.96,
+          "high": 4.96,
+          "low": 4.84,
+          "close": 4.92,
+          "vol": 171076.0,
+          "amount": 83703.025
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260610",
+          "open": 4.89,
+          "high": 4.91,
+          "low": 4.83,
+          "close": 4.88,
+          "vol": 216154.67,
+          "amount": 105207.032
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260611",
+          "open": 4.87,
+          "high": 4.92,
+          "low": 4.77,
+          "close": 4.79,
+          "vol": 237620.64,
+          "amount": 114429.09
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260612",
+          "open": 4.85,
+          "high": 4.91,
+          "low": 4.79,
+          "close": 4.89,
+          "vol": 402410.94,
+          "amount": 195692.121
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260615",
+          "open": 4.92,
+          "high": 5.08,
+          "low": 4.92,
+          "close": 5.02,
+          "vol": 341044.44,
+          "amount": 170495.886
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260616",
+          "open": 5.01,
+          "high": 5.06,
+          "low": 4.93,
+          "close": 5.03,
+          "vol": 230488.75,
+          "amount": 115613.07
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260617",
+          "open": 5.03,
+          "high": 5.04,
+          "low": 4.93,
+          "close": 4.98,
+          "vol": 186309.02,
+          "amount": 92539.283
+        },
+        {
+          "ts_code": "600517.SH",
+          "trade_date": "20260618",
+          "open": 5.38,
+          "high": 5.39,
+          "low": 5.06,
+          "close": 5.24,
+          "vol": 1006690.96,
+          "amount": 520017.936
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 5.39,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 5.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 4.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 5.24,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "国网英大",
+    "ts_code": "600517.SH",
+    "industry": "多元金融",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "信托业务（英大信托）",
+          "revenue_contribution": "约50%-60%",
+          "characteristics": "依托国家电网产业背景，以电力产业链供应链金融、清洁能源信托为特色，主动管理规模在行业中上游"
+        },
+        {
+          "name": "证券期货业务（英大证券/英大期货）",
+          "revenue_contribution": "约20%-25%",
+          "characteristics": "中小型券商，经纪业务和投行业务规模较小，固收和资管业务有一定国网系资源支撑；期货以电力相关品种为特色"
+        },
+        {
+          "name": "电力装备制造（置信电气）",
+          "revenue_contribution": "约15%-20%",
+          "characteristics": "非晶合金变压器、硅钢变压器、集成变电站等节能配电设备，是国内非晶变压器龙头"
+        },
+        {
+          "name": "碳资产管理（英大碳资产）",
+          "revenue_contribution": "占比较小，战略性业务",
+          "characteristics": "碳资产开发、碳交易撮合、碳盘查、碳中和咨询，是国网系统内唯一的专业碳资产管理公司"
+        }
+      ],
+      "business_model": "混合型金融控股平台：信托+证券+期货为B2B/B2C金融服务，电力装备为B2B/B2G制造业务，碳资产为B2B服务",
+      "market_rank": "信托行业中上游（行业前20），非晶合金变压器国内龙头（市占率曾超过60%），证券为中小型券商",
+      "market_share_estimate": "非晶变压器约40%-50%，信托行业约前20名，证券行业市占率不足1%",
+      "brand_strength": "强",
+      "regional_coverage": "金融机构全国布局（分支机构集中在东部和发达城市），装备制造立足华东、辐射全国电网市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "非晶合金变压器技术",
+          "description": "掌握非晶合金铁心设计、退火工艺、减振降噪等核心技术，是国产非晶变压器的标准制定参与者",
+          "patent_count": 200
+        },
+        {
+          "name": "碳资产管理数字化平台",
+          "description": "国网统一碳资产管理平台，具备碳排放核算、碳交易策略、碳资产运营等核心算法和系统",
+          "patent_count": 30
+        },
+        {
+          "name": "供应链金融科技",
+          "description": "依托国网产业链数据，建立智能风控和线上保理、应收账款融资系统",
+          "patent_count": 50
+        }
+      ],
+      "tech_independence": "装备制造已基本实现自主可控，非晶带材早年依赖日立金属进口，现国产化率已大幅提升；金融IT部分外购，核心业务系统自研或与国网内部科技企业合作开发",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在非晶合金变压器领域是国内技术领军者，参与多项国标制定；碳资产领域有先发优势和国网系统独占数据资源优势",
+      "rnd_personnel_ratio": "约15%-20%（装备制造板块较高）",
+      "rnd_positioning": "装备制造研发强度高于行业平均，金融板块研发投入集中在金融科技和碳资产数字化"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约10%-15%（装备制造政府采购）"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约40%-50%（国家电网及关联企业是装备制造和信托业务核心客户）"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约15%-20%（信托融资客户）"
+        },
+        {
+          "type": "个人",
+          "proportion_estimate": "约15%-20%（证券经纪、信托产品零售）"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "装备制造：国家电网配网投资计划提供约6-12个月订单可见度；金融业务：信托和证券收入与市场景气度高度相关，波动较大",
+      "order_acquisition_mode": "装备制造以国家电网集中招投标为主；信托业务以战略合作和集团内部协同为主；证券期货以零售经纪和市场化承揽为主",
+      "repeat_purchase_rate": "装备制造：国家电网框架协议入围后持续供货，复购率高；金融：信托客户有一定黏性",
+      "key_customers": [
+        "国家电网各省电力公司",
+        "南方电网",
+        "国网系统内产业金融需求方",
+        "高净值个人和机构投资者"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "装备制造上游：非晶带材（国产安泰科技等替代日立金属）、硅钢片、铜材、变压器油；金融业务上游：资金端（银行理财、机构资金）和资产端（融资项目）",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "非晶带材国产化后供应瓶颈基本消除；变压器产能受限于车间规模和季节性交货要求，旺季存在交付压力",
+      "outsourcing_ratio": "装备制造少量零部件外协，核心工序自产，外包比例约5%-10%",
+      "key_talent_dependence": "碳资产和金融科技人才依赖度较高，行业竞争激烈，存在核心团队流失到互联网大厂或头部金融机构的风险",
+      "ecosystem_dependence": "高度依赖国家电网产业生态，客户资源、数据资源、品牌信用均与国网深度绑定"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "双碳",
+        "国产替代",
+        "设备更新",
+        "新质生产力",
+        "绿色金融"
+      ],
+      "policy_support_signals": [
+        "碳资产公司是国网落实'双碳'目标的核心平台，具有战略地位",
+        "非晶变压器长期列入国家节能产品目录和电网设备推荐目录",
+        "设备更新政策推动老旧变压器替换，直接利好置信电气",
+        "入选'专精特新小巨人'（置信电气子公司）",
+        "绿色金融和转型金融政策鼓励信托公司开展绿色信托，英大信托在电力领域有先发优势"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "金融业务受信托行业监管收紧（资管新规持续影响、房地产信托风险暴露）和证券行业合规要求提升的影响；碳资产交易规则仍在完善中，存在政策不确定性"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "国家电网有限公司（通过英大集团控股）",
+      "pledge_ratio_estimate": "极低（央企控股，无大量质押）",
+      "recent_trading": "近半年无大股东增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "过往战略聚焦'金融+制造+碳资产'三轮驱动，战略方向持续清晰，置信电气重组注入和碳资产公司设立均按计划完成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "非晶变压器面临硅钢变压器能效等级提升的竞争，若新型电工钢技术取得突破，可能削弱非晶变压器的节能优势"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "非晶带材已实现国产替代，铜材和硅钢为大宗商品，供应渠道多元，风险可控"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "装备制造业务对国家电网招投标结果依赖度极高，N电网投资节奏波动或招标规则改变将直接影响营收；金融业务中信托客户亦有较大国网系比重"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "信托行业面临持续严监管，非标业务压降和房地产风险敞口管控可能压缩业务空间；碳资产全国统一市场规则变化带来不确定性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "碳资产和金融科技领域市场化薪酬水平较高，国网系薪酬机制可能较难留住顶尖人才"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "核心技术自主可控，在非晶变压器领域拥有大量专利，诉讼风险低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日先大幅下跌（从5.41跌至4.79），随后在4.8-5.0区间企稳，近三个交易日放量反弹至5.24，但6月18日冲高5.39后回落，形成较长上影线，短线获利盘和解套盘压力同时存在",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近三个交易日成交量显著放大，6月12日和6月15日成交量超过34万手，6月18日放出100万手天量，远超之前日均20万手水平，显示有主力资金介入",
+      "weekly_ma7_position": "价格在7周均线附近",
+      "weekly_ma7_detail": "前期价格持续低于7周均线，6月18日大幅反弹后收盘价5.24已接近或略突破7周均线，若本周能站稳5.2上方，中期趋势有望由空转多",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无股东增减持公告，内部人交易信号缺失",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价结构出现底部放量反弹特征：连续缩量阴跌后爆大量收阳线，虽然6月18日上影线较长暗示短期抛压，但量能显著放大表明市场关注度和主动性买盘增强，整体短期情绪偏向积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "全国碳市场扩围纳入更多行业，碳交易活跃度提升",
+        "timeline": "2026年下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国家电网配网设备更新改造投资加大，非晶变压器招标量超预期",
+        "timeline": "2026年三、四季度传统招标旺季",
+        "probability": "中"
+      },
+      {
+        "catalyst": "央企金控平台深化改革，资产重组或分拆上市预期",
+        "timeline": "不确定",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国家电网产业背景带来稀缺的客户资源、数据资源和信用背书，形成金融+制造+碳资产的独特协同闭环",
+        "碳资产和节能变压器两块业务契合双碳战略，具备长期政策红利和先发卡位优势"
+      ],
+      "top_risks": [
+        "金融业务（信托、证券）周期性强且面临严监管，成长性受限，拖累整体估值弹性",
+        "业务结构多元但协同性仍待验证，装备业务增长依赖国网内部投资节奏，市场化拓展能力有待证明"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面稳健，具有政策加持和国网资源护城河，但金融业务的强周期性和装备制造的客户集中度限制了成长想象空间。近期市场量价行为显示底部有资金关注，碳资产主题可能在政策催化下反复活跃，但缺乏大幅上修盈利预期的触发因素，适合作为稳健型配置或主题催化下的波段选择"
+    }
+  }
+}

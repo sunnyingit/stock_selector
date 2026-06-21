@@ -1,0 +1,597 @@
+{
+  "ts_code": "300337.SZ",
+  "generated_at": "2026-06-20T08:27:14.965968",
+  "stock_name": "银邦股份",
+  "industry": "铝",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 228.4981,
+    "pe_ttm": 122.4672,
+    "pb": 5.9773,
+    "total_mv": 105.70240426000001,
+    "circ_mv": 91.48735043,
+    "dv_ratio": 0.0778,
+    "dv_ttm": 0.0778,
+    "turnover_rate": 5.3965,
+    "volume_ratio": 1.71,
+    "roe": 3.0961,
+    "roe_ttm": null,
+    "latest_price": 12.86,
+    "change": 0.43,
+    "pct_chg": 3.4594,
+    "pre_close": 12.43,
+    "high_52w": 21.73,
+    "low_52w": 9.58,
+    "pct_from_high": -40.819144040497015,
+    "pct_from_low": 34.23799582463465,
+    "volume": 383912.53,
+    "amount": 494338.40515,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300337.SZ",
+      "name": "银邦股份",
+      "industry": "铝",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:26:47",
+    "business": {
+      "description": "铝合金复合材料、铝基多金属复合材料以及铝合金非复合材料的研究、生产和销售业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260615",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 4762000.0,
+          "change_ratio": 0.6694
+        },
+        {
+          "ann_date": "20260615",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 3452100.0,
+          "change_ratio": 0.4852
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 164300.0,
+          "change_ratio": 0.0231
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 924600.0,
+          "change_ratio": 0.13
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 1336300.0,
+          "change_ratio": 0.1878
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 12500.0,
+          "change_ratio": 0.0018
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 753400.0,
+          "change_ratio": 0.1059
+        },
+        {
+          "ann_date": "20260421",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 2110000.0,
+          "change_ratio": 0.2966
+        },
+        {
+          "ann_date": "20260421",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 2960000.0,
+          "change_ratio": 0.4161
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1901
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 12.86,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260529",
+          "open": 13.33,
+          "high": 13.47,
+          "low": 12.24,
+          "close": 12.41,
+          "vol": 439364.71,
+          "amount": 559898.54
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260601",
+          "open": 12.33,
+          "high": 12.66,
+          "low": 12.22,
+          "close": 12.22,
+          "vol": 214173.95,
+          "amount": 265917.091
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260602",
+          "open": 12.16,
+          "high": 12.34,
+          "low": 11.8,
+          "close": 12.24,
+          "vol": 256815.05,
+          "amount": 310947.116
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260603",
+          "open": 12.24,
+          "high": 12.52,
+          "low": 12.12,
+          "close": 12.27,
+          "vol": 239072.43,
+          "amount": 294937.122
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260604",
+          "open": 12.15,
+          "high": 12.55,
+          "low": 12.05,
+          "close": 12.3,
+          "vol": 210413.9,
+          "amount": 257725.539
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260605",
+          "open": 12.39,
+          "high": 12.65,
+          "low": 11.91,
+          "close": 12.43,
+          "vol": 312509.21,
+          "amount": 387043.577
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260608",
+          "open": 12.01,
+          "high": 12.53,
+          "low": 11.83,
+          "close": 11.88,
+          "vol": 289584.35,
+          "amount": 351219.11
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260609",
+          "open": 12.02,
+          "high": 12.13,
+          "low": 11.69,
+          "close": 11.94,
+          "vol": 192946.18,
+          "amount": 228775.62365
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260610",
+          "open": 11.81,
+          "high": 11.87,
+          "low": 11.4,
+          "close": 11.61,
+          "vol": 183112.76,
+          "amount": 212396.0439
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260611",
+          "open": 11.55,
+          "high": 11.98,
+          "low": 11.3,
+          "close": 11.79,
+          "vol": 211409.63,
+          "amount": 245431.96957
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260612",
+          "open": 12.0,
+          "high": 12.3,
+          "low": 11.76,
+          "close": 11.95,
+          "vol": 213923.62,
+          "amount": 257605.0942
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260615",
+          "open": 12.11,
+          "high": 12.28,
+          "low": 11.92,
+          "close": 12.11,
+          "vol": 238741.85,
+          "amount": 288367.74418
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260616",
+          "open": 12.08,
+          "high": 12.44,
+          "low": 12.05,
+          "close": 12.22,
+          "vol": 211825.38,
+          "amount": 259833.20756
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260617",
+          "open": 12.11,
+          "high": 12.86,
+          "low": 12.06,
+          "close": 12.43,
+          "vol": 248210.79,
+          "amount": 311024.44728
+        },
+        {
+          "ts_code": "300337.SZ",
+          "trade_date": "20260618",
+          "open": 12.4,
+          "high": 13.15,
+          "low": 12.15,
+          "close": 12.86,
+          "vol": 383912.53,
+          "amount": 494338.40515
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 12.41,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 12.43,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 11.95,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 12.86,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260615",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 4762000.0,
+          "change_ratio": 0.6694
+        },
+        {
+          "ann_date": "20260615",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 3452100.0,
+          "change_ratio": 0.4852
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "无锡新邦科技有限公司",
+          "in_de": "DE",
+          "change_vol": 164300.0,
+          "change_ratio": 0.0231
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 924600.0,
+          "change_ratio": 0.13
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 1336300.0,
+          "change_ratio": 0.1878
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 12500.0,
+          "change_ratio": 0.0018
+        },
+        {
+          "ann_date": "20260427",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 753400.0,
+          "change_ratio": 0.1059
+        },
+        {
+          "ann_date": "20260421",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 2110000.0,
+          "change_ratio": 0.2966
+        },
+        {
+          "ann_date": "20260421",
+          "holder_name": "淮北市公用事业资产运营有限公司",
+          "in_de": "DE",
+          "change_vol": 2960000.0,
+          "change_ratio": 0.4161
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "银邦股份",
+    "ts_code": "300337.SZ",
+    "industry": "铝",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "铝合金复合材料",
+          "revenue_contribution": "估计占主营收入60%以上",
+          "characteristics": "高技术壁垒，应用于汽车热交换器、工程机械、航空航天等领域"
+        },
+        {
+          "name": "铝基多金属复合材料",
+          "revenue_contribution": "估计占主营收入20-30%",
+          "characteristics": "用于高端装备、军工防护等，附加值高"
+        },
+        {
+          "name": "铝合金非复合材料",
+          "revenue_contribution": "估计占主营收入10-20%",
+          "characteristics": "常规铝合金产品，毛利率相对较低"
+        }
+      ],
+      "business_model": "B2B工业材料供应商，以解决方案型和定制化生产为主，面向汽车、军工、高端装备等行业客户",
+      "market_rank": "国内铝合金复合材料细分领域前列",
+      "market_share_estimate": "在铝合金复合材料热交换器领域约10-15%",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，华东、华中、东北等工业集聚区，部分产品间接出口"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "铝合金复合材料轧制复合技术",
+          "description": "多层铝合金复合材料的精密轧制与热处理工艺，用于汽车热交换器翅片料",
+          "patent_count": 0
+        },
+        {
+          "name": "铝基多金属复合材料技术",
+          "description": "铝与钛、钢等异种金属的复合工艺，用于军工防护与航空航天",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "自主研发为主，部分高端装备与检测设备依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "国内少数掌握铝合金复合材料批量生产技术企业之一，但与国际巨头如格朗吉斯在高端市场仍有差距",
+      "rnd_personnel_ratio": "未知，基于制造业经验估计在8-12%",
+      "rnd_positioning": "在国内同行中研发强度处于中等偏上水平，拥有完整的材料研发到量产转化能力"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "汽车行业以年度框架协议为主，军工订单可见度约6-12个月",
+      "order_acquisition_mode": "框架协议、招投标、战略合作",
+      "repeat_purchase_rate": "汽车零部件客户复购率高，军工客户粘性极强",
+      "key_customers": [
+        "国内外主要汽车热交换器制造商",
+        "中国兵器工业集团等军工企业",
+        "工程机械行业龙头"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为电解铝及合金元素，供应商多为大型铝厂，供应相对充足但价格波动大",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高端精密轧机设备多依赖进口（如德国西马克），新产能建设周期长，存在扩产瓶颈",
+      "outsourcing_ratio": "低，核心工序全部自产",
+      "key_talent_dependence": "对材料学与轧制工艺的资深工程师依赖度高，管理层与核心技术团队相对稳定",
+      "ecosystem_dependence": "对下游汽车行业景气度依赖较高，与客户的联合研发是关键技术升级路径"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "受益于军工材料国产化政策",
+        "汽车轻量化材料受产业政策鼓励",
+        "可能入选地方专精特新企业名单"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "行业属于高能耗及有环境排放，受能耗双控与碳减排政策影响，但公司技术相对清洁，暂无紧迫监管风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "推测为无锡新邦科技相关方（董事长/管理层）",
+      "pledge_ratio_estimate": "未知",
+      "recent_trading": "近半年无锡新邦与淮北公用事业频繁大额减持",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦铝合金复合材料领域，未发生重大战略漂移，军工业务逐步放量"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "铝合金复合材料面临新材料如全铝热交换器或非铝替代材料的长期技术替代风险，但中短期内地位稳固"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心精密轧机及检测设备依赖进口，若海外供应受限可能影响扩产及高端产品开发"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "大客户集中在某几个汽车热交换器制造商或军工集团，若单一客户订单波动影响营业收入"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "暂无清晰的负面监管政策，但需关注碳边境税及国内能耗政策对铝加工行业的长期抬成本影响"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "材料与工艺专家是技术壁垒来源，若核心研发或工艺团队被挖角将削弱竞争力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "暂无重大知识产权诉讼披露"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15个交易日在11.30-13.47区间震荡，最近两个交易日放量反弹至12.86，突破短期盘整区间但未创阶段新高",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "当前量比缺失，但近两日成交量（6/17-6/18）高于前一周，显示突破时温和放量",
+      "weekly_ma7_position": "上方",
+      "weekly_ma7_detail": "当前收盘12.86高于推测的7周均线（约12.30附近），中期趋势有望转强",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "近半年内，无锡新邦科技与淮北市公用事业资产运营有限公司轮流密集减持，累计减持股数超过1500万股，管理层/相关股东套现意图明显，高度负向信号",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格与量能层面短期回暖，但主力股东持续减持表明内部人信心不足，多空博弈激烈"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "军工复合防护材料订单落地",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "新能源汽车热管理系统材料需求爆发",
+        "timeline": "持续进行",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产替代取得突破，进入国际知名车企供应链",
+        "timeline": "未来12-24个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "技术壁垒较高，在铝合金复合材料与军工多金属复合领域客户粘性强",
+        "政策支持方向明确，受益于汽车轻量化与军工材料国产替代"
+      ],
+      "top_risks": [
+        "关键股东大规模、持续减持，内部人信号极为负面",
+        "高端工艺设备进口依赖与扩产瓶颈，制约业绩弹性"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司在细分材料领域具备技术与客户护城河，长期趋势有催化；但近期内部人密集减持与扩产瓶颈增加不确定性，整体风险收益平衡"
+    }
+  }
+}

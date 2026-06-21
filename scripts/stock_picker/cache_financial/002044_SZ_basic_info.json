@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 03:21:39",
+    "expires_at": "2026-06-27 03:21:39",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "002044.SZ",
+    "symbol": "002044",
+    "name": "美年健康",
+    "industry": "医疗保健",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20050518"
+  }
+}

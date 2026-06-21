@@ -1,0 +1,139 @@
+{
+  "ts_code": "688158.SH",
+  "generated_at": "2026-06-20T10:44:15.376168",
+  "stock_name": "优刻得",
+  "industry": "软件服务",
+  "ai_analysis": {
+    "stock_code": "688158.SH",
+    "stock_name": "优刻得",
+    "industry": "软件服务",
+    "sub_sector": "云计算/IaaS服务",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "公有云/私有云/混合云服务",
+      "us_search_scope": "美股云计算IaaS/PaaS核心厂商及数据中心基础设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AMZN",
+        "us_name": "Amazon.com Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "AWS为全球最大公有云IaaS提供商，与优刻得直接竞争同一赛道，其营收增速、AI云服务定价策略及资本开支指引对全球云计算板块估值与情绪有风向标作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MSFT",
+        "us_name": "Microsoft Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Azure为全球第二大云平台，企业级云服务与AI集成能力直接反映行业需求景气度，其企业客户迁移趋势对优刻得传统行业上云业务情绪形成映射。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "mapping_type": "供应商",
+        "mapping_strength": 7,
+        "relationship_detail": "Vertiv为数据中心电源、热管理基础设施核心供应商，优刻得扩建数据中心时需采购同类设备，VRT订单景气度间接反映云计算资本开支周期，进而影响优刻得产能扩张预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AMZN",
+        "us_name": "Amazon.com Inc.",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "窄幅震荡，5月9日小幅反弹后回落，整体波动率低位",
+        "underlying_driver": "Q2 AWS 增速预期有所下调，市场担忧企业AI支出短期转弱，但零售业务韧性提供支撑",
+        "transmission_path": "AWS 增速预期影响全球云服务估值中枢，优刻得作为国内中小云厂商，其估值弹性更大，且资本开支节奏受行业标杆指引",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "AWS增速预期下调可能压制科创板云计算板块风险偏好，但优刻得近期自身订单改善形成对冲"
+      },
+      {
+        "us_code": "MSFT",
+        "us_name": "Microsoft Corp.",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "先涨后跌，5月9日跟随科技股反弹，10日获利回吐",
+        "underlying_driver": "微软Build大会临近，市场预期将有新AI云服务发布，但前期涨幅已部分消化，短期技术性调整",
+        "transmission_path": "Azure AI相关服务需求指引若超预期，将提振国内AI云服务概念，优刻得AI算力平台可受益于主题联动",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "微软AI云催化可能抵消AWS增速担忧，短期偏正面映射"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行，5月9日拉涨2.51%后10日微调，成交量温和放大",
+        "underlying_driver": "一季度数据中心订单超预期，AI投资驱动电源及液冷需求，多家投行上调目标价",
+        "transmission_path": "VRT订单增长反映全球数据中心建设景气度，强化优刻得IDC资源扩张逻辑，成本端可受益于基础设施供应链放量",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "VRT走势直接对应云计算底层设施需求，是最贴合优刻得扩产周期的正向信号"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.6,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "净利润一季度同比增长274%，营收重回增长，混合云项目订单落地，内资云计算国产替代政策提供需求韧性，但整体定价权仍受海外科技情绪影响",
+      "offsetting_factor": "国内信创与数据要素政策独立于美股周期，且公司扭亏后内生现金流改善，可部分对冲美股波动"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MSFT",
+        "event": "微软Build 2026大会（预计发布新AI云服务）",
+        "expected_date": "2026-05-19",
+        "potential_impact": "若Azure AI服务超预期，将提升全球AI云服务估值，优刻得AI推理云平台概念有望跟随上涨，幅度约3-5%",
+        "action_signal": "5月16日前观察微软股价能否站稳390，作为大会前布局信号"
+      },
+      {
+        "us_code": "VRT",
+        "event": "VRT投资者日或二季度展望指引",
+        "expected_date": "2026-06-05",
+        "potential_impact": "若上调全年数据中心订单指引，将进一步确认云计算capex扩张周期，推动优刻得重估",
+        "action_signal": "VRT维持125美元以上且订单数据正面，可适当加仓优刻得"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "纳斯达克整体估值偏高，若美债收益率上升引发科技股系统性回调，云计算板块难以幸免，AMZN/MSFT若跌破关键均线将传导恐慌",
+        "trigger_level": "AMZN跌破195美元或MSFT跌破380美元",
+        "suggested_action": "优刻得持仓降低至半仓以下，等待美股企稳"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内头部云厂商（阿里云、华为云）大幅降价抢占中小企业市场，优刻得差异化混合云战略若不及预期，可能失去份额",
+        "trigger_level": "连续两个季度营收增速低于5%",
+        "suggested_action": "减仓并优先关注公司季度订单公告"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "防守",
+      "rating_basis": "美股映射整体中性偏正（VRT强势，AMZN中性偏弱），优刻得自身基本面改善但尚未形成强独立逻辑，短期适合防守型参与，等待催化剂确认。核心观察点是VRT是否能维持上行趋势，以及微软Build大会能否带来AI云服务情绪提振。",
+      "entry_signal": "VRT站稳128美元且优刻得股价回踩20日均线不破，或微软Build催化前潜伏",
+      "exit_signal": "AMZN跌破195美元同时VRT跌破122美元，或优刻得单季营收增速意外转负",
+      "key_watch_level": "优刻得科创板25元整数关口，叠加VRT 125美元支撑"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股云计算基础设施信号偏积极，优刻得业绩拐点已现，但短期估值受制于整体科技情绪，已有仓位者可持有等待催化剂，避免追高",
+      "position_advice": "总仓位控制在3-5%，若VRT放量突破130美元可加至8%",
+      "stop_loss_signal": "优刻得收盘价跌破22.5元或AMZN单日跌幅超3%并传导至科创板云计算指数",
+      "take_profit_signal": "微软Build大会后若优刻得单周涨幅超15%，且AI云业务订单未跟上，则分批止盈"
+    }
+  }
+}

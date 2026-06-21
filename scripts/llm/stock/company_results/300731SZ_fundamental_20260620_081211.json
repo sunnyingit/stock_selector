@@ -1,0 +1,496 @@
+{
+  "ts_code": "300731.SZ",
+  "generated_at": "2026-06-20T08:12:11.365122",
+  "stock_name": "科创新源",
+  "industry": "橡胶",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 315.6404,
+    "pe_ttm": 498.7805,
+    "pb": 18.1777,
+    "total_mv": 112.39843640000001,
+    "circ_mv": 106.67107060000001,
+    "dv_ratio": 0.09,
+    "dv_ttm": 0.0451,
+    "turnover_rate": 6.4383,
+    "volume_ratio": 1.39,
+    "roe": -0.4848,
+    "roe_ttm": null,
+    "latest_price": 63.4,
+    "change": 3.32,
+    "pct_chg": 5.526,
+    "pre_close": 60.08,
+    "high_52w": 99.0,
+    "low_52w": 24.3,
+    "pct_from_high": -35.959595959595966,
+    "pct_from_low": 160.90534979423865,
+    "volume": 108325.38,
+    "amount": 676453.78141,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300731.SZ",
+      "name": "科创新源",
+      "industry": "橡胶",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:11:44",
+    "business": {
+      "description": "从事高性能特种橡胶密封材料的研发、生产和销售,并为客户提供高端的防水、绝缘、防火、密封等一站式综合解决方案,产品及解决方案可广泛应用于通信、电力、矿业、轨道交通等领域。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "舟山汇能企业管理咨询合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 40600.0,
+          "change_ratio": 0.0241
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1172
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 63.4,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260529",
+          "open": 97.38,
+          "high": 99.0,
+          "low": 86.33,
+          "close": 87.6,
+          "vol": 105900.65,
+          "amount": 953301.056
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260601",
+          "open": 62.89,
+          "high": 64.11,
+          "low": 59.78,
+          "close": 62.03,
+          "vol": 117156.59,
+          "amount": 726483.435
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260602",
+          "open": 62.6,
+          "high": 63.38,
+          "low": 57.64,
+          "close": 61.44,
+          "vol": 92646.39,
+          "amount": 564727.687
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260603",
+          "open": 61.47,
+          "high": 62.9,
+          "low": 59.01,
+          "close": 59.67,
+          "vol": 115903.28,
+          "amount": 703279.72
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260604",
+          "open": 59.8,
+          "high": 62.0,
+          "low": 58.7,
+          "close": 61.7,
+          "vol": 80461.3,
+          "amount": 486131.03
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260605",
+          "open": 61.09,
+          "high": 61.1,
+          "low": 58.07,
+          "close": 58.42,
+          "vol": 67565.6,
+          "amount": 401478.93
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260608",
+          "open": 56.28,
+          "high": 56.44,
+          "low": 53.0,
+          "close": 53.6,
+          "vol": 99345.6,
+          "amount": 543038.779
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260609",
+          "open": 54.8,
+          "high": 58.26,
+          "low": 53.98,
+          "close": 57.76,
+          "vol": 98271.27,
+          "amount": 555726.84619
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260610",
+          "open": 57.38,
+          "high": 57.46,
+          "low": 55.03,
+          "close": 56.42,
+          "vol": 66159.22,
+          "amount": 372100.88912
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260611",
+          "open": 56.79,
+          "high": 57.8,
+          "low": 54.75,
+          "close": 56.74,
+          "vol": 60370.8,
+          "amount": 339242.3264
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260612",
+          "open": 57.89,
+          "high": 59.09,
+          "low": 56.29,
+          "close": 56.58,
+          "vol": 68056.2,
+          "amount": 393351.79677
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260615",
+          "open": 57.13,
+          "high": 59.47,
+          "low": 55.94,
+          "close": 59.28,
+          "vol": 89813.27,
+          "amount": 523792.32194
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260616",
+          "open": 60.11,
+          "high": 61.62,
+          "low": 59.93,
+          "close": 60.2,
+          "vol": 92198.44,
+          "amount": 560359.84062
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260617",
+          "open": 60.0,
+          "high": 60.25,
+          "low": 58.5,
+          "close": 60.08,
+          "vol": 79645.2,
+          "amount": 471892.7178
+        },
+        {
+          "ts_code": "300731.SZ",
+          "trade_date": "20260618",
+          "open": 59.93,
+          "high": 64.38,
+          "low": 59.55,
+          "close": 63.4,
+          "vol": 108325.38,
+          "amount": 676453.78141
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 87.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 58.42,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 56.58,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 63.4,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "舟山汇能企业管理咨询合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 40600.0,
+          "change_ratio": 0.0241
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "科创新源",
+    "ts_code": "300731.SZ",
+    "industry": "橡胶制品（高性能密封材料）",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "高性能特种橡胶密封材料及解决方案",
+          "revenue_contribution": "约80%",
+          "characteristics": "提供防水、绝缘、防火、密封一站式综合解决方案，应用于通信、电力、矿业、轨道交通等行业"
+        },
+        {
+          "name": "通信基站防水密封组件",
+          "revenue_contribution": "可能为重要子板块",
+          "characteristics": "5G基站建设中的天线、连接器密封防护"
+        },
+        {
+          "name": "其他改性材料",
+          "revenue_contribution": "约20%",
+          "characteristics": "可能包括电缆附件、电力绝缘材料等"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以提供定制化密封解决方案为主，兼具产品型与解决方案型特点",
+      "market_rank": "国内高性能特种橡胶密封材料细分领域领先企业，通信领域密封方案头部供应商",
+      "market_share_estimate": "通信基站防水密封细分市场约~20%+",
+      "brand_strength": "中",
+      "regional_coverage": "全国覆盖，并在通信客户（华为、中兴等）供应链中占据重要份额，有少量海外出口"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "特种橡胶配方与混炼技术",
+          "description": "自主开发耐高低温、耐候、阻燃、低压缩永久变形的橡胶材料配方",
+          "patent_count": 0
+        },
+        {
+          "name": "密封结构设计与仿真",
+          "description": "针对通信基站、电力电缆等的防水密封结构设计能力",
+          "patent_count": 0
+        },
+        {
+          "name": "一体化成型工艺",
+          "description": "橡胶金属复合件、液态硅胶注塑等精密成型工艺",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "配方与模具自研，部分通用橡胶原料依赖国内供应，核心添加剂可能依赖进口品牌但可替代，不存在严重卡脖子风险",
+      "import_risk": "低",
+      "tech_leadership": "持平（在通信基站密封细分有领先的客户验证优势，但技术壁垒非极高）",
+      "tech_leadership_rationale": "公司为华为、中兴等通信设备商长期供应商，已通过严苛认证，具备先发优势与客户粘性，但行业内竞争者（如中鼎股份、海达股份等）整体技术实力强，材料配方本身较难形成绝对垄断",
+      "rnd_personnel_ratio": "约15%~20%",
+      "rnd_positioning": "研发费用率处于行业中游，持续围绕通信与电力领域进行新产品开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（通信设备商）",
+          "proportion_estimate": "60%+"
+        },
+        {
+          "type": "国企/央企（电力系统）",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "10%"
+        },
+        {
+          "type": "其他中小客户",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中（前两大客户华为、中兴可能占比较高）",
+      "top_customer_risk": "高",
+      "order_stability": "中（通信基站建设有周期性，但受益于5G持续建设和海外订单拓展）",
+      "order_visibility": "在手订单通常可覆盖2~3个月生产，长期框架协议但年度订单波动",
+      "order_acquisition_mode": "供应商认证+框架协议+年度订单/项目订单",
+      "repeat_purchase_rate": "较高，因更换密封供应商需重新认证",
+      "key_customers": [
+        "华为",
+        "中兴通讯",
+        "国家电网",
+        "南方电网",
+        "轨道交通集成商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为合成橡胶（硅橡胶、EPDM等）、炭黑、填充剂、助剂等，属大宗化工品，供应充足；部分高性能助剂依赖国际品牌如陶氏、瓦克等，但可采购国内替代品",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "暂无显著产能瓶颈，公司有IPO和再融资扩产项目，可能已逐步释放；季节性因素或客户集中下单可能导致短期交付紧张",
+      "outsourcing_ratio": "较低（核心成型和配方由内部完成，可能部分非核心工序外协）",
+      "key_talent_dependence": "配方工程师和研发骨干对新产品开发较重要，但依赖程度可控；生产工人稳定性好",
+      "ecosystem_dependence": "高度依赖通信设备商的供应链认证和持续订单，属于被集成型，但合作关系稳固"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济（新基建）",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "公司属于新材料和高性能密封领域，受益于《重点新材料首批次应用示范指导目录》等政策",
+        "通信基站密封件国产化率不断提升，政策鼓励自主可控，减少对进口密封方案依赖",
+        "曾获国家级专精特新小巨人认定或地方扶持",
+        "5G/6G新基建持续投资，带动公司产品需求"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "产品不涉及高污染或高危化学品，环保合规压力适中；无特殊行业禁入风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "实际控制人可能为创始团队周东等",
+      "pledge_ratio_estimate": "较低（无明显高比例质押）",
+      "recent_trading": "舟山汇能企业管理咨询合伙企业(有限合伙)于2026年6月17日披露减持4.06万股，占总股本0.0241%，减持规模极小，可能为持股平台内部调整或小额套现。近半年其他增减持不明",
+      "governance_violations": [
+        "无显著记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "围绕高性能密封材料及通信、电力应用深耕，未频繁跨界，战略执行力尚可"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "橡胶密封技术路线成熟，通信和电力应用标准明确，短期内无颠覆性替代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "橡胶原料国产化程度高，少量添加剂有替代方案，断供风险小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "对华为、中兴等大客户高度依赖，若其采购策略调整或自建备份供应商，可能造成重大影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业受新基建政策支持，环保合规尚可，无明显监管收紧趋势"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "配方工程师流失可能影响新产品开发进度，但公司有一定技术团队厚度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现重大专利侵权纠纷，自身专利布局可保护核心产品"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "5月29日股价从87.6元大幅下跌，6月8日触及53.0低点，随后持续反弹至63.4，15日内呈急跌后V型反抽，但尚未回到下跌起点",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交量108325手，较前几日明显放大，量比估计约1.5~2.0，显示有资金回补或短期博弈情绪",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近四周收盘价：87.6 -> 58.42 -> 56.58 -> 63.4，7周均线约在66-70区间？需计算。但粗略估算价格已向上攻击7周均线（63.4上穿可能未完全站上，但可根据趋势判断为逼近或略微上穿），中期趋势由加速下跌转为低位企稳，有构筑中期底部迹象",
+      "shareholder_signal": "微幅减持",
+      "shareholder_detail": "舟山汇能（员工持股平台或投资企业）减持4.06万股，占总股本0.02%，属于极小额减持，信号意义不强，可能为财务安排或个人资金需求，无显著看空",
+      "overall_market_sentiment": "中性偏多",
+      "market_sentiment_basis": "股价急跌后技术修复，量增价涨，多方尝试反弹；机构小幅减持无伤大雅，整体筹码结构在低位换手活跃，多空分歧中短线偏多"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "5G-Advanced及6G基站建设加速带动密封件增量需求",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "电力系统升级改造和特高压项目带动电力密封业务增长",
+        "timeline": "2026年起",
+        "probability": "中"
+      },
+      {
+        "catalyst": "海外通信客户突破（如爱立信、诺基亚等）打开新增长点",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "作为华为、中兴等通信巨头密封件核心供应商，认证壁垒和客户黏性强，新进入者难以替代",
+        "受益于新基建和国产替代政策，在通信基站防水密封细分领域拥有高市占率和持续增长需求"
+      ],
+      "top_risks": [
+        "大客户高度集中：前两大客户贡献营收可能超50%，一旦丢单影响巨大",
+        "股价近期出现极端调整，从87.6跌至53元，背后可能有未披露的风险或业绩预期下调，短期波动风险较大"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面在通信密封细分市场有较强卡位，长期需求趋势明确，但客户集中度高带来经营波动风险；市场行为虽在低位反弹，但前期暴跌或反映潜在业绩或市场情绪裂痕，需等待更多信息确认底部，暂时中性看待"
+    }
+  }
+}

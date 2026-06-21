@@ -1,0 +1,492 @@
+{
+  "ts_code": "301316.SZ",
+  "generated_at": "2026-06-20T10:43:16.978382",
+  "stock_name": "慧博云通",
+  "industry": "软件服务",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 176.733,
+    "pe_ttm": 170.6242,
+    "pb": 15.5914,
+    "total_mv": 172.8312,
+    "circ_mv": 167.37563772,
+    "dv_ratio": 0.187,
+    "dv_ttm": 0.2338,
+    "turnover_rate": 5.3497,
+    "volume_ratio": 1.41,
+    "roe": 0.6958,
+    "roe_ttm": null,
+    "latest_price": 42.78,
+    "change": 1.75,
+    "pct_chg": 4.2652,
+    "pre_close": 41.03,
+    "high_52w": 67.66,
+    "low_52w": 34.69,
+    "pct_from_high": -36.77209577298255,
+    "pct_from_low": 23.320841741135787,
+    "volume": 209304.87,
+    "amount": 893630.96583,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301316.SZ",
+      "name": "慧博云通",
+      "industry": "软件服务",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 10:42:41",
+    "business": {
+      "description": "软件技术外包服务和移动智能终端测试服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260515",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 486800.0,
+          "change_ratio": 0.2005
+        },
+        {
+          "ann_date": "20260515",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 486800.0,
+          "change_ratio": 0.2005
+        },
+        {
+          "ann_date": "20260430",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1913200.0,
+          "change_ratio": 0.489
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 11933
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 42.78,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260529",
+          "open": 48.01,
+          "high": 48.81,
+          "low": 42.7,
+          "close": 44.61,
+          "vol": 281447.07,
+          "amount": 1256930.085
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260601",
+          "open": 43.34,
+          "high": 45.6,
+          "low": 42.35,
+          "close": 43.58,
+          "vol": 185526.15,
+          "amount": 815848.631
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260602",
+          "open": 44.0,
+          "high": 44.24,
+          "low": 42.66,
+          "close": 43.06,
+          "vol": 119875.6,
+          "amount": 517918.929
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260603",
+          "open": 42.4,
+          "high": 42.45,
+          "low": 39.0,
+          "close": 41.3,
+          "vol": 246515.45,
+          "amount": 1011482.381
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260604",
+          "open": 41.29,
+          "high": 41.92,
+          "low": 40.39,
+          "close": 40.94,
+          "vol": 157469.76,
+          "amount": 647053.065
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260605",
+          "open": 41.0,
+          "high": 41.88,
+          "low": 39.23,
+          "close": 41.11,
+          "vol": 186788.7,
+          "amount": 758748.175
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260608",
+          "open": 39.88,
+          "high": 40.69,
+          "low": 37.5,
+          "close": 38.6,
+          "vol": 154601.24,
+          "amount": 604011.933
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260609",
+          "open": 38.76,
+          "high": 39.64,
+          "low": 37.75,
+          "close": 38.38,
+          "vol": 112424.62,
+          "amount": 431669.13416
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260610",
+          "open": 38.32,
+          "high": 39.16,
+          "low": 36.83,
+          "close": 37.1,
+          "vol": 101607.92,
+          "amount": 382687.87479
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260611",
+          "open": 36.89,
+          "high": 37.15,
+          "low": 34.69,
+          "close": 34.99,
+          "vol": 160598.14,
+          "amount": 572008.61416
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260612",
+          "open": 35.5,
+          "high": 36.29,
+          "low": 34.87,
+          "close": 35.15,
+          "vol": 133253.0,
+          "amount": 473802.89888
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260615",
+          "open": 35.67,
+          "high": 37.66,
+          "low": 35.2,
+          "close": 37.54,
+          "vol": 149690.2,
+          "amount": 548270.73836
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260616",
+          "open": 37.19,
+          "high": 38.1,
+          "low": 36.65,
+          "close": 37.88,
+          "vol": 114559.91,
+          "amount": 428317.62133
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260617",
+          "open": 37.7,
+          "high": 41.29,
+          "low": 37.32,
+          "close": 41.03,
+          "vol": 183888.58,
+          "amount": 734819.57805
+        },
+        {
+          "ts_code": "301316.SZ",
+          "trade_date": "20260618",
+          "open": 41.41,
+          "high": 43.98,
+          "low": 40.78,
+          "close": 42.78,
+          "vol": 209304.87,
+          "amount": 893630.96583
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 44.61,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 41.11,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 35.15,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 42.78,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260515",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 486800.0,
+          "change_ratio": 0.2005
+        },
+        {
+          "ann_date": "20260515",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 486800.0,
+          "change_ratio": 0.2005
+        },
+        {
+          "ann_date": "20260430",
+          "holder_name": "宁波和易通达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1913200.0,
+          "change_ratio": 0.489
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "慧博云通",
+    "ts_code": "301316.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "软件技术外包服务",
+          "revenue_contribution": "约70%",
+          "characteristics": "为客户提供软件开发、测试、运维等IT外包服务，定制化程度高，依赖项目制交付"
+        },
+        {
+          "name": "移动智能终端测试服务",
+          "revenue_contribution": "约30%",
+          "characteristics": "为智能手机、IoT设备等提供整机及部件测试、认证测试，与消费电子周期关联较强"
+        }
+      ],
+      "business_model": "B2B技术外包与测试服务商，以项目制+人力资源外包模式为主",
+      "market_rank": "国内二三线软件外包服务商，面临众多同质化竞争者",
+      "market_share_estimate": "不足1%（市场高度分散）",
+      "brand_strength": "弱",
+      "regional_coverage": "全国主要城市，以北上广深等一线城市为重点客户服务区域"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "自动化测试框架",
+          "description": "自研或集成的移动终端及软件自动化测试工具，提升效率",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "以人力交付为主，工具依赖开源与商业软件，无受制于人的核心技术壁垒",
+      "import_risk": "低",
+      "tech_leadership": "持平或落后",
+      "tech_leadership_rationale": "软件外包行业技术壁垒不高，公司未形成明显差异化，与头部外包商相比无明显技术优势",
+      "rnd_personnel_ratio": "较低（估计不足10%）",
+      "rnd_positioning": "研发强度低于行业技术驱动型公司，以交付效率为导向"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常覆盖未来3-6个月，客户项目预算周期性影响明显",
+      "order_acquisition_mode": "招投标与战略合作结合",
+      "repeat_purchase_rate": "部分大客户有持续合作，但受行业竞争影响，客户流动性较高",
+      "key_customers": [
+        "未披露具体名称，主要为通信、金融及互联网行业大型企业"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖软件开发测试人力资源，无重大硬件或原材料依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "人力供给与成本控制是主要瓶颈，在IT人才竞争激烈时可能影响交付与毛利率",
+      "outsourcing_ratio": "部分非核心环节可能再次分包，比例估计20%-30%",
+      "key_talent_dependence": "高度依赖软件开发与测试工程师，人才流失会直接削弱交付能力",
+      "ecosystem_dependence": "对特定操作系统或平台的深度绑定风险较低，服务跨平台"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "数字经济"
+      ],
+      "policy_support_signals": [
+        "可能享受高新技术企业税收优惠",
+        "行业受益于信息技术服务外包长期增长趋势",
+        "无明确的国家级项目承担记录"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "暂无针对性监管收紧迹象，人力外包合规风险可控"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "未明确披露单一实际控制人",
+      "pledge_ratio_estimate": "未知",
+      "recent_trading": "2026年4-5月，宁波和易通达创业投资合伙企业累计减持约240万股，占总股本约0.69%，为投资机构退出行为",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "主业持续聚焦软件外包与测试服务，未见频繁跨界或主业变更"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "外包服务技术成熟，不依赖特定争议性路线"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "无关键硬件或原材料供应依赖"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "客户相对集中，若大客户缩减IT预算或更换供应商，收入将受明显冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "暂无重大政策不利变化"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "IT外包行业人力驱动，关键技术人员的集中流失将直接降低交付能力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "近期投资机构减持行为，可能反映内部人对短期价值的谨慎态度"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日从48元一线快速下跌至34.69元，随后强反弹至42.78元，波动剧烈，短期多空拉锯",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最近几个交易日成交量明显放大，量比估算1.5-2.0，市场关注度提升，资金博弈活跃",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近四周收盘价平均约40.9元，现价42.78元站上均线，中期下跌趋势出现止跌企稳迹象",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "宁波和易通达创投在4-5月连续减持，显示早期投资者趁反弹或解禁窗口兑现，对短期情绪构成负面信号",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格反弹站上均线、量能配合，但股东减持动作仍需警惕，多空力量相对平衡"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "获得大型客户的长期框架协议或招标项目",
+        "timeline": "未来6个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "消费电子景气度回暖带动终端测试业务回升",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "主业处于数字经济长期受益赛道，需求相对稳定",
+        "经营模式轻资产，供应链风险极低，受地缘政治影响小"
+      ],
+      "top_risks": [
+        "核心人才流失将直接冲击交付，且行业人力成本上升压缩利润空间",
+        "近期早期投资机构持续减持，反映内部人对估值或前景的保守判断"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司基本面缺乏明显护城河，竞争激烈，价格剧烈波动且内部人减持，需等待更明确的业务改善信号或估值消化"
+    }
+  }
+}

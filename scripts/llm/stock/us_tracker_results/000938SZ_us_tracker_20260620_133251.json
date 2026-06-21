@@ -1,0 +1,127 @@
+{
+  "ts_code": "000938.SZ",
+  "generated_at": "2026-06-20T13:32:51.041405",
+  "stock_name": "紫光股份",
+  "industry": "IT设备",
+  "ai_analysis": {
+    "stock_code": "000938.SZ",
+    "stock_name": "紫光股份",
+    "industry": "IT设备",
+    "sub_sector": "网络设备与服务器/数据中心解决方案",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "企业级网络设备、服务器、存储、云计算基础设施",
+      "us_search_scope": "美股中IT基础设施硬件供应商、网络设备龙头、AI算力芯片龙头、数据中心关键设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "mapping_type": "核心供应商",
+        "mapping_strength": 9,
+        "relationship_detail": "NVIDIA为全球AI GPU绝对龙头，紫光股份旗下新华三集团生产的AI服务器大规模采用NVIDIA H100/B200等加速芯片，GPU供应量、价格及技术迭代直接影响紫光股份AI服务器出货量与毛利率，二者属于产业链核心供需关系",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Vertiv是数据中心电源管理、热管理及基础设施解决方案全球龙头，与紫光股份在数据中心整体建设与运营层面形成产业链对标。Vertiv订单与营收增速反映全球数据中心资本开支热度，并通过行业景气度传导至紫光股份的智慧数据中心业务",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CSCO",
+        "us_name": "Cisco Systems, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "思科是全球企业网络设备（交换机、路由器）龙头，与紫光股份主力产品线直接竞争。思科的季度订单指引、企业网络支出趋势对紫光股份网络设备业务估值有直接对标作用，且其供应链安全政策变化持续推动国内政企客户选择紫光国产替代方案",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先小幅下跌后反弹再回落，整体窄幅震荡，振幅不足3%",
+        "underlying_driver": "对科技出口管制新传闻的消化与大模型算力需求持续强劲的拉扯，市场在等待下季度财报对B系列芯片量产进度的确认",
+        "transmission_path": "NVIDIA通过AI服务器GPU→新华三AI服务器出货量与订单预期→紫光股份AI相关收入占比提升逻辑进行传导。NVDA回调可能压制A股算力板块情绪，但近期波动较小反映市场对AI中期需求仍有信心",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "累计仅微跌，未触发恐慌性抛售，对紫光股份的情绪压制有限，但无法提供正向催化"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上涨，5月9日大涨2.51%，10日小幅回吐但仍保持正收益",
+        "underlying_driver": "全球数据中心建设资本开支维持高位，电力与热管理订单积压创历史新高，市场对AI商业落地带来的基础设施增量需求保持乐观",
+        "transmission_path": "VRT强劲表现确认全球数据中心建设景气度，利好紫光股份数据中心交换机、服务器及智慧数据中心整体解决方案的市场预期，通过行业景气度与估值对标直接正向传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "上游数据中心基础设施需求旺盛，直接增强紫光股份政企数字化和智算中心建设业务的中长期订单可见度"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1.5,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "紫光股份受益于国内数字新基建和国产替代政策，政企网络设备订单具备一定韧性；但其AI服务器业务仍依赖海外GPU供应，无法完全脱离美股AI板块情绪波动",
+      "offsetting_factor": "内资主导的国产化替代逻辑（如运营商集采、信创）可在一定程度上对冲海外供应链扰动，近期国内智算中心密集开工形成基本面独立支撑"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "NVIDIA GTC大会或季度财报发布",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若NVDA业绩超预期且B系列芯片量产进度提前，将大幅提振紫光AI服务器概念，可能推动股价高开3%以上；反之若下调指引，则板块面临踩踏",
+        "action_signal": "财报前谨慎持仓，关注隔夜NVDA盘后走势，若突破前高则果断加仓"
+      },
+      {
+        "us_code": "CSCO",
+        "event": "思科季度订单指引（重点观察企业网络复苏信号）",
+        "expected_date": "2026-05-17",
+        "potential_impact": "若思科订单指引转正，确认全球企业网络资本开支回暖，将直接拔高紫光股份网络设备估值，有望带来板块性行情",
+        "action_signal": "等待指引公布后次日A股开盘，若高开不超2%可介入"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "纳斯达克指数若因通胀或降息预期落空大幅回调，AI相关美股领跌，将通过情绪快速传导至A股算力板块，紫光股份作为板块高贝塔品种首当其冲",
+        "trigger_level": "NVDA单日跌幅超5%或纳斯达克100指数跌破关键支撑位",
+        "suggested_action": "若NVDA触发阈值，紫光股份持仓应减至半仓以下并设置日内止损"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国对华芯片出口管制再次升级，直接限制NVIDIA GPU对华供应，将重创紫光AI服务器业务",
+        "trigger_level": "BIS新增出口管制实体清单或限制型号扩大至A800/H800等特供品",
+        "suggested_action": "第一时间清仓，观察国内替代方案可行性再决定是否回补"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "VRT连续走强印证数据中心资本开支景气度，AI产业链中期逻辑未破；NVDA温和整理未形成拖累；紫光自身受益于国内智算中心建设及国产替代，具备结构性独立机会。尽管美股映射暂未形成强力向上共振，但偏正面的行业情绪足以支撑A股试探性进攻。",
+      "entry_signal": "等待盘中缩量回踩5日均线，且VRT隔夜未出现超2%跌幅时介入",
+      "exit_signal": "若NVDA跳空跌破375美元或VRT三日内涨幅全部回吐，立即止盈出局",
+      "key_watch_level": "紫光股份股价30元整数关口及AI服务器订单数据披露"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射核心标VRT提供正向情绪，NVDA走势偏中性未构成压制，A股自身智算业务需求强劲，短线回调提供加仓窗口",
+      "position_advice": "总仓位6-7成，单日加仓不超过2成",
+      "stop_loss_signal": "紫光股价跌破28.5元或NVDA单日跌幅超5%",
+      "take_profit_signal": "短期快速拉升至33元上方且量能不足时减半仓"
+    }
+  }
+}

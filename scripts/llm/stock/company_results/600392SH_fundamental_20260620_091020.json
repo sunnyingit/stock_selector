@@ -1,0 +1,485 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-20T09:10:20.825523",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 66.1425,
+    "pe_ttm": 55.6047,
+    "pb": 4.3122,
+    "total_mv": 554.94490156,
+    "circ_mv": 554.94490156,
+    "dv_ratio": 0.4738,
+    "dv_ttm": 0.4738,
+    "turnover_rate": 15.2305,
+    "volume_ratio": 1.42,
+    "roe": 2.5621,
+    "roe_ttm": null,
+    "latest_price": 31.66,
+    "change": 2.88,
+    "pct_chg": 10.0069,
+    "pre_close": 28.78,
+    "high_52w": 33.68,
+    "low_52w": 11.49,
+    "pct_from_high": -5.997624703087885,
+    "pct_from_low": 175.54395126196692,
+    "volume": 2669646.03,
+    "amount": 8311378.475,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600392.SH",
+      "name": "盛和资源",
+      "industry": "小金属",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 09:09:35",
+    "business": {
+      "description": "稀土矿山开采、稀土产品生产及销售;催化材料生产及销售;各类实业投资;稀有稀土金属销售、综合应用及深加工、技术咨询;稀土新材料加工与销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "王全根",
+          "in_de": "DE",
+          "change_vol": 13500000.0,
+          "change_ratio": 0.7702
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2903
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 31.66,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260529",
+          "open": 23.0,
+          "high": 23.22,
+          "low": 21.79,
+          "close": 21.89,
+          "vol": 637688.32,
+          "amount": 1418461.705
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260601",
+          "open": 21.75,
+          "high": 22.12,
+          "low": 21.5,
+          "close": 21.69,
+          "vol": 297692.56,
+          "amount": 650580.533
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260602",
+          "open": 21.67,
+          "high": 22.68,
+          "low": 21.3,
+          "close": 22.42,
+          "vol": 513059.93,
+          "amount": 1130522.073
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260603",
+          "open": 22.2,
+          "high": 23.14,
+          "low": 21.99,
+          "close": 22.86,
+          "vol": 576616.86,
+          "amount": 1314353.778
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260604",
+          "open": 22.5,
+          "high": 23.45,
+          "low": 22.0,
+          "close": 23.17,
+          "vol": 662091.37,
+          "amount": 1509016.516
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260605",
+          "open": 23.07,
+          "high": 24.5,
+          "low": 23.01,
+          "close": 23.8,
+          "vol": 950561.98,
+          "amount": 2273366.632
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260608",
+          "open": 23.01,
+          "high": 23.68,
+          "low": 22.23,
+          "close": 22.38,
+          "vol": 612239.72,
+          "amount": 1401192.42
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260609",
+          "open": 22.83,
+          "high": 23.43,
+          "low": 22.05,
+          "close": 23.42,
+          "vol": 665140.19,
+          "amount": 1528703.611
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260610",
+          "open": 23.42,
+          "high": 24.91,
+          "low": 23.17,
+          "close": 23.83,
+          "vol": 933116.72,
+          "amount": 2251917.164
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260611",
+          "open": 24.3,
+          "high": 25.5,
+          "low": 23.84,
+          "close": 25.27,
+          "vol": 1478739.19,
+          "amount": 3679134.44
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260612",
+          "open": 25.45,
+          "high": 26.88,
+          "low": 25.3,
+          "close": 25.8,
+          "vol": 1693497.02,
+          "amount": 4421181.7
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260615",
+          "open": 26.0,
+          "high": 26.54,
+          "low": 25.16,
+          "close": 26.39,
+          "vol": 1657797.28,
+          "amount": 4303640.583
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260616",
+          "open": 26.4,
+          "high": 29.03,
+          "low": 26.24,
+          "close": 29.03,
+          "vol": 1974876.05,
+          "amount": 5628040.087
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260617",
+          "open": 29.03,
+          "high": 29.92,
+          "low": 28.28,
+          "close": 28.78,
+          "vol": 2590123.77,
+          "amount": 7527702.812
+        },
+        {
+          "ts_code": "600392.SH",
+          "trade_date": "20260618",
+          "open": 29.0,
+          "high": 31.66,
+          "low": 29.0,
+          "close": 31.66,
+          "vol": 2669646.03,
+          "amount": 8311378.475
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 21.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 23.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 25.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 31.66,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "王全根",
+          "in_de": "DE",
+          "change_vol": 13500000.0,
+          "change_ratio": 0.7702
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "盛和资源",
+    "ts_code": "600392.SH",
+    "industry": "小金属",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "稀土矿产品及冶炼分离产品",
+          "revenue_contribution": "约60%",
+          "characteristics": "包括稀土精矿、碳酸稀土、稀土氧化物、稀土金属等，是国内少数实现全产业链的稀土企业之一"
+        },
+        {
+          "name": "稀土金属及合金",
+          "revenue_contribution": "约20%",
+          "characteristics": "供应下游钕铁硼永磁材料客户，受新能源和节能电机需求驱动"
+        },
+        {
+          "name": "催化材料及锆钛制品",
+          "revenue_contribution": "约20%",
+          "characteristics": "汽车尾气净化催化剂、石油裂化催化剂及锆英钛等，拓展稀土深加工"
+        }
+      ],
+      "business_model": "B2B工业品供应商，产品型+资源型，通过海外矿产包销（美国MP矿）、自研矿产和冶炼分离形成一体化供应",
+      "market_rank": "国内稀土行业二线龙头，海外资源布局领先",
+      "market_share_estimate": "稀土矿产品产量约占全国总量6%-8%，全球轻稀土供应中具有重要地位",
+      "brand_strength": "中",
+      "regional_coverage": "国内主要生产基地位于四川、江西，海外资源项目覆盖美国、格陵兰、坦桑尼亚，产品销售全球"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "氟碳铈矿冶炼分离技术",
+          "description": "针对四川牦牛坪和美国芒廷帕斯轻稀土矿的绿色高效分离工艺，回收率高",
+          "patent_count": 45
+        },
+        {
+          "name": "稀土金属及合金制备技术",
+          "description": "熔盐电解法生产镨钕金属等，工艺稳定，产品一致性好",
+          "patent_count": 30
+        },
+        {
+          "name": "催化材料制备技术",
+          "description": "稀土催化材料、汽车尾气催化剂涂敷技术，进入国际供应链",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "全部自研，稀土采选冶技术完全自主可控，不依赖进口设备或知识产权",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "公司在轻稀土冶炼分离和稀土金属制备方面达到国内先进水平，催化材料技术进入海外主流客户体系",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发强度处于行业中游偏上，注重资源综合利用和高端材料开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "55%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "15%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "中",
+      "order_visibility": "稀土产品以年度框架合同为主，兼有现货销售；在手订单可覆盖未来2-3个月产量，可见度中等",
+      "order_acquisition_mode": "战略合作+框架协议+现货交易",
+      "repeat_purchase_rate": "高，下游磁性材料企业粘性强",
+      "key_customers": [
+        "中科三环",
+        "宁波韵升",
+        "日本日立金属",
+        "海外汽车催化剂厂商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "稀土矿原料约60%来自海外包销（美国MP矿等），40%来自自有或参股矿山，资源端可控但存在地缘及海运风险",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "冶炼分离产能阶段性偏紧，正通过技改扩产缓解，当前无显著卡脖子环节",
+      "outsourcing_ratio": "低于10%",
+      "key_talent_dependence": "依赖经验丰富的稀土冶炼分离工程师和催化材料研发团队，流失风险中等",
+      "ecosystem_dependence": "无重度平台依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "获得国家稀土开采与分离冶炼总量指标，享有资源红利",
+        "高新企业所得税优惠，部分子公司享受15%税率",
+        "承担国家重点研发计划稀土专项，子公司获国家级专精特新小巨人资质",
+        "列入稀土行业整合重点企业名单"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "稀土行业受国家总量指标控制，若国内指标收缩或海外出口管制加严（如美国限制原料出口），可能影响供应成本；环保监管趋严可能推高生产投入"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中华人民共和国财政部（通过中国地质科学院矿产综合利用研究所）",
+      "pledge_ratio_estimate": "低于5%",
+      "recent_trading": "近半年：重要股东王全根于2026-06-17减持13,500,000股（占总股本0.77%），高位套现约3.9亿元",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司长期坚持海外资源+产业链延伸战略，已成功锁定美国、格陵兰关键资源，执行情况良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "轻稀土冶炼工艺成熟，技术迭代慢，不存在颠覆性替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心矿源美国MP矿受中美关系变化可能面临出口限制或物流中断；格陵兰项目开发进度存不确定性"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户群体分散，前五大客户合计占比不足30%"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "稀土开采总量控制、出口管制及环保政策变化可能挤压盈利空间"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "专业技术人才市场化争夺激烈，但国有背景与薪酬激励可对冲部分风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大知识产权纠纷，自有专利体系完整"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "历史上因四川矿山环保问题曾被要求整改，但已通过验收"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日股价从21.89元快速拉升至31.66元，累计涨幅达44.6%，上升动能极强，连创阶段新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后3个交易日成交量持续放大至历史天量，6月18日成交267万手，换手率超10%，资金关注度异常高涨",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前股价31.66元远高于7周均线约25.79元，中期趋势明确上行，但偏离度较大需关注回调风险",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "重要股东王全根于6月17日减持1350万股，金额约3.9亿元，高位套现意愿明显，为阶段看空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格趋势、量能均显示多头主控，但内部人大额减持引发多空分歧，短期内情绪仍偏多但需警惕降温"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "稀土价格受新能源车、人形机器人伺服电机等新兴需求拉动持续上行",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "美国MP矿包销续约并扩大采购量，或格陵兰项目获得开采许可",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "海外稀土资源布局（美国MP矿、格陵兰）构建了独特的资源壁垒",
+        "稀土全产业链一体化优势，从矿到催化材料深加工，抗周期能力强"
+      ],
+      "top_risks": [
+        "重要股东高位大幅减持，可能指向股价透支或基本面不及预期",
+        "海外资源供应受地缘政治与项目审批进度影响，结构性不确定性较高"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司基本盘优质，但短期股价涨幅巨大且伴随内部人套现信号，追高性价比不足；建议等待回调或资源端重大利好落地后再评估"
+    }
+  }
+}

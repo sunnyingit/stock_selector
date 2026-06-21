@@ -1,0 +1,468 @@
+{
+  "ts_code": "688333.SH",
+  "generated_at": "2026-06-20T00:52:19.685631",
+  "stock_name": "铂力特",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 144.4061,
+    "pe_ttm": 124.9539,
+    "pb": 5.8845,
+    "total_mv": 294.29285616,
+    "circ_mv": 294.29285616,
+    "dv_ratio": 0.1026,
+    "dv_ttm": 0.1026,
+    "turnover_rate": 11.7164,
+    "volume_ratio": 2.65,
+    "roe": 0.3361,
+    "roe_ttm": null,
+    "latest_price": 107.28,
+    "change": 17.88,
+    "pct_chg": 20.0,
+    "pre_close": 89.4,
+    "high_52w": 140.27,
+    "low_52w": 55.17,
+    "pct_from_high": -23.518927782134462,
+    "pct_from_low": 94.45350734094616,
+    "volume": 321408.13,
+    "amount": 3341674.159,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688333.SH",
+      "name": "铂力特",
+      "industry": "机械基件",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 00:51:26",
+    "business": {
+      "description": "专注于工业级金属增材制造（3D 打印）的高新技术企业，为客户提供金属增材制造与再制造技术全套解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3531
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 107.28,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260529",
+          "open": 108.0,
+          "high": 108.0,
+          "low": 95.0,
+          "close": 95.01,
+          "vol": 210940.41,
+          "amount": 2114720.409
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260601",
+          "open": 95.2,
+          "high": 103.0,
+          "low": 89.85,
+          "close": 98.31,
+          "vol": 175871.04,
+          "amount": 1723257.651
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260602",
+          "open": 98.34,
+          "high": 101.05,
+          "low": 95.18,
+          "close": 96.97,
+          "vol": 123425.43,
+          "amount": 1201996.109
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260603",
+          "open": 96.82,
+          "high": 101.5,
+          "low": 95.27,
+          "close": 98.26,
+          "vol": 149912.71,
+          "amount": 1482027.93
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260604",
+          "open": 96.5,
+          "high": 102.95,
+          "low": 94.5,
+          "close": 97.95,
+          "vol": 128514.28,
+          "amount": 1278114.518
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260605",
+          "open": 100.02,
+          "high": 101.5,
+          "low": 96.0,
+          "close": 98.4,
+          "vol": 142638.43,
+          "amount": 1410673.548
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260608",
+          "open": 94.66,
+          "high": 96.65,
+          "low": 86.86,
+          "close": 87.21,
+          "vol": 173990.46,
+          "amount": 1584327.542
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260609",
+          "open": 87.88,
+          "high": 88.2,
+          "low": 85.5,
+          "close": 87.21,
+          "vol": 109777.54,
+          "amount": 949889.771
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260610",
+          "open": 85.98,
+          "high": 86.03,
+          "low": 77.0,
+          "close": 77.84,
+          "vol": 184128.97,
+          "amount": 1472480.593
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260611",
+          "open": 76.51,
+          "high": 76.99,
+          "low": 73.13,
+          "close": 74.12,
+          "vol": 141360.42,
+          "amount": 1052202.046
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260612",
+          "open": 75.59,
+          "high": 77.5,
+          "low": 73.6,
+          "close": 74.04,
+          "vol": 103532.13,
+          "amount": 782620.883
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260615",
+          "open": 74.46,
+          "high": 75.81,
+          "low": 74.03,
+          "close": 75.5,
+          "vol": 84589.0,
+          "amount": 633995.304
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260616",
+          "open": 76.0,
+          "high": 76.63,
+          "low": 73.58,
+          "close": 74.5,
+          "vol": 104441.59,
+          "amount": 780122.238
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260617",
+          "open": 73.68,
+          "high": 89.4,
+          "low": 73.68,
+          "close": 89.4,
+          "vol": 171876.33,
+          "amount": 1463060.608
+        },
+        {
+          "ts_code": "688333.SH",
+          "trade_date": "20260618",
+          "open": 91.18,
+          "high": 107.28,
+          "low": 91.18,
+          "close": 107.28,
+          "vol": 321408.13,
+          "amount": 3341674.159
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 95.01,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 98.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 74.04,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 107.28,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "铂力特",
+    "ts_code": "688333.SH",
+    "industry": "机械设备-通用设备",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "金属增材制造设备",
+          "revenue_contribution": "约60%",
+          "characteristics": "覆盖大、中、小尺寸，以SLM技术为主，逐步推出多激光、超大幅面高端机型"
+        },
+        {
+          "name": "金属增材制造定制化打印服务",
+          "revenue_contribution": "约30%",
+          "characteristics": "主要面向航空航天复杂结构件，提供从设计、工艺到打印的完整解决方案"
+        },
+        {
+          "name": "金属增材制造粉末材料",
+          "revenue_contribution": "约10%",
+          "characteristics": "为自研及客户提供配套高品质钛合金、高温合金等金属粉末"
+        }
+      ],
+      "business_model": "B2B模式，面向高端制造业提供设备、材料及工艺服务的全套解决方案",
+      "market_rank": "国内金属增材制造行业龙头，综合实力稳居第一",
+      "market_share_estimate": "金属3D打印细分领域市占率超过20%",
+      "brand_strength": "强",
+      "regional_coverage": "国内市场为主（航空航天重镇布局），海外覆盖亚太及欧美部分高端市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "激光选区熔化技术",
+          "description": "核心工艺，掌握复杂结构控形控性技术，实现航空发动机叶片、燃油喷嘴等关键件批量生产",
+          "patent_count": 350
+        },
+        {
+          "name": "多激光并行扫描技术",
+          "description": "突破大幅面复杂构件成形效率瓶颈，大幅提升超米级结构件打印可行性",
+          "patent_count": 80
+        },
+        {
+          "name": "工艺参数包与仿真技术",
+          "description": "拥有庞大的工艺数据库，结合自研仿真软件，显著降低打印失败风险",
+          "patent_count": 120
+        }
+      ],
+      "tech_independence": "绝大部分自研。在高功率光纤激光器、高精度扫描振镜等少量核心元器件上，目前尚存在对进口品牌的偏好，但国产替代方案已在验证导入中",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内唯一具备超大尺寸（超米级）航空航天结构件增材制造批量交付能力的企业，技术参数与国际巨头EOS、SLM Solutions处同一梯队",
+      "rnd_personnel_ratio": "约25%",
+      "rnd_positioning": "显著高于国内通用机械行业平均水平，属于典型的高研发强度科技创新企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "70%"
+        },
+        {
+          "type": "大型民企/国企",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "中小企/海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "航空航天领域的在研型号批产需求明确，在手订单通常可覆盖未来12-18个月的生产",
+      "order_acquisition_mode": "大部分通过航空航天型号配套的科研及批产招投标获得，部分为战略合作客户定向开发",
+      "repeat_purchase_rate": "极高，下游客户对工艺认证和资质壁垒要求极高，一旦进入供应体系几乎不会更换",
+      "key_customers": [
+        "中国航发集团下属主机厂",
+        "中国航天科工集团",
+        "中国航空工业集团"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心原材料钛合金、高温合金金属粉末主要为自研自产配套；上游激光器、振镜对外采有一定依赖度",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "超大尺寸设备产能爬坡及交付周期是主要瓶颈，定制化设备的装配场地和调试人力有限",
+      "outsourcing_ratio": "核心工序几乎全为内部制造，仅极少量标准件机加外协",
+      "key_talent_dependence": "对懂材料又懂工艺的高端复合型研发及操作人才依赖度极高，行业人才池稀缺，存在人才流失风险",
+      "ecosystem_dependence": "对西门子等工业软件生态及光纤激光器生态存在软性依赖，正在通过开源架构和国产化来夯实基础"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "高端装备制造",
+        "专精特新",
+        "国防科技工业"
+      ],
+      "policy_support_signals": [
+        "经常性承担国家级重点研发计划及“两机”专项子课题",
+        "享受重点集成电路及软件企业、高新技术企业等稳定税收优惠政策",
+        "入选工信部制造业单项冠军产品名单",
+        "多地工厂建设项目获得政府重大固定资产投资补贴"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "核心业务涉及军工，反而构成严格的行业准入壁垒。基本不受医药集采、互联网平台反垄断等一般性市场政策收紧影响"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "黄卫东（西北工业大学教授背景）",
+      "pledge_ratio_estimate": "极低，实控人及一致行动人基本不存在大比例质押",
+      "recent_trading": "近半年未发生实际控制人减持，核心技术人员无大额套现行为",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦金属3D打印，未发生主业漂移，从设备销售到全套服务解决方案的战略升级执行良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "当前主攻SLM路线，虽然在粉末床熔融领域占绝对优势，但需警惕大面积电弧增材、冷喷涂等替代工艺在特定场景的竞争"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "航空航天业务占比过高，单一型号的交付节奏波动或技术方案变更可能引起营收较大起伏"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端激光器、数字振镜的进口供应如遇地缘政治极度恶化，可能出现卡脖子风险，国产替代进程需加速"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "作为国防科技工业的战略支撑力量，主业非但不受监管压制，反而是国家重点保护的薄弱环节"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "增材制造属于高精尖交叉学科，顶级研发及应用人才被同行或整车厂高薪挖角的风险一直存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有深厚的自研专利墙，且处于国内领先地位，目前未见重大海外核心专利纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日经历了一轮剧烈洗盘后的V型反转。股价从95元区间快速下探至74元区间后，于最近两个交易日放巨量直线拉升至107.28元，创阶段新高。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日连续倍量，尤其是拉升日换手率极高，成交量较前期数倍放大。虽未提供实时量比数值，但成交额从日均12亿骤增至30亿以上，属高度放量异动。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价107.28元极大地超越了前期盘整及快速下跌的全部周线，中期趋势由空转多，修复力度极强。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年未出现大股东的明显减持或增持动作，显示内部人对当前股价大幅波动并未产生恐慌性抛售或过度追高行为。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "空头陷阱后的放量反包形态是极其强烈的看涨技术信号。巨额量能配合价格突破近两年震荡箱体顶部，表明有强力新增资金入场博弈反转。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "国产大飞机C929及大型军机战机的定型批产，带动大型钛合金结构件打印订单激增",
+        "timeline": "未来2-3年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "消费电子3C行业钛合金结构件渗透率提升，打开民用巨大增量市场",
+        "timeline": "未来1-2年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "极深的技术与工艺认证护城河，在航空航天金属增材制造领域近乎垄断",
+        "业务纯粹聚焦，战略定力强，商业模式从单机销售向全链条服务延伸，客户粘性极强"
+      ],
+      "top_risks": [
+        "客户高度集中于航空航天国防赛道，业绩对单一行业景气度及型号迭代敏感性极高",
+        "短期股价波动剧烈，V型反转后的巨量换手意味着高博弈性，筹码结构极不稳定"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面质地极其优异，是典型的长坡厚雪标的。但近期市场行为显示股价在极短时间经历了暴涨暴跌，筹码交换剧烈，短期博弈色彩浓厚。当前价格处于快速修复后的高波动期，投资需更加注重短期市场情绪风险与基本面长期价值的平衡。"
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-20T19:02:42.067157",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 223.6775,
+    "pe_ttm": 223.4631,
+    "pb": 7.5264,
+    "total_mv": 11274.9873243,
+    "circ_mv": 2813.3844375,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 6.226,
+    "volume_ratio": 1.6,
+    "roe": 0.9056,
+    "roe_ttm": null,
+    "latest_price": 140.7,
+    "change": 6.0,
+    "pct_chg": 4.4543,
+    "pre_close": 134.7,
+    "high_52w": 159.05,
+    "low_52w": 80.9,
+    "pct_from_high": -11.537252436340786,
+    "pct_from_low": 73.91841779975276,
+    "volume": 1244937.14,
+    "amount": 17289251.566,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688981.SH",
+      "name": "中芯国际",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 21:34:59",
+    "business": {
+      "description": "全球领先的集成电路晶圆代工企业之一，也是中国大陆技术最先进、规模最大、配套服务最完善、跨国经营的专业晶圆代工企业，主要为客户提供0.35微米至14纳米多种技术节点、不同工艺平台的集成电路晶圆代工及配套服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 19952
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 140.7,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260528",
+          "open": 146.0,
+          "high": 159.05,
+          "low": 146.0,
+          "close": 153.7,
+          "vol": 1608231.75,
+          "amount": 24822318.598
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260529",
+          "open": 150.92,
+          "high": 152.38,
+          "low": 138.49,
+          "close": 139.91,
+          "vol": 1536812.64,
+          "amount": 22138462.395
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260601",
+          "open": 139.76,
+          "high": 140.8,
+          "low": 132.04,
+          "close": 132.44,
+          "vol": 1008849.14,
+          "amount": 13645017.172
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260602",
+          "open": 132.98,
+          "high": 135.5,
+          "low": 129.3,
+          "close": 132.48,
+          "vol": 923688.2,
+          "amount": 12256037.221
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260603",
+          "open": 132.0,
+          "high": 138.75,
+          "low": 131.85,
+          "close": 134.0,
+          "vol": 992127.45,
+          "amount": 13487781.965
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260604",
+          "open": 131.0,
+          "high": 137.57,
+          "low": 130.0,
+          "close": 134.88,
+          "vol": 778526.88,
+          "amount": 10493292.686
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260605",
+          "open": 131.0,
+          "high": 134.75,
+          "low": 126.7,
+          "close": 127.4,
+          "vol": 934574.33,
+          "amount": 12150117.807
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260608",
+          "open": 120.0,
+          "high": 124.28,
+          "low": 120.0,
+          "close": 121.92,
+          "vol": 781225.59,
+          "amount": 9545783.582
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260609",
+          "open": 123.5,
+          "high": 128.03,
+          "low": 120.89,
+          "close": 127.3,
+          "vol": 769662.77,
+          "amount": 9607775.526
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260610",
+          "open": 125.0,
+          "high": 131.18,
+          "low": 124.5,
+          "close": 125.34,
+          "vol": 669094.14,
+          "amount": 8511488.618
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260611",
+          "open": 124.0,
+          "high": 129.08,
+          "low": 123.01,
+          "close": 127.4,
+          "vol": 626275.99,
+          "amount": 7935636.355
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260612",
+          "open": 131.64,
+          "high": 134.87,
+          "low": 124.37,
+          "close": 124.88,
+          "vol": 817437.29,
+          "amount": 10575818.607
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260615",
+          "open": 128.59,
+          "high": 131.0,
+          "low": 124.89,
+          "close": 130.52,
+          "vol": 728604.09,
+          "amount": 9404695.623
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260616",
+          "open": 131.0,
+          "high": 134.34,
+          "low": 127.93,
+          "close": 130.14,
+          "vol": 745583.01,
+          "amount": 9738547.521
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260617",
+          "open": 127.91,
+          "high": 134.88,
+          "low": 126.68,
+          "close": 134.7,
+          "vol": 963562.12,
+          "amount": 12699097.858
+        },
+        {
+          "ts_code": "688981.SH",
+          "trade_date": "20260618",
+          "open": 136.11,
+          "high": 144.63,
+          "low": 132.88,
+          "close": 140.7,
+          "vol": 1244937.14,
+          "amount": 17289251.566
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 139.91,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 127.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 124.88,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 140.7,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中芯国际",
+    "ts_code": "688981.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "集成电路晶圆代工",
+          "revenue_contribution": "约90%-95%",
+          "characteristics": "涵盖逻辑、射频、模拟、CIS、BCD、MEMS等工艺平台，覆盖0.35微米至14纳米节点"
+        },
+        {
+          "name": "光掩模制造",
+          "revenue_contribution": "约5%-10%",
+          "characteristics": "提供配套光掩模服务，提升一站式供应能力"
+        }
+      ],
+      "business_model": "B2B专业晶圆代工，foundry模式，按客户设计制造晶圆",
+      "market_rank": "中国大陆晶圆代工第一，全球纯晶圆代工第四或第五",
+      "market_share_estimate": "全球纯晶圆代工市占率约6%-7%，大陆市占率超50%",
+      "brand_strength": "强",
+      "regional_coverage": "全球服务，中国大陆拥有上海、北京、天津、深圳、绍兴等生产基地，并在美国、欧洲、日本设有办事处"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "FinFET先进制程",
+          "description": "14nm及N+1/N+2等改进工艺，实现高性能低功耗逻辑芯片制造",
+          "patent_count": 0
+        },
+        {
+          "name": "特色工艺平台",
+          "description": "包括BCD、CIS、嵌入式存储、高压模拟等，广泛用于汽车、工业、消费电子",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "成熟制程基本自研，先进制程部分依赖进口设备及EDA，存在国产替代需求",
+      "import_risk": "高",
+      "tech_leadership": "持平（成熟制程）/ 落后（先进制程）",
+      "tech_leadership_rationale": "成熟制程全球竞争力强，先进制程落后台积电、三星2-3代，但国内遥遥领先",
+      "rnd_personnel_ratio": "约20%-25%",
+      "rnd_positioning": "研发投入强度国内领先，低于台积电，但持续追赶"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/海外设计公司",
+          "proportion_estimate": "约70%-80%"
+        },
+        {
+          "type": "政府/国企相关",
+          "proportion_estimate": "约10%-15%"
+        },
+        {
+          "type": "中小设计企业",
+          "proportion_estimate": "约5%-10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单及长期合作可见度为3-9个月，与产能扩充节奏相关",
+      "order_acquisition_mode": "战略合作与长期协议为主，辅以多项目晶圆服务",
+      "repeat_purchase_rate": "较高，代工客户转换成本高",
+      "key_customers": [
+        "华为海思",
+        "高通",
+        "博通",
+        "兆易创新",
+        "紫光展锐"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高度依赖ASML、应用材料、泛林、东京电子等半导体设备供应商，以及SUMCO、环球晶圆等硅片供应商",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "先进制程设备进口受限及产能建设周期长为重大瓶颈，成熟制程产能仍在扩张",
+      "outsourcing_ratio": "较低，主要在封装测试等后道环节部分外包",
+      "key_talent_dependence": "极高，核心工艺研发和量产工程师依赖海外背景及国内顶尖人才，流动性风险中高",
+      "ecosystem_dependence": "深度依赖ASML光刻机及EDA软件生态，国产替代进程中"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "获得国家集成电路产业投资基金多轮注资",
+        "享受高新技术企业所得税优惠、研发费用加计扣除等",
+        "承担国家02专项等重大科技项目",
+        "入选制造业单项冠军，多次获政府补贴"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "美国出口管制及实体清单限制先进制程设备进口，但国内政策给予强力对冲"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "无实际控制人，股权相对分散，国资背景股东（如鑫芯香港）及大唐电信等持股",
+      "pledge_ratio_estimate": "极低或无可查询的大比例质押",
+      "recent_trading": "近半年无公开重大增减持记录",
+      "governance_violations": [
+        "历史专利纠纷（与台积电）已和解，无重大违规"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续兑现先进制程研发及成熟制程产能扩张目标，执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "FinFET技术路线已成熟，但延续摩尔定律的3nm以下节点可及性低，可能转向Chiplet等先进封装，存在路线跟进风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "高端EUV光刻机及先进制程设备、关键材料受限，可能影响先进产能扩张"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "部分大客户占比较高，但客户结构多元，整体风险可控"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "地缘政治加剧，出口管制可能进一步收紧，但国内政策支持部分对冲"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高端研发人才竞争激烈，激励机制面临行业挖角压力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "历史纠纷已平息，现有专利布局较完整，诉讼风险较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡上涨",
+      "price_trend_detail": "近15日先快速下跌至121.92低点，随后强势反弹至140.7，突破前期平台，短期趋势偏强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "反弹期间成交量显著放大，6月18日量比明显高于前期缩量区，显示资金关注度提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格140.7显著高于近四周平均收盘约133.2，周线级别多头占优，中期趋势向上",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露大股东或管理层集中增减持，持股稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格V型反弹突破，量能配合，周线转强；无减持压力，筹码结构相对健康"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "成熟制程产能持续扩张，受益于国产替代长周期需求",
+        "timeline": "2026-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "N+2/N+3工艺量产突破，用于国产先进处理器",
+        "timeline": "2026-2028",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "中国大陆晶圆代工绝对龙头，具备独特的战略稀缺性",
+        "深度契合国产替代与新质生产力等国家核心战略，政策支持强劲"
+      ],
+      "top_risks": [
+        "先进制程设备及材料受外部限制，长期技术追赶存在不确定性",
+        "地缘政治风险持续扰动，市场估值受情绪影响大"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "在非财务维度上，公司技术与市场地位牢固，政策确定性高，产能扩张驱动成长，市场行为由弱转强，长期配置价值突出，但需关注出口管制动态"
+    }
+  }
+}

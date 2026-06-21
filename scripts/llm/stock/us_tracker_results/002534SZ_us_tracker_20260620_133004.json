@@ -1,0 +1,114 @@
+{
+  "ts_code": "002534.SZ",
+  "generated_at": "2026-06-20T13:30:04.235386",
+  "stock_name": "西子洁能",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "002534.SZ",
+    "stock_name": "西子洁能",
+    "industry": "专用机械",
+    "sub_sector": "工业锅炉与余热利用设备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "工业锅炉、余热锅炉及清洁能源装备",
+      "us_search_scope": "美股中工业锅炉、余热利用、电站辅机及清洁能源设备制造商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "BW",
+        "us_name": "Babcock & Wilcox Enterprises",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Babcock & Wilcox 是全球领先的锅炉、烟气处理及清洁能源设备制造商，与西子洁能同处于工业锅炉、余热利用和环保能源装备细分赛道，其产品应用领域（电力、工业余热、可再生）高度重合，业务模式、成本结构和下游客户类型具有较强的产业对标性，是全球该领域少数纯上市标的。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "PBW",
+        "us_name": "Invesco WilderHill Clean Energy ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 4,
+        "relationship_detail": "PBW涵盖清洁能源设备、节能技术等相关公司，虽非纯锅炉映射，但其成分股包含部分工业能效与清洁能源设备企业，可作为全球清洁能源装备投资情绪的参考指标，间接反映相关板块的估值环境和资金流向。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "BW",
+        "us_name": "Babcock & Wilcox Enterprises",
+        "recent_3d_change_pct": -0.81,
+        "recent_3d_volatility": "窄幅震荡，成交量温和放大后回落，日内波动率可控",
+        "underlying_driver": "美国ISM制造业PMI略低于预期，工业板块承压；BW自身订单符合预期，但缺乏超预期催化，股价随工业板块盘整。",
+        "transmission_path": "BW作为全球工业锅炉和余热利用设备的代表，其股价反映了国际市场对工业节能投资的预期。西子洁能虽以内销为主，但在余热锅炉和光热设备出口方面存在潜在联动，且两者估值体系共享清洁能源装备板块的全球风险偏好，故BW走势通过行业估值和订单情绪对西子洁能产生温和映射。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "BW盘整未出方向，对西子洁能缺乏明确拉推作用；加之国内火电灵活性改造和光热示范项目主要由政策驱动，与BW海外业务脱敏度较高，影响幅度有限。"
+      },
+      {
+        "us_code": "PBW",
+        "us_name": "Invesco WilderHill Clean Energy ETF",
+        "recent_3d_change_pct": -0.45,
+        "recent_3d_volatility": "跟随大盘科技和绿能板块窄幅波动，交投清淡",
+        "underlying_driver": "美债利率小幅回落但未刺激绿能板块明显反弹，资金对清洁能源设备板块持观望态度。",
+        "transmission_path": "PBW反映全球清洁能源设备板块的整体情绪，该情绪通过北上资金和行业板块热度间接影响国内类似业务的估值溢价，西子洁能作为清洁能源装备公司，股价情绪正相关。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "PBW波动极低，对板块情绪无法形成显著驱动，且A股清洁能源设备子板块更依赖国内政策节奏，联动偏弱。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": -0.2,
+      "confidence": "中",
+      "key_driver_us": "BW",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "西子洁能营收净利平稳，订单以国内火电灵活改造、工业余热利用和光热示范项目为主，内需政策支撑较强，但海外出口占比有限，基本面不具备完全脱离全球装备制造情绪的条件，故自身强度为中等。",
+      "offsetting_factor": "国内碳中和政策（火电三改联动、光热电站建设）提供相对独立的需求催化，内资主导交易特征明显，可在一定程度上对冲美股同类股票盘整的影响。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "BW",
+        "event": "Babcock & Wilcox 2026年一季报发布",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若BW季报超预期并上调全年指引，可能提振全球锅炉及清洁能源设备估值，对西子洁能产生正向情绪脉冲，幅度约1%~2%；若不及预期，则带来温和负面情绪。",
+        "action_signal": "关注BW季报后股价是否突破20美元或跌破17美元，作为判断板块强弱的分水岭。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "西子洁能主要原材料为钢材，若全球钢价因供应链问题或关税调整大幅上涨，将压缩公司利润率，此风险与美国钢铁股走势有间接关联。",
+        "trigger_level": "热卷期货价格连续两周站稳4200元/吨（当前约3950元/吨）",
+        "suggested_action": "若触发，应减仓以规避毛利下滑风险，同时关注公司是否有锁价订单对应。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美国经济数据超预期走弱引发工业板块系统性回调，BW等标的跌幅可能扩大，通过估值联动短期拖累A股工业设备板块情绪。",
+        "trigger_level": "BW单日跌超5%或标普500指数跌破5050点",
+        "suggested_action": "跌破触发阈值后，将西子洁能持仓降至防御仓位，等待美股企稳或A股独立资金承接信号。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的BW和清洁能源ETF均呈窄幅盘整，未提供明确方向性信号；西子洁能自身受益于国内火电灵活改造和光热政策，但基本面尚未进入业绩爆发期，估值提升需等待更多订单落地或板块催化，当前宜维持中性观望。",
+      "entry_signal": "BW放量突破20美元并持续3日站稳，或国内火电改造/光热招标大单公告。",
+      "exit_signal": "BW跌破17美元且PBW单周跌幅超3%，或西子洁能最新季报显示订单增速显著放缓。",
+      "key_watch_level": "BW股价18美元，PBW净值26.5美元，A股西子洁能股价（未提供）可关注前期平台支撑。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射联动弱且缺乏方向，A股独立催化尚未到达爆发点，风险收益比中性，适合等待更明确的信号再行介入。",
+      "position_advice": "当前仅可保留少量底仓，不宜加仓；若已无持仓，建议继续观察。",
+      "stop_loss_signal": "若BW单周跌幅超过5%，或西子洁能跌破近20日低点，则止损离场。",
+      "take_profit_signal": "若国内出现超预期的光热或余热锅炉大订单，股价快速上涨超10%可分批止盈。"
+    }
+  }
+}

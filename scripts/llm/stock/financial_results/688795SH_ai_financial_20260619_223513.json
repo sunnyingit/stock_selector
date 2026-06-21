@@ -1,0 +1,208 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-19T22:35:13.497047",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "current_price": 669.0,
+  "raw_analysis_time": "2026-06-19 22:33:48",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 27.2971,
+    "total_mv": 3144.4886579999998,
+    "circ_mv": 202.208595,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.3166,
+    "volume_ratio": 1.55,
+    "roe": 0.2555,
+    "roe_ttm": null,
+    "latest_price": 669.0,
+    "change": 30.0,
+    "pct_chg": 4.6948,
+    "pre_close": 639.0,
+    "high_52w": 941.08,
+    "low_52w": 503.06,
+    "pct_from_high": -28.911463425001067,
+    "pct_from_low": 32.98612491551703,
+    "volume": 40250.18,
+    "amount": 2661487.575,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 7.38,
+      "operate_profit_yi": 0.31,
+      "net_profit_yi": 0.29,
+      "net_profit_parent_yi": 0.29,
+      "basic_eps": 0.06,
+      "diluted_eps": 0.06
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-27",
+        "days_from_end": 27
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-27",
+        "days_from_end": 117
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-11-14",
+        "days_from_end": 45
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-11-14",
+        "days_from_end": 137
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-09-05",
+        "days_from_end": 67
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "摩尔线程",
+    "ts_code": "688795.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "current_price": 669.0,
+    "overall_rating": "强烈回避",
+    "confidence": 0.92,
+    "summary": "业绩极度依赖高研发投入，当前百倍PS与27倍PB已严重脱离基本面，一季度盈利微薄，安全边际为零，建议坚决回避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 107,
+        "industry_avg_pe": "60~80倍",
+        "historical_pe_range": "上市时间短，无可靠历史区间（2025年底上市）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "基于总市值3144.49亿与ROE反推TTM净利润约29.4亿，当前PE约107倍，显著高于半导体设计行业平均60~80倍，且盈利高度不确定，估值溢价缺乏支撑。"
+      },
+      "pb_analysis": {
+        "current_pb": 27.3,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE达25.55%，但根据PB-ROE模型，在要求回报率10%与永续增长率5%假设下，合理PB仅约4.1倍；当前27.3倍PB隐含过高的增长预期，与当前财务现实严重背离。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 30,
+        "estimated_peg": 3.6,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "假设未来三年净利润复合增速30%（已属乐观），PEG仍达3.6，远超1的合理线，市场为成长性付出了过高溢价，透支了多年业绩。"
+      },
+      "dcf_logic": "由于缺乏现金流量表，暂无法精确建模。但从一季度研发费用3.69亿元吞噬大部分收入推断，公司自由现金流大概率持续为负，内在价值高度依赖远期技术变现，当前市值所对应的隐含收入增速远非现有财务趋势所能支撑。",
+      "target_price_range": {
+        "low": 250,
+        "high": 500,
+        "basis": "基于TTM净利润29.4亿，给予40~80倍PE（参考行业及成长性），对应合理市值1176~2352亿元，总股本约4.7亿股，折合目标价250~500元。"
+      },
+      "safety_margin": "当前价格669元已大幅超出目标价上限500元，溢价达34%，安全边际为负，不具备任何估值保护。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "2026Q1营收7.38亿元，单季收入尚可，但尚无同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润仅2935.92万元，净利率不足4%，严重背离3000亿市值应有的盈利体量。",
+        "gross_margin": "利润表中未披露营业成本，毛利率无法计算，但从低净利率推测议价能力较弱或成本高企。",
+        "cash_flow_quality": "报表中缺失现金流量表，无法对比经营现金流，但高研发费用大概率导致经营现金流为负，利润含金量堪忧。",
+        "roe_trend": "全年ROE达25.55%（据市场估值反推），盈利能力指标看似优秀，但一季度净利润极低，ROE高度依赖非经常性因素或前期业务集中确认，可持续性存疑。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用高达3.69亿元，占营业收入的50%，表明公司全力投入国产GPU技术研发，长期卡位价值不容忽视。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3.69亿元，营收7.38亿元，研发费用率50%"
+      },
+      {
+        "signal": "ROE达25.55%（基于年报数据），在半导体行业属于较高水平，若未来盈利能力恢复，存在修复估值的内在基础。",
+        "category": "ROE提升",
+        "impact": "低",
+        "data_support": "market_valuation中roe=0.2555，净资产约115.2亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026Q1归母净利润仅0.29亿元，对应全年化利润约1.17亿，但反推TTM却高达29.4亿元，表明利润严重依赖一次性收益或极不均衡，常规季度盈利极度薄弱。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1 net_profit_parent 0.29亿，TTM净利润反推29.4亿元，一季度占比不足1%"
+      },
+      {
+        "signal": "当前市净率27.3倍，远超基于25.55% ROE的合理PB（约4~6倍），隐含的超额回报假设极度脆弱，一旦增速证伪，估值面临崩塌风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "pb=27.3，ROE=25.55%，合理PB约4.1倍"
+      },
+      {
+        "signal": "营业收入7.38亿元对应总市值3144亿元，PS高达426倍（年化PS约106倍），远超全球GPU龙头历史估值上沿，定价已与基本面脱钩。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "总市值3144.49亿，年化营收29.5亿，PS=106.6倍"
+      },
+      {
+        "signal": "研发费用率高达50%且利润极薄，若后续营收增速不及预期，公司将面临持续亏损与现金流恶化风险。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "研发费用3.69亿，营业利润仅0.306亿"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "10分：一季度净利率仅3.98%，盈利极度脆弱，利润高度依赖非经营性因素；",
+        "growth": "15分：单季营收7.38亿显示了一定规模，但同比增速未知，且利润增长乏力，成长性存疑；",
+        "cash_flow": "10分：无现金流报表，但高研发费用大概率导致自由现金流为负，利润现金含量低；",
+        "balance_sheet": "10分：净资产115.2亿，总市值却高达3144亿，资产扩张依赖股权融资，负债与商誉等潜在风险不明，整体财务结构不确定性强。"
+      },
+      "conclusion": "财务质量偏低，盈利微薄且不稳定，现金流大概率处于失血状态，资产负债表隐忧无法排除，高估值缺乏财务基石支撑。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季营收增速能否连续达到50%以上",
+        "current_value": "未知（同比数据缺失）",
+        "threshold": "50%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否稳定在40%以上并逐步提升",
+        "current_value": "未知（利润表无营业成本）",
+        "threshold": "40%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流能否在2026年内由负转正",
+        "current_value": "未知",
+        "threshold": "经营现金流/净利润>1",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "研发费用率是否逐步降至30%以下",
+        "current_value": "50%",
+        "threshold": "30%",
+        "direction": "需要向下突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "公司当前股价已包含极度乐观的国产替代与技术突破预期，但2026Q1净利润仅0.29亿元，PS超100倍，PB高达27倍，远超合理估值区间。基本面无法支撑如此高昂的估值，泡沫特征显著。建议已持有的投资者逢高了结，未持有者切勿追高。",
+      "position_advice": "不建议任何配置，若已持仓应逐步清仓。",
+      "stop_loss": "若股价跌破500元可视为预期破灭信号，应无条件止损离场。"
+    },
+    "risk_disclaimer": "本分析基于截至2026年6月19日的已披露财务数据与市场估值，数据不完整（缺失现金流量表、资产负债表及历史增速），结论仅供参考。市场存在重大不确定性，不构成投资建议，投资者需自行承担决策风险。"
+  }
+}

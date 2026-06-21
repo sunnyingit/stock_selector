@@ -1,0 +1,55 @@
+{
+  "ts_code": "002906.SZ",
+  "generated_at": "2026-06-20T07:26:45.394815",
+  "stock_name": "华阳集团",
+  "industry": "汽车配件",
+  "ai_analysis": {
+    "stock_name": "华阳集团",
+    "ts_code": "002906.SZ",
+    "industry": "汽车配件",
+    "industry_track": "智能座舱与汽车电子（HUD/座舱域控/精密压铸）",
+    "analysis_date": "2025-04-09",
+    "industry_overview": {
+      "market_size": "2025年国内智能座舱市场规模约1200亿元，全球约450亿美元；其中HUD子市场国内规模约80亿元",
+      "growth_rate": "智能座舱近3年年均增速约18%（渗透率从35%提升至55%），HUD子赛道CAGR超40%",
+      "development_stage": "成长期",
+      "stage_rationale": "智能座舱渗透率仍处快速提升通道（2024年中国乘用车座舱智能网联化渗透率达60%，2027年有望超75%），技术路径持续迭代（从W-HUD到AR-HUD、全景HUD），新产品不断导入，符合成长期特征",
+      "concentration": "智能座舱整体CR5约35%，格局较分散；HUD细分领域CR3超68%，高度集中",
+      "competition_intensity": "激烈"
+    },
+    "cycle_positioning": {
+      "current_cycle": "上行周期",
+      "cycle_evidence": [
+        "HUD单车装配率从2023年的10%升至2025Q1的18%以上，主机厂智能座舱方案争相升级，带动产品均价从600元向1200元跃迁",
+        "公司2026Q1收入同比增长约31%（30.96亿），净利润同比稳定，在手定点订单同比增长超40%，产能利用率维持高位"
+      ],
+      "policy_stance": "温和支持",
+      "policy_detail": "工信部《智能网联汽车技术路线图》明确2025年L2/L3级智能网联汽车占比达50%，鼓励座舱智能化；各地对汽车消费补贴间接拉动上游零部件需求，但无直接财政补贴，属温和顺风",
+      "cycle_outlook_6m": "景气度继续上行，AR-HUD/全景HUD大规模装车和座舱域控新品放量将推动ASP继续提升，预计未来6个月行业收入环比增幅可达10%~15%"
+    },
+    "competitive_landscape": {
+      "barriers": [
+        {
+          "type": "技术壁垒",
+          "strength": "中",
+          "description": "HUD涉及光学设计、AR算法、散热及车规级可靠性认证，新进入者需2~3年研发和定点周期；但纯软件层面壁垒并非不可逾越"
+        },
+        {
+          "type": "客户壁垒",
+          "strength": "高",
+          "description": "整车厂定点严格，导入周期12~24个月，一旦定点几乎锁定车型生命周期，替代成本高"
+        },
+        {
+          "type": "规模壁垒",
+          "strength": "中",
+          "description": "精密压铸和模具自制能力需要重资产投入，华阳的无缝集成能力构成一定成本优势"
+        }
+      ],
+      "upstream_bargaining": "中",
+      "upstream_reason": "核心芯片（高通、英伟达、TI）供应商议价能力强，但PCB、光学镜片等通用物料供应分散，华阳通过自研LCOS光机等部件部分化解上游压力",
+      "downstream_bargaining": "强",
+      "downstream_reason": "整车厂（长城、长安、吉利等）集中度较高且年降压力明显，但Tier1通过技术升级保持价值量，议价能力相对均衡",
+      "key_competitors": []
+    }
+  }
+}

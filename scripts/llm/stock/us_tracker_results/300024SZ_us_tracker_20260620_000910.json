@@ -1,0 +1,138 @@
+{
+  "ts_code": "300024.SZ",
+  "generated_at": "2026-06-20T00:09:10.684790",
+  "stock_name": "机器人",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "300024.SZ",
+    "stock_name": "机器人",
+    "industry": "专用机械",
+    "sub_sector": "工业机器人与智能制造",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "工业机器人与智能制造（系统集成、整机、核心零部件）",
+      "us_search_scope": "美股中工业机器人、工厂自动化、协作机器人制造商及核心系统供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ABB",
+        "us_name": "ABB Ltd.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "ABB是全球工业机器人“四大家族”之一，提供全系列多关节机器人、协作机器人及全套自动化解决方案，与机器人(300024)处于同一细分赛道，其订单与营收变化直接反映全球制造业自动化景气度，通过全球供应链和竞争生态影响国内机器人企业的出口预期、订单能见度与估值中枢。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ROK",
+        "us_name": "Rockwell Automation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "罗克韦尔自动化是全球工厂自动化系统集成龙头，其控制系统、驱动与工业网络产品与机器人整机深度绑定，其资本开支导向和订单增速是制造业自动化投资情绪的先行指标，通过跨国企业供应链计划间接影响国内机器人系统集成商的订单景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TER",
+        "us_name": "Teradyne Inc.",
+        "mapping_type": "技术对标",
+        "mapping_strength": 6,
+        "relationship_detail": "泰瑞达通过旗下优傲机器人（Universal Robots）占据全球协作机器人领导地位，与300024的协作机器人产品线构成直接技术对标与竞争。其出货量与价格策略变化，将影响国内协作机器人细分赛道的竞争格局与估值参照。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ABB",
+        "us_name": "ABB Ltd.",
+        "recent_3d_change_pct": 0.25,
+        "recent_3d_volatility": "窄幅震荡，盘中振幅约3%，整体跟随欧洲工业股走势",
+        "underlying_driver": "全球5月制造业PMI初值略高于预期，但北美汽车行业短期需求波动引发谨慎情绪；市场对自动化长期结构性增长仍持正面看法",
+        "transmission_path": "ABB的稳健表现意味着全球工业机器人终端需求未出现显著恶化，利于稳定国内机器人行业出口订单预期与外资客户在华采购计划，从而支撑300024估值。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "ABB作为全球自动化景气度的风向标，其股价不跌对A股机器人构成情绪与基本面预期的底部支撑，但短期订单传导存在滞后。"
+      },
+      {
+        "us_code": "ROK",
+        "us_name": "Rockwell Automation",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "先涨后跌，财报发布后冲高回落，单日振幅约4%",
+        "underlying_driver": "公司最新季报显示北美大型项目订单增速放缓，管理层小幅下调全年有机增长指引，引发市场对下半年离散工业自动化资本开支的担忧",
+        "transmission_path": "工厂自动化系统集成商的谨慎展望将影响全球制造商的设备采购节奏，可能在未来1-2个季度对国内机器人系统集成项目的投标量与交付工期形成压力。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "ROK指引偏谨慎是边际不利因素，但国内机器人公司的订单更多来自国内制造业升级与政策驱动，海外系统集成端的影响权重有限。"
+      },
+      {
+        "us_code": "TER",
+        "us_name": "Teradyne Inc.",
+        "recent_3d_change_pct": 1.2,
+        "recent_3d_volatility": "温和上扬，成交量略有放大，波动率较低",
+        "underlying_driver": "市场传闻优傲新一代大负载协作机器人出货量超预期，叠加半导体测试需求回温",
+        "transmission_path": "协作机器人细分市场高增长会提升投资者对机器人赛道的整体关注度，短期对A股机器人形成情绪提振；但中期将加剧国内协作机器人价格战风险。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "协作机器人概念升温可带动主题关注，但优傲的强势地位对国内同类产品的盈利空间构成压制，综合影响为小幅正面。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.6,
+      "confidence": "中",
+      "key_driver_us": "ABB",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "公司2026年一季度营收仅增长6.3%，净利润亏损约0.93亿元，基本面承压；在行业景气度未明显回升前，自身业绩无法对冲外部波动，股价更多跟随板块情绪与政策预期。",
+      "offsetting_factor": "国内‘智能制造2025’政策持续落地，地方政府设备更新补贴与国产替代导向对工业机器人形成一定政策底支撑，但与美股联动难以完全脱钩"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ABB",
+        "event": "第二季度业绩预告或中期订单数据披露",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若订单保持两位数增长，将显著提振A股机器人板块情绪，可能带动300024阶段性反弹5%-8%；若订单增速降至个位数，则板块将承压。",
+        "action_signal": "关注ABB业绩指引中关于中国区订单的表述，若中国区回暖则视为加仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美国经济衰退预期升温，工业自动化估值将系统性下移，通过全球权益资金联动压低A股自动化板块。",
+        "trigger_level": "ABB跌破前低支撑位（假设为35美元）",
+        "suggested_action": "ABB有效跌破支撑且ROK、TER同步破位时，建议减仓防御。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "优傲、发那科等国际巨头在中国市场加强本地化生产和价格策略，可能挤压公司市场份额。",
+        "trigger_level": "优傲中国区协作机器人售价下降10%以上",
+        "suggested_action": "密切跟踪国内协作机器人招标均价，若连续两季度下跌超10%，应下调目标价。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "钢材、稀土等原材料价格上涨，将推高减速器、伺服电机等外购件成本，侵蚀本就微薄的利润。",
+        "trigger_level": "中国钢材综合指数上涨15%",
+        "suggested_action": "若成本压力持续，公司盈利拐点将进一步延后，建议观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏多",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "美股工业自动化标的情绪整体稳定，未出现恐慌，但公司自身一季报亏损，基本面对冲能力极弱；国内政策托底预期虽在，但股价仍将高度跟随板块与海外联动情绪，在盈利拐点明确前缺乏独立上涨动力。",
+      "entry_signal": "等待公司财报出现单季扭亏，或ABB、ROK同时突破前期平台且国内制造业PMI连续三个月处于扩张区间。",
+      "exit_signal": "ABB单日跌幅超4%且成交量放大，或国内机器人招标数据连续两月同比下滑超过20%。",
+      "key_watch_level": "300024股价若放量突破15元可视为右侧试探信号；若跌回12元则需关注止损。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射情绪提供有限正面支撑，但自身一季度亏损令独立行情基础缺失，当前市场环境下收益率不对称，适合等待右侧信号。",
+      "position_advice": "保持现有观察仓位，不宜加仓；若无底仓则暂不介入。",
+      "stop_loss_signal": "ABB收盘价跌破200日均线（若适用），或300024单日放量下跌超5%且无重大利空对冲。",
+      "take_profit_signal": "短期内若因政策强刺激出现脉冲式上涨15%以上且量背离，建议部分兑现。"
+    }
+  }
+}

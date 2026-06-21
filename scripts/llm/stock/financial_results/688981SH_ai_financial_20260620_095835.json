@@ -1,0 +1,253 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-20T09:58:35.397404",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "current_price": 140.7,
+  "raw_analysis_time": "2026-06-20 09:57:56",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 223.6775,
+    "pe_ttm": 223.4631,
+    "pb": 7.5264,
+    "total_mv": 11274.9873243,
+    "circ_mv": 2813.3844375,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 6.226,
+    "volume_ratio": 1.6,
+    "roe": 0.9056,
+    "roe_ttm": null,
+    "latest_price": 140.7,
+    "change": 6.0,
+    "pct_chg": 4.4543,
+    "pre_close": 134.7,
+    "high_52w": 159.05,
+    "low_52w": 80.9,
+    "pct_from_high": -11.537252436340786,
+    "pct_from_low": 73.91841779975276,
+    "volume": 1244937.14,
+    "amount": 17289251.566,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 176.17,
+      "operate_profit_yi": 17.48,
+      "net_profit_yi": 15.94,
+      "net_profit_parent_yi": 13.61,
+      "basic_eps": 0.17,
+      "diluted_eps": 0.17
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-05-15",
+        "days_from_end": 45
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-27",
+        "days_from_end": 86
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-11-14",
+        "days_from_end": 45
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-08",
+        "days_from_end": 39
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "中芯国际",
+    "ts_code": "688981.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 140.7,
+    "overall_rating": "强烈回避",
+    "confidence": 0.85,
+    "summary": "估值极度高企（PE_TTM 223倍、PB 7.5倍），盈利能力极其薄弱（ROE仅0.9%），利润含金量受制于重资产折旧与潜在补贴，安全边际严重不足，回避为宜。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "超高PE反映的是市场对未来远期成长的极端预期，而非当前盈利能力，单独使用PE估值失真"
+        },
+        {
+          "method": "PB",
+          "reason": "ROE仅0.9%，无法支撑当前7.5倍PB，PB不适合作为主要估值依据，仅作辅助"
+        }
+      ],
+      "selection_rationale": "半导体晶圆代工属高资本投入、长盈利周期的成长科技行业，中芯国际当前盈利规模极小，PE与PB均极度扭曲，采用PEG评估成长性相对合理，并结合DCF评估长期现金流创造能力。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收约700亿元（基于Q1营收176亿，下半年随产能爬坡及国产替代需求进一步提升，环比小幅增长），同比增长约25%，参考行业景气度及国内客户转单趋势。",
+      "net_profit_growth_assumption": "预计2026年全年归母净利润约60亿元（Q1为13.6亿，考虑下半年产能利用率提高及毛利率改善），相对TTM净利润约50.5亿增长约18.8%，增速低于营收主要因折旧增加及研发费用高企。",
+      "forecast_net_profit": 60.0,
+      "forecast_basis": "基于2026Q1净利润13.61亿年化后结合季节性上修；根据TTM净利润50.48亿倒推动态趋势，假设下半年盈利能力随规模效应边际改善。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 223.46,
+        "industry_avg_pe": "半导体代工全球龙头台积电约20~25倍，国内同业因成长预期常给40~60倍",
+        "historical_pe_range": "50~300倍（盈利极薄时PE剧烈波动）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE处于极端高位，意味着市场为每1元利润支付223元，即使给予成长性溢价也远超合理范围，安全边际极低。"
+      },
+      "pb_analysis": {
+        "current_pb": 7.53,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅0.9%，远低于资金成本，PB高达7.5倍意味着投资者以近8倍净资产的价格买入一个盈利能力几乎为零的资产，完全背离价值。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 18.8,
+        "estimated_peg": 11.87,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速18.8%计算PEG达11.87，远超1的合理阈值，显示当前股价已过度透支未来成长。"
+      },
+      "dcf_logic": "晶圆代工需要持续巨额资本开支，自由现金流常年为负；即便假设5年后进入稳定盈利期，折现后价值也远低于当前总市值11275亿。按乐观假设2030年净利润200亿、PE 25倍，终值折现后合理市值不足6000亿，当前价格已提前反映极度乐观预期。",
+      "target_price_range": {
+        "low": 35.0,
+        "high": 55.0,
+        "basis": "基于预测2026年净利润60亿，考虑其盈利仍处扩张早期且波动大，给予主导方法PEG 1倍对应PE约18~20倍，再参考DCF估值下修，给予18~25倍PE，对应市值1080~1500亿，折合股价约13.6~18.9元。考虑到A股流动性溢价，给予一定溢价后目标价35~55元。"
+      },
+      "safety_margin": "当前价格140.7元远高于目标价上限55元，溢价高达155%，完全缺乏安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收176.2亿元，保持较大体量；但同比及环比趋势因历史数据缺失无法判断，仅从绝对值看规模领先国内同业。",
+        "net_profit": "归母净利润13.6亿元，对应净利率仅7.7%，盈利水平微薄；营业利润17.5亿，非经常性损益影响较小但未披露明细。",
+        "gross_margin": "毛利率未提供，从净利率反推毛利率可能在20%左右，处于晶圆代工行业偏低水平（台积电常年在50%+）。",
+        "cash_flow_quality": "经营现金流数据缺失，无法评估；但行业属性决定折旧摊销大，现金流应高于净利润，实际含金量未知。",
+        "roe_trend": "ROE仅0.9%（年化），几乎无资本回报，主要因前期巨额投入形成的资产基数庞大而利润极薄，盈利能力堪忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露具体非经常性损益明细，但从营业利润与净利润接近程度看，一次性损益影响可能较小；不过政府补贴等可能常态化，需关注后续披露。",
+      "cash_profit_ratio": "数据缺失，无法计算；芯片制造行业通常经营现金流高于净利润（因折旧高），但巨额资本支出会导致自由现金流为负。",
+      "related_party_ratio": "数据缺失，关联交易规模未知，风险无法评估。",
+      "revenue_recognition_risk": "数据不足，无法判断收入确认激进程度。",
+      "quality_conclusion": "存疑，需关注。因关键现金流与关联交易数据缺失，且盈利绝对规模极小，利润质量无法给予正面评价。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用高达12.98亿元（占营收7.4%），持续高研发投入巩固技术追赶潜力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用12.98亿，同比增长幅度未知但绝对值较大。"
+      },
+      {
+        "rank": 2,
+        "signal": "营收规模176亿，反映国内半导体代工需求旺盛，公司作为龙头受益国产替代。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "Q1营收176亿，假设年化可达700亿，体现较强市场地位。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "ROE仅0.9%（年化），盈利能力几乎为零，巨额资产无法创造相应利润。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "基于年报ROE 0.9056%及Q1归母净利润13.6亿，推算年化ROE不足1%。"
+      },
+      {
+        "rank": 2,
+        "signal": "估值极端高企，PE_TTM 223倍，PEG超过11，完全脱离基本面支撑。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE_TTM 223.46，PEG 11.87，股价较目标价溢价超150%。"
+      },
+      {
+        "rank": 3,
+        "signal": "净利率仅7.7%，远低于行业先进水平，缺乏定价权。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "Q1净利润13.61亿，营收176.17亿，净利率7.7%。"
+      },
+      {
+        "rank": 4,
+        "signal": "自由现金流几乎肯定为负（巨额资本开支持续），融资依赖度高。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "虽无具体现金流数据，但晶圆厂扩产需要持续高Capex，自由现金流为负是行业常态。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发投入强度高，长期有望提升技术竞争力，但短期无法转化为利润。",
+      "most_important_bear": "ROE仅0.9%，盈利能力极度薄弱，无法为股东创造价值。",
+      "decisive_factor": "盈利能力（ROE、净利率）能否实质性提升是扭转当前估值崩塌风险的关键，否则股价将向价值回归。"
+    },
+    "financial_quality_score": {
+      "score": 25,
+      "dimensions": {
+        "profitability": "4分：ROE仅0.9%，净利率7.7%，盈利能力极弱，几乎无法覆盖资本成本。",
+        "growth": "8分：营收规模尚可，预计仍将受益国产替代而增长，但利润增速远低于营收增速，成长质量差。",
+        "cash_flow": "5分：经营现金流数据缺失，但重资产模式下折旧现金流应高于利润；自由现金流因巨额资本开支必然为负，依赖外部融资。",
+        "balance_sheet": "8分：资产规模庞大，但负债水平及结构不明；仅从ROE低可推断资产周转率极低，资产负债表效率不高。"
+      },
+      "earnings_quality_adjustment": "因盈利质量数据缺失且盈利绝对规模微小，综合调减10分，反映利润不确定性。",
+      "conclusion": "财务质量极弱，盈利创造能力不足，现金流与资产负债表隐忧较多，不宜投资。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE（净资产收益率）",
+        "current_value": "0.9%",
+        "threshold": "5%",
+        "direction": "需要向上突破",
+        "verify_timing": "下一季报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露，估计20%左右",
+        "threshold": "25%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026中报"
+      },
+      {
+        "metric": "净利润增速",
+        "current_value": "预测18.8%",
+        "threshold": "30%以上才有望支撑部分估值",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未知",
+        "threshold": ">1.2",
+        "direction": "需要保持",
+        "verify_timing": "下一次财报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前PE_TTM 223倍，PB 7.5倍，而ROE仅0.9%，盈利与估值完全脱节。预测2026年净利润60亿，PEG仍高达11.9，安全边际缺失。建议规避，待盈利能力出现实质性改善信号（如ROE持续>5%、毛利率回升至25%以上）后再考虑。",
+      "position_advice": "当前价位不建议任何仓位，已持有者应逢反弹减仓。",
+      "stop_loss": "若跌破130元且伴随成交量放大，可视为趋势走弱确认信号；若ROE连续两季度低于1%或毛利率跌破15%，坚决离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及市场公开数据，大量关键财务信息缺失（现金流、资产负债表细节），估值判断高度依赖预测假设，存在较大不确定性。市场流动性及情绪可能推高股价远超基本面，故本报告不构成直接投资建议，投资者需风险自担。"
+  }
+}

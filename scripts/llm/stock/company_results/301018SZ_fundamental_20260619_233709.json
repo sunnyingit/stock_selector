@@ -1,0 +1,462 @@
+{
+  "ts_code": "301018.SZ",
+  "generated_at": "2026-06-19T23:37:09.185155",
+  "stock_name": "申菱环境",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 200.8175,
+    "pe_ttm": 227.982,
+    "pb": 15.7744,
+    "total_mv": 435.32658003,
+    "circ_mv": 328.95131499,
+    "dv_ratio": 0.0978,
+    "dv_ttm": 0.1535,
+    "turnover_rate": 7.7264,
+    "volume_ratio": 1.46,
+    "roe": 1.0318,
+    "roe_ttm": null,
+    "latest_price": 116.31,
+    "change": 3.54,
+    "pct_chg": 3.1391,
+    "pre_close": 112.77,
+    "high_52w": 170.0,
+    "low_52w": 32.56,
+    "pct_from_high": -31.582352941176467,
+    "pct_from_low": 257.2174447174447,
+    "volume": 218520.15,
+    "amount": 2566450.94019,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301018.SZ",
+      "name": "申菱环境",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-19 23:36:39",
+    "business": {
+      "description": "围绕专用性空调为代表的空气环境调节设备开展，集研发设计、生产制造、营销服务、工程安装、运营维护于一体，致力于为数据服务产业环境、工业工艺产研环境、专业特种应用环境、公共建筑室内环境等应用场景提供人工环境调控整体解决方案",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3696
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 116.31,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260528",
+          "open": 151.66,
+          "high": 155.1,
+          "low": 148.5,
+          "close": 154.85,
+          "vol": 85353.97,
+          "amount": 1300386.77
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260529",
+          "open": 155.99,
+          "high": 157.24,
+          "low": 141.0,
+          "close": 143.3,
+          "vol": 101498.01,
+          "amount": 1483473.214
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260601",
+          "open": 144.01,
+          "high": 145.01,
+          "low": 131.98,
+          "close": 132.93,
+          "vol": 108246.57,
+          "amount": 1480433.32
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260602",
+          "open": 95.89,
+          "high": 101.19,
+          "low": 94.5,
+          "close": 98.9,
+          "vol": 137549.57,
+          "amount": 1347328.46
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260603",
+          "open": 100.88,
+          "high": 102.58,
+          "low": 96.31,
+          "close": 97.41,
+          "vol": 129717.12,
+          "amount": 1297422.329
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260604",
+          "open": 97.55,
+          "high": 105.0,
+          "low": 96.51,
+          "close": 102.99,
+          "vol": 137323.2,
+          "amount": 1381609.03
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260605",
+          "open": 101.61,
+          "high": 102.99,
+          "low": 96.43,
+          "close": 97.47,
+          "vol": 127465.18,
+          "amount": 1269037.918
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260608",
+          "open": 94.38,
+          "high": 95.55,
+          "low": 89.82,
+          "close": 91.54,
+          "vol": 129783.51,
+          "amount": 1203352.484
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260609",
+          "open": 94.0,
+          "high": 104.98,
+          "low": 93.36,
+          "close": 104.0,
+          "vol": 201812.72,
+          "amount": 2031084.41221
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260610",
+          "open": 102.83,
+          "high": 105.77,
+          "low": 99.03,
+          "close": 100.85,
+          "vol": 126763.25,
+          "amount": 1287293.66849
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260611",
+          "open": 101.46,
+          "high": 102.0,
+          "low": 95.66,
+          "close": 97.59,
+          "vol": 101196.86,
+          "amount": 991184.23424
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260612",
+          "open": 101.0,
+          "high": 102.08,
+          "low": 96.7,
+          "close": 98.2,
+          "vol": 140162.61,
+          "amount": 1387767.86244
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260615",
+          "open": 99.5,
+          "high": 109.42,
+          "low": 99.5,
+          "close": 109.18,
+          "vol": 166152.73,
+          "amount": 1747329.7115
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260616",
+          "open": 108.51,
+          "high": 114.5,
+          "low": 107.01,
+          "close": 110.15,
+          "vol": 159411.64,
+          "amount": 1778506.71929
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260617",
+          "open": 108.52,
+          "high": 113.99,
+          "low": 107.01,
+          "close": 112.77,
+          "vol": 181556.37,
+          "amount": 2007207.57019
+        },
+        {
+          "ts_code": "301018.SZ",
+          "trade_date": "20260618",
+          "open": 114.51,
+          "high": 121.86,
+          "low": 114.03,
+          "close": 116.31,
+          "vol": 218520.15,
+          "amount": 2566450.94019
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 143.3,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 97.47,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 98.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 116.31,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "申菱环境",
+    "ts_code": "301018.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "专用性空气环境调节设备及整体解决方案",
+          "revenue_contribution": "主营收入占比约95%以上",
+          "characteristics": "基于特定应用场景（数据服务、工业工艺、特种环境、公建）提供非标定制化空调系统，业务涵盖设计、制造、安装及运维"
+        }
+      ],
+      "business_model": "B2B解决方案型供应商，以项目制为主的定制化交付模式",
+      "market_rank": "国内专用空调细分领域头部企业之一，尤其在数据服务及特种环境领域竞争力较强",
+      "market_share_estimate": "在特种及数据中心专用空调细分市场估算市占率约5-8%",
+      "brand_strength": "中",
+      "regional_coverage": "覆盖国内主要经济区域，并随客户出海提供配套"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "超高精度恒温恒湿控制技术",
+          "description": "适用于精密工业制造及数据服务场景，未提供具体专利数量",
+          "patent_count": 0
+        },
+        {
+          "name": "核级与特种环境空气处理技术",
+          "description": "满足核电、国防等极端严苛环境下的空气调节需求",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "信息不足，核电及超精密场景可能部分依赖定制化压缩机等进口部件，但系统集成设计为自主可控",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在数据中心冷却及特种环境空调领域有一定技术积累，但面临国内外巨头竞争，缺乏研发人员及投入占比数据",
+      "rnd_personnel_ratio": "未提供数据",
+      "rnd_positioning": "未提供同行对比数据"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "未提供数据"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "未提供数据"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "未提供数据"
+        }
+      ],
+      "customer_concentration": "未提供数据",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "未提供数据，但项目制业务通常在手订单可覆盖部分未来产能",
+      "order_acquisition_mode": "招投标及战略合作",
+      "repeat_purchase_rate": "未提供数据",
+      "key_customers": [
+        "未提供具体重要客户"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "压缩机、风机、换热器等核心零部件供应商",
+      "supplier_concentration": "未提供数据",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "未提供数据，或存在季节性安装交付瓶颈",
+      "outsourcing_ratio": "未提供数据",
+      "key_talent_dependence": "对具备场景化定制设计能力的暖通工程师依赖度高",
+      "ecosystem_dependence": "对部分高端压缩机及控制系统芯片存在外部生态依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "新基建（数据中心）",
+        "双碳（节能冷却）",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "受益于东数西算等数据中心建设政策",
+        "特种环境空调涉及国防、核电等国产化需求",
+        "未提供具体的政府补贴或资质认定信息"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "未发现显著的政策监管收紧风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "未提供数据",
+      "controller_name": "未提供数据",
+      "pledge_ratio_estimate": "未提供数据",
+      "recent_trading": "未提供近半年增减持记录",
+      "governance_violations": [
+        "未提供历史违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "未提供数据",
+      "strategic_execution": "未提供数据"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "液冷等新兴数据中心散热技术可能对传统精密空调形成替代，若公司研发跟进慢或技术路线选择失误，存在风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端压缩机、关键芯片等核心部件对国际品牌存在依赖，极端地缘政治下可能出现供应短缺"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "项目制业务使得单笔大额订单对收入影响较大，若下游数据中心投资放缓或大客户流失，业绩波动性大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "主营方向符合新基建与节能减排鼓励方向，短期监管压力小"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "场景化定制方案高度依赖资深暖通工程师，若团队流失，将削弱产品竞争力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现重大未决诉讼或知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "无"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日从143.3元大幅下跌至116.31元，期间波动剧烈，整体处于快速下跌后的弱反弹阶段",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "未提供量比数据，根据绝对成交量估算为正常水平",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "当前价格116.31元仍低于5月29日当周143.3元的7周均线起点，显示中期趋势偏弱，尚未收复关键均线",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未提供近半年增减持数据，无法判断内部人态度",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "价格高位巨幅回落，尽管近几日出现反弹，但整体重心大幅下移，量价配合显示市场抛压沉重，中期趋势偏弱"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "东数西算工程加速推进，带动大型数据中心冷量需求释放",
+        "timeline": "中长期",
+        "probability": "中"
+      },
+      {
+        "catalyst": "核电审批重启及特种国防环境设备国产化订单",
+        "timeline": "中长期",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深耕专用空调细分场景，具备数据中心及特种环境空调的系统集成能力",
+        "受益于新基建（数据中心）及工业制造升级的长期需求"
+      ],
+      "top_risks": [
+        "股价近期剧烈波动，市场筹码松动，短期投机情绪与基本面有所脱节",
+        "业务高度依赖项目制订单，财务可见度不高，且需警惕技术路线被替代风险"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司基本面处于细分赛道，但公开信息缺失较多，透明度不足；叠加近期股价出现高位崩跌迹象，市场行为显示风险释放可能尚未完毕，缺乏内部人信心信号，整体需谨慎评估"
+    }
+  }
+}

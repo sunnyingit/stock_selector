@@ -1,0 +1,237 @@
+{
+  "ts_code": "300537.SZ",
+  "generated_at": "2026-06-20T17:13:50.412423",
+  "stock_name": "广信材料",
+  "industry": "染料涂料",
+  "current_price": 28.92,
+  "raw_analysis_time": "2026-06-20 17:13:12",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 439.2826,
+    "pe_ttm": 526.4836,
+    "pb": 6.6269,
+    "total_mv": 60.097645869999994,
+    "circ_mv": 43.89028125,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 15.958,
+    "volume_ratio": 0.76,
+    "roe": 0.8301,
+    "roe_ttm": null,
+    "latest_price": 28.92,
+    "change": -0.65,
+    "pct_chg": -2.1982,
+    "pre_close": 29.57,
+    "high_52w": 33.33,
+    "low_52w": 17.06,
+    "pct_from_high": -13.231323132313221,
+    "pct_from_low": 69.51934349355219,
+    "volume": 242185.0,
+    "amount": 697527.071,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1.14,
+      "operate_profit_yi": 0.1,
+      "net_profit_yi": 0.08,
+      "net_profit_parent_yi": 0.07,
+      "basic_eps": 0.0361,
+      "diluted_eps": 0.0361
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "广信材料",
+    "ts_code": "300537.SZ",
+    "industry": "染料涂料",
+    "analysis_date": "2026-06-20",
+    "current_price": 28.92,
+    "overall_rating": "回避",
+    "confidence": 0.89,
+    "summary": "估值严重脱离基本面：PE(TTM)高达526倍，ROE仅0.83%，PB 6.63倍无业绩支撑。利润含金量存疑且单一季度数据不足以验证趋势。当前价格已充分透支未来多年高速增长预期，具有极高估值风险。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "公司处于微利状态，自由现金流极不稳定甚至为负，未来现金流高度不可预测，强行使用会得出荒谬结论。"
+        },
+        {
+          "method": "PEG",
+          "reason": "当前PE高达526倍，净利润基数极低（单季750万元），任何波动都会导致PEG值剧烈摆动，不具备实际参考意义。"
+        },
+        {
+          "method": "股息率",
+          "reason": "公司盈利能力极弱，ROE仅0.83%，不具备持续高分红能力，不适用股息率估值。"
+        }
+      ],
+      "selection_rationale": "公司属于创业板电子化学品/光刻胶概念股，具有周期成长属性。当前净利润极低，PE估值完全失真。账面净资产是唯一可参考的锚定指标，因此以PB为主导，辅助以PE观察行业情绪溢价的合理性。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "假设公司2026年全年营收增速为15%，基于2026年Q1（1.14亿）按季节性规律线性外推，且预期新产能/光刻胶业务逐步放量。但此假设存在极高不确定性。",
+      "net_profit_growth_assumption": "由于2026年Q1归母净利润仅750万元，基数极低。假设全年净利润勉强实现5000万元（同比增长需参考2025年未提供的绝对数，此处为逻辑推演）。",
+      "forecast_net_profit": 0.5,
+      "forecast_basis": "公司2026Q1营收1.14亿，净利润0.075亿。化工/涂料行业通常上半年为淡季。基于极低基数的弹性，给予全年0.5亿净利润的乐观预判。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 526.48,
+        "industry_avg_pe": "40~70倍（精细化工/电子材料合理区间）",
+        "historical_pe_range": "30~600倍（A股光刻胶概念股主要看情绪与稀缺性，波动极大）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 526倍远超行业中枢。即使不考虑行业均值，此估值水平已包含极为乐观的预期。若年化净利润仅0.5亿，对应PE为120倍，依然极其昂贵。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.63,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB 6.63倍，对应ROE仅0.83%。从PB-ROE匹配度看，该ROE水平甚至无法覆盖无风险收益率，无法支撑如此高的PB溢价。合理的PB（基于不足1%的ROE）应处于1倍以下，当前严重高估。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "不适用（由于行业景气度低迷，净利润基数极低且波动巨大，无法计算有意义的稳定增长率）。"
+      },
+      "dcf_logic": "不适用（公司处于现金流紧平衡或负现金流状态，未来现金流高度不确定）。",
+      "target_price_range": {
+        "low": 3.5,
+        "high": 5.8,
+        "basis": "基于行业景气度低迷现状，给予合理PB 0.8~1.3倍估值。推算2026年每股净资产约为4.35元（总市值60.1亿/PB 6.63反推），对应合理价值区间为3.5~5.8元。当前价格28.92元存在极大的价值回归风险。"
+      },
+      "safety_margin": "当前价格28.92元，较目标价上限5.8元有79.9%的溢价。不具备任何安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026年Q1营收1.14亿元（2025年总营收未提供）。同比增速无法计算，但从利润转化率看，营收质量较差。",
+        "net_profit": "归母净利润0.075亿元（750万元），净利率极低（约6.6%）。利润体量完全无法支撑60亿市值。",
+        "gross_margin": "毛利率数据未提供，但作为涂料/油墨企业，通常受上游原料价格波动影响大。净利率仅6.6%，推测毛利率大约在25%~30%区间，属于较低水平。",
+        "cash_flow_quality": "经营性现金流数据缺失，无法直接评估。但根据净利润绝对值极小的特征，现金流大概率紧平衡。",
+        "roe_trend": "年化ROE约为2.5%（单季0.75%*4），处于极低水平。资产利用效率严重不足。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "经营利润966万（与净利润750万）差距主要来自费用和所得税，未见巨额一次性收益。但由于体量极小，非经常性损益占比评估意义不大。",
+      "cash_profit_ratio": "数据缺失。基于微利现状推断，经营现金流可能为微正或负值，利润含金量低。",
+      "related_party_ratio": "数据缺失（未提供关联交易数据），需保持关注。",
+      "revenue_recognition_risk": "数据不足（未提供应收账款、预收款季度变化趋势），无法判断。但Q1营收1.14亿规模较小，若有激进确认容易引发大比例波动。",
+      "quality_conclusion": "警示（利润绝对体量极小，数据严重缺失，无法评估真实利润质量与稳定性）。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "股价仍处于相对高位震荡，未创新低（52周低点17.06），技术面上有资金维持。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "股价较52周高点33.33回撤13%，但较低点17.06仍有69%涨幅。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用0.056亿（占营收4.9%），公司仍维持一定的研发投入，可能在光刻胶/电子化学品有布局预期。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "2026Q1研发费用558万元，是净利润的74%，维持研发强度。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "盈利能力极度孱弱：单季净利润仅750万元，年化ROE不足2.5%，完全无法覆盖60亿市值的资本成本。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1归母净利0.075亿，总市值60.1亿，市盈率高达526倍。"
+      },
+      {
+        "rank": 2,
+        "signal": "估值与业绩严重脱节：PB高达6.6倍，但ROE仅0.83%（TTM），市净率溢价极高，本质上已沦为筹码博弈品种。",
+        "category": "估值泡沫",
+        "impact": "高",
+        "data_support": "PB 6.6 vs ROE 0.83%。常规合理PB应远低于1倍。"
+      },
+      {
+        "rank": 3,
+        "signal": "换手率极高（15.96%）：典型的短线投机特征。高换手叠加基本面真空，多空博弈剧烈，持股风险极大。",
+        "category": "市场风险",
+        "impact": "中",
+        "data_support": "交易日换手率15.96%，远超常态。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "股价未跌破52周低点，光刻胶概念稀缺性使其仍保留市场关注度。",
+      "most_important_bear": "基本面坍塌：单季净利润仅750万，ROE 0.83%，估值（PE 526倍 / PB 6.6倍）已完全脱离地心引力。",
+      "decisive_factor": "市场情绪与概念炒作能否延续。基本面已无参考价值，股价完全由资金博傻与主题事件驱动。"
+    },
+    "financial_quality_score": {
+      "score": 12,
+      "dimensions": {
+        "profitability": "2/25分。年化ROE低于2.5%，净利率极低，处于盈亏边缘，无内在价值支撑。",
+        "growth": "5/25分。仅提供Q1数据，无同比历史，无法验证高增长。绝对值体量太小，增长质量未知。",
+        "cash_flow": "0/25分。数据完全缺失，无法评估。基于微利推断，现金流状况不乐观。",
+        "balance_sheet": "5/25分。资产负债表数据缺失。仅从PB反推净资产约9亿，但周转率和资产结构成谜。"
+      },
+      "earnings_quality_adjustment": "由于关键财务数据大量缺失（无完整三张表），利润含金量无法核实，财务综合评分下调20分，给予极低评级。",
+      "conclusion": "财务数据严重缺失，已披露部分显示盈利能力极弱，属于高风险投机标的，不具备投资意义上的财务质量。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季归母净利润",
+        "current_value": "750万元",
+        "threshold": "5000万元（单季突破5千万）",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报（2026年中报）"
+      },
+      {
+        "metric": "ROE（TTM）",
+        "current_value": "0.83%",
+        "threshold": ">=8%（重回正常企业门槛）",
+        "direction": "需要向上突破",
+        "verify_timing": "年报"
+      },
+      {
+        "metric": "毛利率/净利率",
+        "current_value": "净利率约6.6%",
+        "threshold": "净利率>=15%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "公司Q1净利润仅750万元，年化ROE不足2.5%，却对应60亿市值（526倍PE）。基本面完全无法支撑当前28.92元的高价。筹码高度分散且换手率极高，属于典型的估值泡沫。建议及时止盈止损。",
+      "position_advice": "不建议配置任何仓位。已持有者应利用目前39%的52周低点浮盈空间果断离场。",
+      "stop_loss": "若股价跌破24元（脱离近期高位中枢），需警惕概念退潮的踩踏风险，无条件止损。"
+    },
+    "risk_disclaimer": "本分析极端依赖于历史有限财报数据（仅有单季度利润表），且缺乏完整的资产负债表与现金流量表验证。公司市值极小且换手率异常，股价极易受游资操纵，业绩预测存在极大不确定性，本分析严格不构成买卖建议，投资者须注意本金全部损失的风险。"
+  }
+}

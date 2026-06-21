@@ -1,0 +1,298 @@
+{
+  "ts_code": "300900.SZ",
+  "stock_name": "广联航空",
+  "generated_at": "2026-06-20T13:58:22.770260",
+  "raw_news_count": 27,
+  "ai_analysis": {
+    "stock_name": "广联航空",
+    "ts_code": "300900.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:57:00",
+    "total_news_count": 27,
+    "analyzed_news_count": 20,
+    "valid_news_count": 14,
+    "expired_news_count": 6,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于14条T1~T3时效内有效新闻的综合判断：T1层（即时有效，4条）以机构调研、SpaceX概念辐射为主，呈中性偏正面；T2层（短期有效，6条）核心驱动为5819万元无人机订单及3.57亿元并购案，构成主要利好；T3层（衰减中，4条）市场或已消化，参考价值有限。已排除6条T4过期新闻。整体多空力量对比偏多，但缺乏极端催化事件，信号强度中等。",
+    "confidence": 0.65,
+    "bullish_count": 7,
+    "bearish_count": 2,
+    "neutral_count": 5,
+    "sentiment_score": {
+      "bullish_weighted_score": 12.6,
+      "bearish_weighted_score": 3.9,
+      "net_score": 8.7,
+      "bull_bear_ratio": "1.6:1",
+      "score_note": "T4过期新闻6条已排除（如5月26日无人机量产、5月28日SpaceX ETF上涨、6月8日并购、6月9日融券、6月11日主力卖出、6月12日哈尔滨航空联盟）。T3新闻（6月5日商业航天并购潮、6月16日5月28日涨5.53%、6月16日调研快报、6月17日主力买入）均按0.4权重降权；T2新闻按0.7权重计入。核心利好为6月15日5819万元订单（T2，★★★）与6月8日3.57亿收购天津跃峰（T2，★★★★）。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，主要受T2层无人机订单与收购案驱动，叠加T1机构调研与行业概念辐射，但缺乏最新极端催化，整体动能中等偏温和。",
+      "upside_condition": "若大盘企稳且军工/航天板块维持热度，短线或延续温和上涨；若收购案有进一步进展公告，可能强化上行动能。",
+      "downside_condition": "若大盘大幅走弱或军工板块回调，利好驱动或不足以对冲系统性压力；若订单消息已被市场充分消化，上涨空间受限。",
+      "time_window": "T+1~T+3短线（主要受T1/T2新闻共振驱动）；T+5~T+20中线（收购案推进与行业趋势为中期变量）",
+      "limit_up_signal": "弱，触发涨停需大盘配合+突发超预期利好（如收购获批或更大额订单），当前无明确涨停触发条件。",
+      "limit_down_signal": "无，无明显跌停风险。",
+      "key_uncertainty_factors": [
+        "大盘环境（若创业板/军工板块大幅回调则压制个股）",
+        "消息真实性（订单合同已公告，可信度高；收购案仍待推进）",
+        "资金面（近期主力资金有进有出，需观察后续流向）",
+        "重复报道干扰（5819万元订单被8家媒体重复报道，实际催化单一）"
+      ]
+    },
+    "summary": "偏多（中等信号）：近48小时T1新闻以机构调研和SpaceX概念为主，但核心驱动为T2层6月15日5819万元订单与6月8日3.57亿元收购案。若大盘配合，短线或温和上涨，但订单金额较小且收购案已发布12天，动能不宜高估。需警惕重复报道造成的消息面过热假象。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "股票行情快报：广联航空（300900）6月17日主力资金净买入3931.15万元 - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 13:37",
+        "fetched_at": "2026-06-20 13:57",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距今约72小时，略超48小时严格T1窗口，但仍在3日以内，按T1处理（权重1.0），市场可能已部分反映。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，主力资金净买入为短期资金面利好，但属常规行情数据，冲击力有限。",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "主力资金净买入3931万元，显示短线资金关注度提升，但此类资金流数据属于同步指标，已于盘中反映，独立催化作用较弱。Sohu来源可信度一般，需结合其他指标验证。"
+      },
+      {
+        "rank": 2,
+        "title": "SpaceX上市三天市值跻身全球第五，商业航天盘中再度活跃 - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 03:08",
+        "fetched_at": "2026-06-20 13:57",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距今约3天，略超48小时窗口，按T1处理。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻3内容重复，首次发布时间为2026-06-17 03:08",
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，SpaceX上市对商业航天板块有情绪辐射，但广联航空非SpaceX直接供应商，驱动强度有限。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "SpaceX上市带动商业航天板块活跃，提振市场对航空航天产业链关注度，广联航空作为无人机/航空零部件标的间接受益。但此概念辐射多为情绪驱动，缺乏实质性订单链接，且为重复报道，不叠加冲击力。"
+      },
+      {
+        "rank": 3,
+        "title": "调研速递|广联航空接待国金证券、嘉实基金等2家机构调研 无人机业务进入规模化供货阶段 - 新浪财经",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-17 00:55",
+        "fetched_at": "2026-06-20 13:57",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距今约3天，按T1处理。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，机构调研且明确无人机业务进入规模化供货阶段，反映业务实质推进，为基本面正向信号。",
+        "impact_time_window": "T+1~T+3短线至中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "新浪财经主流信源，可信度较高。机构调研通常意味着机构关注度提升，且'无人机业务进入规模化供货阶段'表述表明公司从研发/试产阶段进入实质交付，是业务里程碑式节点。但此信息已在6月16日东方财富调研快报中披露，本报道虽更详细但核心信息非首次公开。"
+      },
+      {
+        "rank": 4,
+        "title": "广联航空：签订5819.2万元无人机复合材料机翼壁板组件销售合同 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 13:39",
+        "fetched_at": "2026-06-20 13:57",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布距今约5天，属T2短期有效，权重系数0.7，市场或已部分消化。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "该订单信息首次发布于2026-06-15 09:33，本新闻及新闻9~13均为重复报道，不叠加冲击力。",
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T2时效下市场已部分消化，但无人机订单为业务实质推进信号。",
+        "impact_time_window": "T+0~T+3短线（已部分反映）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "5819万元订单金额约占广联航空2025年营收的约5%~8%（按年报估算），属中等订单，非重大合同。但无人机复合材料机翼壁板为高附加值产品，显示公司在无人机供应链中的地位提升。T2时效下，5个交易日已部分消化，短线催化作用递减。东方财富来源可信度70%。"
+      },
+      {
+        "rank": 5,
+        "title": "广联航空：拟3.57亿元收购天津跃峰51%股权 业务延伸至航天制造领域 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-08 21:53",
+        "fetched_at": "2026-06-20 13:57",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布距今约12天，按T2处理（3~7天宽容范围），权重系数0.7。已过5个交易日以上，市场已有充分反应时间。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "重组",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但已过去12天且经历约8个交易日，市场已充分反应，当前作为中期趋势参考而非短线催化。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "3.57亿元收购业务延伸至航天制造领域，属战略性并购，对中长期基本面有正向推动。但此消息发布于12天前，已过充分消化窗口，短期内二次催化可能性较低。东方财富来源，需交叉验证公告原文。T2时效下调后仍保留较高评级，更多作为中线逻辑。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "【T2】5819万元无人机订单签订（6月15日，业务实质推进，权重0.7）",
+        "【T2】拟3.57亿元收购天津跃峰51%股权，延伸航天制造（6月8日，战略利好，权重0.7）",
+        "【T1】国金证券、嘉实基金等机构调研，无人机业务进入规模化供货阶段（6月17日，基本面积极信号）",
+        "【T1】主力资金净买入3931万元（6月17日，短线资金面利好）",
+        "【T1】SpaceX上市带动商业航天板块活跃（6月17日，行业情绪辐射）",
+        "【T3】部分无人机型号已进入小批量量产阶段（5月26日，衰减中，仅供参考）",
+        "【T3】商业航天资产并购潮涌（6月5日，行业趋势背景）"
+      ],
+      "negative_factors": [
+        "【T3】6月11日主力资金净卖出1708.88万元（T3衰减中，历史数据，权重0.4）",
+        "【T4】6月9日融券卖出1400股（已过期，不计入评分）"
+      ],
+      "neutral_factors": [
+        "【T2】其他公司控制权变更新闻（6月15日，与广联航空无直接关联）",
+        "【T4】哈尔滨航空航天产业联盟成立（6月12日，已过期，仅供参考）",
+        "【T4】通用航空ETF上涨（5月28日，已过期）"
+      ],
+      "expired_factors": [
+        "5月26日：部分无人机型号进入小批量量产阶段（T4，已过期，不计入评分）",
+        "5月28日：通用航空ETF易方达涨1.18%（T4，已过期）",
+        "6月5日：商业航天资产并购潮涌（T3，衰减中，仅作背景）",
+        "6月9日：融券卖出1400股（T4，已过期）",
+        "6月11日：主力资金净卖出1708.88万元（T3，衰减中）",
+        "6月12日：哈尔滨航空航天产业联盟成立（T4，已过期）"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "T1机构调研与无人机业务规模化供货（6月17日）",
+          "T1 SpaceX商业航天概念辐射（6月17日）",
+          "T2无人机订单（6月15日，市场已部分消化）"
+        ],
+        "signal": "偏多，机构调研叠加行业概念，短线动能温和"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "收购天津跃峰51%股权推进进展（6月8日公告，跟踪后续审批与交割）",
+          "无人机量产交付节奏（机构调研透露的信号）"
+        ],
+        "signal": "偏多，并购落地与无人机业务放量为中期核心逻辑"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "商业航天资产并购潮（6月5日报道，T3衰减中，行业趋势）",
+          "哈尔滨航空航天产业联盟（6月12日，T4已过期，仅背景）"
+        ],
+        "signal": "中性偏多，行业趋势向上但需等待公司层面实质催化"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "收购天津跃峰整合不及预期",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若收购推进受阻或整合效果不佳，中期逻辑受损，可能引发短线抛压",
+          "trigger_condition": "公司公告收购进展延迟或出现障碍"
+        },
+        {
+          "risk": "军工/航天板块系统性回调",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若大盘或板块大幅回调，个股缺乏独立催化，可能跟随下跌",
+          "trigger_condition": "创业板指或军工板块单日跌幅超3%"
+        },
+        {
+          "risk": "订单消息已被充分消化，利好出尽",
+          "signal": "中性",
+          "potential_impact_signal": "中性偏空，5819万元订单经历T2衰减后，若股价已充分反应，后续缺乏新催化则动能减弱",
+          "trigger_condition": "未来3个交易日成交量萎缩且股价滞涨"
+        }
+      ],
+      "tail_risk": "极端情景：若公司收购天津跃峰交易失败，可能导致市场对公司外延扩张预期落空，叠加无人机订单金额较小无法对冲利空，股价可能短线显著承压，但连续跌停概率较低。此情景触发前提：公司公告终止收购。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前T1/T2时效内新闻以重复报道和中等利好为主，缺乏极端催化事件。核心驱动（收购案+无人机订单）已过最佳反应窗口（5~12天前发布），短线动能偏温和。建议保持观望，等待新的催化信号出现或股价回调至更合理区间后再考虑介入。若已持仓，可持有但不宜追高。",
+      "entry_strategy": "若拟介入，建议等待以下信号之一出现：1）股价回调至10日/20日均线附近且成交量收敛；2）公司发布收购案实质性进展公告；3）军工板块集体异动且有机构资金净流入。止损方向：若介入后股价跌破关键技术支撑位且大盘同步走弱，应考虑止损。止盈方向：若短线快速拉升超10%且无新增利好，可考虑分批止盈。",
+      "position_size": "偏轻仓（不超过组合5%~10%），当前消息面信号强度中等，不宜重仓。若后续出现T1时效内★★★★级利好（如收购获批、大额新订单），可适当加仓。",
+      "key_watch_points": [
+        "收购天津跃峰51%股权的最新进展公告（审批、交割时间表）",
+        "无人机业务后续订单披露（能否持续获得千万级以上订单）",
+        "机构调研后是否会发布研报覆盖（国金证券/嘉实基金调研后跟进）",
+        "主力资金流向是否持续净买入（关注6月17日净买入后是否继续流入）",
+        "半年报业绩预告（若临近，无人机业务放量是否体现为营收增长）"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:57:23",
+      "news_time_range": "Fri, 05 Ju 至 Wed, 20 Ma"
+    }
+  }
+}

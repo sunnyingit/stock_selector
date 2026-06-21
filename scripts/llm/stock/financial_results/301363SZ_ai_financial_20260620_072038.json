@@ -1,0 +1,233 @@
+{
+  "ts_code": "301363.SZ",
+  "generated_at": "2026-06-20T07:20:38.232133",
+  "stock_name": "美好医疗",
+  "industry": "医疗保健",
+  "current_price": 19.81,
+  "raw_analysis_time": "2026-06-20 05:57:38",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 55.7017,
+    "pe_ttm": 54.7714,
+    "pb": 4.1665,
+    "total_mv": 157.68102308,
+    "circ_mv": 103.41420243,
+    "dv_ratio": 0.5452,
+    "dv_ttm": 1.0082,
+    "turnover_rate": 6.3597,
+    "volume_ratio": 2.36,
+    "roe": 1.5079,
+    "roe_ttm": null,
+    "latest_price": 19.81,
+    "change": 1.2,
+    "pct_chg": 6.4481,
+    "pre_close": 18.61,
+    "high_52w": 43.3,
+    "low_52w": 16.5,
+    "pct_from_high": -54.249422632794456,
+    "pct_from_low": 20.060606060606055,
+    "volume": 331993.78,
+    "amount": 666009.08739,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 4.03,
+      "operate_profit_yi": 0.65,
+      "net_profit_yi": 0.57,
+      "net_profit_parent_yi": 0.57,
+      "basic_eps": 0.1,
+      "diluted_eps": 0.1
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 21
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 111
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-22",
+        "days_from_end": 22
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-19",
+        "days_from_end": 50
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "美好医疗",
+    "ts_code": "301363.SZ",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-20",
+    "current_price": 19.81,
+    "overall_rating": "回避",
+    "confidence": 0.4,
+    "summary": "PE 54.8倍与ROE 1.5%严重背离，一季报年化净利润不足TTM水平，利润质量数据缺失存疑，当前估值缺乏安全边际，建议回避。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PE",
+      "secondary_method": "PB",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺乏历史自由现金流及稳定现金流记录，不适用"
+        },
+        {
+          "method": "PEG",
+          "reason": "预计2026年净利润同比下滑，PEG为负值，估值意义丧失"
+        }
+      ],
+      "selection_rationale": "医疗器械零部件行业属于医疗保健大类，成长阶段通常以PE为核心估值锚，PB为辅助验证资产回报水平。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收16.2亿元，增速约15%，基于一季报4.03亿年化16.1亿且下半年为传统旺季的假设。",
+      "net_profit_growth_assumption": "预计2026年净利润2.6亿元，同比下滑约10%，因一季报净利率仅14%，低于TTM隐含净利率，全年盈利能力承压。",
+      "forecast_net_profit": 2.6,
+      "forecast_basis": "2026Q1营收4.03亿、净利润0.57亿为锚点，下半年占比通常更高但净利率难大幅提升，结合TTM净利2.88亿谨慎预测。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 54.7714,
+        "industry_avg_pe": "30~40倍",
+        "historical_pe_range": "数据不足",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE TTM 54.8倍远超医疗器械行业平均30-40倍，且公司ROE仅1.5%，盈利能力弱，PE估值缺乏基本面支撑，高估明显。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.1665,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 4.17倍对应ROE 1.5%，PB-ROE严重不匹配；一般高ROE才能享高PB，当前ROE极低，PB偏高。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": -9.7,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "预测2026年净利润同比下滑约10%，PEG为负值，无法进行合理估值比较。"
+      },
+      "dcf_logic": "不适用，公司缺乏稳定的正自由现金流记录，且一季报未提供现金流表，无法搭建可信的DCF模型。",
+      "target_price_range": {
+        "low": 9.8,
+        "high": 13.1,
+        "basis": "基于预测2026年净利润2.6亿元，给予行业合理PE 30~40倍，对应目标市值78~104亿，按总股本7.96亿股计算，目标价9.8~13.1元。"
+      },
+      "safety_margin": "当前价格19.81元远超目标价区间，溢价幅度达51%~102%，安全边际严重不足。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "营业收入4.03亿元，单季规模相对较小，同比数据未提供无法判断增长趋势。",
+        "net_profit": "归母净利润5668万，净利率14.1%，盈利能力一般，且同比增减不明确。",
+        "gross_margin": "毛利率数据未披露，无法评估主业盈利水平。",
+        "cash_flow_quality": "未提供现金流量表，经营现金流与净利润对比无法进行，利润含金量未知。",
+        "roe_trend": "ROE仅1.51%（市场估值模块显示），极低水平，反映资产周转效率或盈利能力严重不足。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "营业利润6528万与净利润5668万差异仅860万，推测补贴、资产处置等一次性损益占比低于5%，但无明细数据支撑。",
+      "cash_profit_ratio": null,
+      "related_party_ratio": "数据不足",
+      "revenue_recognition_risk": "无应收账款及预收款数据，无法评估收入确认激进程度。",
+      "quality_conclusion": "存疑，需关注。因现金流量表与资产负债表缺失，无法全面评估利润质量，一季报净利率偏低，全年利润存在下行风险。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用3625万元，占营收9%，显示公司注重产品技术投入，长期竞争力有潜在支撑。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用3625万，营收4.03亿，研发费用率8.99%。"
+      },
+      {
+        "rank": 2,
+        "signal": "股价自52周高点43.3元下跌54%，超跌后可能存在技术性反弹机会，但基本面尚未反转。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "最新价19.81元，距52周高点43.3元跌幅54.2%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE TTM高达54.8倍，而ROE仅1.5%，估值与盈利能力严重不匹配，存在戴维斯双杀风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "PE_TTM 54.77，ROE 1.51%。"
+      },
+      {
+        "rank": 2,
+        "signal": "一季报净利润年化仅2.27亿，较TTM 2.88亿下滑约21%，显示2026年盈利可能明显恶化。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1净利润5668万，TTM净利润2.879亿。"
+      },
+      {
+        "rank": 3,
+        "signal": "净利率14%偏低，若无法有效改善，将压制全年利润弹性。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "2026Q1净利率14.07%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用占营收9%，长期增长潜力值得关注。",
+      "most_important_bear": "PE 54.8倍与ROE 1.5%严重背离，估值泡沫风险极高。",
+      "decisive_factor": "后续季度营收及净利润同比增速能否恢复增长，是决定估值能否维持的核心变量。"
+    },
+    "financial_quality_score": {
+      "score": 15,
+      "dimensions": {
+        "profitability": "盈利能力评分5/25：ROE仅1.5%，净利率14%，均处于较低水平，资产回报差。",
+        "growth": "成长性评分10/25：一季报年化净利润低于TTM，预示增长乏力，但研发投入或为未来积累。",
+        "cash_flow": "现金流质量评分5/25：无现金流量表，无法评估利润含金量，存在潜在风险。",
+        "balance_sheet": "资产负债表健康度评分5/25：无资产负债表数据，无法判断杠杆、商誉及周转情况。"
+      },
+      "earnings_quality_adjustment": "因利润质量数据严重缺失，从初步评分25分下调10分，最终15分。",
+      "conclusion": "财务质量极弱，数据不全，盈利能力与成长性均缺乏支撑，需持续跟踪。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收同比增速",
+        "current_value": "未知",
+        "threshold": "下季度须转正且>10%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "净利润率",
+        "current_value": "14.07%",
+        "threshold": "需提升至18%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "无数据",
+        "threshold": "比值>0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前PE 54.8倍隐含高增长预期，但一季报显示盈利压力，预测2026年净利润可能下滑，且ROE仅1.5%无法支撑高估值。股价19.81元远高于基于30-40倍PE测算的目标价9.8-13.1元，安全边际严重不足，建议回避。",
+      "position_advice": "不建议参与，若已有持仓应严格止损。",
+      "stop_loss": "若股价跌破16.5元（52周低点），应无条件止损，防范基本面恶化下的持续下跌。"
+    },
+    "risk_disclaimer": "本分析基于历史及最新财报数据，存在因数据不全导致的判断偏差；市场存在不确定性，美好医疗后续业绩可能波动，以上内容不构成投资建议。"
+  }
+}

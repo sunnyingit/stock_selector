@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 12:44:48",
+    "expires_at": "2026-06-27 12:44:48",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "002990.SZ",
+    "symbol": "002990",
+    "name": "盛视科技",
+    "industry": "软件服务",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20200525"
+  }
+}

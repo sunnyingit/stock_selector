@@ -1,0 +1,112 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-20T11:01:22.575299",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688981.SH",
+    "stock_name": "中芯国际",
+    "industry": "半导体",
+    "sub_sector": "晶圆代工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "晶圆代工",
+      "us_search_scope": "优先映射美股晶圆代工直接竞争对手（台积电、联电、格芯）及核心上游半导体设备商（应用材料、泛林、维谛技术），辅以行业总龙头英伟达作为情绪映射。排除一切非半导体行业标的。",
+      "mapping_gap": "用户数据中缺失核心直接映射标的台积电（TSM）及半导体设备龙头应用材料（AMAT）等关键走势数据，导致直接行业对标分析受限。当前仅能基于用户提供的次要间接映射标的VRT和极低强度情绪映射标的NVDA进行分析。",
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "核心供应商",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv为半导体晶圆厂提供关键基础设施（UPS电源、精密空调等），其产品直接应用于中芯国际的洁净室与工厂建设。VRT的营收与股价走势可反映全球晶圆代工端资本开支的景气度，进而传导至中芯国际的产能扩张预期与远期盈利逻辑。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "mapping_type": "行业情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "英伟达是全球半导体行业估值锚点，其股价代表了全球资金对半导体板块的风险偏好。虽然中芯国际并无先进AI芯片代工能力，但英伟达的走势仍会通过影响板块情绪间接牵连中芯国际的开盘溢价与资金流向。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行后小幅回落，振幅适中",
+        "underlying_driver": "全球AI基建持续扩张及液冷、电力管理需求驱动，市场预期晶圆厂等高端制造设施建设维持高位。",
+        "transmission_path": "Vertiv作为半导体制造基础设施供应商，其股价上行暗示晶圆代工行业资本开支维持景气，有望支撑中芯国际扩产计划的融资环境与远期盈利预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "供应商股价走强强化了晶圆代工端扩张周期的逻辑，为中芯国际提供偏正面的外部基本面对冲。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "冲高回落，波动幅度较大",
+        "underlying_driver": "市场对AI芯片需求持续性及后续融资节奏出现分歧，加之宏观因素扰动，导致高估值下的获利盘回吐。",
+        "transmission_path": "英伟达的滞涨回落将小幅打压全球半导体板块的亢奋情绪，可能导致A股半导体开盘时出现微弱情绪折价，但由于无直接业务关联，影响仅限于极短期的情绪面。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "情绪传导链路较长且中芯国际不具备与AI的强业务绑定，仅构成波动轴心微调。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "低",
+      "key_driver_us": "VRT (Vertiv)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "中芯国际具备国产替代核心逻辑，受国内政策周期主导，但当前缺乏直接对标台积电（TSM）的走势验证，且全球半导体周期对成熟制程产能利用率仍有压制，独立行情能力中等。",
+      "offsetting_factor": "若台积电（TSM）同步走弱，将部分抵消VRT带来的正面基建逻辑；反之若台积电企稳，则共振向上概率增加。另外，A股自身流动性环境及国产替代政策力度是底层对冲核心变量。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSM",
+        "event": "月度营收数据/先进制程报价变动",
+        "expected_date": "持续关注",
+        "potential_impact": "如果台积电产能利用率提升，将直接激活中芯国际的估值修复；若台积电业绩指引悲观，将形成强力压制。",
+        "action_signal": "台积电（TSM）出现放量破位即为对中芯国际的明确减仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若英伟达（NVDA）等龙头出现破位大跌（如跌破前低370美元），将导致全球半导体板块估值崩塌式收缩，中芯国际作为高弹性标的难以幸免。",
+        "trigger_level": "NVDA收盘价低于 370.0",
+        "suggested_action": "触及即减仓，避险为主，待底部企稳再回补。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "上游晶圆制造所需的半导体级硅与特气价格波动，受中美科技脱钩及原材料禁运政策影响，可能挤压中芯国际毛利率。",
+        "trigger_level": "硅晶圆报价单月涨幅超过 5%",
+        "suggested_action": "若成本端出现不可控上涨，应降低仓位等待利空消化。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "VRT的正向信号提供了一定支撑，但缺失核心对标台积电的数据验证，且英伟达呈现冲高回落态势。在缺乏明确共振信号前，不建议基于弱相关标的追高。",
+      "entry_signal": "等待台积电（TSM）或美光照出现放量企稳信号，或A股中芯国际出现缩量回踩关键均线不破时。",
+      "exit_signal": "英伟达破位或创阶段性新低，或VRT跌破近期盘整小平台。",
+      "key_watch_level": "中芯国际A股关键支撑位参考2026年一季报业绩落地后的估值中枢。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射核心数据缺位（TSM未提供），已提供的VRT信号偏正面但强度有限，英伟达情绪波动中性，宜多看少动。",
+      "position_advice": "维持现有底仓，暂不加仓",
+      "stop_loss_signal": "若美股半导体指数SOXX单日跌幅超过2%且VRT跟跌，需果断离场。",
+      "take_profit_signal": "若VRT继续新高且能源基建逻辑强化，可小仓试探，不做追高止盈设置。"
+    }
+  }
+}

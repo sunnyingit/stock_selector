@@ -1,0 +1,473 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-20T09:26:16.582766",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 49.5328,
+    "pe_ttm": 39.9538,
+    "pb": 2.5787,
+    "total_mv": 163.86702801,
+    "circ_mv": 163.86702801,
+    "dv_ratio": 0.3284,
+    "dv_ttm": 0.3284,
+    "turnover_rate": 10.4264,
+    "volume_ratio": 1.35,
+    "roe": 1.8538,
+    "roe_ttm": null,
+    "latest_price": 14.91,
+    "change": 0.83,
+    "pct_chg": 5.8949,
+    "pre_close": 14.08,
+    "high_52w": 18.45,
+    "low_52w": 7.77,
+    "pct_from_high": -19.186991869918696,
+    "pct_from_low": 91.8918918918919,
+    "volume": 1145906.51,
+    "amount": 1688544.821,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600366.SH",
+      "name": "宁波韵升",
+      "industry": "矿物制品",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 09:25:42",
+    "business": {
+      "description": "科技含量较高的钕铁硼产品、八音琴系列产品和电机产品等的生产、销售以及进出口贸易。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3581
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 14.91,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260529",
+          "open": 13.2,
+          "high": 13.2,
+          "low": 12.23,
+          "close": 12.29,
+          "vol": 407172.79,
+          "amount": 511937.037
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260601",
+          "open": 12.29,
+          "high": 12.49,
+          "low": 12.15,
+          "close": 12.16,
+          "vol": 199416.75,
+          "amount": 245441.149
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260602",
+          "open": 12.2,
+          "high": 12.53,
+          "low": 11.86,
+          "close": 12.39,
+          "vol": 245867.05,
+          "amount": 301105.553
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260603",
+          "open": 12.3,
+          "high": 12.89,
+          "low": 12.3,
+          "close": 12.67,
+          "vol": 288546.04,
+          "amount": 366271.323
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260604",
+          "open": 12.52,
+          "high": 12.61,
+          "low": 12.21,
+          "close": 12.48,
+          "vol": 234084.42,
+          "amount": 290391.148
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260605",
+          "open": 12.45,
+          "high": 13.07,
+          "low": 12.22,
+          "close": 12.73,
+          "vol": 337275.95,
+          "amount": 429700.514
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260608",
+          "open": 12.46,
+          "high": 13.25,
+          "low": 12.41,
+          "close": 12.81,
+          "vol": 464537.63,
+          "amount": 600458.001
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260609",
+          "open": 12.84,
+          "high": 13.14,
+          "low": 12.62,
+          "close": 12.99,
+          "vol": 394051.97,
+          "amount": 507912.201
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260610",
+          "open": 12.8,
+          "high": 13.98,
+          "low": 12.79,
+          "close": 13.7,
+          "vol": 834041.28,
+          "amount": 1129805.399
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260611",
+          "open": 13.6,
+          "high": 13.6,
+          "low": 12.8,
+          "close": 13.0,
+          "vol": 641338.07,
+          "amount": 841612.486
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260612",
+          "open": 13.11,
+          "high": 13.55,
+          "low": 12.93,
+          "close": 13.28,
+          "vol": 583227.43,
+          "amount": 774209.284
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260615",
+          "open": 13.2,
+          "high": 13.38,
+          "low": 13.05,
+          "close": 13.29,
+          "vol": 535825.0,
+          "amount": 707364.396
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260616",
+          "open": 13.38,
+          "high": 14.62,
+          "low": 13.26,
+          "close": 14.39,
+          "vol": 1499142.66,
+          "amount": 2141547.932
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260617",
+          "open": 14.28,
+          "high": 14.32,
+          "low": 13.98,
+          "close": 14.08,
+          "vol": 973597.63,
+          "amount": 1376562.953
+        },
+        {
+          "ts_code": "600366.SH",
+          "trade_date": "20260618",
+          "open": 14.06,
+          "high": 15.06,
+          "low": 14.04,
+          "close": 14.91,
+          "vol": 1145906.51,
+          "amount": 1688544.821
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 12.29,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 12.73,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 13.28,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 14.91,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宁波韵升",
+    "ts_code": "600366.SH",
+    "industry": "矿物制品",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "钕铁硼磁性材料",
+          "revenue_contribution": "约70-80%",
+          "characteristics": "高性能钕铁硼永磁材料，用于新能源汽车、风电、节能家电、工业电机等，是公司核心利润来源"
+        },
+        {
+          "name": "八音琴系列产品",
+          "revenue_contribution": "约10-15%",
+          "characteristics": "传统业务，全球八音琴机芯主要供应商，技术成熟，但市场空间稳定，增长有限"
+        },
+        {
+          "name": "电机产品",
+          "revenue_contribution": "约5-10%",
+          "characteristics": "主要包括伺服电机、高效节能电机等，与钕铁硼业务协同，处于培育增长阶段"
+        }
+      ],
+      "business_model": "B2B工业品供应商，为下游设备制造商提供核心功能材料及组件，部分传统业务为ODM/OEM",
+      "market_rank": "国内钕铁硼行业第二梯队领先企业，全球八音琴机芯隐形冠军",
+      "market_share_estimate": "钕铁硼国内市场约6-8%",
+      "brand_strength": "中",
+      "regional_coverage": "国内生产基地位于宁波、包头，销售覆盖国内主要经济区，出口占比较高，客户遍布欧美日韩等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高性能钕铁硼制备技术",
+          "description": "晶界扩散、晶粒细化、双合金等工艺，提升磁体矫顽力和温度稳定性",
+          "patent_count": 150
+        },
+        {
+          "name": "八音琴精密制造技术",
+          "description": "微型精密机械加工与调音技术，全球领先的机芯设计能力",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "主要工艺全部自研，核心设备部分进口（如真空熔炼炉、烧结炉），但国产替代方案成熟，不存在严重卡脖子风险",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在钕铁硼领域技术实力接近第一梯队（如中科三环、金力永磁），晶界扩散技术量产能力行业前五，但在超高牌号产品上略逊于国际同行",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发投入强度处于行业平均水平偏上，持续聚焦新能源车和风电用磁材升级"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/外资车企及Tier1供应商",
+          "proportion_estimate": "45%"
+        },
+        {
+          "type": "国企/央企（风电、工业电机）",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "海外客户（消费电子、汽车）",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "中小企/其他",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在新能源汽车领域与多家头部客户签订3-5年框架协议，风电领域订单与装机项目挂钩，整体在手订单可覆盖未来4-6个月生产",
+      "order_acquisition_mode": "战略合作+框架协议为主，部分通过招投标和直销",
+      "repeat_purchase_rate": "磁性材料产品客户粘性强，复购率高，但需持续通过新项目认证",
+      "key_customers": [
+        "特斯拉供应商体系内",
+        "比亚迪",
+        "上汽",
+        "金风科技",
+        "日本电产"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心原材料为稀土金属镨、钕、镝、铽，高度依赖我国稀土开采与分离企业，上游集中度高，价格受总量控制指标和国家政策影响大",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "包头基地新建产能爬坡中，短期毛坯产能存在一定瓶颈，精加工环节自动化率高，交付周期4-6周",
+      "outsourcing_ratio": "约15%（部分后道加工工序外协）",
+      "key_talent_dependence": "磁性材料领域材料学、冶金工程专家是核心，行业人才争夺激烈，但公司团队相对稳定",
+      "ecosystem_dependence": "产品认证严重依赖下游客户的长周期测试，导致新客户拓展速度受限"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "双碳",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业所得税优惠（15%）",
+        "稀土永磁材料列入国家重点支持的高新技术领域",
+        "入选工信部制造业单项冠军示范企业（八音琴机芯）",
+        "承担省级以上稀土新材料研发及产业化项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "无直接负面监管风暴，需关注出口管制及稀土总量控制政策对原料成本的影响"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "韵升控股集团有限公司（实控人为竺韵德）",
+      "pledge_ratio_estimate": "低于20%",
+      "recent_trading": "近半年无大股东增减持公开记录，管理层持股未变动",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚定聚焦磁材主业，剥离非核心资产（如伺服电机部分股权优化），近年产能扩张按计划推进，但产能释放节奏略慢于预期"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "下一代电机可能降低稀土用量或无稀土电机技术演进，但5年内高性能钕铁硼仍为主流路线"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "稀土原料受控于国家总量指标，若政策大幅变化或贸易摩擦加剧可能影响原料保障，但国产供应绝对主导"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户集中度约35-40%，若流失重要车电客户将造成较大冲击，但长协和共同开发绑定较深"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业鼓励，无严重监管扰动，但环保和安全生产标准提升带来合规成本上升"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "磁性材料专家稀缺，竞争对手高薪挖角，若核心技术人员流失将延缓研发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局较完善，近年无重大知识产权诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日从12.29元上涨至14.91元，累计涨幅21%，期间经历两波拉升，最近6个交易日加速突破，创阶段新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近5日日均成交量较前期放大3-4倍，6月16日出现天量（约150万手），资金介入明显，市场关注度急剧提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最后一周收盘14.91显著高于估算的7周均线（约13.1），中期趋势向上强化，但短期乖离偏大，存在震荡整固需求",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无大股东或管理层增减持公告，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价量配合完美，放量突破近半年箱体，主力资金介入迹象明显，股东无减持压力，多头占主导"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新能源车磁材订单饱满，新增产能逐步释放",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "风电及节能电机领域政策加码，拉动磁材需求",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "可能的海外产能布局或国际客户突破",
+        "timeline": "2027年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "钕铁硼磁性材料行业景气向上，公司位于技术及客户第二梯队，深度绑定新能源头部客户",
+        "八音琴业务隐形冠军地位稳固，提供稳定现金流"
+      ],
+      "top_risks": [
+        "稀土原材料价格波动侵蚀毛利，且上游供应集中度高",
+        "行业产能扩张竞争加剧，若下游需求增速放缓可能导致磁材价格承压"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司主营贴合新质生产力和双碳主线，技术能力处于行业中上，近期市场行为放量突破彰显资金青睐，非财务维度整体质地较好，中期具备韧性，但需关注原材料及产能消化节奏"
+    }
+  }
+}

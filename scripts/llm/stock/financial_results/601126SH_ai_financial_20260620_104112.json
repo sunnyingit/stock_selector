@@ -1,0 +1,244 @@
+{
+  "ts_code": "601126.SH",
+  "generated_at": "2026-06-20T10:41:12.759842",
+  "stock_name": "四方股份",
+  "industry": "电气设备",
+  "current_price": 74.63,
+  "raw_analysis_time": "2026-06-20 10:40:42",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 75.0023,
+    "pe_ttm": 72.4528,
+    "pb": 12.0252,
+    "total_mv": 621.74663465,
+    "circ_mv": 615.7612340200001,
+    "dv_ratio": 0.9649,
+    "dv_ttm": 0.9648,
+    "turnover_rate": 5.8108,
+    "volume_ratio": 1.55,
+    "roe": 5.3782,
+    "roe_ttm": null,
+    "latest_price": 74.63,
+    "change": 3.76,
+    "pct_chg": 5.3055,
+    "pre_close": 70.87,
+    "high_52w": 88.88,
+    "low_52w": 15.57,
+    "pct_from_high": -16.03285328532853,
+    "pct_from_low": 379.3192035966602,
+    "volume": 479440.37,
+    "amount": 3585455.102,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 21.58,
+      "operate_profit_yi": 3.06,
+      "net_profit_yi": 2.71,
+      "net_profit_parent_yi": 2.71,
+      "basic_eps": 0.33,
+      "diluted_eps": 0.33
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-24",
+        "days_from_end": 83
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "四方股份",
+    "ts_code": "601126.SH",
+    "industry": "电气设备（电网自动化与新能源）",
+    "analysis_date": "2026-06-20",
+    "current_price": 74.63,
+    "overall_rating": "中性",
+    "confidence": 0.35,
+    "summary": "当前PE(TTM)高达72倍，估值显著偏高；仅凭单季度数据判断全年存在极大不确定性，缺乏资产负债表与现金流数据，无法有效评估利润质量与财务健康度，需等待完整财报披露后方可做出明确判断。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技（电力自动化/新能源配套属性强）",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "仅有一季报数据，无法构建可靠的自由现金流预测模型"
+        },
+        {
+          "method": "PB",
+          "reason": "轻资产技术型企业，PB参考意义有限，且当前PB高达12倍已严重失真"
+        },
+        {
+          "method": "股息率",
+          "reason": "股息率仅0.96%，不支持作为主要估值锚"
+        }
+      ],
+      "selection_rationale": "四方股份处于电力自动化高成长赛道，业绩弹性大，PEG能较好平衡高PE与成长性的关系，辅以PE进行绝对估值参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "基于2026Q1单季营收21.58亿，假设全年营收约85~90亿，预估同比增速约20%（主观推断，缺乏在手订单及历史数据支撑）",
+      "net_profit_growth_assumption": "假设全年净利润率维持Q1的12.6%水平，预估全年净利润约10.7~11.3亿，同比增速约25%",
+      "forecast_net_profit": 11.0,
+      "forecast_basis": "基于Q1营收21.58亿线性外推全年营收86亿，按12.8%净利率测算；但Q1研发费用1.92亿占营收8.9%，需观察后续费用率变化是否侵蚀利润。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 72.45,
+        "industry_avg_pe": "35~50倍（电力自动化高成长标的参考区间）",
+        "historical_pe_range": "20~90倍（52周股价从15.57到88.88对应PE大幅波动）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "即使按预测全年净利11亿计算，对应PE仍高达56倍，显著超出行业中枢，仅当未来两年复合增速超40%方可勉强支撑当前估值。"
+      },
+      "pb_analysis": {
+        "current_pb": 12.03,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "ROE仅5.38%，PB却高达12倍，净资产盈利能力与市净率严重背离，PB不具备估值锚定意义。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 25.0,
+        "estimated_peg": 2.9,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测25%增速计算PEG为2.9（72.45/25），远高于1.0的合理阈值，表明市场已过度透支未来2~3年增长预期。"
+      },
+      "dcf_logic": "不适用（仅有一季报，无法获取资本开支、折旧摊销及营运资本变动数据，自由现金流无法可靠估算）",
+      "target_price_range": {
+        "low": 38.0,
+        "high": 52.0,
+        "basis": "基于预测2026全年净利润11亿，给予主导估值PEG=1对应PE 25~30倍，叠加行业溢价至35~40倍，对应市值385~440亿，折算股价约46~53元；考虑到数据极度匮乏，取保守区间38~52元。"
+      },
+      "safety_margin": "当前价格74.63元显著高于目标价上限52元，负安全边际高达-43.5%，估值压力巨大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1单季营收21.58亿，若简单年化推算全年约86亿体量，规模增长强劲但缺乏同比增速数据验证趋势。",
+        "net_profit": "Q1归母净利润2.71亿，净利率12.6%，盈利能力尚可但需观察是否含季节性因素（电力行业通常Q4为交付高峰）。",
+        "gross_margin": "未披露毛利率数据，无法评估定价权与成本控制能力。",
+        "cash_flow_quality": "缺少现金流量表，无法对比经营现金流与净利润，利润含金量完全未知。",
+        "roe_trend": "ROE仅5.38%（可能为TTM口径），若全年净利11亿，按净资产推算ROE有望回升，但仍低于优秀企业15%+的标准。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法判断（未提供非经常性损益明细）",
+      "cash_profit_ratio": "无法计算（缺现金流量表）",
+      "related_party_ratio": "无法判断（未披露关联交易数据）",
+      "revenue_recognition_risk": "无法评估（缺少应收账款周转率、预收款变动等关键数据）",
+      "quality_conclusion": "存疑，需关注——关键数据严重缺失，利润质量完全无法验证，待2025年报及2026半年报披露后方可评估。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1单季营收突破21.58亿，显示业务规模持续扩张，潜在受益于新型电力系统建设与新能源并网投资",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1营收21.58亿，研发费用1.92亿占营收8.9%，表明技术投入力度大"
+      },
+      {
+        "rank": 2,
+        "signal": "Q1净利率12.6%处于较好水平，若全年维持则盈利能力可观",
+        "category": "毛利提升",
+        "impact": "中",
+        "data_support": "归母净利润2.71亿/营收21.58亿=12.6%"
+      },
+      {
+        "rank": 3,
+        "signal": "52周股价从15.57涨至88.88，市场高度认可其赛道价值与成长逻辑",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周涨幅最高达470%，换手率5.81%交投活跃"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE(TTM)高达72.5倍，PB超12倍，估值处于历史极高水位，缺乏基本面数据支撑",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE 72.45，PB 12.03，ROE仅5.38%"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅5.38%，资产回报效率偏低，若不能快速提升则高PB难以维系",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "market_valuation中roe=5.3782"
+      },
+      {
+        "rank": 3,
+        "signal": "仅有一季报数据，缺乏资产负债表与现金流表，财务风险、应收账款、存货等完全不可见",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "分析数据源严重不足"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1营收21.58亿展现强劲规模增长，研发占比8.9%支撑长期技术壁垒",
+      "most_important_bear": "72.5倍PE叠加ROE仅5.38%，估值与基本面严重背离",
+      "decisive_factor": "2025年报与2026半年报能否验证高成长可持续性，以及现金流质量是否扎实"
+    },
+    "financial_quality_score": {
+      "score": 32,
+      "dimensions": {
+        "profitability": "15分，Q1净利率12.6%尚可，但ROE仅5.38%显著拖累整体得分",
+        "growth": "12分，Q1营收规模可观但缺乏同比验证，成长趋势无法确认",
+        "cash_flow": "0分，完全缺现金流数据，无法评分",
+        "balance_sheet": "5分，资产负债表缺失，仅知PB畸高，财务健康度完全不明"
+      },
+      "earnings_quality_adjustment": "由于关键财务数据大面积缺失，给予整体评分的大幅扣减",
+      "conclusion": "财务质量因信息严重不足而无法可靠评估，当前评分反映的是数据缺失风险而非财务实质恶化。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2025年报披露的全年归母净利润",
+        "current_value": "未知",
+        "threshold": "至少8亿以上才能支撑当前市值逻辑",
+        "direction": "需要向上突破",
+        "verify_timing": "2025年报（预计已披露但未提供）"
+      },
+      {
+        "metric": "2026年半年报营收与净利润同比增速",
+        "current_value": "未知",
+        "threshold": "营收增速>25%，净利增速>30%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营性现金流净额/净利润比值",
+        "current_value": "未知",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "2025年报/2026半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前74.63元对应72.5倍PE，显著高于目标价区间38~52元，安全边际为负；且缺乏资产负债表与现金流数据，无法判断利润质量与财务风险，盲目追高风险极大。建议等待2025年报完整数据及2026年半年报验证高增长可持续性后再做决策。",
+      "position_advice": "当前不建议建仓；若未来股价回调至50元以下且基本面数据证实高增长，可考虑以不超过总仓位10%试探性配置。",
+      "stop_loss": "若2025年报披露的全年净利润低于7亿元，或经营现金流/净利润比值低于0.6，应立即回避；已持仓者建议以58元为止损线。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于极度有限的2026Q1单季财报及市场价格数据，关键财务信息大面积缺失，盈利预测以线性外推为主，误差可能极大。市场存在高度不确定性，当前估值高位隐含剧烈回调风险，本报告不构成任何投资建议。"
+  }
+}

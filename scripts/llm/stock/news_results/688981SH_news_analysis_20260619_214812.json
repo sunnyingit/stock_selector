@@ -1,0 +1,336 @@
+{
+  "ts_code": "688981.SH",
+  "stock_name": "中芯国际",
+  "generated_at": "2026-06-19T21:48:12.732128",
+  "raw_news_count": 29,
+  "ai_analysis": {
+    "stock_name": "中芯国际",
+    "ts_code": "688981.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "21:47:00",
+    "total_news_count": 29,
+    "analyzed_news_count": 20,
+    "valid_news_count": 7,
+    "expired_news_count": 13,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1-T3时效内的有效新闻综合判断。核心驱动为技术突破（N+3工艺击败英特尔18A）与资金面利好（南下资金加仓），均为T1时效内利好；中芯北方整合为T3衰减事件，财报为T4过期事件已排除。整体看多信号温和，但技术面新闻可信度存疑，多空力量偏向谨慎乐观。",
+    "confidence": 0.65,
+    "bullish_count": 3,
+    "bearish_count": 0,
+    "neutral_count": 4,
+    "sentiment_score": {
+      "bullish_weighted_score": 11,
+      "bearish_weighted_score": 0,
+      "net_score": 11,
+      "bull_bear_ratio": "多空力量比 3:0，但中性消息较多，且重要利好可信度有折扣",
+      "score_note": "T4过期新闻（财报、业绩会）及T3衰减至参考价值有限的合并完成过户新闻均已排除；同一事件（中芯北方全资控股）的多家重复报道仅计最高时效与可信度来源"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "reference_range_pct": "若技术突破消息获市场情绪配合，短线参考涨幅+3%~+8%；若消息被证伪或大盘调整，涨幅或回落至+1%~+3%",
+      "upside_condition": "N+3工艺突破消息持续发酵 + 市场对国产替代情绪高涨 + 南下资金维持净流入",
+      "downside_condition": "技术突破消息被辟谣或市场认为夸大 + 大盘出现系统性回调 + 资金获利了结",
+      "max_upside_pct": 8,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:1.6",
+      "time_window": "T+1~T+3短线",
+      "limit_up_signal": "无（短期不构成连续涨停驱动）",
+      "limit_down_signal": "无",
+      "key_uncertainty_factors": [
+        "技术突破消息（朝鲜日报/新浪财经）非官方信源，真实性待验证",
+        "中芯北方整合利好已被市场充分交易（T3衰减）",
+        "整体半导体板块情绪能否持续的不确定性"
+      ]
+    },
+    "summary": "偏多（中等信号）：最新的N+3工艺突破传闻与南下资金加仓提供短线催化，若消息属实参考涨幅+3%~+8%，但需警惕技术传闻真实性风险及大盘拖累，且过期财报利好不应再作为当下操作依据。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "无EUV的突破！麒麟9030首拆：中芯国际N+3一项指标击败英特尔18A - 新浪财经",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 02:50",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布约2天，市场尚在消化，但需交叉验证技术细节",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若消息属实且市场情绪配合，参考涨幅+5%~+15%；若仅为PR炒作，涨幅将迅速回吐",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显连续涨跌停风险，但单日大幅高开可能性存在",
+        "reason": "核心短线催化。'N+3工艺一项指标击败英特尔18A'的拆解报告若得到更多信源证实，将极大提升中芯国际在先进制程的估值溢价，属于国产替代的重大技术突破信号。但信源为新浪财经及第三方拆解，非官方公告，存在夸大或误读的'消息市'风险。T1时效内，市场可能继续发酵。"
+      },
+      {
+        "rank": 2,
+        "title": "图解丨南下资金加仓中芯国际、建滔集团... - 新浪财经/新浪网",
+        "source": "新浪财经/新浪网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 09:50",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布1天，时效性强，反映最新资金流向",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "新闻13与19为相似内容，合并处理",
+        "event_type": "资金流向",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "参考支撑幅度+1%~+3%，持续净买入为股价提供安全垫",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "T1资金面直接利好。南下资金实时加仓行为对股价形成短期支撑，尤其在T+0/T+1维度上有正向刺激作用。但资金流向通常为滞后或同步指标，影响力次于基本面事件。"
+      },
+      {
+        "rank": 3,
+        "title": "中芯国际表示最新工艺'超越了英特尔'，审视其性能仍存在明显的局限 - 朝鮮日報中文版",
+        "source": "朝鮮日報中文版",
+        "source_credibility": "一般财经",
+        "credibility_pct": 65,
+        "published_at": "2026-06-19 03:57",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "当日新闻，时效性极强",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "短期无显著方向性影响，±2%",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无",
+        "reason": "与新闻4高度关联但偏中性。朝鲜日报报道承认了技术提升（'超越英特尔'），但同时强调了'明显的局限'。这是一条平衡报道，不会单独驱动大涨，但有助于增加市场对中芯国际技术实力的讨论度。信源为境外媒体，对A股定价影响力有限。"
+      },
+      {
+        "rank": 4,
+        "title": "中芯国际(688981)首次覆盖报告：AI科技浪潮正盛 国产芯片制造执牛耳者 - 富途牛牛",
+        "source": "富途牛牛",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 11:31",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布2天，研报驱动型新闻",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "研报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若无其他催化，独立影响约+1%~+3%",
+        "impact_time_window": "T+3~T+10中线",
+        "limit_up_down_risk": "无",
+        "reason": "券商首次覆盖喊出'执牛耳者'，属于典型的研报唱多，能吸引部分机构/散户跟风盘，对中线估值有支撑。但研报本身不构成基本面突变，且发布时间已过2天，短线脉冲或已部分释放。"
+      },
+      {
+        "rank": 5,
+        "title": "中芯国际全资控股中芯北方 后者新增芯片设计等业务 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 07:56",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布4天，市场已有时间消化；且为重复新闻（新闻2/6/12/15均为同一事件）",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "新闻5/6/7/12/15均为'中芯北方全资控股'的同一事件，以最早6月13日新浪财经报道为原创",
+        "event_type": "并购重组",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无",
+        "reason": "406亿中芯北方整合事项从5月22日公告预案到6月13日完成过户，市场在近一个月内已充分交易此利好。目前所有相关新闻均为T2~T4过期事件，不应作为短线操作依据。"
+      },
+      {
+        "rank": 6,
+        "title": "中芯国际2025财报出炉，净利狂增39%，国产代工再破局/继续巩固全球市场第二！... - 国际电子商情/财联社",
+        "source": "国际电子商情/财联社",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-03-26~27",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T4",
+        "timeliness_label": "已过期",
+        "timeliness_note": "发布已超2个月，超过充分消化期，市场已充分反应",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "新闻8/9均为2025年报业绩，合并处理",
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无新增影响",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无",
+        "reason": "2025年报净利润增长39%是重大利好，但发布于3月底，距今已近3个月，远超充分消化期。在5月股价创新高过程中已完全体现了这一基本面，当前不应再将年报作为新催化源。"
+      },
+      {
+        "rank": 7,
+        "title": "芯片'双雄'拉升！华虹公司冲击涨停，中芯国际亦创新高/A股，两大板块掀涨停潮！... - 证券时报/21财经",
+        "source": "证券时报/21财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-05-25~28",
+        "fetched_at": "2026-06-19 21:47",
+        "timeliness_level": "T4",
+        "timeliness_label": "已过期",
+        "timeliness_note": "发布超20天，市场已充分消化当时的上涨",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "新闻3/14/18均为5月芯片板块大涨行情报道",
+        "event_type": "行情复盘",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无新增影响",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无",
+        "reason": "这是5月底芯片行情的纪实性报道，反映的是当时涨停/创新高的市场状态。目前时效已过，仅作为历史情绪参考，不构成当前操作信号。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "【T1技术突破】N+3工艺击败英特尔18A指标（新浪财经，待核实）",
+        "【T1资金面】南下资金昨日加仓中芯国际（新浪财经）",
+        "【T1研报覆盖】富途牛牛首次覆盖报告，定位'国产芯片执牛耳者'"
+      ],
+      "negative_factors": [],
+      "neutral_factors": [
+        "【T1平衡报道】朝鲜日报称中芯国际工艺'超越英特尔但仍有局限'",
+        "【T1行业动态】粤芯半导体创业板过会，行业竞争格局变化"
+      ],
+      "expired_factors": [
+        "【T4过期-财报】2025年报净利增39%，全球销售超93亿美元（3月底发布，已充分消化）",
+        "【T4过期-整合】价值406亿的中芯北方收购案完成过户（5月公告/6月完成，已充分消化）",
+        "【T4过期-行情】5月底芯片板块涨停潮与股价创新高报道",
+        "【T3过期-业绩会】2月业绩会表示全年保持扩产节奏（已过期且为长期战略描述）"
+      ],
+      "geopolitical_factors": [
+        "中美科技竞争背景：中芯国际N+3无EUV突破是国产替代叙事的关键，若获证实将强化自主可控逻辑"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "N+3工艺击败英特尔18A的技术传闻发酵",
+          "南下资金加仓的短线情绪提振"
+        ],
+        "signal": "偏多信号，若消息传播顺畅且无辟谣，参考涨幅+3%~+8%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "券商首次覆盖后的机构配置需求",
+          "市场对中芯国际技术能力的重新评估"
+        ],
+        "signal": "中性偏多，技术真实性与否将决定方向，不确定性较高"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "T3过期：中芯北方整合后的业务协同效果",
+          "T4过期：2025年报体现的强劲基本面趋势"
+        ],
+        "signal": "方向偏多，但此预期已大部分包含在当前股价中，超预期难度较大"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "N+3技术突破传闻被证伪或官方澄清'无此事'",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "公司官方公告或主流媒体发布核实报道否认"
+        },
+        {
+          "risk": "半导体板块情绪退潮，资金获利了结",
+          "signal": "偏空",
+          "potential_impact_pct": 3,
+          "trigger_condition": "龙头股高位放量下跌或行业指数破位"
+        }
+      ],
+      "tail_risk": "若全球半导体需求突然萎缩或中美摩擦导致代工受限加剧，股价有进一步下行风险，但当前无此类信号。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前T1有效新闻虽偏多，但核心驱动（N+3技术突破）信源可靠度一般（一般财经网站，非官方公告或主流权威信源）。过期新闻（年报、整合完成）已不能作为买入依据。在消息未经官方渠道或权威信源证实前，追高买入风险收益比不具优势。建议等待更明确的信号或技术面回踩确认。",
+      "entry_strategy": "若N+3突破获权威信源（如公司公告、主流技术媒体确证）或股价回踩关键支撑位且量能配合，可考虑分批介入；否则保持观望。",
+      "position_size": "当前位置不建议新建仓位。若已持仓，可继续持有但需警惕消息落空风险，设定-5%止损线。",
+      "key_watch_points": [
+        "中芯国际官方对N+3工艺进展的公告或发言人表态",
+        "后续是否有更多第三方技术评测证实N+3指标",
+        "南下资金是否持续净流入",
+        "半导体板块指数是否走弱"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 21:47:12",
+      "news_time_range": "Fri, 15 Ma 至 Wed, 17 Ju"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-06-20T11:02:19.599042",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "石英晶体频率控制元器件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "石英晶体谐振器/振荡器",
+      "us_search_scope": "美股中频率控制元器件（石英晶振、振荡器）制造商、MEMS计时芯片竞争者、含有频率控制产品的被动元件厂商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Vishay是全球领先的离散半导体和被动元件制造商，其产品线包含石英晶体和振荡器等频率控制元器件，与泰晶科技同属石英晶振行业，产品应用重叠度高，其营收和利润趋势可反映全球晶振市场景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "CTS是精密传感器和电子元件制造商，其频率控制事业部生产石英晶体、振荡器、压电陶瓷元件，与泰晶科技在车规晶振、工业晶振领域直接竞争，其订单和库存动态可传导至国内厂商。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "SiTime是MEMS硅基计时解决方案龙头，是传统石英晶振的替代技术路线竞争者，其股价和渗透率预期影响市场对石英晶振长期生存空间的判断，进而影响泰晶科技的估值溢价。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "recent_3d_change_pct": -0.16,
+        "recent_3d_volatility": "跟随半导体板块小幅震荡，先跌后涨再回落，振幅约1.5%",
+        "underlying_driver": "市场对消费电子需求复苏的持续性存疑，但汽车电子订单稳定，整体情绪中性。",
+        "transmission_path": "Vishay的股价波动反映全球被动元器件和晶振需求趋势，其库存周期和价格变动直接关联国内晶振制造商的出口订单预期和产品定价。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "累计涨跌幅接近零，未提供明确方向信号，对A股影响有限。"
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "recent_3d_change_pct": 0.26,
+        "recent_3d_volatility": "先微跌后反弹再回落，振幅约1.2%，走势平稳",
+        "underlying_driver": "CTS的工业与医疗晶振需求稳健，部分抵消消费电子疲软，市场等待季报指引。",
+        "transmission_path": "CTS在车规和高端晶振领域的表现是泰晶科技高附加值产品进阶的参考，其估值波动会映射至A股同类企业的成长性溢价。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "小幅上涨但动能不足，显示海外专业晶振市场平稳，对A股更多是情绪中性参考。"
+      },
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "recent_3d_change_pct": -0.33,
+        "recent_3d_volatility": "波动较大，一日涨3%后次日跌回，三日累计微跌",
+        "underlying_driver": "MEMS计时芯片在AI服务器领域的渗透预期带动投机性买入，但获利回吐压力显现。",
+        "transmission_path": "SiTime作为石英晶振替代路线，其股价强势会压制石英晶振企业的中长期估值天花板，反向则有利。近三日冲高回落，对泰晶科技的技术替代担忧没有加剧。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "SiTime冲高回落表明替代逻辑短期未被强化，避免了泰晶科技估值承压，但长期替代风险仍在。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "VSH",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "最新季度营收同比微增2.49%，净利润2304万元，基本持平，未能展现强劲增长；国内晶振行业竞争激烈，公司缺乏大单品爆发逻辑，但成本控制和国产替代趋势提供一定支撑。",
+      "offsetting_factor": "内资对电子元器件进口替代的预期较强，国内5G基站和物联网建设需求独立于美股消费电子周期，部分对冲美股波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VSH",
+        "event": "2026年Q2业绩预告或印度工厂扩产消息",
+        "expected_date": "2026-06",
+        "potential_impact": "若业绩超预期，可带动全球被动元件板块上修，对泰晶科技形成正向映射，幅度约2-5%。",
+        "action_signal": "密切观察Vishay业绩展望中对晶振业务的表述。"
+      },
+      {
+        "us_code": "SITM",
+        "event": "SiTime季度营收更新及MEMS在汽车应用进展",
+        "expected_date": "2026-07",
+        "potential_impact": "若MEMS汽车市场份额大幅提升，将长期利空泰晶科技车规晶振估值，可能引发5%以上回调。",
+        "action_signal": "关注SiTime汽车业务的渗透数据，若超预期应降低泰晶科技仓位。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "技术替代风险",
+        "description": "MEMS振荡器在部分应用中替代石英晶振，若SiTime或竞品技术突破，可能侵蚀石英晶振市场。",
+        "trigger_level": "SiTime股价月涨幅超过15%或宣布关键车企定点",
+        "suggested_action": "考虑减仓或设置紧密止损"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内同行扩产导致晶振价格战，毛利承压。",
+        "trigger_level": "泰晶科技季报毛利率跌破25%",
+        "suggested_action": "清仓观望"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "石英晶体原材料或银电极价格大幅上涨。",
+        "trigger_level": "COMEX银价突破35美元/盎司并持续走高",
+        "suggested_action": "评估成本传导能力，若无法转嫁则减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股晶振相关标的近三日走势平稳，未提供明确多空信号；泰晶科技自身业绩增速平平，缺乏独立催化剂；美股情绪中性下，A股大概率维持震荡。",
+      "entry_signal": "若Vishay或CTS出现突破性上涨且量能配合，或泰晶科技放量站上60日均线，可考虑介入。",
+      "exit_signal": "SiTime连续两日放量长阳打开MEMS替代想象空间，或泰晶科技跌破前低支撑。",
+      "key_watch_level": "泰晶科技股价前低支撑位（需结合技术图表），美股VSH 24美元、SITM 120美元关键价位。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射方向中性，A股自身基本面无突出亮点，缺乏共振驱动，建议等待更明确的供需信号或催化事件。",
+      "position_advice": "现有仓位可持有但不宜加仓，仓位控制在总组合的3%以内。",
+      "stop_loss_signal": "SiTime单日涨幅超5%且放量，或泰晶科技跌破近期整理平台下沿（如18.5元）。",
+      "take_profit_signal": "无强止盈目标，若因国产替代情绪推动快速拉升至前高压力区，可阶段了结。"
+    }
+  }
+}

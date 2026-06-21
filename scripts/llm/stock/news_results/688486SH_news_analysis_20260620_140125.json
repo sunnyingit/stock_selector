@@ -1,0 +1,317 @@
+{
+  "ts_code": "688486.SH",
+  "stock_name": "龙迅股份",
+  "generated_at": "2026-06-20T14:01:25.935443",
+  "raw_news_count": 24,
+  "ai_analysis": {
+    "stock_name": "龙迅股份",
+    "ts_code": "688486.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "14:00:00",
+    "total_news_count": 24,
+    "analyzed_news_count": 20,
+    "valid_news_count": 6,
+    "expired_news_count": 14,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "当前无黑天鹅事件触发。需注意，新闻11（5月11日）提及的2025年营收增速放缓和应收款周转问题虽属利空，但发布时间已超30天，市场已充分消化，不作为当前操作依据。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "当前无极端利好性质的白天鹅事件触发。新闻13/15/17中与英伟达的深度合作属于重大催化，但发布时间超过2个月（T4），市场已充分反映，不再构成新的催化事件。",
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于有效新闻（T1~T3）的综合判断：T1（2条）偏向中性利好，T2（1条）为中性偏利好，T3（3条）中包含1条行业利好、1条中性业绩说明、1条利空资金面信号。当前有效新闻中利好信号略强于利空，但整体冲击力偏弱，无极端事件驱动。过期新闻（T4，14条）已排除，其中包括与英伟达合作的重大利好（新闻13/15/17）、2025年全年业绩（新闻12/16）等，但市场已有充分时间反应。",
+    "confidence": 0.55,
+    "bullish_count": 3,
+    "bearish_count": 1,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 4.7,
+      "bearish_weighted_score": 0.4,
+      "net_score": 4.3,
+      "bull_bear_ratio": "3.8:1",
+      "score_note": "T4过期新闻（14条）已排除，不计入评分。T3新闻（3条）按0.4权重计算，T2新闻（1条）按0.7权重，T1新闻（2条）按1.0权重。利好加权分4.7主要由行业景气（T3）和公司回应新闻（T1/T2）贡献；利空加权分0.4来自T3主力资金净卖出新闻（时效衰减后）。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，近48小时内券商评级及DSP芯片回应为主要驱动，但T2/T3新闻权重已部分衰减，整体动能中等偏弱。当前无重大新增催化，股价方向取决于大盘情绪及行业轮动。",
+      "upside_condition": "大盘科创板走强、半导体板块情绪回暖、进一步的车载芯片或英伟达合作进展公告（新消息）",
+      "downside_condition": "大盘系统性下跌、主力资金持续大幅流出、一季报后业绩预期分歧加剧",
+      "time_window": "T+0~T+3（短线）",
+      "limit_up_signal": "无（当前消息面强度不足以触发涨停，需突发重大利好配合）",
+      "limit_down_signal": "无（无极端利空，跌停概率极低）",
+      "key_uncertainty_factors": [
+        "大盘环境（科创板情绪）",
+        "资金面（主力资金流向）",
+        "行业轮动节奏（半导体/消费电子板块热度）",
+        "消息真实性（DSP芯片回应细节需交叉验证）"
+      ]
+    },
+    "summary": "偏多（中等信号）：近48小时内券商评级及DSP芯片研发能力回应为短期驱动，若半导体板块维持活跃且无大盘拖累，股价或有温和上行动力，但缺乏极端催化，持续性待观察；主要干扰变量为大盘情绪和行业轮动节奏。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "龙迅股份涨5.85%，东吴证券二个月前给出“买入”评级 - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 08:36:53",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间距今约2天，市场尚未充分消化，保持原始冲击力评级",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号（弱），股价已有反应，评级信息为二个月前，新增催化价值有限",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻为股价异动时的关联报道，核心信息是第一季度的券商评级。由于评级距今约2个月，非新增评级，属市场复盘性质内容。对短线情绪或有温和提振，但信号强度较弱。可信度一般（Sohu抓取同花顺数据）。"
+      },
+      {
+        "rank": 2,
+        "title": "公司是否有DSP芯片研发能力？龙迅股份回应 - QQ News",
+        "source": "QQ News",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 07:39:00",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间距今5天，处于T2区间（3~7天），市场已部分消化，冲击力下调1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T2时效衰减，市场或已部分反映",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司在互动平台回应DSP芯片研发能力，显示技术储备宽度。若确认具备相关研发实力，属于技术面利好，对估值有一定支撑。但属问答式披露，非公告级正式信息，且已过5天，部分情绪或已反映在近期股价中。"
+      },
+      {
+        "rank": 3,
+        "title": "龙迅股份董事长陈峰：“只要有屏的地方，就有我们” - 证券时报",
+        "source": "证券时报",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-10 22:48:00",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今10天，市场大概率已消化，冲击力下调2档，仅保留中长期趋势参考价值",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，T3衰减，短线参考价值有限，仅反映公司长期战略定位",
+        "impact_time_window": "1个月以上长线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "董事长专访，战略定调积极，显示公司在屏显芯片领域的雄心。但该新闻已发布10天，且内容偏战略叙事而非即时业绩驱动，短线冲击力已充分消退。可用于验证公司长期竞争力。"
+      },
+      {
+        "rank": 4,
+        "title": "半导体行业景气高涨，科创芯片设计ETF易方达涨5.09% - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-03 03:07:00",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今17天，T3衰减阶段，下调2档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，行业ETF上涨信息已过期，仅反映板块中期景气度",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻反映6月初半导体板块情绪高涨，对龙迅股份构成行业背景利好。但发布已超2周，时效性已过，不应作为当前买入依据。"
+      },
+      {
+        "rank": 5,
+        "title": "龙迅股份披露一季度业绩说明会情况：回应车载芯片进展等投资者关注焦点 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-02 10:59:46",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今18天，T3衰减阶段，下调2档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，一季度业绩说明会信息距今已近三周，已充分反映",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "一季度业绩说明会涉及车载芯片进展，属投资者关心的热点。但发布时间距今已18天，中间经过多个交易日消化，且若业绩会无超预期内容，短线影响中性偏空（利好兑现）。东方财富来源需交叉验证具体细节。"
+      },
+      {
+        "rank": 6,
+        "title": "股票行情快报：龙迅股份（688486）5月27日主力资金净卖出7395.46万元 - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-27 07:00:00",
+        "fetched_at": "2026-06-20 14:00:00",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今24天，T3衰减阶段后期，下调2档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，已过期，主力资金流出为历史数据，非当前驱动",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "5月27日主力资金大幅净卖出，属短线利空信号。但距今已近一个月，市场已充分消化。此类历史资金数据对当前股价无指引意义，仅提醒关注近期主力资金流向趋势。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "【T2】公司回应DSP芯片研发能力，显示技术储备（新闻2）",
+        "【T3】董事长战略定调积极，长期愿景清晰（新闻3，但短线参考价值有限）",
+        "【T3】半导体行业维持高景气度（新闻4，已过期信息）"
+      ],
+      "negative_factors": [
+        "【T3】5月27日主力资金曾现大幅净流出（新闻6，已过期）"
+      ],
+      "neutral_factors": [
+        "【T1】股价上涨关联报道，引用旧评级（新闻1）",
+        "【T3】一季度业绩说明会回应车载芯片进展（新闻5，信息过时）"
+      ],
+      "expired_factors": [
+        "【T4-已过期】2025年全年营收5.68亿，净利增19.05%（新闻12，约6周前）",
+        "【T4-已过期】与英伟达在智能座舱等领域保持深度参考设计合作，部分产品已量产（新闻13/15/17，约2个月~3个月前）",
+        "【T4-已过期】2025年研发投入加码，专利丰硕（新闻9，约4周前）",
+        "【T4-已过期】中证1000指数调入（新闻19，约5个月前）",
+        "【T4-已过期】股东合肥中安累计减持143.58万股（新闻18，约3个月前）",
+        "【T4-已过期】2025年一季度业绩集中披露（新闻14，约2个月前）"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "【T1】龙迅股份涨5.85%关联报道（弱驱动）",
+          "【T2】DSP芯片研发能力回应（部分反映）"
+        ],
+        "signal": "偏多（弱），无重大即时催化，股价方向受大盘和板块情绪主导"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "【T3】一季度业绩说明会中车载芯片进展的中期催化",
+          "【T3】董事长专访带来的品牌认知度提升"
+        ],
+        "signal": "中性偏多，但T3时效衰减至参考价值有限，需等待新的实质性催化（如二季度业绩预告、重大合同公告）"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "【T3已过期(T4)】与英伟达深度合作（新闻13/15/17，虽为T4过期新闻，但合作关系具有持续性，作为长期背景参考）",
+          "中证1000指数纳入带来的被动资金配置"
+        ],
+        "signal": "偏多方向，但不确定性较高，取决于合作订单落地节奏及消费电子行业景气度"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "主力资金持续流出或机构减持风险",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若连续出现大额主力净流出，股价可能承压，但出现连续跌停的概率极低",
+          "trigger_condition": "近期龙虎榜或资金流向数据显示机构席位净卖出超5000万元/日"
+        },
+        {
+          "risk": "市场对车载芯片/英伟达合作预期过高，后续订单不及预期",
+          "signal": "偏空",
+          "potential_impact_signal": "中等偏空，若后续季度报告显示相关业务占比提升缓慢，可能触发估值回调",
+          "trigger_condition": "公司下一期定期报告中，相关业务营收占比无显著提升"
+        },
+        {
+          "risk": "大盘系统性调整，科创板整体杀估值",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，科创板贝塔属性强，若大盘走弱股价可能跟随下跌",
+          "trigger_condition": "科创50指数单周跌幅超5%"
+        }
+      ],
+      "tail_risk": "极端情景：若美国扩大对华芯片制裁，波及龙迅股份部分高端芯片设计业务，可能引发恐慌性抛售，情绪面冲击或大于基本面实际影响。前提是公司产品涉及相关受限技术且确认无法替代。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）无足够新增信息支撑明确操作方向。近2天内主要驱动为旧评级复述及DSP芯片回应，信号强度偏弱。T2/T3新闻多在衰减或已过期。建议观望，持续跟踪后续公告、二季度业绩预告及实质性订单披露。",
+      "entry_strategy": "暂不建议新增仓位。若后续出现T1级别的实质性利好（如季度预增超预期、重大合同），可考虑右侧介入。若股价回落至前期平台且无基本面恶化，可轻仓试探，但须设好动态止损。",
+      "position_size": "当前建议仓位：中性偏低。新入场资金建议等待明确信号，切莫追高。",
+      "key_watch_points": [
+        "2026年二季度业绩预告（预计7月）",
+        "与英伟达合作的最新实质性进展（新公告/互动易回复）",
+        "DSP芯片研发进展的具体细节公告",
+        "近期主力资金流向变化（是否持续净流出）",
+        "科创板及半导体指数整体走势"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 14:00:28",
+      "news_time_range": "Fri, 30 Ja 至 Wed, 27 Ma"
+    }
+  }
+}

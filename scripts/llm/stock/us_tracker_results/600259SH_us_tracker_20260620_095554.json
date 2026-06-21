@@ -1,0 +1,114 @@
+{
+  "ts_code": "600259.SH",
+  "generated_at": "2026-06-20T09:55:54.621399",
+  "stock_name": "中稀有色",
+  "industry": "小金属",
+  "ai_analysis": {
+    "stock_code": "600259.SH",
+    "stock_name": "中稀有色",
+    "industry": "小金属",
+    "sub_sector": "稀土开采冶炼",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土开采冶炼",
+      "us_search_scope": "美股稀土开采与加工公司、稀土及战略金属ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "MP Materials是美国唯一稀土矿产开采和加工商，拥有Mountain Pass稀土矿，与中稀有色同处稀土开采冶炼产业链。其产品稀土氧化物（镨钕等）价格直接受全球稀土供需影响，对公司股价和行业情绪有直接传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 7,
+        "relationship_detail": "REMX追踪全球稀土及战略金属公司指数，包含多家中国稀土企业和MP Materials等，其净值变化反映整个稀土板块的情绪与资金流向，对中稀有色有间接情绪映射作用。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp.",
+        "recent_3d_change_pct": 2.3,
+        "recent_3d_volatility": "稳步上涨，振幅较小",
+        "underlying_driver": "稀土价格反弹，叠加市场预期中国可能加强稀土出口管制，全球供给忧虑升温。",
+        "transmission_path": "MP股价上涨代表全球稀土资产受追捧，情绪和估值提升通过钕铁硼等磁材关键材料价格传导至国内稀土开采企业，并强化中稀有色产品涨价预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "MP上涨反映国际投资者对稀土战略资源的再定价，有利于A股稀土板块的情绪修复和估值提升，但国内定价权较强，传导幅度受政策缓冲。"
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "recent_3d_change_pct": 1.8,
+        "recent_3d_volatility": "温和走高，成交量放大",
+        "underlying_driver": "稀土板块整体资金流入，新能源和军工需求预期增强。",
+        "transmission_path": "ETF上涨表明全球稀土资产组合获增配，通过主题投资渠道推动境内外稀土股联动，增强中稀有色的板块协同效应。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "作为情绪映射指标，其对A股影响较间接，主要提供正向氛围支持。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "MP Materials (MP)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "公司拥有国家稀土开采配额和集团资源整合优势，盈利核心取决于稀土指令性计划价格，自身政策壁垒较高，但短期仍受全球稀土价格情绪牵引。",
+      "offsetting_factor": "内资主导的交易结构、国家收储和出口管制政策能够在一定程度上对冲外部波动，形成独立于美股的情绪节奏。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials季度产量与业绩报告",
+        "expected_date": "2026-07-15",
+        "potential_impact": "若业绩超预期并上调稀土产量指引，可能进一步推升全球稀土板块热情，对中稀有色形成向上催化剂；反之则带来回调压力。",
+        "action_signal": "关注MP财报前中稀有色是否出现抢跑，若已有较大涨幅应谨慎持仓，等待业绩明朗。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "稀土氧化物价格若因全球需求疲软或替代技术突破而大幅下跌，将直接冲击公司盈利。",
+        "trigger_level": "氧化镨钕价格跌破40万元/吨",
+        "suggested_action": "若跌破该关键价位并伴随海外MP股价破位，建议降低中稀有色仓位至半仓以下。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国加速本土稀土加工产业链建设，减少对中国稀土依赖，长期可能削弱中稀有色的议价能力。",
+        "trigger_level": "美国国防部签订大额稀土采购合同给MP等非中国供应商",
+        "suggested_action": "跟踪美国稀土工业政策，一旦标志性脱钩落地，应重新评估中稀有色长期估值中枢，转为防守。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股稀土标的短期走势偏强，为A股稀土板块营造积极外部环境，但中稀有色此前可能已部分反映涨价预期，且国内稀土价格仍以稳为主，大幅上行需等待实际提价信号；自身基本面具备一定独立性，但并非绝对免疫，适合等待更明确信号再行介入。",
+      "entry_signal": "股价放量站上60日均线，同时氧化镨钕现货价格连续三日上涨",
+      "exit_signal": "美股MP单日大跌超5%或REMX跌破20日均线，且内盘未能展现抗跌性",
+      "key_watch_level": "中稀有色股价38元附近（前高压力位）及32元支撑平台"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏多但国内尚未形成强势共振，且个股可能处于整理结构，暂不宜追涨。",
+      "position_advice": "维持现有仓位1/3以内，等待右侧信号加仓",
+      "stop_loss_signal": "若中稀有色跌破32元且MP同步破位，止损离场",
+      "take_profit_signal": "若股价快速上涨至38元且涨速趋缓，可部分止盈"
+    }
+  }
+}

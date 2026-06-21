@@ -1,0 +1,419 @@
+{
+  "ts_code": "002208.SZ",
+  "generated_at": "2026-06-20T07:27:16.223565",
+  "stock_name": "合肥城建",
+  "industry": "区域地产",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 2.5458,
+    "total_mv": 150.77788963,
+    "circ_mv": 150.73667071,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 14.9684,
+    "volume_ratio": 1.5,
+    "roe": -0.4194,
+    "roe_ttm": null,
+    "latest_price": 18.77,
+    "change": 1.19,
+    "pct_chg": 6.7691,
+    "pre_close": 17.58,
+    "high_52w": 26.36,
+    "low_52w": 6.22,
+    "pct_from_high": -28.79362670713202,
+    "pct_from_low": 201.76848874598073,
+    "volume": 1202070.37,
+    "amount": 2198099.33463,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002208.SZ",
+      "name": "合肥城建",
+      "industry": "区域地产",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 07:26:47",
+    "business": {
+      "description": "专业从事普通商品住宅及其配套商业地产和综合商务楼的开发、销售、和服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 836
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 18.77,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260529",
+          "open": 17.41,
+          "high": 17.98,
+          "low": 16.93,
+          "close": 17.06,
+          "vol": 766415.42,
+          "amount": 1332188.352
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260601",
+          "open": 17.2,
+          "high": 17.6,
+          "low": 16.98,
+          "close": 17.25,
+          "vol": 625996.02,
+          "amount": 1083950.227
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260602",
+          "open": 17.26,
+          "high": 17.48,
+          "low": 16.43,
+          "close": 16.7,
+          "vol": 576581.99,
+          "amount": 965794.478
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260603",
+          "open": 16.64,
+          "high": 17.05,
+          "low": 16.36,
+          "close": 16.87,
+          "vol": 535254.57,
+          "amount": 898746.245
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260604",
+          "open": 16.89,
+          "high": 17.58,
+          "low": 16.8,
+          "close": 17.04,
+          "vol": 703137.82,
+          "amount": 1204678.358
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260605",
+          "open": 16.81,
+          "high": 16.9,
+          "low": 15.83,
+          "close": 16.18,
+          "vol": 734938.22,
+          "amount": 1189242.686
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260608",
+          "open": 15.61,
+          "high": 16.0,
+          "low": 15.15,
+          "close": 15.25,
+          "vol": 456763.45,
+          "amount": 711032.337
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260609",
+          "open": 15.51,
+          "high": 15.71,
+          "low": 15.07,
+          "close": 15.22,
+          "vol": 348919.6,
+          "amount": 532575.58
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260610",
+          "open": 15.05,
+          "high": 16.74,
+          "low": 14.82,
+          "close": 16.74,
+          "vol": 448833.0,
+          "amount": 719278.5104
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260611",
+          "open": 16.5,
+          "high": 16.5,
+          "low": 15.2,
+          "close": 15.6,
+          "vol": 801585.4,
+          "amount": 1250813.7646
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260612",
+          "open": 15.96,
+          "high": 16.33,
+          "low": 15.42,
+          "close": 15.46,
+          "vol": 565459.25,
+          "amount": 891073.46775
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260615",
+          "open": 15.92,
+          "high": 16.75,
+          "low": 15.88,
+          "close": 16.45,
+          "vol": 739938.57,
+          "amount": 1200641.38348
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260616",
+          "open": 16.69,
+          "high": 17.28,
+          "low": 16.19,
+          "close": 16.66,
+          "vol": 753411.83,
+          "amount": 1249181.63973
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260617",
+          "open": 16.5,
+          "high": 18.0,
+          "low": 16.25,
+          "close": 17.58,
+          "vol": 1142790.21,
+          "amount": 1959633.77442
+        },
+        {
+          "ts_code": "002208.SZ",
+          "trade_date": "20260618",
+          "open": 17.31,
+          "high": 19.24,
+          "low": 17.3,
+          "close": 18.77,
+          "vol": 1202070.37,
+          "amount": 2198099.33463
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 17.06,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 16.18,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 15.46,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 18.77,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "合肥城建",
+    "ts_code": "002208.SZ",
+    "industry": "区域地产",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "住宅地产开发与销售",
+          "revenue_contribution": "估算 > 90%",
+          "characteristics": "深耕合肥区域，以普通商品住宅为主，配套少量商业地产，项目型业务模式，收入随交付节点波动大"
+        }
+      ],
+      "business_model": "B2C区域开发商，高度依赖招拍挂获取土地，通过开发建设后销售给个人客户回笼资金，属于重资产高杠杆周转模式",
+      "market_rank": "合肥区域龙头之一，具备较强本地资源优势，但全国范围内属中小型房企",
+      "market_share_estimate": "在合肥区域市场占有率估算约 3%-5%",
+      "brand_strength": "中",
+      "regional_coverage": "高度集中于安徽省合肥市及周边"
+    },
+    "technology_analysis": {
+      "key_technologies": [],
+      "tech_independence": "不适用技术密集型公司，开发流程主要依赖成熟的建筑设计和施工管理标准，无特殊卡脖子环节",
+      "import_risk": "低",
+      "tech_leadership": "不适用",
+      "tech_leadership_rationale": "属于传统房地产开发，无显著技术护城河，核心竞争力在于土地获取能力和区域政商资源",
+      "rnd_personnel_ratio": "极低（基于836名员工中多为工程、销售及行政人员推断）",
+      "rnd_positioning": "行业普遍低研发特征，不构成竞争优势"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "个人",
+          "proportion_estimate": "> 95%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "低",
+      "order_visibility": "可见度较弱，高度依赖当期楼盘推盘去化速度以及市场景气度，在手预售合同一般锁定未来12-18个月结转",
+      "order_acquisition_mode": "自建销售团队加渠道分销，需严格遵守预售资金监管要求",
+      "repeat_purchase_rate": "较低，属于低频大宗消费",
+      "key_customers": []
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "依赖建筑施工企业、建材供应商、设计院等，供给相对充分，但优质承包商有排他性。核心是不可替代的土地资源及资金（金融机构）。",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "当前行业主要瓶颈在于销售回款和再融资能力，而非施工产能；土地获取高度依赖合肥土拍竞争",
+      "outsourcing_ratio": "工程建设100%外包，销售部分外包，核心职能部门保留",
+      "key_talent_dependence": "对擅长合肥本地一二级市场联动、旧改拿地及政府关系维护的核心高管依赖度较高",
+      "ecosystem_dependence": "严重依赖商业银行开发贷、信托及债券市场的融资环境，以及地方政府预售证审批速度"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和收紧",
+      "aligned_policies": [],
+      "policy_support_signals": [],
+      "regulatory_risk": "高",
+      "regulatory_risk_detail": "属于强监管行业，受‘三道红线’去杠杆、预售资金强监管、集中供地及房产税预期影响；且区域房价存在严格备案管控，压缩利润空间"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "合肥市国有资产监督管理委员会（推测为国有控股平台）",
+      "pledge_ratio_estimate": "相对较低（国有背景通常质押受限少）",
+      "recent_trading": "无公开增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持深耕合肥战略，具备较强的属地化执行能力，但在行业下行周期面临增长困境"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "传统地产开发无重大技术变革颠覆风险，但绿色建筑/装配式建筑的新标准若缺失会抬升成本"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "土地断供风险高（核心地段的获取能力决定生死）；信用收紧时开发贷断供导致项目停工风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "C端客户高度分散，无单一客户依赖"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "高",
+        "description": "房产税、限购限售、预售资金强监管、国企拿地约束趋严等直接影响商业模式和流动性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "掌握本地政商资源和关键资产注入渠道的高管离去会导致拿地能力下降"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "因项目延期交付、产证办理、房屋质量等引发的群诉及维权风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近期价格经历急跌后暴力反弹，近15个交易日股价从17.06元下跌至15.15元后，短短数日拉升至18.77元创阶段新高，呈现深V走势",
+      "volume_ratio_signal": "缩量（基于绝对值推断）",
+      "volume_ratio_detail": "前期阴跌过程中量能萎缩至34万手（06-09），近两日反弹伴随急剧放量达120万手，主力资金运筹痕迹明显，但无明确量比（当日/5日均量比值）数值以做精确判断",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前收盘价（18.77）远高于近期三周均价（15.46-17.06），周线层面出现阳包阴的多头吞没形态，中期趋势有望由弱转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露大股东或管理层增减持，信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "底部出现放量长阳，连续突破前期箱体，价格越过7周均线阻力，量价配合较好；但需警惕短期爆拉后的筹码兑现压力"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "合肥新一线城市持续人口虹吸及区域经济产业升级带来的刚需与改善需求释放",
+        "timeline": "中长期（1-3年）",
+        "probability": "中"
+      },
+      {
+        "catalyst": "潜在国企整合/重组预期，地方国资推动资产注入做大规模",
+        "timeline": "不确定",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "高风险趋势",
+      "top_advantages": [
+        "合肥市国资背景，土地获取及融资具备天然信用优势，在区域市场生存能力强",
+        "深耕本地，对合肥市场需求把控精准，品牌在区域内有一定辨识度"
+      ],
+      "top_risks": [
+        "行业持续深调，作为区域中小型房企抗周期能力弱，若市场底晚于预期，流动性压力将骤增",
+        "极度依赖区域单一市场，无异地分散风险能力，政策调控的系统性风险无法对冲"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "非财务维度的市场面呈现短期技术反弹行情，但基本面缺乏成长性与非对称拿地优势。在整体行业去杠杆和行业生态重构的背景下，单纯的区域地产商估值逻辑仍需重构。"
+    }
+  }
+}

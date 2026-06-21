@@ -1,0 +1,114 @@
+{
+  "ts_code": "688010.SH",
+  "generated_at": "2026-06-19T22:13:49.398525",
+  "stock_name": "福光股份",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "688010.SH",
+    "stock_name": "福光股份",
+    "industry": "元器件",
+    "sub_sector": "光学镜头/精密光学元器件",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "光学镜头/精密光学元器件",
+      "us_search_scope": "美股光电元器件、精密光学、激光器及工业光学组件制造商",
+      "mapping_gap": "美股无独立上市的纯光学镜头安防镜头制造商，采用精密光学与光电子龙头作为间接映射",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "LITE",
+        "us_name": "Lumentum Holdings",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "Lumentum是全球光通信及激光器光学元件龙头，产品覆盖工业传感、3D传感与激光雷达，与福光股份同属精密光电制造领域，技术路径与下游应用有重叠，行业景气度同步性较强",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "COHR",
+        "us_name": "Coherent Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "Coherent为全球激光器与光子学解决方案巨头，产品包括高精度光学组件，服务于工业制造和医疗等领域，与福光股份的精密光学元器件业务存在上下游交叉及技术对标",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "LITE",
+        "us_name": "Lumentum Holdings",
+        "recent_3d_change_pct": -1.27,
+        "recent_3d_volatility": "先跌后涨再跌，振幅约2.5%",
+        "underlying_driver": "市场对全球光通信支出短期放缓的担忧，叠加科技板块整体回调压力",
+        "transmission_path": "Lumentum作为光电子景气度风向标，其股价走弱会通过行业比较与估值预期传导至A股光学元器件板块，压制福光股份这类中小光学生厂商的短期风险偏好",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "福光股份海外业务有限，但机构持仓习惯参考海外光电龙头估值，被动跟随情绪面压力"
+      },
+      {
+        "us_code": "COHR",
+        "us_name": "Coherent Corp.",
+        "recent_3d_change_pct": 0.45,
+        "recent_3d_volatility": "震荡上行，振幅约1.6%",
+        "underlying_driver": "AI基础设施对光子器件的长期需求预期形成一定支撑，对冲了宏观避险情绪",
+        "transmission_path": "Coherent偏工业激光与高端光学，相对稳健的走势对福光股份的精密光学这块有轻微积极作用，但传导力较弱",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "工业光子学需求对福光股份的定制/特种镜头影响间接，且公司现阶段体量太小，联动不显著"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "LITE",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "福光股份一季度营收仅1.1亿且同比大幅下滑，净利润亏损逾1800万，基本面疲弱，叠加科创板多数时间内资主导，对美股联动弹性有限但亦无法独立走强",
+      "offsetting_factor": "公司以航空航天、军工定制及安防为主，客户结构偏国内，与美股光电龙头的需求传导存在较大断裂，基本面主导力量远大于外部映射"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "COHR",
+        "event": "Coherent季报发布（预期五月中旬）",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若Coherent上调工业光子学订单指引，可能引发A股光学板块情绪短暂回暖，对福光股份有小幅正向脉冲，但幅度有限",
+        "action_signal": "关注Coherent季报前后1-2天的成交量异动，作为短线情绪窗口"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "LITE等光电科技股若持续破位下行，可能触发板块共振，加剧A股精密光学标的资金流出",
+        "trigger_level": "LITE跌破50美元支撑位",
+        "suggested_action": "若LITE周线破50美元，对福光股份采取防守性减仓或空仓观望"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "海外光电巨头向中国安防及工业镜头市场渗透，可能压缩福光股份毛利",
+        "trigger_level": "国产镜头市占率连续两季下滑迹象出现",
+        "suggested_action": "跟踪国内安防龙头采购份额变化，若出现订单流失加速则应中长线减持"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "美股光电映射标的走势分化，整体净影响中性；福光股份自身营收与利润均处低谷，缺乏独立走强催化剂。美股情绪对这类亏损小市值公司影响有限但也无正面支撑，应以观望为主。",
+      "entry_signal": "等待连续两季营收同比转正并实现盈亏平衡，且美股光电指数（如LITE/COHR）企稳回升时再考虑介入",
+      "exit_signal": "若LITE再度跌破关键位或福光股份单季营收继续环比下滑，应果断离场",
+      "key_watch_level": "LITE 50美元关口，福光股份自身季报营收能否重回1.5亿以上"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "基本面亏损且无明确反转迹象，美股映射传导弱且方向不明，不具备交易价值，保持观望为主",
+      "position_advice": "当前不宜新建仓位，已持有者建议控制在极低仓位或减仓观察",
+      "stop_loss_signal": "若福光股份股价跌破最近箱体低点且无放量反弹，则清仓；美股LITE跌穿50美元构成辅助止损信号",
+      "take_profit_signal": "短期无明确止盈目标，反弹至前期平台压力位遇阻可波段减仓"
+    }
+  }
+}

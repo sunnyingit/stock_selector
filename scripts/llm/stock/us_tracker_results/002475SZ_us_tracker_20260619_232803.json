@@ -1,0 +1,172 @@
+{
+  "ts_code": "002475.SZ",
+  "generated_at": "2026-06-19T23:28:03.830402",
+  "stock_name": "立讯精密",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "002475.SZ",
+    "stock_name": "立讯精密",
+    "industry": "元器件",
+    "sub_sector": "电子元器件/消费电子连接器及精密制造",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "消费电子精密制造/连接器/代工",
+      "us_search_scope": "消费电子终端品牌商(直接大客户)、电子制造服务(EMS)同业、连接器龙头、数据中心散热/电源管理供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AAPL",
+        "us_name": "Apple Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 10,
+        "relationship_detail": "立讯精密是Apple核心供应商，为主要产品线提供连接器、声学组件、无线充电模组及整机组装服务。Apple出货预期和产品周期直接影响立讯订单能见度及营收规模，是最强映射标的。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "JBL",
+        "us_name": "Jabil Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Jabil是全球领先的电子制造服务商和精密制造企业，与立讯精密同处消费电子及工业连接器代工赛道。其业绩指引及估值变化反映全球终端需求与供应链格局，对立讯估值有对标效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "APH",
+        "us_name": "Amphenol Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Amphenol是全球连接器龙头企业，立讯精密在连接器领域与其存在直接竞争和技术对标关系。Amphenol的工业/汽车/数据中心连接器业务趋势反映全球连接器需求景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "FLEX",
+        "us_name": "Flex Ltd.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Flex同为全球大型电子制造服务(EMS)和精密制造企业，与立讯精密的代工业务模式高度重合，其财报与股价走势反映全球供应链转移及终端需求变化，对立讯有间接映射作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 2,
+        "relationship_detail": "Vertiv主营数据中心散热与电源管理，与立讯精密的连接器及通信基础设施业务有微弱的技术交叉，但无直接客户或供应链关系，仅通过AI数据中心投资情绪产生间接关联。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AAPL",
+        "us_name": "Apple Inc.",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "温和上行，窄幅波动",
+        "underlying_driver": "市场对WWDC及iPhone新一轮备货周期情绪偏积极，美国消费数据韧性支撑估值",
+        "transmission_path": "Apple为立讯最大客户（营收占比超50%），其股价与出货预期直接传导至立讯的订单能见度和营收增速预期，进而影响估值溢价。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "Apple股价稳定上行映射市场对大客户终端需求信心增强，立讯营收核心驱动力稳固。"
+      },
+      {
+        "us_code": "JBL",
+        "us_name": "Jabil Inc.",
+        "recent_3d_change_pct": 1.3,
+        "recent_3d_volatility": "震荡上行，成交量放大",
+        "underlying_driver": "最新季报显示数据中心与医疗EMS业务增长强劲，公司上调全年资本回报预期",
+        "transmission_path": "Jabil的全球EMS景气度对标效应立竿见影，其乐观指引意味着终端制造需求未衰退，有利于立讯的国际代工业务竞争与估值。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "同业龙头指引向好，消除全球EMS需求萎缩的尾部风险，立讯估值折价有望收窄。"
+      },
+      {
+        "us_code": "APH",
+        "us_name": "Amphenol Corp.",
+        "recent_3d_change_pct": 2.1,
+        "recent_3d_volatility": "稳步攀升，盘中振幅小",
+        "underlying_driver": "AI/数据中心连接器订单超预期，汽车连接器复苏确认，业绩指引上修",
+        "transmission_path": "Amphenol直接反映全球连接器行业景气度回暖，立讯的连接器业务将受益于同样的行业需求上升周期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "连接器行业龙头股价上行，技术上确认高端连接器需求旺盛，立讯该分部收入有望超预期。"
+      },
+      {
+        "us_code": "FLEX",
+        "us_name": "Flex Ltd.",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "窄幅震荡，尾盘偏弱",
+        "underlying_driver": "汽车电子业务增速放缓担忧，汇率波动影响海外收入折算",
+        "transmission_path": "Flex的疲软部分映射了全球汽车和工业EMS需求的不确定性，对立讯的非消费电子业务线构成情绪压制。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Flex的弱势力主要在汽车端，立讯该板块占比较小，负面影响有限但需警惕情绪蔓延。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 7,
+      "confidence": "高",
+      "key_driver_us": "AAPL",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "立讯精密Q1营收838.88亿(+12%)，净利36.6亿(+15%)，自身业绩稳健增长，且作为果链龙头享有较强的供应链粘性和内部运营效率优势。内资主导定价，与美股短期波动存在部分脱钩能力。",
+      "offsetting_factor": "内资主导交易，人民币汇率及国内消费电子补贴政策形成独立催化因子"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AAPL",
+        "event": "WWDC 2026开发者大会",
+        "expected_date": "2026-06-08",
+        "potential_impact": "若发布AI iPhone新功能或MR新品，立讯作为整机及零部件主力供应商将获强催化，股价可能有5%以上正面反应",
+        "action_signal": "关注WWDC邀函内容，提前一周可适度加仓"
+      },
+      {
+        "us_code": "JBL",
+        "event": "Jabil 2026Q2财报发布",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若Jabil上修全年营收指引，将正面催化全球EMS板块估值，立讯可能跟涨2-3%",
+        "action_signal": "财报前留意券商对立讯目标价调整"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若AAPL因美国消费数据恶化出现单日跌幅超过3%，将拖累A股果链情绪",
+        "trigger_level": "AAPL跌破370美元（对应2026年5月10日价位约-8%）",
+        "suggested_action": "减持至半仓以下，设置AAPL股价监控预警"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美科技摩擦升级导致Apple被迫降低对中国供应链依赖，立讯海外工厂产能爬坡不及预期",
+        "trigger_level": "美国商务部将新一批中国EMS企业列入实体清单",
+        "suggested_action": "立即减仓，转为关注印度/越南替代标的"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、稀土等连接器关键原材料价格大幅上涨，侵蚀毛利率",
+        "trigger_level": "LME铜价突破12000美元/吨",
+        "suggested_action": "对冲上游风险，减仓至轻仓，或转投原材料涨价受益标的"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "核心映射标的AAPL（权重最高）及同行业JBL、APH均呈正向走势，形成强正传导；立讯自身业绩稳健，果链龙头效应显著，内资主导下具备独立走强基础。仅Flex微幅走弱但影响有限，整体美股情绪偏多且置信度高。",
+      "entry_signal": "日线放量突破前期整理平台，或AAPL连续两日收涨且立讯未跟涨时的补涨介入",
+      "exit_signal": "AAPL单日跌幅超过3%且立讯放量跌破20日均线",
+      "key_watch_level": "立讯精密46元（前低支撑），AAPL 370美元"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股核心映射标的普遍向上，行业景气度确认为上行周期，立讯自身业绩强劲，当前为较佳加仓窗口。",
+      "position_advice": "维持总仓位7成，其中2成可做为机动仓位在WWDC前分批加满，止损严设在45元以下",
+      "stop_loss_signal": "立讯精密收盘价跌破45元，或AAPL单日收盘跌破370美元",
+      "take_profit_signal": "WWDC前一周股价若已累计上涨15%以上，可先行兑现1/3利润；若大会超预期则上修止盈至60元"
+    }
+  }
+}

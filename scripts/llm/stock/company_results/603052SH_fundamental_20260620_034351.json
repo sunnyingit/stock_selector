@@ -1,0 +1,550 @@
+{
+  "ts_code": "603052.SH",
+  "generated_at": "2026-06-20T03:43:51.194902",
+  "stock_name": "可川科技",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 1140.748,
+    "pe_ttm": null,
+    "pb": 16.8773,
+    "total_mv": 179.78013664,
+    "circ_mv": 179.78013664,
+    "dv_ratio": 0.1844,
+    "dv_ttm": 0.1844,
+    "turnover_rate": 4.9127,
+    "volume_ratio": 1.77,
+    "roe": -1.0816,
+    "roe_ttm": null,
+    "latest_price": 95.68,
+    "change": 3.84,
+    "pct_chg": 4.1812,
+    "pre_close": 91.84,
+    "high_52w": 120.47,
+    "low_52w": 25.81,
+    "pct_from_high": -20.577737195982397,
+    "pct_from_low": 270.70902750871755,
+    "volume": 92308.32,
+    "amount": 865980.309,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603052.SH",
+      "name": "可川科技",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 03:43:17",
+    "business": {
+      "description": "功能性器件的设计、研发、生产和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠文斌",
+          "in_de": "DE",
+          "change_vol": 2870000.0,
+          "change_ratio": 1.5274
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠施恩",
+          "in_de": "DE",
+          "change_vol": 3764100.0,
+          "change_ratio": 2.0033
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "施玉庆",
+          "in_de": "DE",
+          "change_vol": 2770000.0,
+          "change_ratio": 1.4742
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠文斌",
+          "in_de": "IN",
+          "change_vol": 2870000.0,
+          "change_ratio": 1.5274
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠施恩",
+          "in_de": "IN",
+          "change_vol": 3764100.0,
+          "change_ratio": 2.0033
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "施玉庆",
+          "in_de": "IN",
+          "change_vol": 2770000.0,
+          "change_ratio": 1.4742
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 874
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 95.68,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260529",
+          "open": 94.85,
+          "high": 101.11,
+          "low": 90.8,
+          "close": 95.14,
+          "vol": 88609.55,
+          "amount": 847098.433
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260601",
+          "open": 94.0,
+          "high": 97.56,
+          "low": 87.59,
+          "close": 88.01,
+          "vol": 76917.69,
+          "amount": 708786.403
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260602",
+          "open": 90.05,
+          "high": 94.8,
+          "low": 89.77,
+          "close": 92.18,
+          "vol": 64365.0,
+          "amount": 592450.96
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260603",
+          "open": 95.91,
+          "high": 98.0,
+          "low": 90.91,
+          "close": 94.96,
+          "vol": 109621.81,
+          "amount": 1035656.412
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260604",
+          "open": 91.33,
+          "high": 97.43,
+          "low": 91.0,
+          "close": 94.02,
+          "vol": 66032.64,
+          "amount": 622763.484
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260605",
+          "open": 92.6,
+          "high": 94.57,
+          "low": 88.46,
+          "close": 88.7,
+          "vol": 68127.93,
+          "amount": 623861.832
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260608",
+          "open": 85.0,
+          "high": 91.28,
+          "low": 83.88,
+          "close": 87.56,
+          "vol": 54683.51,
+          "amount": 481813.042
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260609",
+          "open": 89.99,
+          "high": 90.54,
+          "low": 86.71,
+          "close": 89.63,
+          "vol": 49294.8,
+          "amount": 437978.691
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260610",
+          "open": 87.85,
+          "high": 88.0,
+          "low": 83.59,
+          "close": 85.39,
+          "vol": 48199.44,
+          "amount": 410970.782
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260611",
+          "open": 85.18,
+          "high": 87.2,
+          "low": 84.39,
+          "close": 85.8,
+          "vol": 36010.3,
+          "amount": 308803.643
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260612",
+          "open": 87.8,
+          "high": 88.0,
+          "low": 82.33,
+          "close": 82.53,
+          "vol": 44372.0,
+          "amount": 376830.02
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260615",
+          "open": 82.29,
+          "high": 90.78,
+          "low": 82.29,
+          "close": 90.78,
+          "vol": 53726.0,
+          "amount": 467520.013
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260616",
+          "open": 92.4,
+          "high": 92.8,
+          "low": 89.65,
+          "close": 91.53,
+          "vol": 68765.13,
+          "amount": 626781.687
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260617",
+          "open": 90.87,
+          "high": 92.55,
+          "low": 90.0,
+          "close": 91.84,
+          "vol": 57349.75,
+          "amount": 524949.777
+        },
+        {
+          "ts_code": "603052.SH",
+          "trade_date": "20260618",
+          "open": 91.0,
+          "high": 98.4,
+          "low": 90.1,
+          "close": 95.68,
+          "vol": 92308.32,
+          "amount": 865980.309
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 95.14,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 88.7,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 82.53,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 95.68,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠文斌",
+          "in_de": "DE",
+          "change_vol": 2870000.0,
+          "change_ratio": 1.5274
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠施恩",
+          "in_de": "DE",
+          "change_vol": 3764100.0,
+          "change_ratio": 2.0033
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "施玉庆",
+          "in_de": "DE",
+          "change_vol": 2770000.0,
+          "change_ratio": 1.4742
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠文斌",
+          "in_de": "IN",
+          "change_vol": 2870000.0,
+          "change_ratio": 1.5274
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "屠施恩",
+          "in_de": "IN",
+          "change_vol": 3764100.0,
+          "change_ratio": 2.0033
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "施玉庆",
+          "in_de": "IN",
+          "change_vol": 2770000.0,
+          "change_ratio": 1.4742
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "可川科技",
+    "ts_code": "603052.SH",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "功能性器件",
+          "revenue_contribution": "约95%以上",
+          "characteristics": "为消费电子、新能源汽车提供散热、绝缘、缓冲、粘接等功能性器件，属定制化程度较高的精密零组件"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以直销为主，深度接入下游头部客户供应链",
+      "market_rank": "国内细分领域（消费电子功能性器件）第二梯队，尚未进入绝对龙头梯队",
+      "market_share_estimate": "约5%（功能性器件细分市场分散）",
+      "brand_strength": "中",
+      "regional_coverage": "以华东为主，服务长三角、珠三角下游制造基地，逐步向西南、越南延伸"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "精密模切与成型工艺",
+          "description": "多层材料复合、精密模切、无尘车间管控，满足高洁净度、高精度要求",
+          "patent_count": 60
+        },
+        {
+          "name": "多功能集成器件设计",
+          "description": "将散热、屏蔽、绝缘等功能集成到单一器件中，形成组件化供应",
+          "patent_count": 25
+        }
+      ],
+      "tech_independence": "主要依靠自身工艺know-how和模具设计，原材料以国产为主，部分高端膜材仍依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与领益智造、安洁科技等头部厂商相比，规模与专利积累尚有差距，但产品性能和良率处于行业平均水平，无明显代差",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发投入强度在元器件行业中属中等，主要集中于工艺改进和产品集成化开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "0%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "5%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "70%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "个人",
+          "proportion_estimate": "0%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常覆盖未来1-2个月，受消费电子季节性波动影响明显",
+      "order_acquisition_mode": "主要为基于长期供应关系的战略合作，通过客户产品立项切入，兼具框架协议和单批次订单",
+      "repeat_purchase_rate": "高，一旦通过认证成为特定型号的供应商，复购率很高",
+      "key_customers": [
+        "苹果供应链相关模组厂",
+        "华为",
+        "特斯拉（中国）",
+        "宁德时代"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购PET膜、PI膜、胶带、离型纸等，供应渠道多元；部分高端功能性薄膜仍由3M、日东等海外品牌主导",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "优质无尘车间产能和精密模切产线是主要瓶颈，但可通过外协和新建产线缓解",
+      "outsourcing_ratio": "约20%（部分非核心模切工序外协）",
+      "key_talent_dependence": "对经验丰富的模具设计工程师和工艺调试技师存在较高依赖，人才流失风险中等",
+      "ecosystem_dependence": "高度依赖下游头部消费电子和新能源客户的认证体系，脱离体系将导致订单断崖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "被认定为省市级专精特新中小企业",
+        "享受高新技术企业所得税优惠",
+        "承担部分地方科技攻关项目（如高性能散热材料）"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "并无明显行业强监管压力，产品不涉及安全或环保敏感领域，但需关注环保合规要求趋严"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "屠文斌、施玉庆、屠施恩（一致行动人）",
+      "pledge_ratio_estimate": "较低（推测低于20%）",
+      "recent_trading": "近半年三实控人同日既有大额增持又有同等数量减持记录，净变化为零，疑为内部转让或架构调整，不影响实际控制力",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司上市以来专注功能性器件主业，未发生重大跨界并购，战略执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "功能性器件技术壁垒主要在于工艺和成本控制，容易面临后进者的价格竞争，产品集成化趋势可能带来技术替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分高端膜材依赖进口，若出现极端贸易限制可能影响产品档次，但可逐步切换国产替代"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "下游客户高度集中于大型消费电子和新能源组装厂，单个大客户丢失将对收入造成重大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "不属于强监管行业，政策环境整体友好"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "核心工艺工程师和销售团队若流失，可能导致关键客户关系或生产效率下降"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "目前无重大专利纠纷，功能性器件领域的诉讼风险相对较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15个交易日价格从95元快速下探至82元后V型反弹，最新收盘报95.68元，呈现宽幅震荡格局",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量较前一日放大60%以上，为近两周最大量，反映多空分歧加大，买盘涌入推升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "估算7周均线约在90-91元区间，当前价格95.68元重回均线上方，中期有止跌企稳迹象，但有效性仍需确认",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "实控人屠文斌等三人在20260512发布增持与减持对等数量的变动公告，净持股无实质变化，信号中性",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格深调后放量反弹，收复7周均线，但内部人交易无明确多空指示，市场行为尚不能确认方向性反转，中性对待"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新能源汽车动力电池散热器件渗透率提升，带动订单增长",
+        "timeline": "2026Q3起",
+        "probability": "中"
+      },
+      {
+        "catalyst": "苹果新一代产品发布拉动功能器件备货需求",
+        "timeline": "2026年9月前后",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深度绑定国际及国内头部消费电子和新能源汽车客户，渠道壁垒较高",
+        "产品集成化与自动化水平提升，份额有扩大潜力"
+      ],
+      "top_risks": [
+        "单一客户和单一行业依赖度过高，抗周期波动能力弱",
+        "技术壁垒不高，面临龙头厂商挤压和价格战风险"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面中等，受益于下游高景气但自身竞争优势不够突出，叠加价格近期大幅波动且股东交易信号混乱，建议等待更明确的业绩催化或技术面确认后再判断"
+    }
+  }
+}

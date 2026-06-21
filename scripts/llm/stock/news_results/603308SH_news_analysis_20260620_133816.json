@@ -1,0 +1,101 @@
+{
+  "ts_code": "603308.SH",
+  "stock_name": "应流股份",
+  "generated_at": "2026-06-20T13:38:16.033392",
+  "raw_news_count": 24,
+  "ai_analysis": {
+    "stock_name": "应流股份",
+    "ts_code": "603308.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:36:00",
+    "total_news_count": 24,
+    "analyzed_news_count": 20,
+    "valid_news_count": 19,
+    "expired_news_count": 1,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1~T3有效新闻加权：T1层有1条年报中性、1条监管重复利空已反映；T2层独董事件利空已消化，但与贝克休斯续签长期供货协议的重大利好（T2，★★★）构成核心支撑，叠加T3行业概念利好因子，整体偏多。已过期新闻（T4）不参与评分，重复报道不叠加冲击力。",
+    "confidence": 0.68,
+    "bullish_count": 4,
+    "bearish_count": 3,
+    "neutral_count": 11,
+    "sentiment_score": {
+      "bullish_weighted_score": 4.2,
+      "bearish_weighted_score": 1.4,
+      "net_score": 2.8,
+      "bull_bear_ratio": "3:1",
+      "score_note": "利空加权分仅计算独立事件（独董责令改正首次报道T2★ 0.7 + 罚单汇总T2★ 0.7），其余独董相关重复新闻不计分，T3资金面利空因衰减降为0分；利好加权以续签协议T2★★★（3）为核心，加上T3行业概念利好★（0.4×3=1.2）合计4.2。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，但核心利好已在上周股价涨停中部分反映，短期无新增强劲催化，市场或在当前位置震荡消化。续签协议提供中线支撑，但上行空间需依赖大盘配合及新订单验证。",
+      "upside_condition": "若大盘企稳且燃气轮机板块热度持续，续签协议细节（如订单金额）超预期，可能推动股价继续上行。",
+      "downside_condition": "若资金面转弱或出现公司治理进一步暴露问题，短期获利盘回吐可能引发回调。",
+      "time_window": "T+0~T+3 短线震荡，T+5~T+20 中线偏多",
+      "limit_up_signal": "弱；需大盘强势且板块集体涨停潮才可能触发，续签协议本身已消化。",
+      "limit_down_signal": "弱；暂无重大新利空，正常回调不足以触发跌停。",
+      "key_uncertainty_factors": [
+        "大盘整体情绪及资金流向",
+        "燃气轮机行业政策与订单持续性",
+        "独董增选进展及公司治理改善信号",
+        "机构资金是否继续加仓",
+        "国际油价与能源行业波动"
+      ]
+    },
+    "summary": "偏多（中等信号）：T2时效内与贝克休斯续签战略协议为核心驱动，但利好已在上周涨停中部分反映，T1有效新闻多为中性或重复利空，市场短期或震荡整固，中线仍有偏多支撑，需警惕大盘拖累及行业热度退潮。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "每周股票复盘：应流股份（603308）因独董人数不足被责令改正 - 富途牛牛",
+        "source": "富途牛牛",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 20:27:14",
+        "fetched_at": "2026-06-20 13:36",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布仅17小时，时效T1；但内容为对6月18日独董事件的复盘总结，属于重复报道，首次事件发生于6月18日。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻8为同一事件，首次发布于2026-06-18 07:55",
+        "event_type": "监管",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，因信息重复且股价已反映，无新增冲击。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "T1时效但消息已陈旧，独董被责令改正事件在6月18日已充分传播并消化，当日股价逼近涨停，表明市场未将其视为实质性利空。该新闻仅为后续汇总，不构成新增冲击。"
+      }
+    ],
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:36:22",
+      "news_time_range": "Fri, 01 Ma 至 Wed, 10 Se"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "ts_code": "002990.SZ",
+  "stock_name": "盛视科技",
+  "generated_at": "2026-06-20T07:41:04.508611",
+  "raw_news_count": 27,
+  "ai_analysis": {
+    "stock_name": "盛视科技",
+    "ts_code": "002990.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "07:39:00",
+    "total_news_count": 27,
+    "analyzed_news_count": 20,
+    "valid_news_count": 9,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于近48小时内资金持续净流入及板块领涨等交易面利多（T1~T2），但重大基本面催化剂（60亿算力大单）已过充分消化期并被排除，且新合作协议影响不确定、异常波动公告频现，综合呈偏多但高波动特征。",
+    "confidence": 0.55,
+    "bullish_count": 6,
+    "bearish_count": 2,
+    "neutral_count": 1,
+    "sentiment_score": {
+      "bullish_weighted_score": 6.8,
+      "bearish_weighted_score": 1.4,
+      "net_score": 5.4,
+      "bull_bear_ratio": "3.0:1",
+      "score_note": "已排除过期T3新闻（60亿大单、预中标等）评分；T2新闻权重0.7，T1权重1.0，无T4。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡偏上",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，近48小时主力资金流入及板块热度为主要支撑，但T2中资金流出信号显示分歧，且股价已处高位，动能可能减弱。",
+      "upside_condition": "若后续算力合作协议获得实质性订单或新增资金继续大幅流入，短线有望延续强势。",
+      "downside_condition": "若量能萎缩且出现大宗减持或监管问询，可能引发快速回调。",
+      "time_window": "T+1~T+5短线",
+      "limit_up_signal": "弱，需大盘配合及持续亿元级主力净买入，前提是无利空公告。",
+      "limit_down_signal": "中等，若获利盘集中涌出且无新增催化剂，存在快速下杀风险。",
+      "key_uncertainty_factors": [
+        "大盘整体情绪",
+        "算力板块持续性能",
+        "主力资金次日态度",
+        "公司是否进一步澄清或发布风险提示",
+        "60亿大单的实际执行进度（虽是过期因素但长期仍有影响）"
+      ]
+    },
+    "summary": "偏多（中等信号）：近48小时主力资金净买入及板块领涨为短期驱动，但60亿算力大单已充分消化，新合作协议影响不确定，高位分歧加大，上行空间需依赖新催化剂。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "股票行情快报：盛视科技（002990）6月18日主力资金净买入5346.50万元",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 13:36:52",
+        "fetched_at": "2026-06-20 07:39",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距分析时间约1.5天，处于48小时窗口内，市场尚未充分消化。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "资金流向",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但属于交易面数据，持续力有限。",
+        "impact_time_window": "T+0当日~T+1",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "6月18日盘中主力净买入超5000万元，显示短期资金关注，但该数据已部分反映在当日股价中，对后续指引有限，主要提供日内积极情绪。"
+      }
+    ],
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 07:39:20",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 27 Ma"
+    }
+  }
+}

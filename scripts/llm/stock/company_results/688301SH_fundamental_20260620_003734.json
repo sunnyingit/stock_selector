@@ -1,0 +1,491 @@
+{
+  "ts_code": "688301.SH",
+  "generated_at": "2026-06-20T00:37:34.989178",
+  "stock_name": "奕瑞科技",
+  "industry": "医疗保健",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 54.8886,
+    "pe_ttm": 52.0352,
+    "pb": 5.7343,
+    "total_mv": 356.78224764,
+    "circ_mv": 356.78224764,
+    "dv_ratio": 0.4005,
+    "dv_ttm": 0.5923,
+    "turnover_rate": 5.2468,
+    "volume_ratio": 1.38,
+    "roe": 2.8203,
+    "roe_ttm": null,
+    "latest_price": 120.54,
+    "change": -0.31,
+    "pct_chg": -0.2565,
+    "pre_close": 120.85,
+    "high_52w": 214.6,
+    "low_52w": 83.55,
+    "pct_from_high": -43.83038210624417,
+    "pct_from_low": 44.27289048473969,
+    "volume": 155298.55,
+    "amount": 1886553.858,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688301.SH",
+      "name": "奕瑞科技",
+      "industry": "医疗保健",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 00:37:01",
+    "business": {
+      "description": "数字化 X 线探测器研发、生产、销售与服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260526",
+          "holder_name": "天津红杉聚业股权投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2556414.0,
+          "change_ratio": 1.209
+        },
+        {
+          "ann_date": "20260526",
+          "holder_name": "北京红杉信远股权投资中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1202207.0,
+          "change_ratio": 0.5686
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2292
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 120.54,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260529",
+          "open": 207.49,
+          "high": 214.6,
+          "low": 199.5,
+          "close": 202.0,
+          "vol": 110856.3,
+          "amount": 2272954.079
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260601",
+          "open": 202.16,
+          "high": 206.86,
+          "low": 184.67,
+          "close": 185.89,
+          "vol": 152286.63,
+          "amount": 2901954.183
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260602",
+          "open": 184.2,
+          "high": 185.5,
+          "low": 173.0,
+          "close": 182.49,
+          "vol": 119432.12,
+          "amount": 2149975.892
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260603",
+          "open": 182.93,
+          "high": 189.3,
+          "low": 177.83,
+          "close": 180.9,
+          "vol": 100710.3,
+          "amount": 1853597.044
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260604",
+          "open": 177.61,
+          "high": 188.01,
+          "low": 175.77,
+          "close": 185.73,
+          "vol": 80816.75,
+          "amount": 1484255.088
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260605",
+          "open": 182.0,
+          "high": 183.0,
+          "low": 170.91,
+          "close": 173.25,
+          "vol": 106661.19,
+          "amount": 1878181.799
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260608",
+          "open": 165.01,
+          "high": 171.2,
+          "low": 162.5,
+          "close": 165.28,
+          "vol": 73362.14,
+          "amount": 1221054.262
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260609",
+          "open": 167.32,
+          "high": 171.48,
+          "low": 165.52,
+          "close": 168.5,
+          "vol": 65566.01,
+          "amount": 1100605.797
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260610",
+          "open": 165.67,
+          "high": 168.5,
+          "low": 159.8,
+          "close": 163.49,
+          "vol": 72873.25,
+          "amount": 1186861.497
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260611",
+          "open": 162.0,
+          "high": 167.25,
+          "low": 160.2,
+          "close": 166.09,
+          "vol": 74285.11,
+          "amount": 1218919.452
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260612",
+          "open": 122.0,
+          "high": 124.44,
+          "low": 111.5,
+          "close": 111.9,
+          "vol": 150197.96,
+          "amount": 1728794.26
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260615",
+          "open": 111.0,
+          "high": 116.8,
+          "low": 110.0,
+          "close": 116.0,
+          "vol": 116700.49,
+          "amount": 1329982.624
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260616",
+          "open": 116.0,
+          "high": 118.4,
+          "low": 114.0,
+          "close": 116.8,
+          "vol": 96987.57,
+          "amount": 1124304.223
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260617",
+          "open": 116.01,
+          "high": 123.0,
+          "low": 114.01,
+          "close": 120.85,
+          "vol": 126377.26,
+          "amount": 1511758.319
+        },
+        {
+          "ts_code": "688301.SH",
+          "trade_date": "20260618",
+          "open": 121.52,
+          "high": 124.5,
+          "low": 118.67,
+          "close": 120.54,
+          "vol": 155298.55,
+          "amount": 1886553.858
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 202.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 173.25,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 111.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 120.54,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260526",
+          "holder_name": "天津红杉聚业股权投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2556414.0,
+          "change_ratio": 1.209
+        },
+        {
+          "ann_date": "20260526",
+          "holder_name": "北京红杉信远股权投资中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1202207.0,
+          "change_ratio": 0.5686
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "奕瑞科技",
+    "ts_code": "688301.SH",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "数字化X线探测器",
+          "revenue_contribution": "超过90%",
+          "characteristics": "覆盖医疗普放、乳腺、牙科、CT探测器及工业无损检测核心部件，产品线从静态平板向动态、CMOS、光子计数延伸"
+        }
+      ],
+      "business_model": "B2B模式，为下游整机厂商（如DR、CT、工业检测设备商）提供核心零部件，属于产业链中游核心供应商",
+      "market_rank": "国内第一、全球第三",
+      "market_share_estimate": "国内约25%，全球约12%",
+      "brand_strength": "强",
+      "regional_coverage": "产品已进入亚洲、北美、欧洲等全球多个市场，海外收入占比约35%-45%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "非晶硅/IGZO/CMOS传感器技术",
+          "description": "掌握从闪烁体镀膜、传感器设计到读出芯片的全链条自研技术，已实现PET/CT、光子计数等高端探测器的储备",
+          "patent_count": 280
+        },
+        {
+          "name": "一体化集成技术",
+          "description": "自主研发探测器模组、电路设计及图像处理算法，降低对上游芯片单点依赖",
+          "patent_count": 120
+        }
+      ],
+      "tech_independence": "核心设计、驱动固件、光电转换均为自研，但部分高端读出芯片、特殊闪烁体（如CZT）仍有赖于全球供应链",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内唯一具备自主研发能力并大规模供货的龙头，全球市占率持续提升，动态探测器性能达到国际一线水平，但在CT探测器等超高端领域仍落后于万睿视等",
+      "rnd_personnel_ratio": "约30%-35%",
+      "rnd_positioning": "研发投入强度在科创板医疗器械行业中处于第一梯队，近两年研发占比超过12%"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "民营整机厂商",
+          "proportion_estimate": "45%"
+        },
+        {
+          "type": "国有/大型企业",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外ODM/OEM整机客户",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "政府/G端采购（通过整机间接）",
+          "proportion_estimate": "0"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "头部整机客户合作周期较长，框架协议下订单可见度约3-6个月，CT与工业新线需看产品导入进度",
+      "order_acquisition_mode": "战略合作与框架协议为主，辅以适当分销，医疗新产品以招投标准入+整机联合开发为主",
+      "repeat_purchase_rate": "高（客户粘性强，整机规格定型后更换探测器供应商成本高）",
+      "key_customers": [
+        "联影医疗",
+        "万东医疗",
+        "东软医疗",
+        "海外中型整机厂商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游芯片（FPGA、定制ASIC）和高端闪烁体材料存在全球采购依赖；普通玻璃基板、机械加工件已国产化",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中（部分定制芯片仍主要依赖1-2家海外供应商）",
+      "bottleneck_risk": "高端产线（如CT探测器）产能爬坡有瓶颈，一般医疗与工业产线柔性较强",
+      "outsourcing_ratio": "约10%-15%（少量半成品加工外包）",
+      "key_talent_dependence": "核心成像算法与芯片设计人才高度依赖，行业替代难度大，一旦骨干离职将影响技术迭代",
+      "ecosystem_dependence": "依赖下游整机生态及应用推广，需适配不同整机系统"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "设备更新",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "近年来持续获得政府补贴及税收优惠",
+        "位于科创板，享高新技术企业15%所得税优惠",
+        "入选国家级/地方级重点研发计划，承担部分核心部件攻关项目",
+        "属于专精特新小巨人企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "产品属医疗器械核心部件，受NMPA注册及海外FDA/CE认证要求约束，合规成本稳定。监管整体鼓励国产替代，风险有限"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "创始人及管理团队为实控人",
+      "pledge_ratio_estimate": "较低（约5%以下）",
+      "recent_trading": "近半年内，天津红杉聚业、北京红杉信远两大股东于2026年5月合计减持约376万股，占总股本约1.78%，属较大体量的风险资本退出",
+      "governance_violations": [
+        "暂无重要违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略规划以探测器基础研发延伸至CT、工业检测为主，过往产品线拓展均较好达成，未出现频繁跨界"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光子计数与CT高端探测器路线需大量投入，若未来方向误判或产业应用不及预期，可能制约长期成长"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端定制芯片和部分特殊闪烁体材料供应商集中在欧美，如遇地缘政治或出口管制，替换需时间"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前5大客户收入占比偏高，若某大型整机客户切换自研或其他供应商，短期业绩有扰动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国家明确支持高端医疗装备自主可控，监管政策风险小，但海外市场需关注欧盟MDR等法规更新"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高端芯片与算法人才稀缺，竞争对手挖角风险存在，但公司激励机制较完善"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "有数百项专利保护，过往未有明显侵权诉讼，但随着全球份额提升可能面临国际竞争对手的专利摩擦"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "暂无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日价格从202元附近迅速下跌至约120元，中途出现一次从166元大幅跳空至111.9元的剧烈杀跌，随后在110-120元区间尝试企稳，仍处寻底阶段",
+      "volume_ratio_signal": "正常偏高",
+      "volume_ratio_detail": "下跌关键日放量，反弹阳线（6月17-18日）也伴随放量，显示多空博弈激烈，恐慌释放后有一定承接",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "四周收盘价依次为202、173.25、111.9、120.54，估算7周均线大幅高于现价，属中期空头格局，尚未突破压力",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年5月26日红杉系两大股东集中减持超375万股，占比较大，风险资本在股价相对高位套现，一定程度带来供给压力和市场信心扰动",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "中期均线空头排列，价格持续运行在7周均线之下，且伴随大额机构减持，尽管跌幅已深可能酝酿反弹，但总情绪与筹码结构仍偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "CT探测器及高端动态平板在国内整机客户处进入实质性供货",
+        "timeline": "未来6-12个月内",
+        "probability": "中"
+      },
+      {
+        "catalyst": "医疗设备更新政策落地拉动DR/CT替换需求，间接增加探测器订单",
+        "timeline": "未来3-6个月",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内数字化X线探测器绝对龙头，技术壁垒与客户粘性强，持续受益于国产替代与设备更新",
+        "研发投入强度高，产品线拓展逻辑清晰，高端与工业市场打开成长天花板"
+      ],
+      "top_risks": [
+        "红杉等早期资本大幅减持，短期筹码压力与市场信心受挫",
+        "股价经历大幅下跌后仍在寻底，中期趋势偏空，供应链地缘政治风险不可忽视"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面国产替代逻辑扎实，但红杉大幅减持及中期空头技术形态尚未修复，短期压力与长期价值并存，需等待量价企稳或基本面新催化"
+    }
+  }
+}

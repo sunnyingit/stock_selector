@@ -1,0 +1,360 @@
+{
+  "ts_code": "688235.SH",
+  "stock_name": "百济神州",
+  "generated_at": "2026-06-19T22:50:24.414397",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "百济神州",
+    "ts_code": "688235.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "22:49:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 7,
+    "expired_news_count": 13,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1~T3时效内有效新闻综合判断：上调全年收入指引（T1,偏多）与核心产品双抗获批上市（T2,偏多）构成主要利多支撑；高瓴董事席位变动（T1,偏空）与知名基金经理减仓（T2,偏空）形成对冲。过期新闻（如首次全年盈利、Q1扭亏等）已被市场充分消化，不计入当前评分。多空力量比为2.1:1，净信号偏多。",
+    "confidence": 0.72,
+    "bullish_count": 3,
+    "bearish_count": 2,
+    "neutral_count": 2,
+    "sentiment_score": {
+      "bullish_weighted_score": 9,
+      "bearish_weighted_score": 4,
+      "net_score": 5,
+      "bull_bear_ratio": "2.1:1",
+      "score_note": "已排除13条T4过期新闻。利空评分来自新闻1（高瓴董事席位变动★★）、新闻5（基金经理减仓★），各降一档后为★和☆；利好评分来自新闻6（上调收入指引★★★★，下调1档至★★★）、新闻8（双抗获批★★★，T2下调至★★）、新闻15（塔拉妥单抗获批★★★，T3下调至★）。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "reference_range_pct": "+5%~+12%，前提：上调收入指引的市场信心持续发酵，且大盘环境稳定；若高瓴事件引发机构跟风减仓，涨幅或收窄至+2%~+5%",
+      "upside_condition": "消息属实（上调全年收入指引）+大盘配合+北向资金持续流入",
+      "downside_condition": "高瓴退出引发连锁减持+大盘走弱+主力资金持续净流出",
+      "max_upside_pct": 12,
+      "max_downside_pct": 8,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+0~T+20（短线至本月内）",
+      "limit_up_signal": "弱，除非有新的重大利好催化（如新药临床数据超预期），否则涨停概率低",
+      "limit_down_signal": "弱，除非高瓴事件发酵为大规模机构减持潮，否则跌停概率低",
+      "key_uncertainty_factors": [
+        "高瓴董事席位变动的实质影响尚不明确，需观察是否引发其他机构跟风减持",
+        "上调全年收入指引的具体幅度及市场预期差",
+        "大盘整体情绪及创新药板块资金流向",
+        "主力资金已连续净流出（6月17日净卖出4084万元）"
+      ]
+    },
+    "summary": "偏多（中等信号）：上调全年收入指引及双抗获批为短线核心驱动，但高瓴董事席位变动及主力资金持续流出形成压制，若股指配合，参考涨幅+5%~+12%，需警惕高瓴事件发酵及大盘拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "早盘异动 | 百济神州涨超4%，上调全年收入指引",
+        "source": "富途牛牛",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 02:01",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "当日凌晨发布，市场已有反应（涨超4%），但消化尚不充分",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若业绩指引超预期且市场信心持续，参考+5%~+12%；若已提前消化或大盘走弱，涨幅或收窄至+2%~+5%",
+        "impact_time_window": "T+0~T+20",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "上调全年收入指引属重大基本面改善信号，幅度★★★★。但发布时间为T1凌晨，开盘涨超4%已部分反映。时效内有效，下调1档至★★★。需验证：1)上调幅度是否超预期；2)能否扭转前期股价三地齐跌的悲观情绪。"
+      },
+      {
+        "rank": 2,
+        "title": "高瓴的百济时代终结？董事席位易主，资本与创新药告别",
+        "source": "21财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-19 09:50",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1盘中新闻，可能已影响当日股价，但长期影响未完全消化",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "若引发机构跟风减持，参考跌幅-5%~-8%；若仅属正常换手且市场理性看待，跌幅或收窄至-2%以内",
+        "impact_time_window": "T+0~T+20",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "高瓴为百济神州重要早期股东，董事席位易主释放'资本撤退'信号，潜在★★★冲击。但需注意：1)高瓴此前已多次减持，市场或部分免疫；2)属T1新闻，可能尚未完全定价。时效内降档至★★。关键变量：其他机构是否跟进减持。"
+      },
+      {
+        "rank": 3,
+        "title": "全球首个！百济神州/安进DLL3/CD3双抗国内获批上市",
+        "source": "ByDrug",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-11 07:00",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已8天，市场或已部分消化，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若市场重新定价该管线价值，参考+3%~+8%；若已充分消化，无明显增量冲击",
+        "impact_time_window": "T+5~T+20",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "全球首创双抗获批，具里程碑意义，原始★★★。T2时效降档至★★。需验证：1)上市后销售数据；2)市场对该管线估值的定价是否已反映在股价中。"
+      },
+      {
+        "rank": 4,
+        "title": "葛兰、赵磊共管产品减仓百济神州!多位知名基金经理最新调仓曝光",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 06:37",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1新闻，可能已影响当日股价（6月17日主力净流出4084万）",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "若引发散户跟风抛售，参考-2%~-3%；若属正常调仓且市场理性，影响有限",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "明星基金经理减仓对市场情绪有负面影响，原始★★。但单一机构调仓不构成重大利空，时效内降档至★。需结合新闻1（高瓴变动）观察是否形成机构撤退合力。"
+      },
+      {
+        "rank": 5,
+        "title": "百济神州(06160.HK)授出购股权、受限制股份单位及业绩股份单位",
+        "source": "Moomoo",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 13:11",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1新闻，常规股权激励，无突发事件属性",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻4、10、14为同一事件重复报道，首次发布时间为2026-06-18 13:11",
+        "event_type": "股权变动",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无明显冲击，市场对股权激励计划已习以为常",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "常规股权激励，属公司治理常态，原始★。时效内有效，但冲击力有限。重复报道不叠加计分。"
+      },
+      {
+        "rank": 6,
+        "title": "股票行情快报：百济神州（688235）6月17日主力资金净卖出4084.32万元",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 11:39",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1新闻，反映6月17日资金面情况，对短线交易者有参考价值",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "已反映在当日股价中，无新增冲击",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "主力资金净流出为滞后指标，记录6月17日事实，已反映在当日股价。无前瞻性，仅作资金面背景参考。"
+      },
+      {
+        "rank": 7,
+        "title": "上药控股与百济神州举行战略合作签约仪式",
+        "source": "ByDrug",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-28 05:32",
+        "fetched_at": "2026-06-19 22:49",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布已22天，市场大概率已消化，冲击力降2档，仅保留中长期趋势参考价值",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "市场已消化，无明显新增冲击",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "战略合作协议无具体金额，原始★★。T3已过期，降档至已过期。市场已有充分时间消化，不应作为当前操作依据。仅作中长期渠道布局参考。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "【T1·中等信号】上调全年收入指引（2026-06-19），释放业绩信心，短线核心驱动",
+        "【T2·弱信号】全球首个DLL3/CD3双抗国内获批上市（2026-06-11），管线里程碑",
+        "【T3·已过期】上药控股战略合作（2026-05-28），商业渠道拓展，已被市场消化"
+      ],
+      "negative_factors": [
+        "【T1·弱信号】高瓴董事席位易主（2026-06-19），可能引发机构跟风减持担忧",
+        "【T1·弱信号】葛兰、赵磊减仓（2026-06-17），明星基金经理撤退信号",
+        "【T1·弱信号】6月17日主力资金净流出4084万元，短线资金面偏空"
+      ],
+      "neutral_factors": [
+        "【T1·弱信号】股权激励计划授出（2026-06-18），常规治理事项，重复报道4次",
+        "【T3·已过期】汪来升任总裁（2025-12-19），高管换届，已被市场消化",
+        "【T4·已过期】Q1净利扭亏/首次全年盈利/核心产品销售280亿/20亿美元押注三抗/塔拉妥单抗获批/六款创新药获批临床/catadegbrutinib临床启动/新华网专访等，均已被市场充分消化"
+      ],
+      "expired_factors": [
+        "【T4·2025-12】汪来升任总裁，高管变动，市场消化充分",
+        "【T4·2025-12】六款创新1类新药首次在华获批临床试验，已被后续获批消息覆盖",
+        "【T4·2025-12】catadegbrutinib启动国际多中心II期临床，早中期管线进展，已被市场消化",
+        "【T4·2026-02】首次全年盈利，核心产品销售280亿，结束10年亏损，重大里程碑但股价三地齐跌，市场已充分反应",
+        "【T4·2026-03】首次全年盈利但股价三地齐跌分析，市场情绪面文章，已过期",
+        "【T4·2026-04】塔拉妥单抗在华获批，重大产品进展，但距今已超2个月，充分消化",
+        "【T4·2026-04】20亿美元押注三抗，重大战略布局，但距今近2个月，已消化",
+        "【T4·2026-05】Q1净利扭亏，收入增三成，上调全年指引上限，已被新闻6覆盖且时效过期",
+        "【T4·2026-05】上药控股战略合作，T3已过期",
+        "【T4·2026-02】新华网对话全球高级副总裁，软性宣传，无实质内容"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "【T1】上调全年收入指引发酵",
+          "【T1】高瓴董事席位变动情绪释放"
+        ],
+        "signal": "偏多信号，若大盘配合且高瓴事件不发酵，参考+3%~+8%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "【T2】双抗获批上市后销售数据验证",
+          "【T1】上调指引后Q2业绩追踪"
+        ],
+        "signal": "偏多，若双抗销售数据超预期，可能形成第二波催化，参考+5%~+12%"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "【T4·背景参考】三抗20亿美元布局",
+          "【T4·背景参考】多款新药临床试验推进",
+          "【T4·背景参考】全球化研发管线持续兑现"
+        ],
+        "signal": "中长期向好趋势不变，但短期股价受资金面与市场情绪扰动较大，幅度不确定性高"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "高瓴董事席位变动引发机构跟风减持连锁反应",
+          "signal": "偏空",
+          "potential_impact_pct": 8,
+          "trigger_condition": "后续公告显示其他重要股东亦减持，或北向资金连续净卖出"
+        },
+        {
+          "risk": "上调收入指引不及市场预期或存在水分",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "公司后续Q2经营数据仍显疲软，或管理层在电话会中语气保守"
+        },
+        {
+          "risk": "创新药板块整体回调（受集采政策、医保谈判等影响）",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "国家医保局发布新一轮谈判名单，或同类竞品获批冲击"
+        },
+        {
+          "risk": "主力资金持续净流出，缺乏增量资金接力",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "连续3日出现大单净流出"
+        }
+      ],
+      "tail_risk": "极端情景：若高瓴退出实为百济神州内部基本面恶化信号（如核心产品竞争加剧、海外审批受阻），叠加机构集体出逃，参考跌幅-15%~-25%。前提：此类基本面负面消息同时曝光"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）有效新闻多空交织：上调收入指引（偏多）与高瓴退出（偏空）形成对冲，均未形成明确方向性信号。建议观望，等待：1)公司对上调指引的详细说明；2)高瓴事件是否有后续澄清或公告；3)主力资金流向是否改善。当前股价已部分反映利多，追涨风险收益比不理想。",
+      "entry_strategy": "若后续出现以下信号可考虑分批介入：1)高瓴事件澄清且无其他机构减持；2)上调指引具实质内容且分析师普遍上调目标价；3)主力资金转为净流入。止损参考：若股价跌破6月17日低点（主力流出日），或高瓴事件发酵引发连阴，应考虑止损。止盈参考：若买入后涨幅达+10%~+15%，可分批兑现。",
+      "position_size": "建议不超过总仓位5%，因短线方向不明朗，且创新药板块波动较大",
+      "key_watch_points": [
+        "公司是否就上调收入指引发布详细公告或召开电话会",
+        "高瓴董事席位变动是否有进一步公告（如减持计划）",
+        "北向资金及主力资金后续流向",
+        "双抗上市后首月销售数据",
+        "大盘及创新药板块整体走势"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 22:49:17",
+      "news_time_range": "Fri, 10 Ap 至 Wed, 24 De"
+    }
+  }
+}

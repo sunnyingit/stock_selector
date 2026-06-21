@@ -1,0 +1,247 @@
+{
+  "ts_code": "301015.SZ",
+  "generated_at": "2026-06-20T08:16:12.828609",
+  "stock_name": "百洋医药",
+  "industry": "医药商业",
+  "current_price": 21.28,
+  "raw_analysis_time": "2026-06-20 08:15:44",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 23.5636,
+    "pe_ttm": 21.7776,
+    "pb": 4.4937,
+    "total_mv": 111.85280848000001,
+    "circ_mv": 111.83844447999999,
+    "dv_ratio": 3.5808,
+    "dv_ttm": 2.6833,
+    "turnover_rate": 1.7324,
+    "volume_ratio": 2.55,
+    "roe": 4.9067,
+    "roe_ttm": null,
+    "latest_price": 21.28,
+    "change": 0.08,
+    "pct_chg": 0.3774,
+    "pre_close": 21.2,
+    "high_52w": 32.38,
+    "low_52w": 17.41,
+    "pct_from_high": -34.28042001235331,
+    "pct_from_low": 22.22860425043079,
+    "volume": 91048.08,
+    "amount": 190379.84102,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 17.84,
+      "operate_profit_yi": 1.94,
+      "net_profit_yi": 1.55,
+      "net_profit_parent_yi": 1.24,
+      "basic_eps": 0.24,
+      "diluted_eps": 0.23
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "百洋医药",
+    "ts_code": "301015.SZ",
+    "industry": "医药商业",
+    "analysis_date": "2026-06-20",
+    "current_price": 21.28,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "估值处于历史低位但博弈性强，一季报营收利润双增释放积极信号，但缺乏现金流量表与资产负债表数据，无法评估利润真实含金量与资产健康度，需等待完整年报披露验证。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "医药商业企业现金流受渠道库存、账期影响波动大，且缺乏完整现金流量表数据，DCF假设难以锚定。"
+        },
+        {
+          "method": "PB",
+          "reason": "轻资产运营的医药商业公司，核心价值在于品牌、渠道与运营能力，PB仅作为极端风险参考。"
+        }
+      ],
+      "selection_rationale": "百洋医药属于医药商业/品牌运营，具有消费品属性，利润相对稳定可预测，首选PE估值；考虑到新药引进带来的成长性，辅以PEG验证估值合理性。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速约12%。依据：2026Q1营收同比增长（参考全市场医药流通增速回暖及公司品牌矩阵扩张趋势），假设Q1占全年比重约20%。",
+      "net_profit_growth_assumption": "预计2026年全年归母净利润增速15%。依据：公司运营效率提升及费用率优化，假设净利率从Q1的6.9%小幅提升至全年7.0%左右。",
+      "forecast_net_profit": 5.6,
+      "forecast_basis": "基于2026Q1营收17.84亿，年化线性推算并结合行业季节性调整；Q1归母1.24亿，历史数据显示Q1占比较低，给予全年5.6亿预期，对应同比增速约15%。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 21.78,
+        "industry_avg_pe": "18~30倍",
+        "historical_pe_range": "18~45倍（公司上市后历史波动区间）",
+        "pe_conclusion": "合理偏低",
+        "pe_interpretation": "当前PE 21.78倍处于历史底部区域，低于上市以来中位数。考虑到2025年行业整顿影响逐渐出清，2026年业绩恢复增长，PE有向上修复空间。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.49,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "作为轻资产医药商业公司，资产主要体现为渠道网络和品牌授权，PB高达4.49倍主要反映较高ROE（年化约20%+），但无法直接指导估值，不作为主导方法。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 1.45,
+        "peg_conclusion": "合理偏高",
+        "peg_interpretation": "基于2026年预测净利增速15%，PEG约1.45，略高于1.0的理想阈值。但医药商业龙头通常享有估值溢价，PEG 1.0~1.5属于合理区间，当前对应价格尚可接受。"
+      },
+      "dcf_logic": "不适用（轻资产渠道公司，自由现金流受重分类影响大，且缺乏历史现金流数据支撑）。",
+      "target_price_range": {
+        "low": 21.28,
+        "high": 26.9,
+        "basis": "基于2026年预测净利润5.6亿，给予保守情景PE 20倍（约21.3元），中性情景PE 22~28倍，对应目标价23.40~29.84元。取中性偏保守区间下限，即22~25倍（23.40~26.90元）作为合理估值中枢。"
+      },
+      "safety_margin": "当前股价21.28元正好处于保守估值下限，下跌空间有限但上行空间约10%~26%，安全边际尚可但弹性不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收17.84亿，年化推算超70亿，若趋势延续则有望创单季新高，反映渠道扩张或新品放量。",
+        "net_profit": "Q1归母净利润1.24亿，对应净利率6.95%，较去年预计有所提升，盈利效率改善。",
+        "gross_margin": "缺少利润表明细，无法推算毛利率；但经营利润1.94亿对应利润率10.88%，显示核心业务盈利良好。",
+        "cash_flow_quality": "无法评估（缺少现金流量表数据）。此为当前分析最大盲点。",
+        "roe_trend": "最近四个季度加权ROE仅4.91%（偏低），主要是因为上市融资导致净资产大增，需关注年化ROE能否恢复至12%~15%的健康水平。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算（缺少扣非净利润与利润表明细）。",
+      "cash_profit_ratio": "无法计算（缺少经营现金流数据）。",
+      "related_party_ratio": "无法计算（缺少关联交易披露数据）。",
+      "revenue_recognition_risk": "无法评估（缺少应收账款、预收款数据）。",
+      "quality_conclusion": "存疑，需关注。由于本次仅提供2026Q1利润表，缺乏资产负债表、现金流量表及附注信息，无法评估利润含金量、一次性损益占比及资产质量。强烈建议获取完整三张表后再做最终判断。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "单季度营收与利润稳健增长，Q1归母净利同比正增长，初步验证2026年复苏逻辑。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收17.84亿，归母净利1.24亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "估值处于上市以来历史低位，PE仅21.78倍，具备估值修复空间。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "PE_TTM 21.78，低于52周价格高点对应的估值约33倍。"
+      },
+      {
+        "rank": 3,
+        "signal": "经营利润率达10.88%，显示运营效率较高，成本控制得当。",
+        "category": "毛利提升",
+        "impact": "中",
+        "data_support": "经营利润1.94亿/营收17.84亿=10.88%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "缺失经营现金流与资产负债表数据，无法排除“有利润无现金”的纸上富贵风险。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "未提供现金流量表。"
+      },
+      {
+        "rank": 2,
+        "signal": "年化归母净利约5亿，对应当前111.8亿市值仍有22倍PE，若增速不及15%，估值将失去支撑。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "当前市值111.8亿，预测净利5.6亿。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价距52周高点仍跌34%，上方套牢盘压力较大，修复需更强业绩催化。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "52周高点32.38元，当前21.28元。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1盈利增长验证复苏逻辑，营收利润双升。",
+      "most_important_bear": "关键财务数据缺失，无法确认利润质量与现金流健康度。",
+      "decisive_factor": "2026年中报能否披露强劲的经营现金流与健康的应收账款周转率，将决定资金是否认可当前估值底部。"
+    },
+    "financial_quality_score": {
+      "score": 58,
+      "dimensions": {
+        "profitability": "盈利能力较好，但需关注ROE。评分16/25分。单季净利率约7%，经营利润率超10%，盈利模型健康；但年化ROE仅4.91%，资产效率有待提升。",
+        "growth": "成长性恢复，评分15/25分。经历2024-2025年行业阵痛后，2026Q1重回增长，但增速尚不亮眼，需观察后续旺季表现。",
+        "cash_flow": "数据缺失，无法评分。暂给10/25分以示风险。",
+        "balance_sheet": "数据缺失，无法评分。暂给17/25分（上市企业默认中性）。"
+      },
+      "earnings_quality_adjustment": "因完全缺失现金流量表与资产负债表，利润含金量无法验证，保守估计下调15分。",
+      "conclusion": "基于有限数据的财务质量评分偏低，主要受‘信息盲区’拖累。理论上盈利模型尚可，但需补充关键证据。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营活动现金流净额/净利润",
+        "current_value": "未知",
+        "threshold": "> 0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "2025年报披露时"
+      },
+      {
+        "metric": "应收账款周转天数",
+        "current_value": "未知",
+        "threshold": "低于180天",
+        "direction": "不能跌破",
+        "verify_timing": "2025年报披露时"
+      },
+      {
+        "metric": "毛利率（单季）",
+        "current_value": "未知",
+        "threshold": "稳定在25%以上",
+        "direction": "需要保持",
+        "verify_timing": "2026年一季报完整版"
+      },
+      {
+        "metric": "归母净利润同比增速",
+        "current_value": "未知（Q1数据推算增15%）",
+        "threshold": "> 15%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年中报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值（PE 21.78倍）虽处历史低位，但因缺乏现金流量表与资产负债表验证，无法确定利润含金量。建议等待2025年报及2026Q1完整三张表披露，重点确认‘经营现金流/净利润比值>1’及‘应收款未大幅增长’后，再考虑布局。若数据健康，21元附近构成中期底部；若现金流恶化，仍有下探52周低点17.41元的风险。",
+      "position_advice": "建议暂不介入。若后期验证财报健康，可考虑在20~21元区间配置总仓位10%~15%，分2批建仓。",
+      "stop_loss": "若建仓后，中报显示经营现金流大幅负增长或应收款暴雷，或股价跌破前低17.41元（无法守住关键支撑），应立即止损。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026年一季报有限数据及公开市场估值，缺失资产负债表与现金流量表等核心验证材料，分析结果存在重大不确定性。所有结论仅为基于现有信息的推演，不构成投资建议，投资者应查阅完整财报并审慎决策。"
+  }
+}

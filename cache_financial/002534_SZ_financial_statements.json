@@ -1,0 +1,34 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 13:29:11",
+    "expires_at": "2026-06-27 13:29:11",
+    "data_version": "1.0"
+  },
+  "data": {
+    "income": [
+      {
+        "report_period": "20260331",
+        "basic_eps": 0.07,
+        "diluted_eps": 0.07,
+        "total_revenue": 1095756796.85,
+        "operate_profit": 64512273.2,
+        "net_profit": 71976957.29,
+        "net_profit_parent": 60172518.25,
+        "rd_expense": 101927016.53
+      },
+      {
+        "report_period": "20260331",
+        "basic_eps": 0.07,
+        "diluted_eps": 0.07,
+        "total_revenue": 1095756796.85,
+        "operate_profit": 64512273.2,
+        "net_profit": 71976957.29,
+        "net_profit_parent": 60172518.25,
+        "rd_expense": 101927016.53
+      }
+    ],
+    "balance": [],
+    "cashflow": [],
+    "indicator": []
+  }
+}

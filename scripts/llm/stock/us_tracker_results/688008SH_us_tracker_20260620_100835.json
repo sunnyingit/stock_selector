@@ -1,0 +1,138 @@
+{
+  "ts_code": "688008.SH",
+  "generated_at": "2026-06-20T10:08:35.820887",
+  "stock_name": "澜起科技",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688008.SH",
+    "stock_name": "澜起科技",
+    "industry": "半导体",
+    "sub_sector": "内存接口芯片/服务器互连芯片",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "内存接口芯片/服务器互连芯片（DDR5 RCD、MDB、PCIe Retimer）",
+      "us_search_scope": "美股中内存接口芯片、PCIe Retimer、互连IP、AI服务器供应链及数据中心基础设施标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "RMBS",
+        "us_name": "Rambus Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Rambus是澜起科技在DDR5内存接口芯片（RCD/DB）领域的全球最主要竞争对手，双方直接争夺英特尔、AMD服务器平台的内存接口市场份额，其股价反映市场对服务器内存接口行业景气度和价格竞争的预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "mapping_type": "核心客户",
+        "mapping_strength": 6,
+        "relationship_detail": "英伟达HBM/GDDR显卡及AI服务器需求爆发直接拉动配套DDR5服务器内存模组出货量，澜起科技作为DDR5内存接口芯片全球龙头，其订单增速与NVDA数据中心业务存在间接但显著的正相关。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv为数据中心提供电源、热管理等基础设施，其订单和股价反映全球数据中心资本开支强度，间接影响服务器出货及配套芯片需求，对澜起科技构成情绪传导而非直接供应链关系。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "RMBS",
+        "us_name": "Rambus Inc.",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "窄幅震荡，日振幅不超过2%，半导体板块横盘特征明显",
+        "underlying_driver": "市场等待新一季服务器CPU平台放量验证DDR5渗透率，短期缺乏催化剂，情绪跟随SOX指数波动",
+        "transmission_path": "RMBS作为直接竞争对手，其股价走势与澜起科技呈现高度正相关（竞争格局改善或需求共振），RMBS近期横盘意味着市场对内存接口行业暂无明显方向，A股澜起科技估值将同步保持观望。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "RMBS走势平稳，无方向性冲击，澜起科技短期估值不会因此大幅变动。"
+      },
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA Corporation",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "急涨后回吐，5月9日大涨2.5%后5月10日跌1.8%，多空分歧加大",
+        "underlying_driver": "Blackwell Ultra出货预期与宏观通胀担忧交织，AI需求长期逻辑坚固但短期交易层面存在获利压力",
+        "transmission_path": "NVDA作为AI算力风向标，其强势阶段会推动市场调高DDR5内存接口芯片出货预期，当前震荡虽未破坏趋势，但无法提供增量利好，澜起科技享受的AI估值溢价边际减弱。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "NVDA高位整理，未形成向上突破，对A股内存接口板块的带动效果减弱，但无大幅下行风险，整体影响中性。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行，日均成交量放大，受数据中心capex预期驱动",
+        "underlying_driver": "北美云厂商资本开支指引持续上修，数据中心散热和电源订单强劲，Vertiv受益于AI基础设施军备竞赛",
+        "transmission_path": "数据中心资本开支增长→服务器出货增加→DDR5内存接口芯片需求上升，Vertiv的强势确认了AI基建周期并未减速，间接支撑澜起科技中长期订单的确定性。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT走强属于二阶验证信号，影响偏间接，但能在情绪上给予A股多头信心。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "RMBS",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "一季度营收14.61亿、净利8.47亿，DDR5渗透加速和PCIe Retimer新产品放量带来强基本面支撑；叠加国产替代政策及信创服务器推广，内资机构话语权强，独立于美股情绪波动的基础扎实。",
+      "offsetting_factor": "自身业绩高增长可对冲美股半导体板块短期波动，A股流动性环境与国内科技政策提供额外安全边际。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达季度财报或GTC技术大会更新AI服务器出货指引",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若指引上调，将显著强化DDR5需求逻辑，澜起科技可能高开3%-5%；若下调，回调风险约-3%。",
+        "action_signal": "关注NVDA财报前澜起科技的量价波动，若提前抢跑放量可跟随加仓。"
+      },
+      {
+        "us_code": "RMBS",
+        "event": "Rambus投资者日或主流CPU平台内存接口认证进展",
+        "expected_date": "未定",
+        "potential_impact": "新平台认证通过将提振全行业情绪，澜起科技作为份额领先者受益更大。",
+        "action_signal": "密切跟踪Rambus新闻，一旦出现认证突破，澜起科技存在短线交易机会。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若NVDA或SOX指数跌破关键技术位，可能引发A股半导体板块系统性调整，澜起科技难以完全免疫。",
+        "trigger_level": "NVDA跌破370美元或SOX指数跌破5200点",
+        "suggested_action": "若触发，将澜起科技仓位降至半仓以下，以回避情绪性杀跌。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "Rambus或其他厂商在DDR5方面发起价格战，或Renesas/IDT份额反扑，可能压缩澜起科技毛利率。",
+        "trigger_level": "RMBS季报显示内存接口收入增速突然超过30%且公司表态激进",
+        "suggested_action": "若出现该信号，可减持部分仓位并转配确定性更高的产品线（如PCIe Retimer）标的。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股内存接口及AI基建映射整体偏积极，VRT走强验证了数据中心资本开支上行周期；澜起科技自身业绩强劲，DDR5与PCIe Retimer双轮驱动，即使NVDA震荡也能维持独立慢牛格局，因此适合采取进攻策略。",
+      "entry_signal": "日线出现放量阳线突破短期均线，或回调至关键支撑位如60日均线且缩量时。",
+      "exit_signal": "若NVDA单日跌超5%且澜起科技同步破10日线，或RMBS出现基本面恶化新闻。",
+      "key_watch_level": "澜起科技股价在40元人民币附近为强支撑，42元以上为短线阻力。"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射情绪偏稳定且略有正面催化，A股自主基本面优秀，短期没有明确卖出信号，适合持有并等待NVDA财报等催化剂落地。",
+      "position_advice": "维持现有仓位，可利用板块震荡逢低小幅加仓至70%左右。",
+      "stop_loss_signal": "澜起科技跌破38元或NVDA连续两日收盘低于370美元。",
+      "take_profit_signal": "短期内快速冲高至45元以上且放量滞涨，可兑现部分利润。"
+    }
+  }
+}

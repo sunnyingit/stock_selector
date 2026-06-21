@@ -1,0 +1,44 @@
+{
+  "ts_code": "688598.SH",
+  "stock_name": "金博股份",
+  "generated_at": "2026-06-20T10:58:44.809300",
+  "raw_news_count": 26,
+  "ai_analysis": {
+    "stock_name": "金博股份",
+    "ts_code": "688598.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "10:57:00",
+    "total_news_count": 26,
+    "analyzed_news_count": 20,
+    "valid_news_count": 19,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "基于近72小时内19条有效新闻（T1~T3）综合判断：T1时效内（48小时内）有1条ESG中性新闻、多条公司澄清公告重复报道；T2时效内（3~7天）有16条新闻，核心为公司自行澄清",
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 10:57:13",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 17 Ju"
+    }
+  }
+}

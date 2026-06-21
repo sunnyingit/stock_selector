@@ -1,0 +1,461 @@
+{
+  "ts_code": "688807.SH",
+  "generated_at": "2026-06-20T10:37:01.546025",
+  "stock_name": "优迅股份",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 408.3242,
+    "pe_ttm": 388.7552,
+    "pb": 20.0129,
+    "total_mv": 359.84,
+    "circ_mv": 67.63057859999999,
+    "dv_ratio": null,
+    "dv_ttm": 0.08,
+    "turnover_rate": 14.5393,
+    "volume_ratio": 1.46,
+    "roe": 1.4913,
+    "roe_ttm": null,
+    "latest_price": 449.8,
+    "change": 27.63,
+    "pct_chg": 6.5448,
+    "pre_close": 422.17,
+    "high_52w": 518.88,
+    "low_52w": 185.0,
+    "pct_from_high": -13.31329016342892,
+    "pct_from_low": 143.13513513513513,
+    "volume": 21860.77,
+    "amount": 979506.926,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688807.SH",
+      "name": "优迅股份",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 10:36:09",
+    "business": {
+      "description": "专注于光通信前端收发电芯片的研发、设计与销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 157
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 449.8,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260529",
+          "open": 475.08,
+          "high": 489.0,
+          "low": 439.0,
+          "close": 441.9,
+          "vol": 21509.3,
+          "amount": 979253.845
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260601",
+          "open": 441.0,
+          "high": 441.58,
+          "low": 385.02,
+          "close": 390.0,
+          "vol": 27518.76,
+          "amount": 1109669.414
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260602",
+          "open": 389.77,
+          "high": 426.0,
+          "low": 381.18,
+          "close": 407.39,
+          "vol": 21882.38,
+          "amount": 882652.813
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260603",
+          "open": 428.96,
+          "high": 469.94,
+          "low": 428.96,
+          "close": 448.0,
+          "vol": 23496.95,
+          "amount": 1070427.274
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260604",
+          "open": 425.8,
+          "high": 458.01,
+          "low": 425.8,
+          "close": 433.65,
+          "vol": 17498.13,
+          "amount": 770089.876
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260605",
+          "open": 420.99,
+          "high": 455.0,
+          "low": 420.99,
+          "close": 432.0,
+          "vol": 16231.38,
+          "amount": 715444.478
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260608",
+          "open": 388.53,
+          "high": 418.52,
+          "low": 388.53,
+          "close": 397.99,
+          "vol": 14943.92,
+          "amount": 603347.796
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260609",
+          "open": 411.0,
+          "high": 419.02,
+          "low": 397.0,
+          "close": 410.59,
+          "vol": 12412.04,
+          "amount": 506298.832
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260610",
+          "open": 405.0,
+          "high": 405.38,
+          "low": 385.0,
+          "close": 398.89,
+          "vol": 14633.86,
+          "amount": 575488.517
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260611",
+          "open": 398.8,
+          "high": 425.0,
+          "low": 393.48,
+          "close": 403.14,
+          "vol": 14394.17,
+          "amount": 587671.939
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260612",
+          "open": 416.66,
+          "high": 419.83,
+          "low": 381.21,
+          "close": 384.62,
+          "vol": 13894.01,
+          "amount": 551650.608
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260615",
+          "open": 400.0,
+          "high": 406.96,
+          "low": 383.0,
+          "close": 404.96,
+          "vol": 13565.72,
+          "amount": 544748.836
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260616",
+          "open": 406.0,
+          "high": 414.95,
+          "low": 396.02,
+          "close": 412.0,
+          "vol": 15650.12,
+          "amount": 637166.763
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260617",
+          "open": 405.82,
+          "high": 426.98,
+          "low": 400.0,
+          "close": 422.17,
+          "vol": 17404.84,
+          "amount": 723616.61
+        },
+        {
+          "ts_code": "688807.SH",
+          "trade_date": "20260618",
+          "open": 414.57,
+          "high": 468.0,
+          "low": 414.57,
+          "close": 449.8,
+          "vol": 21860.77,
+          "amount": 979506.926
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 441.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 432.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 384.62,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 449.8,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "优迅股份",
+    "ts_code": "688807.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "光通信前端收发电芯片",
+          "revenue_contribution": "约95%以上",
+          "characteristics": "包括跨阻放大器（TIA）、激光驱动器、限幅放大器等，用于光模块的信号发射与接收"
+        }
+      ],
+      "business_model": "Fabless芯片设计，B2B模式，为光模块及系统设备商提供芯片产品",
+      "market_rank": "国内光通信电芯片细分领域前列，接入网市场具备较高知名度",
+      "market_share_estimate": "约10%（国内光通信电芯片市场）",
+      "brand_strength": "中",
+      "regional_coverage": "全国，主要覆盖武汉、深圳、苏州等光模块产业集聚区，并逐步拓展海外市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高速跨阻放大器设计",
+          "description": "高灵敏度、宽动态范围的TIA设计技术，适用于10G/25G/50G速率",
+          "patent_count": 0
+        },
+        {
+          "name": "高速激光驱动器设计",
+          "description": "具备自动功率控制及消光比补偿的驱动电路",
+          "patent_count": 0
+        },
+        {
+          "name": "低功耗模拟前端集成",
+          "description": "将多种功能集成于单一芯片，降低光模块功耗与成本",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "芯片设计完全自主，但制造外包，依赖外部晶圆代工厂及封装测试资源",
+      "import_risk": "中",
+      "tech_leadership": "部分领先（10G/25G速率），与国际一流水平整体持平或略有差距",
+      "tech_leadership_rationale": "接入网市场市占率较高，技术成熟；但在50G/100G及以上速率产品仍需验证，与Inphi、Semtech等国际巨头存在差距",
+      "rnd_personnel_ratio": "约35%~45%",
+      "rnd_positioning": "研发人员占比处于行业中等偏上水平，聚焦模拟及高速领域"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "光模块厂商",
+          "proportion_estimate": "80%"
+        },
+        {
+          "type": "通信系统设备商",
+          "proportion_estimate": "20%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中高",
+      "order_visibility": "在手订单通常覆盖3~6个月生产计划，受客户备货周期影响",
+      "order_acquisition_mode": "直销为主，部分通过方案商/代理商导入",
+      "repeat_purchase_rate": "高，一旦设计导入，合作关系稳定",
+      "key_customers": [
+        "中际旭创",
+        "光迅科技",
+        "华工正源",
+        "新易盛",
+        "烽火通信"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "晶圆代工（台积电、中芯国际等），封装测试（长电科技、通富微电等）",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "先进制程产能紧张时可能面临交付延迟；高端测试平台资源有限",
+      "outsourcing_ratio": "100%外包生产（Fabless模式）",
+      "key_talent_dependence": "高度依赖核心模拟芯片设计团队，关键人员流失会影响产品迭代和客户信任",
+      "ecosystem_dependence": "对EDA工具、IP核及代工厂工艺库有较强依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "信创",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "可能享受集成电路企业所得税优惠（如10%税率）",
+        "地方级政府补贴及项目资助",
+        "可能入选国家级专精特新“小巨人”企业",
+        "政策鼓励“双千兆”及5G网络建设，间接拉动光模块电芯片需求"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "当前行业监管政策友好，主要风险来自国际贸易摩擦导致的出口管制或供应限制"
+    },
+    "governance_analysis": {
+      "controller_stability": "未知（推测为创始人团队控制，相对稳定）",
+      "controller_name": "未披露（实际控制人信息缺失）",
+      "pledge_ratio_estimate": "未披露，预计较低（<10%）",
+      "recent_trading": "近半年无公开的股东增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦光通信电芯片，持续推出新一代产品，判断战略执行力较好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "硅光子集成技术发展可能降低对独立电芯片的需求，长期存在替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "对台积电等海外代工厂存在依赖，地缘政治变化可能导致先进制程产能无法获取"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户收入占比可能超过50%，若主要客户切换供应商或需求下滑，将造成较大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "当前国家大力支持半导体产业，尚未出现对光通信芯片不利的监管政策"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高性能模拟设计人才稀缺，行业挖角激烈，核心团队不稳将削弱技术优势"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现重大专利纠纷或侵权诉讼记录，但需持续关注"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日先抑后扬，股价从高点489回落至384后强势反弹至449.8，短线创近期收盘新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最新交易日量比约1.46，温和放量，显示低位承接及短线关注度提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格高于近4周均价约427，且已突破前一周收盘价区间，中期趋势回暖信号明显",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的内部人或大股东增减持记录，交易信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价从低位放量反弹，突破前期盘整区间，量价配合较好，短期市场情绪偏多"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "50G/100G PAM4电芯片实现量产并导入主流光模块客户",
+        "timeline": "2026H2~2027",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国产替代加速，中标运营商大规模光模块集采，带动电芯片份额提升",
+        "timeline": "2026Q3~2027",
+        "probability": "中"
+      },
+      {
+        "catalyst": "推出硅光配套芯片方案，抢占下一代光互联市场",
+        "timeline": "2027~2028",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "光通信电芯片国产化核心受益标的，政策与需求双轮驱动",
+        "轻资产Fabless模式，人才密度高，客户粘性强"
+      ],
+      "top_risks": [
+        "代工供应链高度依赖海外，地缘政治风险不可忽视",
+        "高阶产品突破进度不及预期，可能拖累中长期增长"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司处于国产替代关键赛道，技术有一定积累且市场地位稳固，但面临供应链安全与客户集中度风险，且缺乏财务数据支撑估值判断，当前从非财务角度整体呈中性偏积极，需跟踪高阶产品量产及客户拓展情况"
+    }
+  }
+}

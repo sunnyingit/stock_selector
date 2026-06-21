@@ -1,0 +1,481 @@
+{
+  "ts_code": "603893.SH",
+  "generated_at": "2026-06-19T21:25:49.779135",
+  "stock_name": "瑞芯微",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 73.135,
+    "pe_ttm": 65.5851,
+    "pb": 16.1141,
+    "total_mv": 760.56884436,
+    "circ_mv": 760.42070316,
+    "dv_ratio": 0.4973,
+    "dv_ttm": 0.5256,
+    "turnover_rate": 3.048,
+    "volume_ratio": 1.39,
+    "roe": 7.2332,
+    "roe_ttm": null,
+    "latest_price": 180.66,
+    "change": 4.71,
+    "pct_chg": 2.6769,
+    "pre_close": 175.95,
+    "high_52w": 249.99,
+    "low_52w": 140.0,
+    "pct_from_high": -27.73310932437298,
+    "pct_from_low": 29.04285714285714,
+    "volume": 128293.62,
+    "amount": 2311250.984,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603893.SH",
+      "name": "瑞芯微",
+      "industry": "半导体",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 21:25:08",
+    "business": {
+      "description": "智能应用处理器 SoC 及周边配套芯片的设计、研发与销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1029
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 180.66,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260528",
+          "open": 201.91,
+          "high": 202.67,
+          "low": 188.98,
+          "close": 193.15,
+          "vol": 198167.27,
+          "amount": 3840296.996
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260529",
+          "open": 193.0,
+          "high": 195.5,
+          "low": 174.15,
+          "close": 175.67,
+          "vol": 210903.24,
+          "amount": 3835356.916
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260601",
+          "open": 178.0,
+          "high": 190.5,
+          "low": 177.9,
+          "close": 180.66,
+          "vol": 181351.56,
+          "amount": 3366973.173
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260602",
+          "open": 180.67,
+          "high": 181.7,
+          "low": 174.48,
+          "close": 175.5,
+          "vol": 118617.11,
+          "amount": 2095521.908
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260603",
+          "open": 175.0,
+          "high": 181.5,
+          "low": 174.0,
+          "close": 176.15,
+          "vol": 115281.44,
+          "amount": 2047280.808
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260604",
+          "open": 171.0,
+          "high": 179.19,
+          "low": 170.12,
+          "close": 173.31,
+          "vol": 101031.79,
+          "amount": 1761374.85
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260605",
+          "open": 171.01,
+          "high": 178.9,
+          "low": 167.0,
+          "close": 173.23,
+          "vol": 121775.0,
+          "amount": 2114005.754
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260608",
+          "open": 165.0,
+          "high": 168.0,
+          "low": 161.0,
+          "close": 163.7,
+          "vol": 124289.07,
+          "amount": 2047990.009
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260609",
+          "open": 166.81,
+          "high": 170.65,
+          "low": 164.91,
+          "close": 170.27,
+          "vol": 87111.95,
+          "amount": 1467708.432
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260610",
+          "open": 167.0,
+          "high": 169.6,
+          "low": 162.31,
+          "close": 163.59,
+          "vol": 71355.36,
+          "amount": 1179796.27
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260611",
+          "open": 162.41,
+          "high": 164.4,
+          "low": 158.18,
+          "close": 160.08,
+          "vol": 80811.55,
+          "amount": 1294007.269
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260612",
+          "open": 163.59,
+          "high": 166.16,
+          "low": 160.0,
+          "close": 160.51,
+          "vol": 83240.33,
+          "amount": 1360849.51
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260615",
+          "open": 162.68,
+          "high": 171.97,
+          "low": 160.08,
+          "close": 170.76,
+          "vol": 121115.37,
+          "amount": 2030745.539
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260616",
+          "open": 171.0,
+          "high": 176.8,
+          "low": 170.0,
+          "close": 172.05,
+          "vol": 86270.16,
+          "amount": 1496200.653
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260617",
+          "open": 170.25,
+          "high": 177.3,
+          "low": 169.89,
+          "close": 175.95,
+          "vol": 89861.97,
+          "amount": 1568125.518
+        },
+        {
+          "ts_code": "603893.SH",
+          "trade_date": "20260618",
+          "open": 175.53,
+          "high": 184.97,
+          "low": 175.0,
+          "close": 180.66,
+          "vol": 128293.62,
+          "amount": 2311250.984
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 175.67,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 173.23,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 160.51,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 180.66,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "瑞芯微",
+    "ts_code": "603893.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "AIoT智能应用处理器SoC",
+          "revenue_contribution": "约65%",
+          "characteristics": "应用于智能音箱、平板、IoT设备的主控芯片，是核心收入来源"
+        },
+        {
+          "name": "智能视觉SoC",
+          "revenue_contribution": "约20%",
+          "characteristics": "面向安防、智能家居摄像头等视觉处理芯片"
+        },
+        {
+          "name": "智能音频SoC及周边配套芯片",
+          "revenue_contribution": "约15%",
+          "characteristics": "音频Codec、功放、PMIC等辅助芯片，与主SoC配合销售"
+        }
+      ],
+      "business_model": "Fabless IC设计公司，B2B模式，向方案商、品牌厂商及ODM/OEM提供芯片及参考设计",
+      "market_rank": "国内AIoT SoC领先厂商，行业第一梯队",
+      "market_share_estimate": "~12%",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖中国大陆及海外市场，海外收入占比约30%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "异构多核SoC架构",
+          "description": "集成CPU、GPU、NPU、ISP的多核异构设计，支持高性能与低功耗",
+          "patent_count": 400
+        },
+        {
+          "name": "自研NPU IP",
+          "description": "面向端侧AI推理的自研神经网络处理器，算力达数TOPS",
+          "patent_count": 150
+        },
+        {
+          "name": "先进制程适配技术",
+          "description": "已量产6nm/8nm工艺SoC，掌握低功耗与高性能设计方法",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "采用ARM架构授权，SoC设计及部分核心IP自研，晶圆制造外包，整体自主设计能力较强",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在端侧AI SoC市场率先量产多核异构芯片，性能与功耗表现优于多数国内同类产品，接近国际一线",
+      "rnd_personnel_ratio": "~80%",
+      "rnd_positioning": "研发投入强度在A股半导体设计公司中处于第一梯队，持续高强度投入"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型方案商与品牌商（智能硬件、安防、教育等）",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "中小方案商及ODM",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "中",
+      "order_visibility": "产品迭代周期约9-12个月，在手订单及设计win可见度一般可覆盖2-3个季度",
+      "order_acquisition_mode": "直销与渠道分销结合，重点项目通过深度技术支持获取设计win",
+      "repeat_purchase_rate": "高，依托生态锁定效应，方案商切换成本较高",
+      "key_customers": [
+        "百度（智能音箱）",
+        "科大讯飞（教育平板）",
+        "小米生态链企业",
+        "海康威视（部分视觉产品）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高度依赖台积电、中芯国际等晶圆代工厂，以及日月光、长电等封测厂",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "先进制程（6nm/8nm）产能紧张时存在交期延长风险，成熟制程产能相对充足",
+      "outsourcing_ratio": "100%晶圆制造与封测外包，芯片设计完全自研",
+      "key_talent_dependence": "高端模拟/数字IC设计人才及AI算法工程师依赖度极高，核心人才流失将严重影响研发进度",
+      "ecosystem_dependence": "依赖ARM生态，但正向RISC-V扩展以降低依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "国家集成电路产业投资基金重点支持方向",
+        "享受半导体企业所得税优惠及研发费用加计扣除",
+        "曾承担国家核高基重大专项课题",
+        "被认定为'国家专精特新小巨人'企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "无直接政策打压，但美国出口管制若进一步限制ARM授权或EDA工具，可能带来间接风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "励民",
+      "pledge_ratio_estimate": "低（约5%以下）",
+      "recent_trading": "近期无大股东大幅增减持记录，零星小额减持属常规操作",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持深耕AIoT SoC赛道，战略目标达成度高，产品路线图清晰"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "依赖ARM架构，若RISC-V生态快速成熟或ARM授权受限，可能面临迭代压力"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "先进制程代工高度集中于台积电，地缘政治可能影响产能获取"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户分布广泛，单一客户依赖度低"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "芯片设计属国家重点鼓励方向，暂无显著监管收紧"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "IC设计属智力密集型，核心架构师和AI专家稀缺，存在被高薪挖角可能"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局较完善，近年无明显知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日从195.5高点回落至160附近后反弹至180.66，呈探底回升震荡格局",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日量比约1.3，温和放量上涨，短线资金参与度提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "价格经历调整后重新站上7周均线，中期趋势由弱转强，反弹有望延续",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无显性增减持公告，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格在关键支撑位止跌回升，放量站上7周均线，且无内部人套现压力，短期情绪回暖"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "端侧AI大规模落地推动AIoT芯片放量",
+        "timeline": "6-12个月",
+        "probability": "高"
+      },
+      {
+        "catalyst": "高端视觉芯片进入安防大客户供应链",
+        "timeline": "12-18个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "AIoT端侧AI SoC技术领先，产品矩阵覆盖广泛",
+        "客户生态分散健康，设计win持续积累，护城河较深"
+      ],
+      "top_risks": [
+        "先进制程代工供应链存在地缘断供隐患",
+        "端侧AI需求爆发不及预期可能导致库存积压"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "技术护城河与政策顺风构成核心安全边际，当前价格调整后放量企稳，中期趋势转强，长期受益于AI端侧化浪潮，风险可控"
+    }
+  }
+}

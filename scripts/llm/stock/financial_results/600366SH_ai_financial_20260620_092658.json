@@ -1,0 +1,240 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-20T09:26:58.581509",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "current_price": 14.91,
+  "raw_analysis_time": "2026-06-20 09:26:21",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 49.5328,
+    "pe_ttm": 39.9538,
+    "pb": 2.5787,
+    "total_mv": 163.86702801,
+    "circ_mv": 163.86702801,
+    "dv_ratio": 0.3284,
+    "dv_ttm": 0.3284,
+    "turnover_rate": 10.4264,
+    "volume_ratio": 1.35,
+    "roe": 1.8538,
+    "roe_ttm": null,
+    "latest_price": 14.91,
+    "change": 0.83,
+    "pct_chg": 5.8949,
+    "pre_close": 14.08,
+    "high_52w": 18.45,
+    "low_52w": 7.77,
+    "pct_from_high": -19.186991869918696,
+    "pct_from_low": 91.8918918918919,
+    "volume": 1145906.51,
+    "amount": 1688544.821,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 14.98,
+      "operate_profit_yi": 1.29,
+      "net_profit_yi": 1.18,
+      "net_profit_parent_yi": 1.17,
+      "basic_eps": 0.106,
+      "diluted_eps": 0.106
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-11",
+        "days_from_end": 101
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-23",
+        "days_from_end": 54
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宁波韵升",
+    "ts_code": "600366.SH",
+    "industry": "矿物制品（稀土永磁）",
+    "analysis_date": "2026-06-20",
+    "current_price": 14.91,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "当前PE(TTM)近40倍处于历史偏高区间，但ROE仅1.85%显示盈利能力尚未修复，高估值缺乏扎实业绩支撑。2026Q1利润改善信号初现，但利润质量因缺乏现金流验证存疑，建议等待中报数据验证再决策。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "稀土永磁行业受稀土价格周期及下游需求（新能源车/风电）景气度波动剧烈，自由现金流极不稳定，DCF折现假设难以可靠锚定，不适用。"
+        },
+        {
+          "method": "PEG",
+          "reason": "当前公司ROE仅1.85%处于周期底部，利润基数极低导致短暂的高增速无法反映正常化增长水平，PEG在此阶段极易产生误导性低估信号，暂不适用。"
+        }
+      ],
+      "selection_rationale": "宁波韵升属于重资产周期性矿物制品行业，资产周转受稀土价格和产能利用率影响大。行业在周期底部时PE因利润微薄而畸高（当前TTM PE 40倍），应主要参考PB（当前2.58倍）进行资产估值。同时PE可作为盈利修复后的辅助参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速8%-12%。基于2026Q1单季营收14.98亿元（年化约60亿），叠加新能源车与风电行业需求温和复苏，但稀土价格仍在低位盘整，量增价稳驱动温和增长。",
+      "net_profit_growth_assumption": "预计2026年净利润增速50%-65%。主要因为2025年全年基数极低（ROE 1.85%），2026Q1单季净利已达1.17亿，随着产能利用率回升及成本管控见效，利润将大幅修复。",
+      "forecast_net_profit": 5.2,
+      "forecast_basis": "2026Q1净利润1.17亿，假设后三季度环比持平（保守估计年化4.7亿），考虑到三四季度通常为新能源装机旺季，全年预估5.2亿。该预测基于历史Q1占全年比例（通常1/5到1/4）推算。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 39.95,
+        "industry_avg_pe": "25~35倍（中科三环、金力永磁等成熟期稀土永磁企业PE中枢）",
+        "historical_pe_range": "20~80倍（周期底部亏损或微利时PE被动虚高至100倍以上，周期高点PE回落至20倍以内）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 40倍处于历史中高位，但这是周期底部的'伪高估'。若2026年净利润修复至5.2亿，前瞻PE将降至31.5倍，回归行业中枢。静态看偏高，动态看仅算合理。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.58,
+        "pb_conclusion": "合理偏高",
+        "pb_interpretation": "当前PB 2.58倍，对应ROE仅1.85%。PB-ROE极度不匹配，说明市场给予了较高的新能源上游资产溢价。若ROE修复至8%-10%（正常年份水平），PB 2.5倍附近将得到基本面支撑。目前资产价格已部分透支复苏预期。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "不适用（原因见valuation_method_selection）。2025年基数极低，同比增速失真，无法计算有效PEG。"
+      },
+      "dcf_logic": "不适用。稀土价格与下游需求双重周期波动下，FCFF预测难度极大，折现结果不具备投资决策参考价值。",
+      "target_price_range": {
+        "low": 14.0,
+        "high": 18.5,
+        "basis": "基于预测2026年净利润5.2亿，给予主导方法PE 30~35倍（景气度回升初期合理估值），对应市值156~182亿，折合目标价14.2~16.6元；同时结合PB 2.5~3.0倍（假设净资产65亿），对应目标价14.8~17.7元。综合中性预期区间14~18.5元，当前股价14.91元接近中枢。"
+      },
+      "safety_margin": "当前价格14.91元位于目标价区间中枢附近，安全边际一般。若市场回调至13.5元以下（对应前瞻PE 28倍以内），安全边际将显著提升。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入14.98亿元，年化收入规模约60亿元。评：单季收入规模稳健，为利润修复提供基础。",
+        "net_profit": "2026Q1归母净利润1.17亿元，去年同期基数未知但推测大幅改善（2025年全年ROE仅1.85%）。评：业绩拐点信号明确。",
+        "gross_margin": "毛利率数据未提供具体值，但从营业利润1.29亿（利润率8.6%）看，毛利结构正在改善。须关注中报详细数据。",
+        "cash_flow_quality": "现金流量表数据缺失。无法验证利润现金含量，这是本次分析的重大局限。",
+        "roe_trend": "2025年ROE仅1.85%处于谷底，2026Q1单季利润年化ROE约7%，恢复趋势明显但仍低于行业优秀水平（10%-15%）。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失，无法精确计算。需关注2025年报是否有大额资产处置或政府补贴。",
+      "cash_profit_ratio": "数据缺失（缺少现金流量表）。稀土行业通常回款周期较长，隐含利润含金量不足风险，此为当前最主要的不确定性。",
+      "related_party_ratio": "数据缺失。",
+      "revenue_recognition_risk": "数据缺失（缺少预收款及应收账款明细）。无法评估收入确认的激进程度。",
+      "quality_conclusion": "存疑，需关注。因现金流量表数据缺失，无法验证核心的利润现金含量指标，一季报数据过于单薄，审计信号不明。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "业绩出现拐点迹象：2026Q1单季归母净利润1.17亿元，远超2025年全年极低的盈利水平（ROE仅1.85%），表明公司已走出经营谷底。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1归母净利润116,532,816元，大幅高于2025年预期单季均值。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发投入维持高强度：Q1研发费用超7600万，占营收比5.08%，在稀土永磁高端化（新能源车驱动电机/风电/机器人）趋势下，持续研发是维持竞争力的关键。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用76,192,290元，研发费用率5.08%。"
+      },
+      {
+        "rank": 3,
+        "signal": "行业需求下游景气支撑：新能源车渗透率持续提升及风电装机回暖，对钕铁硼永磁材料的需求构成中长期支撑。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "定性判断，需跟踪下游排产数据验证。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "盈利质量存疑：缺少现金流量表，无法确认经营现金流是否覆盖净利润。若回款恶化，当前1.17亿利润可能是纸面富贵。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "现金流数据缺失，此为分析的最大风险敞口。"
+      },
+      {
+        "rank": 2,
+        "signal": "高估值与低ROE不匹配：当前PB 2.58倍对应ROE 1.85%，静态估值严重偏贵，已透支了复苏预期。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "ROE 1.8538%，PB 2.5787。"
+      },
+      {
+        "rank": 3,
+        "signal": "换手率畸高：单日换手率10.43%，表明筹码博弈激烈，短线投机情绪浓厚，不适合稳健型投资者介入。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率10.4264%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "业绩出现拐点迹象：2026Q1归母净利润1.17亿元，大幅改善，表明公司已走出经营谷底。",
+      "most_important_bear": "盈利质量存疑：现金流量表缺失，经营现金流无法验证，当前利润含金量存在重大不确定性。",
+      "decisive_factor": "2026年中报的经营性现金流数据将是决定性因素。若现金流/净利润大于0.8，可确认利润质量扎实，估值修复逻辑成立；反之则需警惕库存积压与应收账款坏账风险。"
+    },
+    "financial_quality_score": {
+      "score": 48,
+      "dimensions": {
+        "profitability": "12/25。2026Q1营业利润率8.6%，显示盈利能力正在修复，但ROE仅1.85%仍属极低水平，距离覆盖资金成本尚有距离。",
+        "growth": "18/25。从极低基数上实现高增长，Q1营收14.98亿规模可观，若中报维持同比高增确认拐点将加分。",
+        "cash_flow": "5/25。现金流量表完全缺失，严重扣分。稀土行业账期长，现金回收是利润质量的核心验证项。",
+        "balance_sheet": "13/25。资产负债表数据缺失，无法评估负债率与商誉风险，默认中性偏保守。"
+      },
+      "earnings_quality_adjustment": "因现金流数据缺失，earnings_quality判定为'存疑'，综合扣减10分。非经常损益数据亦未披露，财务透明度不足。",
+      "conclusion": "当前财务质量处于'待验证'状态。利润表初现拐点，但缺乏负债表和现金流佐证，存在'粉饰利润'的潜在风险。建议等完整中报发布后再做纵深判断。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "数据缺失",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款周转天数",
+        "current_value": "数据缺失",
+        "threshold": "不超过120天",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "单季毛利率",
+        "current_value": "约15%-18%（估算）",
+        "threshold": ">15%",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "2026Q1业绩拐点初现但利润质量存疑，当前14.91元处于目标价中枢（14-18.5元）位置，且换手率畸高显示筹码不稳。缺少现金流量表无法证伪利润真实性的情况下，追高性价比极低。建议等待中报验证经营性现金流大幅流入且毛利率稳定后才考虑介入。",
+      "position_advice": "当前不建议开仓。若中报确认经营现金流/净利润>1，可在14元以下试探性建仓，初始仓位不超过总仓位10%。",
+      "stop_loss": "若中报显示经营现金流为负或应收账款增速远超营收增速，则逻辑破坏，应止损离场。已买入者以12.5元（破净资产支撑位）作为强制止损线。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报极有限的数据及市场公开信息，现金流与资产负债表数据缺失导致利润质量无法验证。稀土价格大幅波动、新能源车销量不达预期均可能导致业绩不及预测。当前分析结论置信度偏低，投资者需等待中报完整披露后再做决策，本报告不构成投资建议。"
+  }
+}

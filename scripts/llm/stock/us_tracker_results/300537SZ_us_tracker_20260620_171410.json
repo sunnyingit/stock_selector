@@ -1,0 +1,133 @@
+{
+  "ts_code": "300537.SZ",
+  "generated_at": "2026-06-20T17:14:10.690579",
+  "stock_name": "广信材料",
+  "industry": "染料涂料",
+  "ai_analysis": {
+    "stock_code": "300537.SZ",
+    "stock_name": "广信材料",
+    "industry": "染料涂料",
+    "sub_sector": "电子化学品/专用油墨与涂料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电子化学品（PCB油墨、消费电子涂料、汽车涂料）",
+      "us_search_scope": "美股特种化学品、工业涂料、电子线路板化学品领域，寻找以工业涂料、汽车涂料、PCB化学品为主营的公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "PPG",
+        "us_name": "PPG Industries, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "PPG是全球涂料巨头，产品涵盖汽车原厂漆、修补漆及工业涂料。广信材料汽车涂料和消费电子涂料与PPG部分业务直接竞争，PPG的财报和股价走势反映全球工业涂料需求预期，对A股形成估值情绪映射。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AXTA",
+        "us_name": "Axalta Coating Systems Ltd.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Axalta专注于汽车涂料（原厂与修补）和工业涂料，是广信材料汽车涂料业务的直接可比的纯玩家。其股价变动对A股汽车涂料方向的预期具有较强指引。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ESI",
+        "us_name": "Element Solutions Inc.",
+        "mapping_type": "产业链对标",
+        "mapping_strength": 6,
+        "relationship_detail": "Element Solutions是全球电子线路板化学品龙头，提供PCB制造所需的功能化学品。广信材料的PCB油墨与其处于同一产业链，下游为PCB制造商，ESI的业绩和股价间接反映了PCB制造环节的景气度，影响A股油墨需求的宏观预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "PPG",
+        "us_name": "PPG Industries",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "窄幅震荡，波动率较低，跟随大盘工业板块调整",
+        "underlying_driver": "市场对全球制造业PMI放缓及汽车产量增速的担忧",
+        "transmission_path": "PPG股价走弱反映全球汽车和工业涂料需求悲观情绪，可能通过压制国内机构对涂料板块的估值偏好传导至广信材料，但因内销占比高，实际订单影响有限",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "PPG小幅下跌对A股情绪冲击有限，且广信材料目前营收体量小，成长性主要依赖国产替代和电子化学品突破，与全球宏观需求关联度低"
+      },
+      {
+        "us_code": "AXTA",
+        "us_name": "Axalta Coating Systems",
+        "recent_3d_change_pct": -1.5,
+        "recent_3d_volatility": "震荡下跌，跌幅略高于PPG，反映汽车终端需求担忧",
+        "underlying_driver": "北美汽车经销商库存上升引发补库放缓忧虑，对汽车涂料公司形成压力",
+        "transmission_path": "AXTA作为纯汽车涂料标的，其走弱会抑制A股市场对汽车涂料业务的乐观情绪。但广信材料汽车涂料客户以国内自主品牌为主，受北美市场直接影响极小，主要保持情绪映射",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "AXTA跌幅稍大，对汽车涂料细分板块情绪有短暂压制，但由于广信材料正处于客户拓展和产品升级阶段，内生增长可对冲情绪扰动"
+      },
+      {
+        "us_code": "ESI",
+        "us_name": "Element Solutions",
+        "recent_3d_change_pct": -0.2,
+        "recent_3d_volatility": "横盘整理，波动极小",
+        "underlying_driver": "电子化学品需求稳定，PCB制造端无明显利空",
+        "transmission_path": "ESI平稳走势表明PCB产业链景气度未恶化，对广信材料PCB油墨业务的预期形成中性偏稳的背景，不构成拖累也不带来额外刺激",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "中性影响，PCB油墨业务基本面稳定"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.5,
+      "confidence": "中",
+      "key_driver_us": "AXTA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1净利润同比增长749.73%，显示公司经营大幅改善，且营收开始恢复增长；产品线向高附加值电子化学品和汽车涂料延伸，自身成长逻辑独立于美股涂料需求周期",
+      "offsetting_factor": "公司业绩拐点明确，内资主导创业板小盘股定价，国内政策对新能源车和消费电子支持力度大，可对冲美股短期悲观情绪"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AXTA",
+        "event": "Axalta Q2业绩预告或美国汽车月度销量数据",
+        "expected_date": "2026-07-xx",
+        "potential_impact": "若美国汽车销量超预期，AXTA强反弹可能带动A股汽车涂料概念情绪修复；若低于预期，负面冲击有限",
+        "action_signal": "关注AXTA财报前走势，若提前走强可视为A股情绪催化"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美股整体进入回调，涂料股PPG、AXTA大幅下跌可能拖累创业板小盘股情绪",
+        "trigger_level": "AXTA三日累计跌幅超过-5%且PPG跌破前低支撑",
+        "suggested_action": "若AXTA单日跌幅>3%并放量，广信材料可考虑减仓1/3，守住利润"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "原油/钛白粉等涂料原料价格持续上行压缩毛利率",
+        "trigger_level": "布伦特原油突破90美元/桶并持续上行",
+        "suggested_action": "若成本压力显现，需评估公司转嫁能力，如不及预期则减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股涂料板块近期偏弱，但广信材料一季度净利润暴增749.73%，基本面出现反转信号，内生增长远强于外部情绪扰动。小盘成长股定价权在内资，美股影响有限，可积极布局。",
+      "entry_signal": "若股价因美股拖累出现缩量回调至20日均线附近，是不错的中线介入点",
+      "exit_signal": "若公司发布业绩变脸公告或美股AXTA连续放量下跌破位，且A股同步放量跌破支撑则离场",
+      "key_watch_level": "20日均线及前低平台支撑位"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "公司经营大幅向好，美股涂料走弱仅是短期情绪扰动，不影响中期国产替代和产品升级逻辑，当前是业绩驱动型配置窗口",
+      "position_advice": "中等仓位基础上可加至重仓，但需留足资金应对黑天鹅事件",
+      "stop_loss_signal": "若股价跌破20日均线且美股AXTA单日跌幅超过3%，则执行止损",
+      "take_profit_signal": "若股价短期快速上涨30%以上或出现放量滞涨，结合美股AXTA转强力度减弱，可分批止盈"
+    }
+  }
+}

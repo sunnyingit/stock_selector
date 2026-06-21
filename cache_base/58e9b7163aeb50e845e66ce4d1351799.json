@@ -1,0 +1,263 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "600601.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260529",
+        "open": 13.11,
+        "high": 14.26,
+        "low": 13.1,
+        "close": 13.43,
+        "vol": 4866250.22,
+        "amount": 6673928.903
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260601",
+        "open": 13.25,
+        "high": 13.45,
+        "low": 12.29,
+        "close": 12.43,
+        "vol": 3506024.33,
+        "amount": 4448936.346
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260602",
+        "open": 12.5,
+        "high": 12.97,
+        "low": 12.05,
+        "close": 12.67,
+        "vol": 2675987.53,
+        "amount": 3365850.473
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260603",
+        "open": 12.66,
+        "high": 12.94,
+        "low": 12.17,
+        "close": 12.36,
+        "vol": 2471079.73,
+        "amount": 3118107.121
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260604",
+        "open": 12.13,
+        "high": 12.91,
+        "low": 12.04,
+        "close": 12.62,
+        "vol": 2353332.5,
+        "amount": 2923418.38
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260605",
+        "open": 12.5,
+        "high": 12.92,
+        "low": 12.2,
+        "close": 12.42,
+        "vol": 2097238.4,
+        "amount": 2631007.626
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260608",
+        "open": 11.68,
+        "high": 12.49,
+        "low": 11.52,
+        "close": 12.05,
+        "vol": 2109326.45,
+        "amount": 2536232.764
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260609",
+        "open": 12.27,
+        "high": 12.61,
+        "low": 12.07,
+        "close": 12.38,
+        "vol": 1714877.36,
+        "amount": 2120937.745
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260610",
+        "open": 12.22,
+        "high": 12.38,
+        "low": 11.67,
+        "close": 11.89,
+        "vol": 1677196.84,
+        "amount": 2010753.121
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260611",
+        "open": 11.8,
+        "high": 11.95,
+        "low": 11.52,
+        "close": 11.72,
+        "vol": 1464319.13,
+        "amount": 1713835.597
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260612",
+        "open": 11.96,
+        "high": 12.89,
+        "low": 11.88,
+        "close": 12.89,
+        "vol": 3701537.95,
+        "amount": 4651577.345
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260615",
+        "open": 12.9,
+        "high": 13.46,
+        "low": 12.65,
+        "close": 13.45,
+        "vol": 3405429.36,
+        "amount": 4495580.52
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260616",
+        "open": 13.45,
+        "high": 14.42,
+        "low": 13.28,
+        "close": 14.1,
+        "vol": 3358066.8,
+        "amount": 4675004.377
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260617",
+        "open": 13.82,
+        "high": 15.07,
+        "low": 13.82,
+        "close": 14.35,
+        "vol": 3821602.79,
+        "amount": 5514501.128
+      },
+      {
+        "ts_code": "600601.SH",
+        "trade_date": "20260618",
+        "open": 14.41,
+        "high": 14.61,
+        "low": 14.2,
+        "close": 14.4,
+        "vol": 2506992.54,
+        "amount": 3608218.701
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 14.4
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 13.43,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 12.42,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 12.89,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 14.4,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260618",
+        "holder_name": "方正信息产业有限责任公司",
+        "in_de": "DE",
+        "change_vol": 39107669.0,
+        "change_ratio": 0.9378
+      },
+      {
+        "ann_date": "20260527",
+        "holder_name": "方正信息产业有限责任公司",
+        "in_de": "DE",
+        "change_vol": 39607000.0,
+        "change_ratio": 0.9497
+      },
+      {
+        "ann_date": "20260508",
+        "holder_name": "方正信息产业有限责任公司",
+        "in_de": "DE",
+        "change_vol": 47716461.0,
+        "change_ratio": 1.1442
+      },
+      {
+        "ann_date": "20260508",
+        "holder_name": "方正信息产业有限责任公司",
+        "in_de": "DE",
+        "change_vol": 47716461.0,
+        "change_ratio": 1.1442
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "方正科技集团股份有限公司",
+      "main_business": "生产和销售PCB产品，互联网接入服务，IT系统集成及解决方案。",
+      "business_scope": "电子计算机及配件、软件，非危险品化工产品，办公设备及消耗材料，电子仪器，建筑、装潢材料，百货，五金交电，包装材料；经营各类商品和技术的进出口，但国家限定公司经营或禁止进出口的商品及技术除外，税控收款机（涉及许可经营的凭许可证经营）。",
+      "introduction": "方正科技集团股份有限公司是上海证券交易所上市公司( 600601.SH)，前身系上海延中实业有限公司，后经批准改制为上海延中实业股份有限公司，是新中国第一批股份制上市公司。      公司专业从事PCB产品的设计研发、生产和制造全流程，并为客户提供QTA和NPI服务。产品主要包括高密度互连板、多层板（2-56层）、软硬结合板和其它个性化定制PCB等。广泛应用于移动智能终端.5G无线通讯基站、数据中心，光模块、工业控制、医疗、智能车载产品和可穿戴消费电了等多个领域。",
+      "employees": 6615
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 09:28:18"
+  }
+}

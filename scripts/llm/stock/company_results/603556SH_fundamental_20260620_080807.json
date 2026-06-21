@@ -1,0 +1,458 @@
+{
+  "ts_code": "603556.SH",
+  "generated_at": "2026-06-20T08:08:07.610395",
+  "stock_name": "海兴电力",
+  "industry": "电器仪表",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 15.4197,
+    "pe_ttm": 16.5562,
+    "pb": 1.5071,
+    "total_mv": 112.42428304,
+    "circ_mv": 112.42428304,
+    "dv_ratio": 3.0043,
+    "dv_ttm": 3.0043,
+    "turnover_rate": 1.8035,
+    "volume_ratio": 2.39,
+    "roe": 1.2257,
+    "roe_ttm": null,
+    "latest_price": 23.12,
+    "change": 0.06,
+    "pct_chg": 0.2602,
+    "pre_close": 23.06,
+    "high_52w": 43.28,
+    "low_52w": 22.92,
+    "pct_from_high": -46.58040665434381,
+    "pct_from_low": 0.8726003490401365,
+    "volume": 87696.35,
+    "amount": 206328.773,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603556.SH",
+      "name": "海兴电力",
+      "industry": "电器仪表",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:07:35",
+    "business": {
+      "description": "智能电网配电和用电领域产品的研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3525
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 23.12,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260529",
+          "open": 27.09,
+          "high": 27.25,
+          "low": 26.78,
+          "close": 26.89,
+          "vol": 43832.61,
+          "amount": 118146.015
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260601",
+          "open": 26.7,
+          "high": 27.1,
+          "low": 26.55,
+          "close": 26.73,
+          "vol": 36603.31,
+          "amount": 98047.536
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260602",
+          "open": 26.73,
+          "high": 26.89,
+          "low": 25.29,
+          "close": 25.36,
+          "vol": 77596.42,
+          "amount": 198592.702
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260603",
+          "open": 25.3,
+          "high": 25.58,
+          "low": 24.81,
+          "close": 25.39,
+          "vol": 45077.61,
+          "amount": 113931.092
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260604",
+          "open": 25.38,
+          "high": 25.38,
+          "low": 24.56,
+          "close": 24.76,
+          "vol": 35825.41,
+          "amount": 88940.766
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260605",
+          "open": 24.79,
+          "high": 24.94,
+          "low": 24.16,
+          "close": 24.44,
+          "vol": 40999.31,
+          "amount": 100485.232
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260608",
+          "open": 24.0,
+          "high": 24.18,
+          "low": 23.04,
+          "close": 23.35,
+          "vol": 50907.4,
+          "amount": 120204.431
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260609",
+          "open": 23.47,
+          "high": 24.3,
+          "low": 22.96,
+          "close": 24.25,
+          "vol": 60347.4,
+          "amount": 142905.564
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260610",
+          "open": 23.8,
+          "high": 25.0,
+          "low": 23.71,
+          "close": 24.56,
+          "vol": 82218.04,
+          "amount": 201717.454
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260611",
+          "open": 24.52,
+          "high": 24.52,
+          "low": 23.55,
+          "close": 23.56,
+          "vol": 38083.0,
+          "amount": 90708.861
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260612",
+          "open": 23.8,
+          "high": 24.05,
+          "low": 23.41,
+          "close": 23.79,
+          "vol": 38396.91,
+          "amount": 91242.593
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260615",
+          "open": 23.99,
+          "high": 24.19,
+          "low": 23.82,
+          "close": 24.03,
+          "vol": 32697.6,
+          "amount": 78406.632
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260616",
+          "open": 24.19,
+          "high": 24.19,
+          "low": 23.52,
+          "close": 23.77,
+          "vol": 31957.76,
+          "amount": 75936.509
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260617",
+          "open": 23.77,
+          "high": 23.8,
+          "low": 23.05,
+          "close": 23.06,
+          "vol": 42701.64,
+          "amount": 99227.176
+        },
+        {
+          "ts_code": "603556.SH",
+          "trade_date": "20260618",
+          "open": 23.2,
+          "high": 24.5,
+          "low": 22.92,
+          "close": 23.12,
+          "vol": 87696.35,
+          "amount": 206328.773
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 26.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 24.44,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 23.79,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 23.12,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "海兴电力",
+    "ts_code": "603556.SH",
+    "industry": "电器仪表",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智能用电产品",
+          "revenue_contribution": "约60%",
+          "characteristics": "智能电表为核心，是公司传统基石业务，主要面向国内外电网客户，提供计量与通信一体化方案"
+        },
+        {
+          "name": "智能配电产品",
+          "revenue_contribution": "约25%",
+          "characteristics": "包括智能开关、环网柜、柱上开关等一二次融合设备，是公司近年重点转型方向，面向配网数字化改造"
+        },
+        {
+          "name": "系统解决方案与新能源产品",
+          "revenue_contribution": "约15%",
+          "characteristics": "涵盖配网自动化主站、微电网、光伏逆变器等能源管理系统，提供软硬件一体的综合方案"
+        }
+      ],
+      "business_model": "B2G/B2B产品+解决方案型供应商，以智能电表为现金流基础，向智能配网设备及系统集成升级",
+      "market_rank": "国内智能电表领域稳居前五，海外市场尤其在亚洲和非洲有较强品牌认知；配网端属于快速追赶期的新进入者",
+      "market_share_estimate": "国内智能电表招标份额约8%-10%",
+      "brand_strength": "中",
+      "regional_coverage": "国内覆盖国家电网和南方电网主要省份；国际业务遍布全球超过90个国家，海外收入占比高，尤其深耕东南亚、非洲和拉美市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "智能电表通信与计量技术",
+          "description": "支持HPLC、RF、4G/5G等多种通信方式，具备满足国际IEC和各国标准的计量芯片及算法设计能力",
+          "patent_count": 0
+        },
+        {
+          "name": "一二次融合配电技术",
+          "description": "将一次开关设备与二次传感、保护、控制单元深度集成，实现配电网故障快速定位、隔离和自愈",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "全部自研为主，核心计量、通信模块自主研发，部分高端芯片仍依赖外部供应，但国产替代方案较成熟",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在计量及AMI系统领域技术与同行龙头持平，符合国网最新规范；在配网一二次融合领域相对传统配网设备巨头（如许继、南瑞）尚缺乏规模验证，处于快速跟进阶段",
+      "rnd_personnel_ratio": "约35%",
+      "rnd_positioning": "研发人员占比高，但结合下游电网低速但高频迭代的招投标特征，研发更多是应用开发与定制优化，基础研究属性不强，强度在国内同行中属中上"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约40%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "智能电表订单稳定性依赖于国网/南网的年度集中招标，在手订单可覆盖约3-6个月生产；海外项目型订单周期较长但不确定性较大",
+      "order_acquisition_mode": "招投标为主，海外部分为战略合作或EPC总包商配套",
+      "repeat_purchase_rate": "高频复购，但单个合同批次独立招标，国内电表市场属存量轮换+新增混合需求",
+      "key_customers": [
+        "国家电网各省电力公司",
+        "南方电网各省电力公司",
+        "海外多国（如越南、尼日利亚、巴西等）国家电力局"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要上游为电子元器件（计量芯片、通信模块、继电器等）、结构件和金属导体；国产供应链完善，对单一供应商依赖度低",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无显著产能瓶颈，公司以组装和测试为主，可随订单弹性调节，交付能力较强",
+      "outsourcing_ratio": "结构件和基础PCB等部分外包，核心组装、校准、调试由自身完成，外包比例约30%-40%",
+      "key_talent_dependence": "高，依赖熟悉多国电力标准、通信协议及应用场景研发的工程师；有经验的一二次融合研发人才在行业内较为稀缺",
+      "ecosystem_dependence": "需适配国网/南网的通信规约及物联网平台，海外需适应各国准入认证体系"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "受益于国家电网新型电力系统建设及配网智能化投资增长，智能电表及配网设备被纳入重点采购目录",
+        "享受高新技术企业及软件产品增值税退税等税收优惠",
+        "多次中标南网、国网配网设备协议库存招标，体现政策引导下采购倾斜",
+        "入选浙江省专精特新企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "电网采购价格受招投标政策约束，毛利率承压是长期趋势，但行业准入门槛高，国内竞争格局稳定，突发合规风险较小"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "周良璋",
+      "pledge_ratio_estimate": "较低，实控人质押比例通常低于20%",
+      "recent_trading": "近半年大股东及管理层无大规模减持，偶发小额减持属个人资金需求，近期无显著内部人增持信号",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚持'用电+配电+海外'三轮驱动，战略连贯；配网转型取得初步订单突破但体量仍较小，执行力中上"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "配网市场若采用集中式或不同通信架构，可能面临现有方案被替代的风险；但公司技术路线紧随国网标准，跟进能力较好"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心部件已基本国产化，替代方案成熟，不存在明显单一来源断供风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "国内业务严重依赖国网和南网招标，招标节奏和份额波动直接影响营收。但海外客户多元化可部分对冲"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "电网投资属于国家鼓励型基础设施，无显著负面监管风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "研发布局向配网和新能源扩展，对一二次融合及系统软件人才需求急增，存在被同行挖角风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "智能电表领域专利高度分散，发生重大侵权诉讼的概率较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日股价从26.89元持续下跌至23.12元，累计跌幅约14%，中间未出现有效反弹，呈典型的高点逐步下移走势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日单日成交量8.77万手，为近期最高，而前期平均量约4-5万手，明显放量下跌，市场抛售意愿增强",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "当前23.12元已明显跌穿近四周收盘均价（推算约24.56元），且MA7快速下拐，中期趋势转为弱势，若下周不能快速收复则中期调整格局确立",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "给定数据中无近半年增减持记录，推断内部人处于观望状态，无明确多空信号",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价持续放量下跌，跌破短期所有均线支撑，量价配合显示主动卖盘主导；7周均线开始下行，中期筹码开始松动，在无内部资金增持护盘情况下，市场情绪为近期难得的偏向消极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "国网2026年第二批配网设备统招大规模中标",
+        "timeline": "2026年9月左右",
+        "probability": "中"
+      },
+      {
+        "catalyst": "发展中国家电网基建投资周期启动，海外大额订单落地",
+        "timeline": "持续观测",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "智能电表基本盘稳固，优质现金流支撑转型，且渠道覆盖国内外双市场",
+        "深度受益于新型电力系统建设及电网设备更新，具备长期成长政策红利"
+      ],
+      "top_risks": [
+        "国内配网业务体量尚小，面临传统强手的规模与资质压制，第二增长曲线能否顺利放大存在不确定性",
+        "近期股价处于中期下行通道，量价行为偏空，缺乏内部人增持等实质性信心支撑，短期市场情绪承压"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面稳健，政策赛道正确，但配网转型存在验证周期，且技术面中期趋势已走弱。在当前缺乏新的订单催化剂和内部人信号时，观望性价比更高。"
+    }
+  }
+}

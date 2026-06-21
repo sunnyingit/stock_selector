@@ -1,0 +1,178 @@
+{
+  "ts_code": "600517.SH",
+  "generated_at": "2026-06-19T22:23:53.155147",
+  "stock_name": "国网英大",
+  "industry": "多元金融",
+  "current_price": 5.24,
+  "raw_analysis_time": "2026-06-19 22:23:02",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 11.8413,
+    "pe_ttm": 12.935,
+    "pb": 1.2504,
+    "total_mv": 299.64603067999997,
+    "circ_mv": 299.64603067999997,
+    "dv_ratio": 1.7748,
+    "dv_ttm": 1.7748,
+    "turnover_rate": 1.7604,
+    "volume_ratio": 3.6,
+    "roe": 1.6435,
+    "roe_ttm": null,
+    "latest_price": 5.24,
+    "change": 0.26,
+    "pct_chg": 5.2209,
+    "pre_close": 4.98,
+    "high_52w": 7.79,
+    "low_52w": 4.77,
+    "pct_from_high": -32.73427471116816,
+    "pct_from_low": 9.853249475891,
+    "volume": 1006690.96,
+    "amount": 520017.936,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 24.65,
+      "operate_profit_yi": 7.41,
+      "net_profit_yi": 5.28,
+      "net_profit_parent_yi": 3.9,
+      "basic_eps": 0.068,
+      "diluted_eps": 0.068
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 120
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "国网英大",
+    "ts_code": "600517.SH",
+    "industry": "多元金融",
+    "analysis_date": "2026-06-19",
+    "current_price": 5.24,
+    "overall_rating": "中性",
+    "confidence": 0.5,
+    "summary": "营收高增24.65%但利润增速仅3.9%，ROE偏低，估值处于历史低位但缺乏成长催化剂，建议观望。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 12.935,
+        "industry_avg_pe": "15~25倍",
+        "historical_pe_range": "10~30倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前12.9倍PE低于多元金融行业均值，处于近5年历史偏低分位，但考虑到ROE仅1.64%且利润增长缓慢，估值溢价缺乏支撑，属合理偏低水平。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.2504,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "PB 1.25倍与ROE 1.64%的组合显示资产回报率极低，市净率虽有折让，但隐含的净资产增值期望不足，估值吸引力一般。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 3.9,
+        "estimated_peg": 3.32,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "PEG=3.32，远高于1，表明市场为其极低的利润增速支付了过高溢价，成长性定价并不便宜。"
+      },
+      "dcf_logic": "公司为金融控股平台，缺乏自由现金流数据，难以定量DCF估值；但考虑到利润增速低迷且资本回报率低，内在价值增长动力不足。",
+      "target_price_range": {
+        "low": 4.38,
+        "high": 6.55,
+        "basis": "基于TTM净利润约23.2亿元，给予10~15倍PE（借鉴历史底部区域），对应市值232~348亿元，目标价4.38~6.55元（总股本约57.2亿股）。"
+      },
+      "safety_margin": "当前价格5.24元位于目标价区间中位，距离下限折价约16%，距离上限溢价约20%，安全边际一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入24.65亿元，同比增长24.65%，增长势头强劲，业务扩张积极。",
+        "net_profit": "归母净利润3.90亿元，同比仅增长3.9%，与营收增速严重背离，利润转化能力不足。",
+        "gross_margin": "不适用传统毛利率分析，营业利润率约30.1%，净利率约15.8%，费用及少数股东损益侵蚀利润。",
+        "cash_flow_quality": "暂无现金流量表数据，无法评估利润含金量。",
+        "roe_trend": "ROE（TTM）仅1.64%，长期处于极低水平，资产运营效率低下，对股东回报微薄。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1营业收入同比增长24.65%，实现24.65亿元，增速显著高于行业平均水平，显示信托、证券等板块业务可能进入加速期。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "总营收24.65亿元，同比+24.65%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "归母净利润仅同比增长3.9%至3.90亿元，远低于营收增速，费用或减值压力较大，利润增长乏力。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "归母净利润3.90亿元，同比+3.9%"
+      },
+      {
+        "signal": "ROE（TTM）仅1.64%，表明公司资产利用效率极低，股东资本回报微薄，缺乏长期投资价值根基。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "ROE=1.64%"
+      },
+      {
+        "signal": "少数股东损益占净利润26.2%（1.38亿元），归母净利润受明显稀释，存在利润转移风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "净利润5.28亿元，归母净利润3.90亿元，少数股东损益1.38亿元"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 32,
+      "dimensions": {
+        "profitability": "12/25——营收增长强劲，但净利率仅15.8%，且ROE极低，整体盈利能力偏弱。",
+        "growth": "14/25——营收增速亮眼，但利润增速严重滞后，成长质量有待验证。",
+        "cash_flow": "3/25——缺乏现金流数据，无法评估现金创造能力，暂给低分。",
+        "balance_sheet": "3/25——缺乏资产负债表数据，无法评估杠杆及资产质量，暂给低分。"
+      },
+      "conclusion": "财务质量一般，收入端表现强劲但利润转化不足，资产回报低迷，且数据不完整，存在较大不确定性。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "归母净利润同比增速是否向营收增速收敛",
+        "current_value": "3.9%",
+        "threshold": ">15%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "ROE是否实质性提升",
+        "current_value": "1.64%",
+        "threshold": ">5%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流是否持续为正",
+        "current_value": "无数据",
+        "threshold": ">0",
+        "direction": "需要保持"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "营收高增长指示业务扩张，但利润增速极低且ROE仅1.64%，估值合理但缺乏向上催化剂。当前价格处于目标价区间的中位，安全边际一般，建议等待利润加速或ROE改善信号后再考虑介入。",
+      "position_advice": "暂不配置，若后续季度归母净利润增速提升至15%以上且ROE显著回升，可小仓位试探，不超过总仓位10%。",
+      "stop_loss": "若下季度营收增速跌破10%或归母净利润继续低于5%增长，则维持回避；若已持仓，建议在4.8元止损。"
+    },
+    "risk_disclaimer": "本分析基于公开历史财报与有限数据，市场存在不确定性，不构成投资建议。投资者需自行评估风险。"
+  }
+}

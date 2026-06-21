@@ -1,0 +1,459 @@
+{
+  "ts_code": "603868.SH",
+  "generated_at": "2026-06-20T07:30:58.454297",
+  "stock_name": "飞科电器",
+  "industry": "家用电器",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 29.2961,
+    "pe_ttm": 28.8658,
+    "pb": 4.2677,
+    "total_mv": 150.02064,
+    "circ_mv": 150.02064,
+    "dv_ratio": 1.4518,
+    "dv_ttm": 1.4518,
+    "turnover_rate": 0.8847,
+    "volume_ratio": 1.64,
+    "roe": 5.5125,
+    "roe_ttm": null,
+    "latest_price": 34.44,
+    "change": 1.94,
+    "pct_chg": 5.9692,
+    "pre_close": 32.5,
+    "high_52w": 45.0,
+    "low_52w": 31.05,
+    "pct_from_high": -23.466666666666672,
+    "pct_from_low": 10.917874396135256,
+    "volume": 38536.69,
+    "amount": 130405.504,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603868.SH",
+      "name": "飞科电器",
+      "industry": "家用电器",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 07:30:26",
+    "business": {
+      "description": "个人护理电器产品的研发、生产和销售,以电动剃须刀和电吹风为主要产品",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3794
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 34.44,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260529",
+          "open": 37.9,
+          "high": 37.9,
+          "low": 37.0,
+          "close": 37.28,
+          "vol": 16007.73,
+          "amount": 59705.447
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260601",
+          "open": 37.28,
+          "high": 38.99,
+          "low": 37.01,
+          "close": 38.48,
+          "vol": 34451.01,
+          "amount": 132038.727
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260602",
+          "open": 38.57,
+          "high": 38.99,
+          "low": 37.95,
+          "close": 38.46,
+          "vol": 25852.0,
+          "amount": 99724.658
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260603",
+          "open": 38.34,
+          "high": 38.34,
+          "low": 36.1,
+          "close": 36.24,
+          "vol": 35552.46,
+          "amount": 131696.425
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260604",
+          "open": 36.0,
+          "high": 38.0,
+          "low": 33.59,
+          "close": 34.03,
+          "vol": 52031.73,
+          "amount": 185538.159
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260605",
+          "open": 34.26,
+          "high": 34.64,
+          "low": 33.5,
+          "close": 33.71,
+          "vol": 22650.0,
+          "amount": 77168.292
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260608",
+          "open": 32.91,
+          "high": 34.49,
+          "low": 32.5,
+          "close": 33.48,
+          "vol": 21613.93,
+          "amount": 72956.925
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260609",
+          "open": 33.78,
+          "high": 33.85,
+          "low": 32.83,
+          "close": 33.45,
+          "vol": 17770.83,
+          "amount": 59053.741
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260610",
+          "open": 33.19,
+          "high": 34.12,
+          "low": 32.56,
+          "close": 34.0,
+          "vol": 24402.83,
+          "amount": 81919.529
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260611",
+          "open": 34.0,
+          "high": 34.63,
+          "low": 33.79,
+          "close": 34.09,
+          "vol": 18129.0,
+          "amount": 61901.264
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260612",
+          "open": 34.57,
+          "high": 34.57,
+          "low": 33.72,
+          "close": 33.9,
+          "vol": 14072.13,
+          "amount": 47792.307
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260615",
+          "open": 33.9,
+          "high": 35.43,
+          "low": 33.9,
+          "close": 34.48,
+          "vol": 32028.14,
+          "amount": 111140.142
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260616",
+          "open": 34.47,
+          "high": 34.75,
+          "low": 32.2,
+          "close": 32.82,
+          "vol": 31770.9,
+          "amount": 105218.92
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260617",
+          "open": 32.82,
+          "high": 33.46,
+          "low": 32.18,
+          "close": 32.5,
+          "vol": 21398.52,
+          "amount": 69923.317
+        },
+        {
+          "ts_code": "603868.SH",
+          "trade_date": "20260618",
+          "open": 32.5,
+          "high": 34.72,
+          "low": 32.22,
+          "close": 34.44,
+          "vol": 38536.69,
+          "amount": 130405.504
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 37.28,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 33.71,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 33.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 34.44,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "飞科电器",
+    "ts_code": "603868.SH",
+    "industry": "家用电器",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "电动剃须刀",
+          "revenue_contribution": "约60%-65%",
+          "characteristics": "核心现金牛产品，国内市场份额领先，品牌认知度高，以高性价比和广泛渠道覆盖著称"
+        },
+        {
+          "name": "电吹风",
+          "revenue_contribution": "约15%-20%",
+          "characteristics": "第二大品类，同样是构建个人护理电器品牌矩阵的重要部分，与剃须刀渠道高度协同"
+        },
+        {
+          "name": "其他个护电器（鼻毛器、理发器等）",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "品类扩张的主要方向，包括电动牙刷、美容仪等，旨在提升客单价和品牌形象，但市场竞争激烈"
+        }
+      ],
+      "business_model": "B2C品牌消费电子制造商，通过经销和线上直营销售自主品牌产品，属于产品型+品牌驱动模式",
+      "market_rank": "国内电动剃须刀市场双寡头之一",
+      "market_share_estimate": "国内电动剃须刀在线下及整体市场份额约20%-25%，线上略低；在国产飞科与飞利浦双强格局中居于显著地位",
+      "brand_strength": "强",
+      "regional_coverage": "全国性覆盖，线下下沉极深（从一线城市到县乡级市场），线上覆盖所有主流电商平台"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "浮动剃须系统与刀网设计",
+          "description": "多方向浮动刀头技术、双环极速刀网等，旨在提升剃须顺滑度和洁净度，在中等价位产品上具备竞争力",
+          "patent_count": 120
+        },
+        {
+          "name": "马达与电池技术",
+          "description": "长续航、快充技术，以及适应多场景（干湿双剃）的密封防水马达",
+          "patent_count": 80
+        },
+        {
+          "name": "工业设计与模具开发",
+          "description": "大量外观专利和结构专利，形成快消品式的多SKU推新能力，快速响应消费审美趋势",
+          "patent_count": 200
+        }
+      ],
+      "tech_independence": "核心部件如刀头刀网、马达等实现自研自产，但部分高端原材料（如特种钢材、高性能电池电芯）依赖外部采购",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在中低端市场技术成熟且自给率高，但在高端市场（如旋转式剃须刀顶级系列）与飞利浦存在技术代差，整体处于行业平均偏上水平",
+      "rnd_personnel_ratio": "约6%-7%",
+      "rnd_positioning": "研发投入主要集中于应用型创新和快速迭代，以巩固性价比优势，相比其营收规模，研发强度适中，侧重于市场化创新效率"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "个人消费者（B2C）",
+          "proportion_estimate": "99%以上"
+        }
+      ],
+      "customer_concentration": "极度分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "个人护理电器属于快速消费品化的小家电，无大额长期订单，订单可见度建立在稳定的终端动销、消费者复购和渠道补货节奏上",
+      "order_acquisition_mode": "渠道分销（经销为主，直营为辅）",
+      "repeat_purchase_rate": "刀头等耗材复购率较高，主机产品属于有一定使用周期的更新换代消费",
+      "key_customers": [
+        "各大线上电商平台消费者",
+        "线下各级经销商（极度分散）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购塑胶原料、五金件、包装材料及电子元器件，供应链极为成熟，国内完全配套。对单一供应商依赖度低，议价能力较强",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无明显产能瓶颈。公司采用‘自产+外协’结合模式，核心部件自产，总装及部分非核心工序外包，产能弹性较大",
+      "outsourcing_ratio": "约40%-50%的组装环节依赖外协工厂，核心技术由自有工厂掌握",
+      "key_talent_dependence": "对核心研发及工业设计人才有中等程度依赖，以支撑高频的SKU迭代。成熟的生产工艺管理人员也较为关键",
+      "ecosystem_dependence": "高度依赖线上电商平台（阿里、京东、抖音等）的流量与渠道规则，线下则依赖数以千计经销商的稳定性"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "数字经济",
+        "国内消费促进"
+      ],
+      "policy_support_signals": [
+        "受益于国家鼓励内需消费和家电下乡更新换代的政策导向，但直接专项补贴较少",
+        "作为行业龙头，能享受部分地方政府的稳岗和税收优惠",
+        "符合数字经济和制造业升级方向，但未被明确列入国家级的专精特新或国产替代核心名单"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "行业监管成熟，主要为常规的电器安全认证（3C）、电磁兼容等通用要求，无特殊性、颠覆性监管风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "李丐腾",
+      "pledge_ratio_estimate": "极低（约5%以内）",
+      "recent_trading": "近半年无显著增减持记录，实控人持股稳定",
+      "governance_violations": [
+        "暂无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "过往战略以深耕剃须刀品类并向多品类个护电器扩张为主，战略方向清晰且持续，执行层面展现出了较强的渠道渗透和成本控制能力"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "技术路线成熟，不存在被颠覆风险，但面临产品高端化突破的挑战，难以触及飞利浦占据的超高端市场"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游原材料和零部件国内供应充足，公司议价权强，断供风险极小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "面向海量个人消费者，客户极为分散，单一客户影响可忽略不计"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "所属行业标准化、市场化程度高，政策环境稳定"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "工业设计和渠道营销人才是核心，若被竞争对手挖角，可能短期影响新品推广节奏"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局完善，以防御性为主，行业整体知识产权环境相对良好，无重大纠纷迹象"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大ESG负面事件记录"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日股价从37.28元附近一路下跌至34.44元，期间出现连续放量下挫，当前处于短期下降通道",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "自6月1日起，成交量持续处于高位，特别是下跌过程中伴随放量（如6月4日单日成交额逾1.85亿），恐慌性或获利了结抛售迹象明显",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "根据周线数据推算，价格自6月初跌穿7周均线后持续运行于其下方，中期趋势转弱，均线构成反压",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露重要股东增减持行为，表明内部人在当前价位未表现出一致性的看多或套现意愿，处于观望状态",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "短期价格下跌趋势明确，量价关系上‘价跌量增’，抛压较重；中期价格失守7周均线，技术形态走坏；内部人无增持托底信号，综合筹码及技术面偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "高端化新品成功上市（如更高性能的剃须刀或美容仪）并迅速起量",
+        "timeline": "未来1-2年内",
+        "probability": "中"
+      },
+      {
+        "catalyst": "线上新渠道（如抖音、快手）销售放量，驱动新一轮增长",
+        "timeline": "持续进行中",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "极为稳固的细分市场龙头品牌地位和遍布全国的立体化渠道（护城河宽阔）",
+        "供应链高度自主可控且规模效应显著，具备强大的性价比壁垒"
+      ],
+      "top_risks": [
+        "产品结构相对单一，电动剃须刀占比过高，面临增长天花板和品类周期风险",
+        "品牌高端化升级承压，持续受到飞利浦及互联网新兴品牌的两端挤压"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面（品牌、渠道、供应链）极为扎实，属于稳健的现金牛型企业，非财务健康度风险极低。但当前股价技术面走弱，在中长期增长面临品类天花板的背景下，市场短期内缺乏明显的向上催化剂，需待估值消化或出现新的增长故事"
+    }
+  }
+}

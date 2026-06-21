@@ -1,0 +1,488 @@
+{
+  "ts_code": "002475.SZ",
+  "generated_at": "2026-06-19T23:28:11.679943",
+  "stock_name": "立讯精密",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 30.6937,
+    "pe_ttm": 29.5954,
+    "pb": 5.7676,
+    "total_mv": 5095.09015456,
+    "circ_mv": 5083.403590020001,
+    "dv_ratio": 0.2842,
+    "dv_ttm": 0.5127,
+    "turnover_rate": 3.1471,
+    "volume_ratio": 1.57,
+    "roe": 4.2116,
+    "roe_ttm": null,
+    "latest_price": 69.93,
+    "change": 2.61,
+    "pct_chg": 3.877,
+    "pre_close": 67.32,
+    "high_52w": 81.78,
+    "low_52w": 30.12,
+    "pct_from_high": -14.490095377842987,
+    "pct_from_low": 132.17131474103584,
+    "volume": 2287715.32,
+    "amount": 15855359.5396,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002475.SZ",
+      "name": "立讯精密",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 23:27:20",
+    "business": {
+      "description": "公司专注于连接器的研发、生产和销售,产品主要应用于3C(电脑、通讯、消费电子)、汽车和通讯设备等领域。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 416197
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 69.93,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260528",
+          "open": 71.23,
+          "high": 73.35,
+          "low": 69.32,
+          "close": 72.8,
+          "vol": 1597157.5,
+          "amount": 11412577.159
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260529",
+          "open": 77.0,
+          "high": 77.8,
+          "low": 71.28,
+          "close": 73.29,
+          "vol": 2676697.81,
+          "amount": 19878578.233
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260601",
+          "open": 73.35,
+          "high": 75.93,
+          "low": 70.67,
+          "close": 70.71,
+          "vol": 2302540.2,
+          "amount": 16789308.026
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260602",
+          "open": 70.01,
+          "high": 74.83,
+          "low": 68.15,
+          "close": 74.0,
+          "vol": 2325606.83,
+          "amount": 16748451.139
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260603",
+          "open": 75.0,
+          "high": 78.0,
+          "low": 73.33,
+          "close": 74.8,
+          "vol": 2638471.22,
+          "amount": 20073822.599
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260604",
+          "open": 73.3,
+          "high": 75.6,
+          "low": 72.5,
+          "close": 74.59,
+          "vol": 1458710.86,
+          "amount": 10824292.1
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260605",
+          "open": 73.0,
+          "high": 73.39,
+          "low": 67.98,
+          "close": 68.77,
+          "vol": 2551045.38,
+          "amount": 18017428.381
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260608",
+          "open": 64.98,
+          "high": 67.65,
+          "low": 64.6,
+          "close": 66.14,
+          "vol": 1899719.46,
+          "amount": 12545747.66
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260609",
+          "open": 66.18,
+          "high": 69.88,
+          "low": 65.16,
+          "close": 69.34,
+          "vol": 1711476.87,
+          "amount": 11550214.6484
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260610",
+          "open": 68.0,
+          "high": 68.05,
+          "low": 64.8,
+          "close": 65.51,
+          "vol": 1346161.56,
+          "amount": 8906551.91182
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260611",
+          "open": 65.04,
+          "high": 66.06,
+          "low": 63.22,
+          "close": 64.58,
+          "vol": 1224842.82,
+          "amount": 7910698.03429
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260612",
+          "open": 66.2,
+          "high": 67.19,
+          "low": 63.7,
+          "close": 63.76,
+          "vol": 1371896.04,
+          "amount": 8987153.48299
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260615",
+          "open": 65.0,
+          "high": 68.38,
+          "low": 64.0,
+          "close": 68.15,
+          "vol": 1600913.91,
+          "amount": 10715165.0498
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260616",
+          "open": 68.15,
+          "high": 68.7,
+          "low": 66.45,
+          "close": 67.26,
+          "vol": 1594150.22,
+          "amount": 10757497.5065
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260617",
+          "open": 66.45,
+          "high": 67.66,
+          "low": 65.6,
+          "close": 67.32,
+          "vol": 1511182.49,
+          "amount": 10067605.1826
+        },
+        {
+          "ts_code": "002475.SZ",
+          "trade_date": "20260618",
+          "open": 67.0,
+          "high": 70.77,
+          "low": 66.41,
+          "close": 69.93,
+          "vol": 2287715.32,
+          "amount": 15855359.5396
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 73.29,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 68.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 63.76,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 69.93,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "立讯精密",
+    "ts_code": "002475.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "消费电子精密制造",
+          "revenue_contribution": "约65-70%",
+          "characteristics": "涵盖连接器、无线充电、声学、马达、天线等模组及系统组装，深度绑定全球头部消费电子品牌商"
+        },
+        {
+          "name": "汽车互联产品及精密组件",
+          "revenue_contribution": "约15-20%",
+          "characteristics": "汽车线束、连接器、智能座舱、车载通讯等，受益于汽车电动化与智能化趋势"
+        },
+        {
+          "name": "通讯互联产品及精密组件",
+          "revenue_contribution": "约10-15%",
+          "characteristics": "基站射频、数据中心高速互联、光模块等，布局算力基础设施"
+        }
+      ],
+      "business_model": "以B2B为主的大型精密制造与系统组装服务商，兼具产品型（零部件）与解决方案型（模组/整机）特征，强定制化、重资产、高资本投入的垂直整合模式",
+      "market_rank": "全球连接器行业排名前五，AirPods等可穿戴设备系统组装全球龙头",
+      "market_share_estimate": "全球连接器市场约4%-5%，声学/可穿戴组装领域份额更高",
+      "brand_strength": "强",
+      "regional_coverage": "生产基地遍及中国、越南、印度、墨西哥等地，全球化布局，客户覆盖北美、亚洲及欧洲"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "精密模具设计与制造",
+          "description": "微型化、高密度连接器及精密结构件所需的核心模具技术",
+          "patent_count": 3500
+        },
+        {
+          "name": "系统级封装与组装",
+          "description": "SiP、FATP等系统级集成能力，覆盖智能穿戴、手机等产品",
+          "patent_count": 2000
+        },
+        {
+          "name": "高速/高频互联技术",
+          "description": "应用于数据中心、基站的高速连接器及光模块技术",
+          "patent_count": 1500
+        }
+      ],
+      "tech_independence": "绝大部分制造装备与核心工艺为自主开发，模具、自动化产线自制率极高，但部分高端半导体材料及核心芯片仍依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在消费电子精密制造领域，其垂直整合能力、良率及成本控制水平全球领先，是少数具备从零部件到整机一体化交付能力的企业",
+      "rnd_personnel_ratio": "约8%-10%",
+      "rnd_positioning": "研发投入绝对额在A股制造业中位居前列，强度与全球化龙头对手看齐"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/海外品牌商",
+          "proportion_estimate": "约80%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "海外Tier1供应商",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "与核心大客户的新品开发联动紧密，订单通常覆盖未来1-2个季度，具有很强的产品生命周期可见度，但受终端消费需求波动影响",
+      "order_acquisition_mode": "长期战略合作/联合研发，高度绑定而非单纯招投标",
+      "repeat_purchase_rate": "极高，主要来自存量大客户的多品类渗透",
+      "key_customers": [
+        "苹果（Apple）",
+        "华为",
+        "特斯拉（Tesla）",
+        "微软（Microsoft）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为金属/塑料原材料、电子元器件、芯片及高端加工设备。金属塑料供应商众多，可替代性强；核心芯片和部分专用设备依赖海外头部供应商",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高端芯片（如H系列）依赖外部设计及代工，是系统组装中的关键瓶颈；微利模式下持续高资本开支的产能扩张仍是长期挑战",
+      "outsourcing_ratio": "较低，核心部件制造与系统组装高度自制，仅部分非核心结构件外购",
+      "key_talent_dependence": "极度依赖大批量精密制造管理人才及自动化研发工程师，核心管理层（王来春团队）的深远战略视野是关键护城河",
+      "ecosystem_dependence": "深度嵌套于国际消费电子品牌商的产品生态和创新节奏中"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "国家智能制造示范工厂",
+        "高新技术企业税收优惠",
+        "承担多项国家级工业强基和产业基础再造项目",
+        "制造业单项冠军"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "作为跨国大型企业，面临全球贸易政策、地缘政治和海外劳工合规等多重监管风险，尤其需关注国际产业链重构中的属地化政策要求"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "王来春",
+      "pledge_ratio_estimate": "预计低于15%，整体质押风险可控",
+      "recent_trading": "近半年暂无公开记录的增减持动作",
+      "governance_violations": [
+        "历史上无重大违规，治理相对规范"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定，长期坚持“老客户、新产品”的深耕战略，通过内生研发和外延并购沿产业链横向与纵向延伸",
+      "strategic_execution": "过往战略步调极其务实，对AirPods等品类的切入及对汽车Tier1的战略转型，显示出极强的执行力"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "消费电子技术迭代快，若下一代产品形态发生颠覆性变化，需持续巨额投入以保持工艺与模组适配，存在路径站队风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心应用处理器和部分高端仪器设备对外依赖，受地缘政治影响的断供风险客观存在，但通过多区域布局有所对冲"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "第一大客户营收占比长期极高，若合作关系或客户竞争格局生变，将对业务稳定性产生重大影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "全球运营面临的属地化法规及国际贸易政策不确定性是持续的挑战"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高度依赖经验丰富的管理层及大规模制造管理工程师，存在人员流失至竞争对手的潜在风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "作为全球供应链核心环节，易卷入跨国客户间的知识产权与专利纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "作为大型代工制造企业，需持续关注劳工权益、工作环境和安全生产问题，庞大的员工规模（约42万）放大了社会风险管理难度"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后企稳反弹",
+      "price_trend_detail": "近15个交易日，股价从73元左右经历一波快速下跌至63.22低点，随后企稳并温和反弹至69.93元，呈现阶段性底部构筑迹象",
+      "volume_ratio_signal": "缩量企稳后温和放量",
+      "volume_ratio_detail": "下跌阶段成交量较大，但近5日随价格企稳回升，成交量相对萎缩后再度温和放大，显示卖方力量衰竭后有试探性买盘承接",
+      "weekly_ma7_position": "价格在7周均线下方但快速向均线回归",
+      "weekly_ma7_detail": "经历几周下跌后，周K线走势疲软，但最新收盘价69.93元已快速上移至7周均线附近，中期趋势正在尝试由弱转强的关口",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未观察到公司董监高或重要股东的增减持行为，内部人交易信号缺失",
+      "overall_market_sentiment": "中性偏多",
+      "market_sentiment_basis": "股价经历一轮显著调整后出现放量下跌、缩量企稳的反转形态。价格正尝试收复7周均线，表明市场恐慌情绪得到缓解，中期资金开始流入，短期量价关系呈现偏多信号"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "汽车业务进入全球主要Tier1客户及新能源车企供应链，在手订单驱动该板块高成长",
+        "timeline": "未来1-2年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "AI算力需求爆发带动高速互联及光模块产品线放量，通讯业务价值量提升",
+        "timeline": "未来1-3年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "核心大客户MR/XR等新一代智能终端产品进入量产周期，带来单机价值量大幅跃升",
+        "timeline": "未来1-2年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全球顶尖的消费电子精密制造垂直整合能力与超级平台生态卡位",
+        "深度绑定全球顶级客户的多元化产品线及持续的技术迁移能力"
+      ],
+      "top_risks": [
+        "高度集中的客户结构，单一客户战略波动直接构成公司业绩的波动源",
+        "市值与经营体量巨大，再依赖单一品类高速增长难度增加，寻找新增长曲线的执行压力加剧"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面质地极其优秀，是全球分工体系中不可替代的节点。但目前处于消化高客户集中度风险和寻找新旧动能切换的阶段。近期市场行为显示阶段性底部正在构筑，但中期趋势尚未完全明朗，建议持续跟踪汽车和通讯业务订单的落地情况。"
+    }
+  }
+}

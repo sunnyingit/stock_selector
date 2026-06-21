@@ -1,0 +1,506 @@
+{
+  "ts_code": "000938.SZ",
+  "generated_at": "2026-06-20T13:32:58.757588",
+  "stock_name": "紫光股份",
+  "industry": "IT设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 46.5786,
+    "pe_ttm": 36.9475,
+    "pb": 5.0562,
+    "total_mv": 785.09193255,
+    "circ_mv": 785.08995615,
+    "dv_ratio": 0.2732,
+    "dv_ttm": 0.2368,
+    "turnover_rate": 4.3778,
+    "volume_ratio": 1.1,
+    "roe": 5.2052,
+    "roe_ttm": null,
+    "latest_price": 27.45,
+    "change": 0.24,
+    "pct_chg": 0.882,
+    "pre_close": 27.21,
+    "high_52w": 34.49,
+    "low_52w": 22.35,
+    "pct_from_high": -20.411713540156573,
+    "pct_from_low": 22.818791946308714,
+    "volume": 1252082.34,
+    "amount": 3443275.01116,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000938.SZ",
+      "name": "紫光股份",
+      "industry": "IT设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 13:32:09",
+    "business": {
+      "description": "信息电子及相关产业。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260417",
+          "holder_name": "长安国际信托股份有限公司-长安信托·中保投1号信托",
+          "in_de": "DE",
+          "change_vol": 100000.0,
+          "change_ratio": 0.0035
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 16253
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 27.45,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260529",
+          "open": 30.03,
+          "high": 30.49,
+          "low": 27.45,
+          "close": 28.64,
+          "vol": 2556329.78,
+          "amount": 7356950.502
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260601",
+          "open": 29.11,
+          "high": 29.89,
+          "low": 27.65,
+          "close": 27.84,
+          "vol": 1803935.93,
+          "amount": 5157391.65
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260602",
+          "open": 28.29,
+          "high": 28.69,
+          "low": 27.65,
+          "close": 28.21,
+          "vol": 1501290.15,
+          "amount": 4233144.33
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260603",
+          "open": 28.67,
+          "high": 29.88,
+          "low": 27.87,
+          "close": 28.22,
+          "vol": 2165743.82,
+          "amount": 6266226.232
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260604",
+          "open": 27.54,
+          "high": 28.18,
+          "low": 27.21,
+          "close": 27.72,
+          "vol": 1255174.28,
+          "amount": 3484422.702
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260605",
+          "open": 27.31,
+          "high": 29.09,
+          "low": 26.67,
+          "close": 27.87,
+          "vol": 2266741.94,
+          "amount": 6356007.088
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260608",
+          "open": 26.91,
+          "high": 27.3,
+          "low": 25.6,
+          "close": 25.91,
+          "vol": 1764756.47,
+          "amount": 4669746.784
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260609",
+          "open": 26.16,
+          "high": 26.41,
+          "low": 25.67,
+          "close": 26.38,
+          "vol": 1148061.19,
+          "amount": 2999097.22473
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260610",
+          "open": 25.9,
+          "high": 26.97,
+          "low": 25.65,
+          "close": 25.92,
+          "vol": 1182840.59,
+          "amount": 3104787.80335
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260611",
+          "open": 25.73,
+          "high": 26.01,
+          "low": 25.03,
+          "close": 25.35,
+          "vol": 912258.77,
+          "amount": 2318413.71573
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260612",
+          "open": 25.79,
+          "high": 25.86,
+          "low": 25.12,
+          "close": 25.15,
+          "vol": 1098317.32,
+          "amount": 2802364.61236
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260615",
+          "open": 25.37,
+          "high": 26.58,
+          "low": 25.34,
+          "close": 26.48,
+          "vol": 1362856.18,
+          "amount": 3559159.32536
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260616",
+          "open": 26.48,
+          "high": 26.79,
+          "low": 26.12,
+          "close": 26.78,
+          "vol": 1025605.91,
+          "amount": 2721707.49962
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260617",
+          "open": 26.48,
+          "high": 28.0,
+          "low": 26.36,
+          "close": 27.21,
+          "vol": 1277040.22,
+          "amount": 3474251.84572
+        },
+        {
+          "ts_code": "000938.SZ",
+          "trade_date": "20260618",
+          "open": 27.16,
+          "high": 27.94,
+          "low": 27.02,
+          "close": 27.45,
+          "vol": 1252082.34,
+          "amount": 3443275.01116
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 28.64,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 27.87,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 25.15,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 27.45,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260417",
+          "holder_name": "长安国际信托股份有限公司-长安信托·中保投1号信托",
+          "in_de": "DE",
+          "change_vol": 100000.0,
+          "change_ratio": 0.0035
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "紫光股份",
+    "ts_code": "000938.SZ",
+    "industry": "IT设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "网络产品",
+          "revenue_contribution": "约占收入40%",
+          "characteristics": "交换机、路由器、WLAN等企业网设备，品牌新华三，国内市占率第二"
+        },
+        {
+          "name": "计算与存储产品",
+          "revenue_contribution": "约占收入30%",
+          "characteristics": "x86服务器、AI服务器、存储阵列，受益于东数西算和AI算力建设"
+        },
+        {
+          "name": "云计算与数字化转型服务",
+          "revenue_contribution": "约占收入20%",
+          "characteristics": "私有云、混合云、智慧城市解决方案，基于自研云操作系统"
+        },
+        {
+          "name": "安全及其他",
+          "revenue_contribution": "约占收入10%",
+          "characteristics": "网络安全产品、视频监控等，增长较快"
+        }
+      ],
+      "business_model": "B2B/B2G解决方案型供应商，兼具自有品牌产品与系统集成",
+      "market_rank": "国内企业网络设备市场第二（仅次于华为），服务器市场前五",
+      "market_share_estimate": "交换机约35%，路由器约28%，服务器约8%",
+      "brand_strength": "强",
+      "regional_coverage": "全国及海外，在东南亚、欧洲有业务布局"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "Comware网络操作系统",
+          "description": "自主研发的模块化网络操作系统，支撑全系列网络产品",
+          "patent_count": 12000
+        },
+        {
+          "name": "自研网络处理器芯片",
+          "description": "多款有线和无线网络芯片实现自研，降低博通依赖",
+          "patent_count": 12000
+        },
+        {
+          "name": "分布式存储与超融合",
+          "description": "自研H3C UniStor分布式存储和超融合架构",
+          "patent_count": 12000
+        },
+        {
+          "name": "AI算力服务器及液冷技术",
+          "description": "支持大模型训练的GPU服务器和液冷方案",
+          "patent_count": 12000
+        }
+      ],
+      "tech_independence": "核心软件自研，高端芯片部分自研但仍依赖Intel/AMD/博通等进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内企业网领域唯一可对标华为全栈能力的厂商，自研芯片和操作系统构筑护城河",
+      "rnd_personnel_ratio": "约40%",
+      "rnd_positioning": "研发投入强度稳居行业前列，高于大部分系统集成商"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约35%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "在手订单通常覆盖1-2个季度，大型政企项目可见度可达一年以上",
+      "order_acquisition_mode": "招投标为主，运营商和互联网大厂采用战略合作+框架协议",
+      "repeat_purchase_rate": "政企客户扩容和维保续约率高",
+      "key_customers": [
+        "中国移动",
+        "中国电信",
+        "阿里巴巴",
+        "腾讯",
+        "各大部委信息中心"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "CPU依靠Intel/AMD，交换芯片高端仍依赖博通，内存和存储依赖三星等，自研芯片逐步替代中低端交换芯片",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端交换芯片和GPU可能存在供应紧缺，但通过安全库存和国产替代缓解",
+      "outsourcing_ratio": "约20%，整机生产以自有工厂为主",
+      "key_talent_dependence": "网络协议栈、编译器、芯片设计等高端人才稀缺，对资深专家有较强依赖",
+      "ecosystem_dependence": "兼容华为、阿里、腾讯等主流云平台，不依赖单一生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "信创",
+        "东数西算",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "承担多项国家级信创工程和政务云项目",
+        "作为高新技术企业享受15%所得税优惠",
+        "多次获得重大研发补贴和产业化项目支持",
+        "旗下新华三入围信创目录，被认定为国家级企业技术中心"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "美国出口管制与实体清单风险，若被加码限制可能影响高端芯片及部分自研芯片的IP供给"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "无实际控制人，智路建广联合体通过紫光集团间接控股",
+      "pledge_ratio_estimate": "原控股股东紫光集团重整前曾有高质押，重整后质押压力已明显下降",
+      "recent_trading": "近半年仅见一信托产品微量减持，非核心股东行为，判断为普通财务安排",
+      "governance_violations": [
+        "2020年-2021年原母公司紫光集团出现债务违约，但已完成重整"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续深耕ICT，强化自有芯片和云能力，近年AI服务器和液冷布局务实，目标达成度较高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "行业快速向AI/云计算演进，若自研芯片迭代速度慢于英伟达等，可能失去高端客户"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端交换芯片和GPU依然依赖美国，若制裁升级可能影响交付"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户覆盖政府、运营商、互联网等多领域，集中度不高"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "受美国出口管制影响，存在被列入实体清单或升级制裁的不确定性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "芯片与操作系统领域高端人才竞争激烈，互联网大厂挖角压力大"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "与思科等海外厂商偶有专利摩擦，但整体风险可控"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "原股东紫光集团债务违约及破产重整使公司治理曾受质疑，现已完成重整，治理结构趋于稳定"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日从30元附近快速下探至25.15元低点后反弹至27.45元，呈现下跌后企稳回升形态",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "近5日均量约120万手，最后一日成交125万手，量比接近1，未出现显著放量或缩量",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘27.45元站上近几周均线成本，中期出现企稳迹象，若不再破26.5元则底部有望确认",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "仅4月有一信托产品微量减持10万股，比例极低，非重要股东，无明确指向性",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "短期超跌反弹但量能不足，暂未形成趋势反转信号，筹码层面未见大资金明确增持痕迹"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "信创服务器与网络设备大规模采购招标密集落地",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "AI大模型算力中心建设带动高端服务器与液冷方案需求",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "企业网设备国内双寡头之一，信创核心受益标的，品牌和渠道壁垒深",
+        "自研芯片+操作系统+云三位一体，是国内少有的全栈ICT厂商"
+      ],
+      "top_risks": [
+        "高端芯片受美国出口管制，供应链稳定性与合规风险长期存在",
+        "股价仍处中期下跌结构，量价尚未确认趋势反转，市场情绪偏谨慎"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面质地优良，但面临地缘政治导致的供应链不确定性，叠加短期市场行为未发出明确转多信号，建议等待放量站上28元或供应链风险明朗化后再做决策"
+    }
+  }
+}

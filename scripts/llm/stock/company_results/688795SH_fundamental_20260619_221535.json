@@ -1,0 +1,418 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-19T22:15:35.388408",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 27.2971,
+    "total_mv": 3144.4886579999998,
+    "circ_mv": 202.208595,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.3166,
+    "volume_ratio": 1.55,
+    "roe": 0.2555,
+    "roe_ttm": null,
+    "latest_price": 669.0,
+    "change": 30.0,
+    "pct_chg": 4.6948,
+    "pre_close": 639.0,
+    "high_52w": 941.08,
+    "low_52w": 503.06,
+    "pct_from_high": -28.911463425001067,
+    "pct_from_low": 32.98612491551703,
+    "volume": 40250.18,
+    "amount": 2661487.575,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688795.SH",
+      "name": "摩尔线程",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:15:18",
+    "business": {
+      "description": "GPU及相关产品的研发、设计和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1274
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 669.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260528",
+          "open": 669.93,
+          "high": 689.8,
+          "low": 653.0,
+          "close": 680.38,
+          "vol": 28828.08,
+          "amount": 1937808.752
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260529",
+          "open": 675.0,
+          "high": 677.06,
+          "low": 638.01,
+          "close": 643.0,
+          "vol": 31020.25,
+          "amount": 2015964.019
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260601",
+          "open": 647.33,
+          "high": 661.5,
+          "low": 599.47,
+          "close": 600.03,
+          "vol": 31458.73,
+          "amount": 1979553.354
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260602",
+          "open": 600.03,
+          "high": 627.87,
+          "low": 596.0,
+          "close": 616.4,
+          "vol": 23518.0,
+          "amount": 1444504.918
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260603",
+          "open": 615.0,
+          "high": 688.69,
+          "low": 610.0,
+          "close": 667.85,
+          "vol": 45469.89,
+          "amount": 2989119.821
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260604",
+          "open": 651.5,
+          "high": 676.2,
+          "low": 646.0,
+          "close": 655.99,
+          "vol": 22157.72,
+          "amount": 1462323.72
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260605",
+          "open": 646.0,
+          "high": 678.5,
+          "low": 624.16,
+          "close": 633.97,
+          "vol": 30178.0,
+          "amount": 1969868.285
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260608",
+          "open": 600.0,
+          "high": 635.8,
+          "low": 597.0,
+          "close": 615.98,
+          "vol": 22347.26,
+          "amount": 1375054.27
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260609",
+          "open": 627.68,
+          "high": 632.0,
+          "low": 607.01,
+          "close": 615.89,
+          "vol": 21022.92,
+          "amount": 1294915.223
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260610",
+          "open": 609.99,
+          "high": 639.88,
+          "low": 603.06,
+          "close": 607.7,
+          "vol": 24248.58,
+          "amount": 1502133.658
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260611",
+          "open": 600.07,
+          "high": 625.66,
+          "low": 600.01,
+          "close": 623.87,
+          "vol": 24713.79,
+          "amount": 1522943.87
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260612",
+          "open": 635.09,
+          "high": 653.05,
+          "low": 610.55,
+          "close": 610.55,
+          "vol": 37337.45,
+          "amount": 2364994.038
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260615",
+          "open": 622.0,
+          "high": 632.0,
+          "low": 612.88,
+          "close": 628.1,
+          "vol": 22568.89,
+          "amount": 1409757.119
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260616",
+          "open": 627.8,
+          "high": 642.72,
+          "low": 620.0,
+          "close": 637.0,
+          "vol": 23491.32,
+          "amount": 1481367.635
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260617",
+          "open": 629.0,
+          "high": 642.68,
+          "low": 623.02,
+          "close": 639.0,
+          "vol": 22140.66,
+          "amount": 1396991.566
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260618",
+          "open": 635.0,
+          "high": 675.55,
+          "low": 632.0,
+          "close": 669.0,
+          "vol": 40250.18,
+          "amount": 2661487.575
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 643.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 633.97,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 610.55,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 669.0,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "摩尔线程",
+    "ts_code": "688795.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "GPU及相关产品",
+          "revenue_contribution": "数据缺失",
+          "characteristics": "数据缺失，无法描述具体产品线"
+        }
+      ],
+      "business_model": "数据缺失，无法判断",
+      "market_rank": "数据缺失",
+      "market_share_estimate": "数据缺失",
+      "brand_strength": "数据缺失",
+      "regional_coverage": "数据缺失"
+    },
+    "technology_analysis": {
+      "key_technologies": [],
+      "tech_independence": "数据缺失",
+      "import_risk": "数据缺失",
+      "tech_leadership": "数据缺失",
+      "tech_leadership_rationale": "数据缺失",
+      "rnd_personnel_ratio": "数据缺失",
+      "rnd_positioning": "数据缺失"
+    },
+    "customer_order_analysis": {
+      "customer_types": [],
+      "customer_concentration": "数据缺失",
+      "top_customer_risk": "数据缺失",
+      "order_stability": "数据缺失",
+      "order_visibility": "数据缺失",
+      "order_acquisition_mode": "数据缺失",
+      "repeat_purchase_rate": "数据缺失",
+      "key_customers": []
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "数据缺失",
+      "supplier_concentration": "数据缺失",
+      "single_supplier_risk": "数据缺失",
+      "bottleneck_risk": "数据缺失",
+      "outsourcing_ratio": "数据缺失",
+      "key_talent_dependence": "数据缺失",
+      "ecosystem_dependence": "数据缺失"
+    },
+    "policy_analysis": {
+      "policy_alignment": "数据缺失",
+      "aligned_policies": [],
+      "policy_support_signals": [],
+      "regulatory_risk": "数据缺失",
+      "regulatory_risk_detail": "数据缺失"
+    },
+    "governance_analysis": {
+      "controller_stability": "数据缺失",
+      "controller_name": "数据缺失",
+      "pledge_ratio_estimate": "数据缺失",
+      "recent_trading": "数据缺失",
+      "governance_violations": [],
+      "litigation_risk": "数据缺失",
+      "strategy_stability": "数据缺失",
+      "strategic_execution": "数据缺失"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "数据缺失",
+        "description": "无技术信息"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "数据缺失",
+        "description": "无供应链信息"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "数据缺失",
+        "description": "无客户订单信息"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "数据缺失",
+        "description": "无政策信息"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "数据缺失",
+        "description": "无人员信息"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "数据缺失",
+        "description": "无相关信息"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "数据缺失",
+      "social_risk": "数据缺失",
+      "governance_risk": "数据缺失",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日价格在596.0-688.69区间宽幅震荡，最新价669.0接近区间上沿，但未形成有效突破单边趋势",
+      "volume_ratio_signal": "数据缺失，无法计算量比",
+      "volume_ratio_detail": "量比数据缺失，但从绝对成交量看，6月18日成交量40250手明显高于近期均值，显示放量上攻迹象",
+      "weekly_ma7_position": "数据缺失，无法计算周均线位置",
+      "weekly_ma7_detail": "7周均线数据未提供完整序列，无法判断中期趋势与均线关系",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无股东增减持记录，内幕人无明确信号",
+      "overall_market_sentiment": "中性偏多",
+      "market_sentiment_basis": "近3日连续收阳且6月18日量价齐升，但前期波动剧烈且无基本面数据支撑，暂判为技术性反弹"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "数据缺失，无法识别",
+        "timeline": "未知",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "高风险趋势",
+      "top_advantages": [
+        "数据缺失，基于业务描述仅知为GPU设计公司"
+      ],
+      "top_risks": [
+        "非财务基本面信息全面缺失，无法评估业务实质",
+        "市场行为显示高波动性，投机特征明显"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "输入数据对公司业务、技术、客户、供应链、治理等核心非财务维度均无有效信息，仅有的价格数据呈现高波动特征，无法形成基本面分析结论，存在严重信息不对称风险"
+    }
+  }
+}

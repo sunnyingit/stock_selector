@@ -1,0 +1,164 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-20T10:13:26.946082",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688795.SH",
+    "stock_name": "摩尔线程",
+    "industry": "半导体",
+    "sub_sector": "国产GPU/AI芯片设计",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "国产GPU/AI芯片设计",
+      "us_search_scope": "美股GPU/AI芯片设计、数据中心电源与散热及半导体产业链",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "英伟达是全球GPU和AI芯片市场的绝对龙头，摩尔线程作为国产GPU厂商，在通用计算和AI推理领域直接对标英伟达产品线，两者构成直接竞争关系。英伟达的走势是全球AI芯片估值之锚。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMD",
+        "us_name": "美国超微半导体",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "AMD是CPU/GPU双线布局的半导体巨头，其数据中心GPU与摩尔线程构成竞争，且AMD在AI训练与推理市场的战略直接影响整个GPU赛道景气度。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AVGO",
+        "us_name": "博通",
+        "mapping_type": "技术对标",
+        "mapping_strength": 6,
+        "relationship_detail": "博通是AI ASIC定制化芯片巨头，代表着ASIC这一潜在替代路径。若ASIC份额提升，将间接影响通用GPU市场预期，为摩尔线程提供竞争路线参照。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MU",
+        "us_name": "美光科技",
+        "mapping_type": "供应商",
+        "mapping_strength": 4,
+        "relationship_detail": "美光是高性能显存HBM的核心供应商，作为GPU产业上游，其价格和供应状况影响整个GPU产业链成本结构，映射至摩尔线程的制造成本与供给预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SMH",
+        "us_name": "VanEck半导体ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 3,
+        "relationship_detail": "反映美股半导体板块整体情绪和估值体系，作为宏观行业情绪传导参考。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先跌后涨再跌，振幅较大（约2.5%），整体横盘偏弱",
+        "underlying_driver": "市场对AI芯片需求可持续性存有分歧，部分资金获利了结；新版AI推理芯片预期已充分计入，缺乏新的强催化。",
+        "transmission_path": "英伟达作为全球AI芯片估值锚，其横盘走弱将直接压制A股国产GPU赛道的情绪和估值天花板。摩尔线程作为直接对标标的，股价通常与其呈现高相关跟风效应。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "英伟达近3日累计小幅下跌，但波动较大，显示市场犹豫。对摩尔线程形成温和的估值压力，但非恐慌性抛售信号。"
+      },
+      {
+        "us_code": "AMD",
+        "us_name": "美国超微半导体",
+        "recent_3d_change_pct": 0.17,
+        "recent_3d_volatility": "同样先跌后涨再跌，与英伟达相关性极高",
+        "underlying_driver": "跟随英伟达走势，受数据中心芯片竞争格局和宏观经济预期驱动",
+        "transmission_path": "AMD作为同类竞争标的，其走势强化了英伟达的影响。若两者同时走弱，A股国产GPU情绪承压倍增。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "尽管累计微涨，但走势疲弱，未能提供正向支撑，综合影响为中性偏空。"
+      },
+      {
+        "us_code": "AVGO",
+        "us_name": "博通",
+        "recent_3d_change_pct": 0.98,
+        "recent_3d_volatility": "相对稳健，呈低波动微涨",
+        "underlying_driver": "ASIC定制化芯片需求旺盛，云计算厂商自研芯片趋势利好博通",
+        "transmission_path": "博通走强意味着ASIC路线的扩张，可能分流一部分AI通用GPU市场预期，对摩尔线程形成间接的路线竞争压力。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "虽然路线竞争存在，但AI整体市场在扩大，且摩尔线程目前主攻信创和特定行业，短期影响有限。"
+      },
+      {
+        "us_code": "MU",
+        "us_name": "美光科技",
+        "recent_3d_change_pct": 0.96,
+        "recent_3d_volatility": "窄幅震荡上涨",
+        "underlying_driver": "HBM需求持续旺盛，存储芯片价格企稳",
+        "transmission_path": "美光作为GPU上游存储供应商，其走强间接表明AI芯片产业链需求景气度仍在，为摩尔线程提供成本支撑和供应链信心。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "弱正向影响，主要通过供应链信心传导。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -2,
+      "confidence": "中",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "公司作为国产GPU独角兽，受益于信创和自主可控战略，订单确定性较高。2026年一季度营收高增，基本面支撑较强，内资定价权显著。",
+      "offsetting_factor": "国产替代政策驱动，与英伟达存在‘竞争+替代’的双重关系，外资持仓影响较小，可部分对冲美股负面情绪。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "Blackwell Ultra新品订单及二季度业绩指引更新",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若业绩指引强劲（营收超380亿美元），将重燃AI芯片热情，正面拉动摩尔线程；反之，若下调，则加剧避险情绪。",
+        "action_signal": "密切关注英伟达财报前瞻动态，期间可适当控制仓位，避免重仓博单边。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若纳斯达克综合指数因通胀或利率风险出现系统性回调，科技股估值中枢下移，英伟达等权重股可能领跌，拖累摩尔线程情绪。",
+        "trigger_level": "NVDA跌破370美元平台",
+        "suggested_action": "若英伟达有效跌破370美元，摩尔线程应考虑减仓20%~30%以规避情绪性杀跌。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国商务部进一步收紧对华芯片出口限制，影响摩尔线程获得关键IP或EDA工具许可。",
+        "trigger_level": "美国针对中国GPU设计企业的制裁新规出台",
+        "suggested_action": "若发生，短期立即清仓避险，等待国产替代逻辑重新定价后再作评估。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "华为昇腾等国内竞争对手率先推出下一代AI训练芯片，抢占有限信创市场份额。",
+        "trigger_level": "华为发布算力密度大幅领先的新品",
+        "suggested_action": "密切关注国内GPU芯片发布会，若对手技术代差拉大至1代以上，应逐步降低仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "强独立",
+      "overall_rating": "防守",
+      "rating_basis": "美股显卡/AI芯片板块近期走势犹豫偏空，构成情绪压制；然而，摩尔线程作为内资主导的国产GPU龙头，基本面强劲且政策独立，具备较强的独立行情潜力。整体宜守不宜攻，等待美股方向明朗。",
+      "entry_signal": "英伟达连续两日站稳400美元以上，或国内出现重大信创订单落地新闻时。",
+      "exit_signal": "英伟达跌破370美元关口，或国内信创政策发生重大不利转向时。",
+      "key_watch_level": "英伟达股价370美元、400美元"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股情绪偏空但未构成系统性风险，A股自身逻辑强，建议保持现有仓位，暂不加仓，观察美股能否企稳。",
+      "position_advice": "维持当前仓位，不高于总资产的15%~20%。",
+      "stop_loss_signal": "若英伟达单日放量跌幅超过4%或跌破370美元，同步减仓。",
+      "take_profit_signal": "暂无明确短线止盈点，长线逻辑不变，若短期急涨超过25%可分批兑现部分利润。"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "ts_code": "301338.SZ",
+  "generated_at": "2026-06-20T11:01:27.893784",
+  "stock_name": "凯格精机",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "301338.SZ",
+    "stock_name": "凯格精机",
+    "industry": "专用机械",
+    "sub_sector": "SMT（表面贴装）设备/电子装联自动化设备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "锡膏印刷机、点胶机等SMT电子装联设备",
+      "us_search_scope": "美股中从事精密点胶、电子组装、半导体封装相关设备的公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NDSN",
+        "us_name": "Nordson Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Nordson是全球精密点胶和涂覆设备的绝对龙头，其电子系统部门产品直接与凯格精机的点胶机构成正面竞争，两家公司均服务于消费电子、汽车电子等SMT产线，技术路径和终端客户高度重叠，是凯格精机在高端市场的对标企业。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "KLIC",
+        "us_name": "Kulicke & Soffa Industries, Inc.",
+        "mapping_type": "产业链上下游",
+        "mapping_strength": 5,
+        "relationship_detail": "Kulicke & Soffa主营半导体封装和电子组装设备，包括焊线机、贴片机等，其产品与凯格精机的锡膏印刷机同属电子装联工序链，但侧重于半导体后端封装而非SMT主线，存在一定的设备采购联动和行业景气度同步效应。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NDSN",
+        "us_name": "Nordson Corporation",
+        "recent_3d_change_pct": -0.07,
+        "recent_3d_volatility": "窄幅震荡，先跌后涨再微跌，整体波幅约3%",
+        "underlying_driver": "市场对全球制造业PMI温和回升的预期与电子终端需求疲软的担忧交织，工业设备板块缺乏方向性驱动。",
+        "transmission_path": "Nordson的点胶设备订单和利润率变化反映了全球消费电子、汽车电子产线资本开支意愿，该情绪通过竞争对标和资本开支预期直接传导至凯格精机，影响市场对凯格精机海外拓展和高端替代能力的估值。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NDSN近3日微跌，但波动极小，对凯格精机的情绪映射偏向中性偏弱，无显著方向性压制。"
+      },
+      {
+        "us_code": "KLIC",
+        "us_name": "Kulicke & Soffa Industries",
+        "recent_3d_change_pct": -0.22,
+        "recent_3d_volatility": "小幅冲高回落，波动幅度约3.3%",
+        "underlying_driver": "半导体封装设备领域资本开支预期波动，受手机及存储芯片库存调整影响，市场情绪谨慎。",
+        "transmission_path": "作为电子装联设备大生态中的一员，KLIC的走势会通过产业链景气预期间接影响凯格精机，特别是封装与SMT前端设备的联动订单节奏，若封装环节走弱，可能预示SMT印刷点胶需求也在放缓。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "KLIC近3日净微跌，但振幅略大，反映半导体后端不确定，但凯格精机核心业务仍在SMT，关联度有限，影响轻微。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "NDSN",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "凯格精机2026Q1营收3.4亿元，净利润6498万元，业绩稳健增长，且受益于国产替代加速，在锡膏印刷机领域国内市占率持续提升，高端点胶机亦取得突破，自身基本面足以支撑独立行情。",
+      "offsetting_factor": "内资主导的国产替代逻辑强，且创业板流动性受国内政策影响更大，美股工业龙头小幅波动难以撼动A股独立趋势。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NDSN",
+        "event": "Nordson发布季度财报及电子系统部门指引",
+        "expected_date": "2026-05下旬",
+        "potential_impact": "若NDSN的电子组装业务指引上调，将正面催化凯格精机，带动股价跳跃；若指引疲软，则可能短期承压但幅度有限。",
+        "action_signal": "关注NDSN财报后首个交易日凯格精机的开盘表现，若强势高开或低开高走，可视为介入信号。"
+      },
+      {
+        "us_code": "KLIC",
+        "event": "全球半导体封装设备订单数据更新",
+        "expected_date": "2026-05中旬",
+        "potential_impact": "订单上修可能提振整个电子装联设备板块的风险偏好，对凯格精机有温和正向带动。",
+        "action_signal": "若KLIC订单超预期且凯格精机同步放量上涨，可考虑增加仓位。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美国工业设备板块因宏观经济衰退担忧整体回调，NDSN等大幅下跌，可能通过估值对标拖累凯格精机。",
+        "trigger_level": "NDSN单日跌幅超过5%",
+        "suggested_action": "若凯格精机跟跌3%以上且日内无力回升，应减仓防范情绪传染。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "Nordson加大中低端点胶市场渗透，或国内竞品技术追赶，削弱凯格精机国产替代叙事。",
+        "trigger_level": "凯格精机季度毛利率环比下滑超过3个百分点",
+        "suggested_action": "毛利率持续两个季度下滑则清仓回避。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "虽美股映射标的波动轻微偏空，但凯格精机凭借SMT设备国产龙头地位和扎实业绩，具备较强的α驱动；行业景气回升叠加国产替代，当前市场环境下A股独立性远强于美股映射。美股无实质利空时，可积极把握结构性机会。",
+      "entry_signal": "股价稳在2026年3月高点之上且成交量温和放大，或NDSN财报超预期带动跳空缺口时介入。",
+      "exit_signal": "若连续两周收盘低于季线，或NDSN出现业绩下修且凯格精机同步破位，则退出。",
+      "key_watch_level": "凯格精机50元阻力位附近（假设股价中枢）与45元支撑位；NDSN 240美元与前高220美元。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射影响微弱且中性，公司自身成长逻辑明确，Q1业绩向好，可借市场震荡加大配置。",
+      "position_advice": "可提升至标准仓位的80%，若回踩支撑位则加至满仓。",
+      "stop_loss_signal": "凯格精机收盘价跌破45元或单日跌幅超7%且无明显利空，则止损离场。",
+      "take_profit_signal": "短期目标价55元以上分批止盈，动态止盈也可参考NDSN财报后动量衰减信号。"
+    }
+  }
+}

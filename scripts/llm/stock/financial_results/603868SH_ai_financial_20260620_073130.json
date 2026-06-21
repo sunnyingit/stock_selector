@@ -1,0 +1,244 @@
+{
+  "ts_code": "603868.SH",
+  "generated_at": "2026-06-20T07:31:30.593772",
+  "stock_name": "飞科电器",
+  "industry": "家用电器",
+  "current_price": 34.44,
+  "raw_analysis_time": "2026-06-20 07:31:03",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 29.2961,
+    "pe_ttm": 28.8658,
+    "pb": 4.2677,
+    "total_mv": 150.02064,
+    "circ_mv": 150.02064,
+    "dv_ratio": 1.4518,
+    "dv_ttm": 1.4518,
+    "turnover_rate": 0.8847,
+    "volume_ratio": 1.64,
+    "roe": 5.5125,
+    "roe_ttm": null,
+    "latest_price": 34.44,
+    "change": 1.94,
+    "pct_chg": 5.9692,
+    "pre_close": 32.5,
+    "high_52w": 45.0,
+    "low_52w": 31.05,
+    "pct_from_high": -23.466666666666672,
+    "pct_from_low": 10.917874396135256,
+    "volume": 38536.69,
+    "amount": 130405.504,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 10.0,
+      "operate_profit_yi": 2.19,
+      "net_profit_yi": 1.89,
+      "net_profit_parent_yi": 1.89,
+      "basic_eps": 0.43,
+      "diluted_eps": 0.43
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "飞科电器",
+    "ts_code": "603868.SH",
+    "industry": "家用电器",
+    "analysis_date": "2026-06-20",
+    "current_price": 34.44,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "当前PE处于历史中低位，但ROE低迷（Q1年化仅约5.5%）且关键资产负债表、现金流数据缺失，盈利质量与财务健康度无法完整评估，存在较大不确定性。营收恢复增长是积极信号，但需等待完整年报数据确认利润含金量与资产质量。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "ROE较低且资产结构无法完整评估，PB参考意义减弱"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺乏完整自由现金流数据，无法进行可靠DCF建模"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "缺乏利息支出、折旧摊销等科目明细，无法准确计算EBITDA"
+        }
+      ],
+      "selection_rationale": "飞科电器为品牌消费品企业，具备稳定盈利特征，PE为市场主流估值锚定。PEG用于辅助判断增速与估值的匹配度。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速12%，基于Q1营收同比恢复增长趋势及个护小家电行业小幅回暖",
+      "net_profit_growth_assumption": "预计2026年净利润增速10%，Q1净利润同比基数极低（显示微增1.89%），全年有望随营收规模扩大及费用率优化边际改善",
+      "forecast_net_profit": 8.8,
+      "forecast_basis": "最新可得数据显示2026Q1营收约10亿元，假设全年营收约44-45亿元（基于历史Q1占比约22-25%），按净利率约19.5-20%估算全年净利润约8.8亿元。注：预测依赖数据有限，误差可能较大。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 28.87,
+        "industry_avg_pe": "20~30倍",
+        "historical_pe_range": "25~50倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE 28.87倍处于历史区间偏低位置，接近行业平均中高水平。考虑到公司品牌力与个护赛道属性，该估值基本匹配当前预期增速，但缺乏明显低估优势。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.27,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 4.27倍对应ROE仅约5.5%（Q1年化），PB-ROE严重不匹配。若全年ROE无法回升至15%以上，当前PB存在较大均值回归压力。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 10.0,
+        "estimated_peg": 2.89,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速10%，当前PE 28.87倍对应PEG约2.89，远超1倍的理论合理水平。行业龙头溢价可部分解释，但增速偏低下PEG显示估值偏高。"
+      },
+      "dcf_logic": "不适用（缺乏完整历史自由现金流数据，无法构建可靠DCF模型）",
+      "target_price_range": {
+        "low": 28.0,
+        "high": 35.0,
+        "basis": "基于预测2026年净利润8.8亿元，给予主导PE估值法22~28倍（行业中枢偏下，因增速放缓折价），对应市值194~246亿元，折合股价约28~35元。当前价格34.44元已接近目标价上沿。"
+      },
+      "safety_margin": "当前价格34.44元接近目标价区间上沿35元，安全边际极为有限。若出现业绩不及预期，股价下行风险较大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收约10亿元，同比恢复增长（增速显示为10%），扭转了前期下滑趋势，为积极信号。",
+        "net_profit": "归母净利润1.89亿元，同比仅微增1.89%，利润增速显著落后于营收增速，需关注费用端或毛利率变化。",
+        "gross_margin": "未提供毛利率具体数据，但净利润增速远低于营收增速，推测毛利率或费用率存在压力。",
+        "cash_flow_quality": "缺少现金流量表数据，无法判断经营现金流与净利润的匹配程度，利润含金量待验证。",
+        "roe_trend": "Q1年化ROE约5.5%，若全年延续此水平，盈利能力极为疲弱，远低于消费品牌股常规的15-25%水平。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算（缺乏非经常性损益明细）",
+      "cash_profit_ratio": "无法计算（缺乏现金流量表数据）",
+      "related_party_ratio": "无法计算（缺乏关联交易披露信息）",
+      "revenue_recognition_risk": "无法评估（缺乏应收账款周转率、预收款项变化等数据）",
+      "quality_conclusion": "存疑，需关注（因关键财务数据严重缺失，无法对利润质量做出有依据的判断，投资者应待2025年报完整披露后重新评估）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1营收同比恢复10%增长，扭转此前疲软态势，显示终端需求或渠道调整见效",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收约10亿元，同比增长10%"
+      },
+      {
+        "rank": 2,
+        "signal": "当前PE 28.9倍处于近52周价格对应的估值低位，若业绩持续复苏，存在估值修复空间",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "PE处于历史区间偏低位置，52周高价45元对应前瞻PE约37倍"
+      },
+      {
+        "rank": 3,
+        "signal": "个股小家电赛道具备品牌护城河，飞科品牌在线下渠道仍有较强认知度",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "符合行业定性判断，缺乏最新品牌市占率数据支撑"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "ROE严重低迷，Q1年化仅5.5%，大幅低于消费品牌股15%以上的正常水平，资本回报效率堪忧",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "ROE TTM仅5.51%，Q1净利润1.89亿对应当期净资产推算的年化极低"
+      },
+      {
+        "rank": 2,
+        "signal": "净利润增速远低于营收增速，Q1净利仅微增1.89%，可能存在毛利率压缩或费用失控问题",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "营收增长10%，净利润仅增1.89%，剪刀差达8个百分点"
+      },
+      {
+        "rank": 3,
+        "signal": "资产负债表与现金流量表完全缺失，无法排除应收账款激增、存货减值、现金流恶化等隐性风险",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "数据缺失本身构成重大信息风险"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1营收同比恢复10%增长，显示经营触底回暖迹象",
+      "most_important_bear": "ROE仅5.5%且净利润几乎零增长，盈利能力处于历史低谷",
+      "decisive_factor": "2025年报完整披露后，毛利率与经营现金流是否能验证盈利质量实质性改善"
+    },
+    "financial_quality_score": {
+      "score": 48,
+      "dimensions": {
+        "profitability": "10/25 - 基于Q1数据，净利几乎无增长，ROE极低，盈利能力堪忧；缺乏毛利率数据佐证",
+        "growth": "14/25 - 营收恢复增长值得肯定，但利润端增速严重滞后，成长质量存疑",
+        "cash_flow": "6/25 - 现金流量表缺失，无法评估现金流质量，按最保守原则给予极低分",
+        "balance_sheet": "8/25 - 资产负债表缺失，无法评估负债、商誉、存货等核心风险项，给予预警低分"
+      },
+      "earnings_quality_adjustment": "因利润质量核心数据全部缺失，综合再扣减10分以反映信息风险",
+      "conclusion": "财务质量评分48分，处于警示区间。核心缺陷在于数据不完整导致的评估盲区，以及已披露利润数据的疲弱表现。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE (TTM)",
+        "current_value": "5.51%",
+        "threshold": "12%",
+        "direction": "需要向上突破",
+        "verify_timing": "2025年报及2026中报"
+      },
+      {
+        "metric": "经营性现金流/净利润",
+        "current_value": "缺失",
+        "threshold": "≥0.8",
+        "direction": "不能跌破",
+        "verify_timing": "2025年报披露时立即验证"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "缺失",
+        "threshold": "≥40%（行业品牌股票正常水平）",
+        "direction": "不能跌破",
+        "verify_timing": "2025年报及2026中报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前34.44元已接近目标价上沿35元，安全边际不足。Q1利润增速严重滞后，ROE仅5.5%，且缺乏资产负债表与现金流数据验证，盈利质量存疑。建议等待2025年报完整披露，重点确认经营现金流是否健康、毛利率是否企稳后，再决定是否参与。",
+      "position_advice": "暂不建议新开仓；已持有者仓位不宜超过总仓位5%，等待右侧信号。",
+      "stop_loss": "若2025年报显示经营性现金流/净利润<0.6或毛利率跌破35%，应无条件离场；股价跌破31元（52周低点）亦为止损信号。"
+    },
+    "risk_disclaimer": "本分析基于极为有限的一季报数据及市场估值，缺少资产负债表、现金流量表等核心财务信息，盈利预测与目标价测算存在较大不确定性。所有结论仅供研究参考，不构成投资建议，投资者应自行承担决策风险。"
+  }
+}

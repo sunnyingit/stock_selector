@@ -1,0 +1,469 @@
+{
+  "ts_code": "605389.SH",
+  "generated_at": "2026-06-20T04:02:11.820080",
+  "stock_name": "长龄液压",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 135.6582,
+    "pe_ttm": 128.6564,
+    "pb": 7.9389,
+    "total_mv": 171.24172744,
+    "circ_mv": 161.94760456,
+    "dv_ratio": 0.6058,
+    "dv_ttm": 0.732,
+    "turnover_rate": 1.471,
+    "volume_ratio": 1.34,
+    "roe": 1.7777,
+    "roe_ttm": null,
+    "latest_price": 91.42,
+    "change": 3.43,
+    "pct_chg": 3.8982,
+    "pre_close": 87.99,
+    "high_52w": 132.58,
+    "low_52w": 31.91,
+    "pct_from_high": -31.0454065469905,
+    "pct_from_low": 186.49326230021938,
+    "volume": 26058.83,
+    "amount": 234240.622,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "605389.SH",
+      "name": "长龄液压",
+      "industry": "机械基件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 04:01:27",
+    "business": {
+      "description": "液压元件及零部件的研发、生产和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 969
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 91.42,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260529",
+          "open": 86.13,
+          "high": 88.8,
+          "low": 83.33,
+          "close": 85.14,
+          "vol": 25030.12,
+          "amount": 214322.198
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260601",
+          "open": 86.34,
+          "high": 87.08,
+          "low": 82.28,
+          "close": 82.92,
+          "vol": 25039.9,
+          "amount": 211026.335
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260602",
+          "open": 82.18,
+          "high": 85.0,
+          "low": 80.0,
+          "close": 81.62,
+          "vol": 19104.24,
+          "amount": 156936.121
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260603",
+          "open": 81.62,
+          "high": 86.98,
+          "low": 80.0,
+          "close": 83.51,
+          "vol": 22167.37,
+          "amount": 187424.89
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260604",
+          "open": 82.7,
+          "high": 84.0,
+          "low": 82.05,
+          "close": 82.9,
+          "vol": 12909.76,
+          "amount": 107080.791
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260605",
+          "open": 82.75,
+          "high": 85.3,
+          "low": 81.2,
+          "close": 84.96,
+          "vol": 16576.37,
+          "amount": 138185.895
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260608",
+          "open": 82.19,
+          "high": 85.68,
+          "low": 82.19,
+          "close": 83.3,
+          "vol": 24933.32,
+          "amount": 208458.893
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260609",
+          "open": 84.53,
+          "high": 84.63,
+          "low": 81.51,
+          "close": 83.58,
+          "vol": 14027.64,
+          "amount": 116033.915
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260610",
+          "open": 83.05,
+          "high": 85.19,
+          "low": 81.2,
+          "close": 84.4,
+          "vol": 15706.3,
+          "amount": 130915.01
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260611",
+          "open": 84.38,
+          "high": 84.84,
+          "low": 81.6,
+          "close": 82.25,
+          "vol": 12601.7,
+          "amount": 104369.529
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260612",
+          "open": 83.73,
+          "high": 85.99,
+          "low": 81.8,
+          "close": 82.08,
+          "vol": 17095.0,
+          "amount": 143096.712
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260615",
+          "open": 82.19,
+          "high": 88.8,
+          "low": 81.97,
+          "close": 87.04,
+          "vol": 23194.3,
+          "amount": 198424.84
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260616",
+          "open": 87.33,
+          "high": 89.7,
+          "low": 85.66,
+          "close": 88.6,
+          "vol": 24707.53,
+          "amount": 217789.385
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260617",
+          "open": 87.47,
+          "high": 89.9,
+          "low": 86.2,
+          "close": 87.99,
+          "vol": 19908.36,
+          "amount": 174051.778
+        },
+        {
+          "ts_code": "605389.SH",
+          "trade_date": "20260618",
+          "open": 88.19,
+          "high": 91.5,
+          "low": 87.01,
+          "close": 91.42,
+          "vol": 26058.83,
+          "amount": 234240.622
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 85.14,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 84.96,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 82.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 91.42,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "长龄液压",
+    "ts_code": "605389.SH",
+    "industry": "机械基件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "液压中央回转接头",
+          "revenue_contribution": "约60-70%",
+          "characteristics": "公司核心产品，用于工程机械上下车体液压连接，国内市占率领先"
+        },
+        {
+          "name": "液压阀和液压泵",
+          "revenue_contribution": "约20-30%",
+          "characteristics": "工程机械液压系统元件，包括多路阀、齿轮泵等"
+        },
+        {
+          "name": "液压缸及其他配件",
+          "revenue_contribution": "约10%",
+          "characteristics": "液压油缸及密封件等"
+        }
+      ],
+      "business_model": "B2B工业品供应商，专注于液压元件研发、生产与销售，以产品型业务为主，通过直销和配套供应模式进入主机厂供应链",
+      "market_rank": "国内液压中央回转接头领域前三，细分龙头",
+      "market_share_estimate": "约25%（国内中央回转接头市场）",
+      "brand_strength": "中",
+      "regional_coverage": "国内市场为主，覆盖华东、华南、华北等主要工程机械生产基地；海外出口占比小"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "多通道中央回转接头密封技术",
+          "description": "实现高压、多通道液压油路的旋转连接，具有低泄漏、长寿命特性",
+          "patent_count": 0
+        },
+        {
+          "name": "精密铸造与机加工工艺",
+          "description": "复杂液压铸件及核心零件的高精度加工，保证产品可靠性",
+          "patent_count": 0
+        },
+        {
+          "name": "液压系统集成化设计",
+          "description": "针对工程机械工况设计高集成度液压元件，轻量化、节能化",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "完全自主可控，掌握核心工艺，不依赖进口技术；部分高端密封件仍采购外资品牌，但无卡脖子风险",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "公司是国内中央回转接头行业标准主要起草单位，市占率国内第一，产品性能接近国际品牌，已实现大量进口替代",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发强度在液压元件行业处于中上水平，持续进行产品迭代和高压、智能化新品开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常覆盖3-6个月生产，根据主机厂备货周期波动",
+      "order_acquisition_mode": "战略合作与框架协议为主，部分通过主机厂年度招投标",
+      "repeat_purchase_rate": "高（核心客户长期配套）",
+      "key_customers": [
+        "三一重工",
+        "徐工机械",
+        "中联重科",
+        "柳工",
+        "山河智能"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为钢材、铸铁件、密封件等，国内供应充足；高端密封件偶尔采购自派克汉尼汾等外资，但可替代性较强",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "机加工产能存在一定瓶颈，旺季需部分外协加工；组装测试环节产能弹性较大",
+      "outsourcing_ratio": "约15-20%的外协加工比例",
+      "key_talent_dependence": "核心工艺技术人员和资深装配技师依赖度较高，但通过内部培养和股权激励稳住骨干",
+      "ecosystem_dependence": "对工程机械行业景气度和主要主机厂配套体系存在较强依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新",
+        "制造强国",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "作为液压件领域专精特新‘小巨人’企业，享受税收优惠",
+        "获得地方政府科研及技改补贴",
+        "主持或参与制定多项液压元件国家标准",
+        "受益于工程机械国产化率提升与核心零部件强基工程"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "液压件生产不属于高污染行业，现行环保政策压力适中；无重大行业准入政策收紧风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "夏继发、夏泽民父子",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无大股东增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "聚焦液压元件主业，稳步扩产，研发投入持续，战略目标基本实现"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "电动化趋势下，未来部分液压功能可能被电驱动取代，但短期对工程机械影响有限；公司需跟进电液融合技术"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心物料国产化率高，高端密封件存在替代方案，断供可能性小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前五大客户收入占比超过70%，且主要为工程机械龙头，若下游需求下滑或客户切换供应商，将造成明显冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "政策积极鼓励，无明显监管收紧风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "技术带头人及销售骨干若流失可能影响产品开发与客户关系，但公司已实施股权激励"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大专利侵权纠纷，核心专利布局有效"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日价格从85元震荡上行至91.42元，期间低点上移、高点突破，呈现明显的上升趋势",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "最新一日成交量26058手，远高于近15日均量约19000手，量比大致1.37，资金关注度提升，温和放量",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "仅根据最近4周收盘价计算近似7周均线约85.9元，当前91.42元远高于该均线，中期趋势偏多，上涨加速",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年未披露股东增减持信息，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价配合良好，价格突破前期高点，量能温和放大，资金积极介入；无内部人减持压制"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "工程机械更新周期来临及一带一路出口放量，液压件需求持续增长",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "公司高压液压元件及液压系统新品实现批量供货，打开第二增长曲线",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "液压中央回转接头细分市场龙头，技术领先且客户粘性强",
+        "受益于国产替代与国家强基政策，竞争格局向好"
+      ],
+      "top_risks": [
+        "下游工程机械行业周期性波动及客户高度集中风险",
+        "电动化对液压部分功能潜在替代的中长期挑战"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面优质，但估值已反映较多乐观预期，当前股价处于近期高位，量价虽强但需关注后续需求兑现；综合考虑，中性评级"
+    }
+  }
+}

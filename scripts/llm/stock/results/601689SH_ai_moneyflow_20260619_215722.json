@@ -1,0 +1,87 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-06-19T21:57:22.589895",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "raw_analysis_time": "2026-06-19 21:56:45",
+  "ai_analysis": {
+    "stock_name": "拓普集团",
+    "ts_code": "601689.SH",
+    "analysis_date": "2026-06-19",
+    "overall_rating": "卖出",
+    "confidence": 0.82,
+    "summary": "派发末期，主力持续撤退且散户接盘，单日反弹为诱多信号，趋势看空。",
+    "period_analysis": {
+      "1d": {
+        "trend": "净流入",
+        "amount_yi": 2.29,
+        "interpretation": "异常流入，主力对倒拉高但7日与3日均为净流出，视为诱多，不改变看空结论。"
+      },
+      "3d": {
+        "trend": "净流出",
+        "amount_yi": -2.73,
+        "interpretation": "价涨主力流出，典型的拉高出货背离，与7日趋势共振，强化看空。"
+      },
+      "7d": {
+        "trend": "净流出",
+        "amount_yi": -10.54,
+        "interpretation": "净流出天数达5/7，派发末期定性，主力大幅撤退，价格趋势已破位。"
+      },
+      "15d": {
+        "trend": "净流出",
+        "amount_yi": -16.84,
+        "interpretation": "中期主力累计流出巨大，资金生态恶劣，验证派发阶段大背景。"
+      }
+    },
+    "capital_structure": {
+      "smart_money": "超大单与大单在3日和7日均同步大幅净流出，其中超大单主导撤离，显示顶级机构坚定减仓。",
+      "retail_money": "中单与小单持续净流入，小单7日累计流入9.54亿，形成明显的散户接盘结构。",
+      "divergence": "主力集体流出与散户流入高度对立，背离强度极高，属于典型的派发末期对手盘，散户为买单方。"
+    },
+    "key_signals": [
+      {
+        "signal": "7日净流出天数≥5天，符合派发末期特征",
+        "period": "7d",
+        "direction": "利空",
+        "weight": "高"
+      },
+      {
+        "signal": "3日价涨但主力净流出，拉高出货背离",
+        "period": "3d",
+        "direction": "利空",
+        "weight": "高"
+      },
+      {
+        "signal": "超大单与大单同步持续净流出（3日）",
+        "period": "3d",
+        "direction": "利空",
+        "weight": "高"
+      },
+      {
+        "signal": "小单持续流入，散户接盘确认",
+        "period": "7d",
+        "direction": "利空",
+        "weight": "中"
+      },
+      {
+        "signal": "单日异常流入，价格拉涨但量能无法持续",
+        "period": "1d",
+        "direction": "中性",
+        "weight": "低"
+      }
+    ],
+    "risk_assessment": {
+      "level": "高",
+      "factors": [
+        "派发末期可能加速下跌，反弹诱多后风险骤增",
+        "主力筹码尚未出清，但散户承接力衰竭时易引发踩踏",
+        "价格跌势已破关键支撑，中期空头趋势强化"
+      ]
+    },
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "7日与3日主力共振流出，派发末期已确认，1日反弹为离场时机。小单接盘但主力态度坚决，中期资金生态持续恶化。",
+      "watch_signal": "若后续3日连续净流入且价格突破63.21元（7日高点），同时小单转为净流出，则空头结构可能失效，需重新评估。"
+    }
+  }
+}

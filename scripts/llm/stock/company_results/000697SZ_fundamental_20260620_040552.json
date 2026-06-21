@@ -1,0 +1,451 @@
+{
+  "ts_code": "000697.SZ",
+  "generated_at": "2026-06-20T04:05:52.828610",
+  "stock_name": "炼石航空",
+  "industry": "航空",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 4.7641,
+    "total_mv": 160.5501545,
+    "circ_mv": 75.1073395,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 5.2273,
+    "volume_ratio": 1.55,
+    "roe": 0.0363,
+    "roe_ttm": null,
+    "latest_price": 11.5,
+    "change": -0.34,
+    "pct_chg": -2.8716,
+    "pre_close": 11.84,
+    "high_52w": 13.28,
+    "low_52w": 6.72,
+    "pct_from_high": -13.40361445783132,
+    "pct_from_low": 71.13095238095238,
+    "volume": 341401.0,
+    "amount": 404556.689,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000697.SZ",
+      "name": "炼石航空",
+      "industry": "航空",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 04:05:21",
+    "business": {
+      "description": "制造加工各种航空器相关精密零部件、结构件等",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2458
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 11.5,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260529",
+          "open": 12.59,
+          "high": 12.59,
+          "low": 11.62,
+          "close": 11.77,
+          "vol": 258073.35,
+          "amount": 310302.47
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260601",
+          "open": 11.71,
+          "high": 12.33,
+          "low": 11.71,
+          "close": 11.9,
+          "vol": 183550.0,
+          "amount": 220953.272
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260602",
+          "open": 11.8,
+          "high": 12.04,
+          "low": 11.27,
+          "close": 11.9,
+          "vol": 195209.91,
+          "amount": 226843.434
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260603",
+          "open": 12.0,
+          "high": 12.13,
+          "low": 11.45,
+          "close": 11.59,
+          "vol": 179734.25,
+          "amount": 210551.22
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260604",
+          "open": 11.5,
+          "high": 11.5,
+          "low": 11.05,
+          "close": 11.18,
+          "vol": 154949.0,
+          "amount": 173829.91
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260605",
+          "open": 11.2,
+          "high": 11.41,
+          "low": 10.98,
+          "close": 11.13,
+          "vol": 129832.28,
+          "amount": 145432.449
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260608",
+          "open": 10.8,
+          "high": 11.45,
+          "low": 10.63,
+          "close": 10.71,
+          "vol": 150892.71,
+          "amount": 165293.751
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260609",
+          "open": 10.83,
+          "high": 10.85,
+          "low": 10.28,
+          "close": 10.35,
+          "vol": 159170.0,
+          "amount": 165516.764
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260610",
+          "open": 10.33,
+          "high": 10.45,
+          "low": 9.93,
+          "close": 10.3,
+          "vol": 156575.0,
+          "amount": 159149.894
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260611",
+          "open": 10.25,
+          "high": 11.25,
+          "low": 10.11,
+          "close": 10.93,
+          "vol": 250679.0,
+          "amount": 269252.067
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260612",
+          "open": 10.91,
+          "high": 11.34,
+          "low": 10.66,
+          "close": 10.71,
+          "vol": 198735.89,
+          "amount": 218160.73719
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260615",
+          "open": 10.66,
+          "high": 11.3,
+          "low": 10.5,
+          "close": 10.95,
+          "vol": 167486.89,
+          "amount": 185215.74378
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260616",
+          "open": 11.02,
+          "high": 12.05,
+          "low": 10.8,
+          "close": 11.79,
+          "vol": 306567.0,
+          "amount": 356253.971
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260617",
+          "open": 11.8,
+          "high": 12.01,
+          "low": 11.65,
+          "close": 11.84,
+          "vol": 178494.13,
+          "amount": 211127.24218
+        },
+        {
+          "ts_code": "000697.SZ",
+          "trade_date": "20260618",
+          "open": 11.93,
+          "high": 12.34,
+          "low": 11.39,
+          "close": 11.5,
+          "vol": 341401.0,
+          "amount": 404556.689
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 11.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 11.13,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 10.71,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 11.5,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "炼石航空",
+    "ts_code": "000697.SZ",
+    "industry": "航空",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "航空器精密零部件及结构件制造",
+          "revenue_contribution": "约90%以上（基于公开调研推断）",
+          "characteristics": "主要从事飞机机身结构件、发动机零部件、起落架部件等高端精密加工，产品应用于军用及民用飞机"
+        }
+      ],
+      "business_model": "B2B工业品制造商，面向航空整机厂和发动机主机厂提供精密加工服务，属于重资产、高技术门槛的合同制造模式",
+      "market_rank": "国内航空精密零部件民营供应商中属于第二梯队，但核心子公司Gardner Aerospace在全球航空精密机加领域有一定地位",
+      "market_share_estimate": "国内航空精密零部件市场化份额约3%-5%（总体市场较小众）",
+      "brand_strength": "中",
+      "regional_coverage": "通过子公司Gardner Aerospace覆盖欧洲及北美市场，国内主要在陕西、四川等航空产业基地布局"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "五轴精密数控加工技术",
+          "description": "用于复杂曲面航空结构件的高精度制造，是公司核心工艺能力",
+          "patent_count": 0
+        },
+        {
+          "name": "特种工艺认证体系（如NADCAP）",
+          "description": "拥有焊接、无损检测、化学处理等NADCAP认证，是进入国际航空供应链的通行证",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心加工设备（五轴数控机床）及高端刀具严重依赖进口，但工艺技术和特种认证体系自主掌握",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在工艺认 证及精密机加经验上与国际Tier-1供应商处同一水平线，但无原创性基础材料或设计技术，属于生产型技术能力",
+      "rnd_personnel_ratio": "未披露",
+      "rnd_positioning": "较同类民营航空零部件企业研发强度无明显优势，以工艺执行和认证维护为主"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "60%（主要为中航工业体系内主机厂）"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "40%（主要为空客、赛峰等）"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "航空订单通常按年度框架协议执行，可见度约12-18个月，但受主机厂排产节奏影响明显",
+      "order_acquisition_mode": "严格供应商认证准入 + 长期框架协议，新客户进入周期长达3-5年",
+      "repeat_purchase_rate": "极高（一旦进入供应链则具备长期粘性）",
+      "key_customers": [
+        "中航工业下属主机厂",
+        "空中客车（Airbus）",
+        "赛峰集团（Safran）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高度依赖进口五轴加工中心（德国DMG、瑞士GF等）、特种刀具（山特维克、肯纳等）、航空级原材料（西南铝、Alcoa等）",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中（高端机床存在供应中断风险）",
+      "bottleneck_risk": "高端五轴机床采购受出口管制影响，可能制约产能扩张",
+      "outsourcing_ratio": "约为10%-20%（部分非核心表面处理及粗加工工序外协）",
+      "key_talent_dependence": "高度依赖稀缺航空精密加工技师和NADCAP认证审核专家，行业人才流动性低但培养周期长",
+      "ecosystem_dependence": "深度嵌入国际航空OEM供应链生态，脱离体系则丧失准入资格"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "航空零部件国产化采购倾斜",
+        "地方航空产业园税收优惠及土地配套",
+        "波音空客在华转包生产份额扩大政策受益者"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "国际地缘政治可能影响海外子公司运营及技术获取；军工业务受保密及资质管制"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "未披露明确实控人",
+      "pledge_ratio_estimate": "无法估算",
+      "recent_trading": "近半年无重要股东增减持披露",
+      "governance_violations": [
+        "历史上因Gardner Aerospace收购产生巨额商誉减值致业绩变脸，战略决策失误争议较大"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "频繁变动",
+      "strategic_execution": "海外收购后整合成效不佳，商誉减值风险持续暴露，战略执行力较弱"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "未涉足下一代复材和增材制造核心工艺，若OEM加速切换复材机身，精密机加需求可能萎缩"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端五轴机床及特种刀具进口存在地缘政治断供风险，国产替代尚未完成"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "高度依赖少数主机厂，单一项目的延迟或减产均可造成收入剧烈波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "军品价格审价机制可能压低利润空间；海外业务面临欧盟/美国出口管制审查"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "精密加工技师培养周期长达5-8年，行业内人才争夺激烈"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "海外子公司专利权纠纷及客户技术秘密保密争议可能发生"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "高",
+      "esg_incidents": [
+        "2022年商誉巨额减值暴露治理缺陷",
+        "海外子公司劳资关系紧张"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日整体走弱：从5月29日收盘11.77持续下跌至6月9日低点10.35，后续反弹至6月16日11.79遇阻，于6月18日冲高回落收于11.5，未能守住反弹成果",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "无明显量比数据，但从成交量序列看：下跌段均量约15.5万手，反弹段（6/16-6/18）均量约27.5万手但伴随长上影线放量滞涨，量价背离信号偏空",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "6月5日周收11.13，6月12日周收10.71，6月18日周收11.5，呈现先抑后扬但最新周仍未突破前两周末的均价压制（约11.13），中期弱势格局未改",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未披露近半年重要股东增减持行为，信号中性",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "价格重心持续下移，反弹遇阻放量滞涨，7周均线构成压制，整体量价结构呈弱势逆水行舟形态"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "C919/ARJ21产能爬坡带动国产精密零部件订单大幅增长",
+        "timeline": "未来2-3年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "海外子公司经营改善或分拆上市释放价值",
+        "timeline": "不确定",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "手握NADCAP等稀缺工艺认证，具备进入欧美OEM供应链的核心准入壁垒",
+        "国内航空大飞机战略及国产替代提供长期需求支撑"
+      ],
+      "top_risks": [
+        "历史收购整合失败带来的持续商誉及治理隐患尚未出清",
+        "高度集中的客户结构叠加需求传导滞后效应，经营脆弱性高"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "非财务维度显示公司虽赛道高壁垒且受政策强力支持，但治理缺陷、高客户集中度及技术路线风险共同构成中高风险组合；近期量价行为偏空，资金面未给出反转信号，需待治理改善及订单密度上升后方可重估"
+    }
+  }
+}

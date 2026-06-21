@@ -1,0 +1,247 @@
+{
+  "ts_code": "688256.SH",
+  "generated_at": "2026-06-20T08:55:24.420793",
+  "stock_name": "寒武纪",
+  "industry": "半导体",
+  "current_price": 1507.46,
+  "raw_analysis_time": "2026-06-20 08:54:05",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 459.9424,
+    "pe_ttm": 348.5957,
+    "pb": 73.5843,
+    "total_mv": 9471.265657799999,
+    "circ_mv": 9471.265657799999,
+    "dv_ratio": null,
+    "dv_ttm": 0.0668,
+    "turnover_rate": 3.5285,
+    "volume_ratio": 1.71,
+    "roe": 8.2017,
+    "roe_ttm": null,
+    "latest_price": 1507.46,
+    "change": 187.46,
+    "pct_chg": 14.2015,
+    "pre_close": 1320.0,
+    "high_52w": 1966.0,
+    "low_52w": 520.67,
+    "pct_from_high": -23.323499491353,
+    "pct_from_low": 189.52311444869113,
+    "volume": 221694.16,
+    "amount": 32153278.755,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 28.85,
+      "operate_profit_yi": 10.14,
+      "net_profit_yi": 10.13,
+      "net_profit_parent_yi": 10.13,
+      "basic_eps": 2.4,
+      "diluted_eps": 2.38
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-13",
+        "days_from_end": 72
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-18",
+        "days_from_end": 18
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "寒武纪",
+    "ts_code": "688256.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 1507.46,
+    "overall_rating": "推荐",
+    "confidence": 0.65,
+    "summary": "2026Q1归母净利润10.13亿，扭亏为盈且营收大幅增长，AI芯片需求旺盛；当前PE(TTM)高达348倍，静态估值偏贵，若全年利润高增可消化估值，现金流数据缺失需跟踪验证。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "股息率",
+          "reason": "公司处于高速成长期，传统分红较少，不适用股息率估值"
+        },
+        {
+          "method": "PB",
+          "reason": "半导体设计企业轻资产运营，净资产规模小且不能反映核心技术价值，PB畸高无参考意义"
+        }
+      ],
+      "selection_rationale": "寒武纪作为AI芯片设计企业，属成长科技行业，当前处于盈利爆发初期，净利润增速极高，适用PEG估值；DCF作为辅助，因未来自由现金流可预期转正。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收120亿元，基于Q1营收28.85亿，AI算力需求爆发及公司思元系列产品放量，保守年化Q1*4后略增。",
+      "net_profit_growth_assumption": "预计净利润45亿元，净利率38%，受益于规模效应及费用率下降，2025年全年净利润仅约5亿元，同比增速超800%。",
+      "forecast_net_profit": 45,
+      "forecast_basis": "2026Q1营收28.85亿，净利润10.13亿，假设下半年营收更强，全年4~5倍Q1，若后续发布新品及产能扩张，营收有望达120亿，净利润45亿。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 348.5957,
+        "industry_avg_pe": "50~80倍（全球AI芯片龙头英伟达约50倍）",
+        "historical_pe_range": "上市以来由于持续亏损PE无参考意义，盈利后PE可能落在150~400倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "基于TTM净利润仍低，PE失真，但预测2026年PE约210倍，仍远高于行业，考虑到未来高增速，PEG评估更为合理。"
+      },
+      "pb_analysis": {
+        "current_pb": 73.5843,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "半导体设计公司轻资产运营，PB极高源于少量净资产支撑高市值，不适用传统估值。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 800,
+        "estimated_peg": 0.26,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "根据预测，PEG=0.26远小于1，显示当前市值相对未来增速低估，但增速持续性需验证。"
+      },
+      "dcf_logic": "假设未来5年自由现金流随盈利高速增长，永续增长率3%，WACC 10%，DCF估值支持当前市值，但高度依赖盈利兑现能力。",
+      "target_price_range": {
+        "low": 1432,
+        "high": 2149,
+        "basis": "基于预测2026年净利润45亿，给予主导方法PE 200~300倍，对应市值9000~13500亿元，总股本6.28亿股，对应股价1432~2149元。"
+      },
+      "safety_margin": "当前价格1507.46元，位于目标价区间低端附近，安全边际一般，若实现利润预测上限则仍有42%上行空间。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入28.85亿，同比显著增长（推测2025Q1基数极低），显示AI芯片规模放量。",
+        "net_profit": "归母净利润10.13亿，扭亏为盈，单季盈利已超2025年全年水平，业绩爆发。",
+        "gross_margin": "未披露毛利率，但从净利率35%推测毛利率在60%以上，体现芯片设计高附加值。",
+        "cash_flow_quality": "经营现金流数据未披露，无法判断利润现金回收情况，需关注后续公告。",
+        "roe_trend": "ROE为8.2%，因前期亏损净资产低，盈利增长后ROE将快速提升。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，未披露政府补贴和资产处置，暂假设占比较低。",
+      "cash_profit_ratio": "数据缺失，无法计算；需等待中报披露经营现金流，警惕账面利润能否转化为现金。",
+      "related_party_ratio": "未披露，无大额关联交易迹象。",
+      "revenue_recognition_risk": "无预收款及应收账款数据，无法评估；公司客户集中度高，需警惕信用风险。",
+      "quality_conclusion": "存疑，需关注：盈利质量待现金流验证，当前仅凭利润表无法确认可持续性。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1净利润10.13亿，营收28.85亿，单季实现规模化盈利，初步验证商业闭环。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1归母净利润10.13亿，营收28.85亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发投入3.24亿，同比持续增长，支撑思元系列芯片迭代，构筑长期壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "rd_expense 3.24亿。"
+      },
+      {
+        "rank": 3,
+        "signal": "毛利率隐含较高，净利率35%表明产品竞争力强，随着规模效应费用率有望降低。",
+        "category": "毛利提升",
+        "impact": "中",
+        "data_support": "隐含净利率35.1%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "静态PE(TTM)高达348倍，若净利润增速不及预期，估值收缩风险巨大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE 348.6。"
+      },
+      {
+        "rank": 2,
+        "signal": "经营现金流数据缺失，历史经营现金流长期为负，盈利质量存疑。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "无现金流表。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周低点520元上涨近2倍，短期资金拥挤，换手率3.5%，波动风险加大。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "low_52w 520.67，换手率3.53%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1净利润10.13亿，业绩爆发式扭亏。",
+      "most_important_bear": "PE高达348倍，若成长逻辑证伪将面临巨大估值压力。",
+      "decisive_factor": "未来营收增速和经营现金流转正节奏是决定估值能否消化的关键。"
+    },
+    "financial_quality_score": {
+      "score": 60,
+      "dimensions": {
+        "profitability": "20/25: 净利率极高，盈利能力强，但刚扭亏需时间验证持续性。",
+        "growth": "25/25: 营收、利润增速爆发，AI芯片景气度高。",
+        "cash_flow": "5/25: 现金流数据缺失，历史造血能力弱，暂给低分。",
+        "balance_sheet": "10/25: 资产负债表数据缺失，推测净资产金额低，但有息负债可能不高。"
+      },
+      "earnings_quality_adjustment": "因现金流及非经常损益不明，下调5分，整体评分60分。",
+      "conclusion": "财务质量中等，盈利能力改善显著，但现金流与资产负债信息不明，需持续跟踪。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营业收入（亿元）",
+        "current_value": "28.85",
+        "threshold": "25亿",
+        "direction": "不能跌破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "55%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营活动现金流量净额",
+        "current_value": "未知",
+        "threshold": "净利润的70%以上",
+        "direction": "需要达到",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "合同负债/预收款项",
+        "current_value": "未知",
+        "threshold": "环比增长",
+        "direction": "需要保持",
+        "verify_timing": "季度财报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "2026Q1盈利10.13亿，基本面拐点确立，但当前PE 348倍过高，且现金流情况不明，建议等待半年报验证经营现金流和毛利率后再决策；若已持有可继续持有，但不宜追高。",
+      "position_advice": "总仓位不超过10%，待业绩确认后可加至20%。",
+      "stop_loss": "若Q2营收环比下滑超10%或毛利率跌破50%，则考虑减持；止损位可设为下季度营收不及25亿时离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报有限财务数据，未包含资产负债表和现金流量表，存在重大不确定性，不构成投资建议。"
+  }
+}

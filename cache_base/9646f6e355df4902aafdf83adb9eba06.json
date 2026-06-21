@@ -1,0 +1,277 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "688711.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260529",
+        "open": 37.55,
+        "high": 37.79,
+        "low": 33.5,
+        "close": 33.9,
+        "vol": 210596.13,
+        "amount": 742781.12
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260601",
+        "open": 33.98,
+        "high": 34.77,
+        "low": 32.76,
+        "close": 32.97,
+        "vol": 121858.86,
+        "amount": 409519.505
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260602",
+        "open": 32.96,
+        "high": 33.45,
+        "low": 31.56,
+        "close": 32.3,
+        "vol": 114772.67,
+        "amount": 371702.134
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260603",
+        "open": 33.43,
+        "high": 34.96,
+        "low": 32.23,
+        "close": 33.83,
+        "vol": 159315.5,
+        "amount": 536016.545
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260604",
+        "open": 34.0,
+        "high": 36.5,
+        "low": 33.83,
+        "close": 34.47,
+        "vol": 159365.11,
+        "amount": 560653.723
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260605",
+        "open": 33.1,
+        "high": 35.2,
+        "low": 32.13,
+        "close": 33.53,
+        "vol": 140848.81,
+        "amount": 471608.179
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260608",
+        "open": 31.5,
+        "high": 32.74,
+        "low": 29.74,
+        "close": 29.74,
+        "vol": 143027.38,
+        "amount": 444476.844
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260609",
+        "open": 31.52,
+        "high": 35.69,
+        "low": 31.52,
+        "close": 35.69,
+        "vol": 261920.94,
+        "amount": 885437.533
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260610",
+        "open": 34.72,
+        "high": 35.85,
+        "low": 33.58,
+        "close": 34.1,
+        "vol": 203522.21,
+        "amount": 705321.031
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260611",
+        "open": 33.7,
+        "high": 36.17,
+        "low": 33.5,
+        "close": 34.63,
+        "vol": 218326.31,
+        "amount": 767673.493
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260612",
+        "open": 35.7,
+        "high": 36.4,
+        "low": 34.16,
+        "close": 34.79,
+        "vol": 187211.01,
+        "amount": 661753.322
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260615",
+        "open": 35.0,
+        "high": 39.66,
+        "low": 35.0,
+        "close": 39.28,
+        "vol": 220558.33,
+        "amount": 827312.499
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260616",
+        "open": 39.88,
+        "high": 41.24,
+        "low": 38.31,
+        "close": 38.55,
+        "vol": 216654.34,
+        "amount": 854237.063
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260617",
+        "open": 37.97,
+        "high": 40.42,
+        "low": 37.72,
+        "close": 39.34,
+        "vol": 213787.11,
+        "amount": 838281.639
+      },
+      {
+        "ts_code": "688711.SH",
+        "trade_date": "20260618",
+        "open": 38.99,
+        "high": 41.0,
+        "low": 38.65,
+        "close": 40.34,
+        "vol": 209226.8,
+        "amount": 836305.527
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 40.34
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 33.9,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 33.53,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 34.79,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 40.34,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260605",
+        "holder_name": "王晓宝",
+        "in_de": "DE",
+        "change_vol": 586800.0,
+        "change_ratio": 0.2754
+      },
+      {
+        "ann_date": "20260605",
+        "holder_name": "刘利峰",
+        "in_de": "DE",
+        "change_vol": 400000.0,
+        "change_ratio": 0.1877
+      },
+      {
+        "ann_date": "20260605",
+        "holder_name": "李四平",
+        "in_de": "DE",
+        "change_vol": 115000.0,
+        "change_ratio": 0.054
+      },
+      {
+        "ann_date": "20260605",
+        "holder_name": "许春凤",
+        "in_de": "DE",
+        "change_vol": 5600.0,
+        "change_ratio": 0.0026
+      },
+      {
+        "ann_date": "20260605",
+        "holder_name": "王晓宝",
+        "in_de": "DE",
+        "change_vol": 586800.0,
+        "change_ratio": 0.2754
+      },
+      {
+        "ann_date": "20260605",
+        "holder_name": "刘利峰",
+        "in_de": "DE",
+        "change_vol": 400000.0,
+        "change_ratio": 0.1877
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "江苏宏微科技股份有限公司",
+      "main_business": "IGBT、FRED 为主的功率半导体芯片、单管、模块和电源模组的设计、研发、生产和销售",
+      "business_scope": "电子元器件及电子设备的设计、研发、制造与销售；计算机软件的开发与销售；自营和代理各类商品及技术的进出口业务，国家限定企业经营或禁止进出口的商品和技术除外。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+      "introduction": "江苏宏微科技股份有限公司是由一批长期在国内外从事电力电子产品研发和生产，具有多种专项技术的科技人员组建的国家重点高新技术企业。是国家高技术产业化示范工程基地，国家IGBT和FRED标准起草单位；江苏省博士后创新基地，江苏省新型高频电力半导体器件工程技术研究中心等。",
+      "employees": 1175
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 17:05:29"
+  }
+}

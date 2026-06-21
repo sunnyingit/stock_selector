@@ -1,0 +1,278 @@
+{
+  "ts_code": "300024.SZ",
+  "generated_at": "2026-06-20T08:58:29.416109",
+  "stock_name": "机器人",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 6.9069,
+    "total_mv": 279.46315215,
+    "circ_mv": 279.38636145000004,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 7.2837,
+    "volume_ratio": 1.14,
+    "roe": -2.2591,
+    "roe_ttm": null,
+    "latest_price": 17.85,
+    "change": 0.68,
+    "pct_chg": 3.9604,
+    "pre_close": 17.17,
+    "high_52w": 22.0,
+    "low_52w": 14.13,
+    "pct_from_high": -18.863636363636356,
+    "pct_from_low": 26.326963906581746,
+    "volume": 1140032.67,
+    "amount": 2029191.05348,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300024.SZ",
+      "name": "机器人",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:57:53",
+    "business": {
+      "description": "从事工业机器人、物流与仓储自动化成套装备、自动化装配与检测生产线及系统集成、交通自动化系统等产品的设计、制造和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3585
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 17.85,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260529",
+          "open": 15.71,
+          "high": 15.97,
+          "low": 14.78,
+          "close": 14.79,
+          "vol": 548964.18,
+          "amount": 834558.215
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260601",
+          "open": 14.65,
+          "high": 15.08,
+          "low": 14.6,
+          "close": 14.92,
+          "vol": 302643.4,
+          "amount": 451200.369
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260602",
+          "open": 14.93,
+          "high": 15.38,
+          "low": 14.93,
+          "close": 15.2,
+          "vol": 356952.8,
+          "amount": 543701.632
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260603",
+          "open": 15.05,
+          "high": 15.28,
+          "low": 14.71,
+          "close": 14.81,
+          "vol": 378339.4,
+          "amount": 566201.019
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260604",
+          "open": 14.65,
+          "high": 15.25,
+          "low": 14.6,
+          "close": 15.06,
+          "vol": 344748.06,
+          "amount": 517389.539
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260605",
+          "open": 14.91,
+          "high": 16.15,
+          "low": 14.24,
+          "close": 15.57,
+          "vol": 730532.11,
+          "amount": 1114258.962
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260608",
+          "open": 15.12,
+          "high": 16.1,
+          "low": 15.03,
+          "close": 15.9,
+          "vol": 742021.15,
+          "amount": 1172174.682
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260609",
+          "open": 15.85,
+          "high": 16.1,
+          "low": 15.61,
+          "close": 15.9,
+          "vol": 486972.59,
+          "amount": 769672.62114
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260610",
+          "open": 15.77,
+          "high": 16.68,
+          "low": 15.03,
+          "close": 16.14,
+          "vol": 744097.67,
+          "amount": 1175336.47993
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260611",
+          "open": 15.6,
+          "high": 15.69,
+          "low": 14.92,
+          "close": 14.95,
+          "vol": 575369.06,
+          "amount": 873968.1182
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260612",
+          "open": 15.15,
+          "high": 15.4,
+          "low": 14.83,
+          "close": 15.0,
+          "vol": 400295.53,
+          "amount": 602136.50869
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260615",
+          "open": 15.0,
+          "high": 17.0,
+          "low": 14.81,
+          "close": 16.96,
+          "vol": 1191502.1,
+          "amount": 1913055.7979
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260616",
+          "open": 17.0,
+          "high": 18.2,
+          "low": 16.67,
+          "close": 17.96,
+          "vol": 1879682.88,
+          "amount": 3297276.42731
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260617",
+          "open": 17.5,
+          "high": 17.55,
+          "low": 17.0,
+          "close": 17.17,
+          "vol": 932766.43,
+          "amount": 1610320.01805
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260618",
+          "open": 17.6,
+          "high": 18.11,
+          "low": 17.36,
+          "close": 17.85,
+          "vol": 1140032.67,
+          "amount": 2029191.05348
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 14.79,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 15.57,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 15.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 17.85,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "raw_response": "",
+    "error": "JSON解析失败"
+  }
+}

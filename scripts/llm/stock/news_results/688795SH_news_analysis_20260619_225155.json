@@ -1,0 +1,346 @@
+{
+  "ts_code": "688795.SH",
+  "stock_name": "摩尔线程",
+  "generated_at": "2026-06-19T22:51:55.138700",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "摩尔线程",
+    "ts_code": "688795.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "22:50:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 20,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "当前时效内有效新闻（T1~T3）共20条，几乎全部为利好或偏中性，覆盖技术合作、产品发布与生态进展；唯一一条利空为估值质疑的评论性文章（T2），冲击力已下调。过期新闻已排除（无T4），但有一条T3策略文章已大幅降级，不计入主要评分。综合看，消息面偏多，但缺乏极端催化事件。",
+    "confidence": 0.65,
+    "bullish_count": 15,
+    "bearish_count": 1,
+    "neutral_count": 4,
+    "sentiment_score": {
+      "bullish_weighted_score": 28,
+      "bearish_weighted_score": 2,
+      "net_score": 26,
+      "bull_bear_ratio": "14:1",
+      "score_note": "新闻18（战略转型分析，T3）由★★降2档至★，计入中性；新闻20（估值质疑，T2）由★★降1档至★；多篇产品预售及模型适配为重复报道，以首次发布时间为准，避免重复计分。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "reference_range_pct": "+3%~+10%，触发前提：市场情绪配合、新产品预售反馈积极且GPU架构计划有进一步细节公布；若大盘走弱或预售不及预期，涨幅或收窄至+1%~+3%",
+      "upside_condition": "新产品预售数据超预期、新GPU架构计划获官方确认、大盘科技股情绪回暖",
+      "downside_condition": "市场对'滞涨'担忧发酵、资金获利了结、大盘系统性回调",
+      "max_upside_pct": 12,
+      "max_downside_pct": 8,
+      "risk_reward_ratio": "1:1.5",
+      "time_window": "T+0~T+5",
+      "limit_up_signal": "弱，触发条件：出现重大订单或国家级政策点名，目前暂无；若无极端利好，涨停概率较低",
+      "limit_down_signal": "弱，触发条件：除非出现业绩暴雷或监管利空，目前极低；若无重大利空，跌停概率极低",
+      "key_uncertainty_factors": [
+        "大盘整体情绪与科技股资金流向",
+        "MTT AICUBE预售实际订单转化情况",
+        "新GPU架构计划的官方进展与细节",
+        "市场对高估值分歧的容忍度"
+      ]
+    },
+    "summary": "偏多（中等信号）：近两日密集技术合作与产品预售消息尚在时效内，若市场情绪配合，短线参考涨幅+3%~+10%，但需警惕估值质疑与消息面已部分反映的风险，主要干扰变量为大盘环境及预售数据。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "“中国版英伟达”摩尔线程股价大涨，受新GPU架构计划的消息拉动",
+        "source": "华尔街日报中文网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 14:08",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1新闻，但标题显示股价已提前上涨，表明市场已有明显反应",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若新架构确有实质突破且未被完全消化，参考+3%~+5%；但消息已驱动股价上涨，新增动力有限",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该报道解释了股价上涨的原因——新GPU架构计划。属事后归因，情绪强化作用大于新增冲击，且源自主流外媒可信度较高，但市场已部分消化，短线追高风险上升。"
+      },
+      {
+        "rank": 2,
+        "title": "摩尔线程端侧智能产品MTT AICUBE 618开启预售 定位“家庭AI中枢”",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 22:09",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1，但产品预售消息最早出现于6月18日08:25（新浪网），此为重复报道",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻13（18日08:25）等为同一产品预售的重复报道，以首次发布时间计",
+        "event_type": "产品发布",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "首次发布已驱动部分涨幅，后续重复报道边际影响递减；若预售火爆，后续催化需看订单数据",
+        "impact_time_window": "T+0~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "AI终端硬件新品定位清晰，定价9999元起，面向消费级市场，打开第二增长曲线预期。但预售初期尚无销量验证，重复报道不叠加冲击力。"
+      },
+      {
+        "rank": 3,
+        "title": "摩尔线程完成智谱GLM-5.2 Day-0适配",
+        "source": "凤凰网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-17 08:37",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "T1，该事件首次报道于17日，新闻5（17日12:00）为重复",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "技术进展",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "技术生态粘性增强，参考+2%~+5%，持续发酵需后续模型商用落地",
+        "impact_time_window": "T+1~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "与大模型厂商快速适配体现GPU软件生态的竞争力，是国产AI芯片重要敲门砖，但消息已过去两日，盘面或有部分反应，追高需谨慎。"
+      },
+      {
+        "rank": 4,
+        "title": "摩尔线程发布MTT AICUBE：智能赋能亲子学习，全能好用的家庭 AI 中枢",
+        "source": "品玩",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-16 13:44",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已3天，市场或已部分消化，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "同MTT AICUBE预售，首次报道在18日，此为提早爆料，时效仍按T2",
+        "event_type": "产品发布",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "+1%~+3%",
+        "impact_time_window": "已过短线高峰，剩余影响有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "较早的产品预热文章，距正式预售开启已有一段时间，时效性降级，叠加重复性质，冲击力已显著衰减。"
+      },
+      {
+        "rank": 5,
+        "title": "摩尔线程代码大模型MusaCoder正式开源",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 00:20",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间4天前，属于T2，冲击力降1档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "技术进展",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "+0.5%~+1%",
+        "impact_time_window": "已基本消化",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "开源代码大模型有利于开发者生态，但缺乏直接收入贡献，且发布已4天，市场消化充分，剩余催化作用微弱。"
+      },
+      {
+        "rank": 6,
+        "title": "摩尔线程“滞涨”，高估值的逻辑能否支撑？",
+        "source": "风闻",
+        "source_credibility": "社交媒体",
+        "credibility_pct": 30,
+        "published_at": "2026-06-16 02:02",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已3天，市场或已部分消化，冲击力降1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_range_pct": "若情绪发酵，参考-1%~-3%，但来源可信度低且无实质利空事件，影响有限",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显跌停风险",
+        "reason": "基于估值的评论性文章，未指向具体业绩或监管问题，主要反映市场分歧；因来源为社交媒体且时效已降级，真实冲击力偏弱。"
+      },
+      {
+        "rank": 7,
+        "title": "摩尔线程从GPU公司向全栈AI智算平台转型 押注端侧与生态",
+        "source": "虎嗅网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-04 07:00",
+        "fetched_at": "2026-06-19 22:50",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布已15天，市场大概率已消化，冲击力降2档，仅保留中长期趋势参考",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "战略规划",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无新增冲击",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无",
+        "reason": "中长期战略解读文章，距发布已超过2周，充分消化期已过，当前股价大概率已包含此信息。根据规则，不作为新增冲击源。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "新GPU架构计划催化市场关注，技术壁垒预期增强",
+        "MTT AICUBE家庭AI中枢开启预售，打开消费端增量空间",
+        "完成智谱GLM-5.2、MiniMax M3/M2.7等主流大模型Day-0适配，生态合作密集",
+        "代码大模型MusaCoder开源，吸引开发者生态",
+        "参与世航智能融资，布局机器人赛道",
+        "通过首批软件供应链安全能力评估，合规资质提升"
+      ],
+      "negative_factors": [
+        "媒体出现‘滞涨’与高估值质疑，可能压制短线追高情绪"
+      ],
+      "neutral_factors": [
+        "图形显卡驱动更新，常规技术迭代",
+        "与智源验证FlagOS训练，属合作成果展示",
+        "参投海洋机器人企业，非核心业务布局"
+      ],
+      "expired_factors": [
+        "无T4过期新闻；T3战略转型分析（6月4日）已降级为已过期，不作为操作依据"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "新GPU架构计划的市场情绪延续（已部分消化）",
+          "MTT AICUBE预售消息密集传播",
+          "GLM-5.2等模型适配持续曝光"
+        ],
+        "signal": "偏多信号，若大盘平稳，参考+3%~+7%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "MTT AICUBE预售数据首次披露（潜在催化）",
+          "新GPU架构细节可能公布",
+          "更多大模型适配落地"
+        ],
+        "signal": "中性偏多，方向取决于预售转化率及架构实质内容"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "全栈AI平台转型成效验证（T3背景信息）",
+          "国产GPU生态持续渗透"
+        ],
+        "signal": "长期趋势向好，但幅度不确定性高，需业绩兑现"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "高估值分歧引发获利盘回吐",
+          "signal": "偏空",
+          "potential_impact_pct": 8,
+          "trigger_condition": "市场风险偏好下降或科技板块回调"
+        },
+        {
+          "risk": "新品预售不及预期，打击成长叙事",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "后续预售数据公布后明显低于市场预期"
+        },
+        {
+          "risk": "新GPU架构计划延迟或低于预期",
+          "signal": "偏空",
+          "potential_impact_pct": 7,
+          "trigger_condition": "公司辟谣或披露细节不达乐观假设"
+        }
+      ],
+      "tail_risk": "极端情况下，若大盘系统性崩跌叠加公司负面舆情（如股东减持），短期跌幅或扩大至-15%，触发前提：市场流动性危机与公司实质性利空共振。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前时效内（48小时至7天）有效新闻多为产品与技术合作的重复报道，尚无新增极端催化因素。唯一高关注度的GPU架构计划消息已驱动股价上涨并可能部分消化，而估值质疑形成分歧。在没有更多增量信息（如预售数据、官方架构细节）前，追高盈亏比一般，建议观望，等待回调或更明确的催化。",
+      "entry_strategy": "若有意介入，可等待股价回踩5日均线且MTT AICUBE预售数据超预期后轻仓试多，止损设于-5%，止盈参考+10%~+15%，仓位不超过总资金10%。",
+      "position_size": "轻仓（≤10%）",
+      "key_watch_points": [
+        "MTT AICUBE预售首周订单数据",
+        "新GPU架构计划的官方发布或确认",
+        "大环境科技板块情绪及北向资金动向",
+        "重要股东增减持公告"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 22:50:27",
+      "news_time_range": "Fri, 05 De 至 Wed, 17 Ju"
+    }
+  }
+}

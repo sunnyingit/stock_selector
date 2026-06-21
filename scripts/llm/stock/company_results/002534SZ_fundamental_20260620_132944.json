@@ -1,0 +1,464 @@
+{
+  "ts_code": "002534.SZ",
+  "generated_at": "2026-06-20T13:29:44.665493",
+  "stock_name": "西子洁能",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 41.5691,
+    "pe_ttm": 40.9576,
+    "pb": 3.2022,
+    "total_mv": 181.48151021,
+    "circ_mv": 179.18624217,
+    "dv_ratio": 0.8101,
+    "dv_ttm": 0.4606,
+    "turnover_rate": 1.9958,
+    "volume_ratio": 0.88,
+    "roe": 1.0673,
+    "roe_ttm": null,
+    "latest_price": 21.71,
+    "change": 0.31,
+    "pct_chg": 1.4486,
+    "pre_close": 21.4,
+    "high_52w": 22.39,
+    "low_52w": 10.8,
+    "pct_from_high": -3.0370701205895476,
+    "pct_from_low": 101.0185185185185,
+    "volume": 164729.48,
+    "amount": 354320.99212,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002534.SZ",
+      "name": "西子洁能",
+      "industry": "专用机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 13:29:10",
+    "business": {
+      "description": "余热锅炉、清洁能源环保装备、解决方案等。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2398
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 21.71,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260529",
+          "open": 22.03,
+          "high": 22.06,
+          "low": 19.96,
+          "close": 20.16,
+          "vol": 281278.03,
+          "amount": 583051.38
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260601",
+          "open": 20.11,
+          "high": 20.96,
+          "low": 19.87,
+          "close": 20.05,
+          "vol": 191321.2,
+          "amount": 388801.844
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260602",
+          "open": 20.16,
+          "high": 20.29,
+          "low": 19.4,
+          "close": 19.92,
+          "vol": 167225.61,
+          "amount": 332083.619
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260603",
+          "open": 19.93,
+          "high": 20.35,
+          "low": 19.35,
+          "close": 19.6,
+          "vol": 158544.88,
+          "amount": 315140.579
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260604",
+          "open": 19.41,
+          "high": 20.33,
+          "low": 19.2,
+          "close": 20.03,
+          "vol": 166437.45,
+          "amount": 331186.386
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260605",
+          "open": 19.95,
+          "high": 20.17,
+          "low": 19.4,
+          "close": 19.72,
+          "vol": 134224.57,
+          "amount": 265135.229
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260608",
+          "open": 19.13,
+          "high": 19.6,
+          "low": 18.23,
+          "close": 18.59,
+          "vol": 166443.17,
+          "amount": 314029.405
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260609",
+          "open": 18.8,
+          "high": 19.09,
+          "low": 18.21,
+          "close": 18.98,
+          "vol": 118257.83,
+          "amount": 219950.99363
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260610",
+          "open": 18.76,
+          "high": 18.8,
+          "low": 17.99,
+          "close": 18.21,
+          "vol": 129463.05,
+          "amount": 236766.61659
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260611",
+          "open": 18.2,
+          "high": 19.78,
+          "low": 17.85,
+          "close": 19.25,
+          "vol": 222920.51,
+          "amount": 422656.38268
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260612",
+          "open": 19.36,
+          "high": 20.25,
+          "low": 19.29,
+          "close": 20.08,
+          "vol": 208766.2,
+          "amount": 417046.01688
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260615",
+          "open": 20.29,
+          "high": 20.84,
+          "low": 19.9,
+          "close": 20.51,
+          "vol": 161127.66,
+          "amount": 329085.48046
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260616",
+          "open": 20.56,
+          "high": 21.36,
+          "low": 20.37,
+          "close": 21.0,
+          "vol": 153719.88,
+          "amount": 322744.32376
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260617",
+          "open": 20.87,
+          "high": 22.26,
+          "low": 20.76,
+          "close": 21.4,
+          "vol": 192401.18,
+          "amount": 416377.4927
+        },
+        {
+          "ts_code": "002534.SZ",
+          "trade_date": "20260618",
+          "open": 21.4,
+          "high": 21.8,
+          "low": 21.17,
+          "close": 21.71,
+          "vol": 164729.48,
+          "amount": 354320.99212
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 20.16,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 19.72,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 20.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 21.71,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "西子洁能",
+    "ts_code": "002534.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "余热锅炉",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "用于钢铁、水泥、化工等高耗能行业的废热回收，是公司传统核心产品，市场口碑及项目经验深厚。"
+        },
+        {
+          "name": "清洁能源环保装备及解决方案",
+          "revenue_contribution": "约30%-40%",
+          "characteristics": "包括光热发电吸热器/熔盐储能系统、垃圾焚烧炉等，代表公司转型方向，具备方案设计与集成能力。"
+        }
+      ],
+      "business_model": "B2B高端装备及解决方案供应商，以非标定制项目交付为主，属于典型的重资产、长周期项目型销售模式。",
+      "market_rank": "国内余热锅炉行业龙头企业之一",
+      "market_share_estimate": "在余热锅炉细分领域市占率约为15%-20%，但行业整体较分散。",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖全国主要工业省份，并积极拓展海外市场，尤其是在光热发电等新兴领域参与全球项目。"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高温超高压余热利用技术",
+          "description": "提高能源转换效率的核心工艺，决定锅炉的节煤量和发电效率。",
+          "patent_count": 0
+        },
+        {
+          "name": "熔盐储能与光热吸热器技术",
+          "description": "光热发电系统的核心设备，技术门槛高，涉及耐高温材料、抗腐蚀及长寿命设计。",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心工艺技术全部自研，具备整机及系统集成能力，部分高温高压关键零部件如阀门、仪表可能依赖进口品牌。",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内余热锅炉标准制定参与者之一，在燃气轮机余热锅炉、烧结机余热锅炉等细分领域保持技术引领地位；光热发电核心设备已实现国产化并在大型项目中应用。",
+      "rnd_personnel_ratio": "未知，但作为技术驱动型企业，比例应处于行业较高水平。",
+      "rnd_positioning": "研发投入强度处于行业第一梯队，注重前瞻性技术如光热、储热的布局。"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约70%以上"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约10%以下"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "订单可见度中等偏短，单笔项目金额大但非连续性，在手订单通常可覆盖未来6-12个月生产。",
+      "order_acquisition_mode": "招投标为主，部分为战略合作。",
+      "repeat_purchase_rate": "低，因项目制属性强，但与大型钢铁、化工集团的合作关系可维持多年。",
+      "key_customers": [
+        "宝武集团",
+        "鞍钢",
+        "中石化",
+        "五大发电集团等"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为各类特种钢材、管材，供应商众多，国内钢铁产能充足，不存在单一依赖问题。",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "产能瓶颈主要受限于重型厂房、大型机床设备及项目管理团队数量，在需求旺盛时可能出现产能不足。",
+      "outsourcing_ratio": "生产环节部分非核心钢结构件外包，核心部件制造和总装在公司内部完成，外包比例估算约为30%-40%。",
+      "key_talent_dependence": "高度依赖资深焊工、项目管理及系统设计工程师，此类人才市场紧缺，培养周期长。",
+      "ecosystem_dependence": "对下游客户节能减排政策敏感，与大型EPC总包方有生态合作关系。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "双碳",
+        "国产替代",
+        "新质生产力",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "作为节能环保装备，多年来持续获得政府补助和税收优惠。",
+        "受益于企业所得税'三免三减半'等绿色产业税收政策。",
+        "多次承担国家重点研发计划项目，尤其在光热发电领域。",
+        "拥有制造业单项冠军、国家企业技术中心等资质。"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "行业属于国家鼓励的节能环保范畴，短期无实质性监管收紧风险。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "西子电梯集团（实控人：王水福）",
+      "pledge_ratio_estimate": "相对较低，约20%以下。",
+      "recent_trading": "近半年管理层无重大增减持记录。",
+      "governance_violations": [
+        "历史无重大违规或处罚记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "管理层战略定力强，数十年深耕节能装备主业，成功从单一余热锅炉制造向光热、储能等清洁能源高端装备延伸，执行力较强。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光热发电、熔盐储能技术路线存在被光伏+电化学储能竞争替代的风险，若市场规模不达预期，将影响公司第二增长曲线。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "主要原料钢材国内供应充足，不存在卡脖子问题；仅部分高端仪表/阀门可能受海外供应商影响，但替代方案存在。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "单笔合同金额大，客户集中于大型国企/央企的周期性资本开支，订单获取呈现非连续性，导致营收季度波动大，单个大客户的流失或项目延期将对业绩产生显著影响。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "主业长期受益于节能减排政策，监管风险极低。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "资深高级焊工、研发工程师和项目经理是核心竞争力来源，被竞争对手挖角或自然退休可能导致工艺和生产能力下降。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大知识产权纠纷历史。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "作为设备制造商，生产过程中的排放和能耗受环保监管，但无重大负面事件。"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日价格经历一轮快速下跌（22跌至17.85元）后，出现强劲反弹至21.71元，呈现V型反转但尚未突破前高22.26元。",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "成交量高位放量后逐步缩小，市场追高意愿不强，处于超跌反弹后的整理蓄力阶段。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价21.71元，已站上约20.1元的7周均线，显示中期趋势由弱转强，进入技术性修复阶段。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无披露的增减持记录，内部人对当前股价无明确信号。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格自低点反弹幅度近22%，且重新站上7周均线，由看空情绪主导转为多头反击。但量能不足，显示短期多空分歧依然存在，属于弱偏多格局。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "签订重大光热发电或储能项目订单",
+        "timeline": "未来3-6个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "“双碳”及设备更新政策驱动传统余热锅炉升级改造需求释放",
+        "timeline": "持续",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "技术底蕴深厚，是余热锅炉行业标准引领者，品牌护城河高。",
+        "第二增长曲线清晰，成功切入光热与储能高温核心装备，符合新质生产力方向。",
+        "公司治理稳定，管理层战略定力强。",
+        ""
+      ],
+      "top_risks": [
+        "订单高度依赖大型工业企业资本开支节奏，业绩连续性差，波动大。",
+        "光热熔盐储能技术路线面临其他成熟技术（光伏+锂电）的激烈竞争，市场空间存在不确定性。"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面扎实，技术龙头地位稳固，转型方向明确。核心矛盾在于：传统业务的周期性与新业务的风险并存。当前股价经历快速反弹后，短期需观察量能跟进和能否突破前高；中长期能否兑现增长，取决于光热储能业务订单的持续性。因此，在估值合理（需财务数据验证）的前提下，可作为成长股关注，但需警惕其周期属性。"
+    }
+  }
+}

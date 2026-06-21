@@ -1,0 +1,3162 @@
+{
+  "generated_at": "2026-06-20T09:29:28.322395",
+  "scan_ids": [
+    "all_2026-06-19"
+  ],
+  "total": 75,
+  "stocks": [
+    {
+      "ts_code": "688981.SH",
+      "stock_name": "中芯国际",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "cached"
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:46:01"
+    },
+    {
+      "ts_code": "688008.SH",
+      "stock_name": "澜起科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:48:09"
+    },
+    {
+      "ts_code": "688235.SH",
+      "stock_name": "百济神州",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:49:49"
+    },
+    {
+      "ts_code": "688795.SH",
+      "stock_name": "摩尔线程",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:51:53"
+    },
+    {
+      "ts_code": "688521.SH",
+      "stock_name": "芯原股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:53:42"
+    },
+    {
+      "ts_code": "600875.SH",
+      "stock_name": "东方电气",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:55:31"
+    },
+    {
+      "ts_code": "600026.SH",
+      "stock_name": "中远海能",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-19 23:57:35"
+    },
+    {
+      "ts_code": "301638.SZ",
+      "stock_name": "南网数字",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 31.5,
+          "target_price_high": 39.4,
+          "safety_margin": "当前股价26.5元，低于目标区间下限31.5元约15.8%，具备一定安全边际，但鉴于盈利预测高度依赖假设，安全边际并不牢固。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "error",
+          "detail": "未获取到 南网数字 的相关新闻"
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-19 23:59:47"
+    },
+    {
+      "ts_code": "603893.SH",
+      "stock_name": "瑞芯微",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 00:01:23"
+    },
+    {
+      "ts_code": "601126.SH",
+      "stock_name": "四方股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 00:03:15"
+    },
+    {
+      "ts_code": "300782.SZ",
+      "stock_name": "卓胜微",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "减仓",
+          "target_price_low": 70.0,
+          "target_price_high": 90.0,
+          "safety_margin": "当前价格106.1元，高于目标价区间上限约18%，安全边际不足。市场可能仍给予了一定的中高端射频模组产线量产预期，但经营数据尚未兑现。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:07:09"
+    },
+    {
+      "ts_code": "000066.SZ",
+      "stock_name": "中国长城",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 8.0,
+          "target_price_high": 11.0,
+          "safety_margin": "当前股价17.84元远高于合理估值上限11.0元，存在约38%的潜在下行空间，不具备安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:09:39"
+    },
+    {
+      "ts_code": "688385.SH",
+      "stock_name": "复旦微电",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 58.0,
+          "target_price_high": 85.0,
+          "safety_margin": "当前价格60元处于目标价区间下沿，安全边际极为有限。若2026年净利润低于4亿元，则估值将迅速上升至高风险区域。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:12:44"
+    },
+    {
+      "ts_code": "603308.SH",
+      "stock_name": "应流股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 17.0,
+          "target_price_high": 25.0,
+          "safety_margin": "当前价格68.18元远高于目标区间上限，溢价约270%，安全边际为极度负值。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:16:29"
+    },
+    {
+      "ts_code": "001267.SZ",
+      "stock_name": "汇绿生态",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 3.82,
+          "target_price_high": 5.1,
+          "safety_margin": "当前价格58.1元，远高于乐观目标价5.1元，不仅无安全边际，反而存在极端泡沫破裂风险，即使按最乐观的60倍PE估值也仅7.6元，仍仅现价的13%。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:20:19"
+    },
+    {
+      "ts_code": "301018.SZ",
+      "stock_name": "申菱环境",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 9.6,
+          "target_price_high": 16.0,
+          "safety_margin": "当前价格116.31元远高于目标价上限，即使最乐观假设下亦存在超过80%的潜在下行空间，毫无安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:23:37"
+    },
+    {
+      "ts_code": "688001.SH",
+      "stock_name": "华兴源创",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "跨学科技术平台构建的检测解决方案能力，受大客户认可度高",
+            "政策强力支持半导体设备国产替代，享受国家层面战略红利"
+          ],
+          "top_risks": [
+            "订单高度依赖苹果产业链，客户集中度过高导致业绩波动剧烈",
+            "高端半导体ATE仍需突破技术代差，产业化进度存在不确定性"
+          ],
+          "suggestion_basis": "公司技术禀赋与政策环境良好，但业务抗风险能力不足；短线价格虽强势，但中期仍需观察苹果订单及半导体业务放量进展，建议逢低关注，不宜追高"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 5.5,
+          "target_price_high": 10.0,
+          "safety_margin": "当前价格81.09元远超目标价上限10元，溢价逾7倍，完全不存在安全边际；即便给予最高预期估值，向下调整空间超过85%，属于典型估值泡沫。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:28:20"
+    },
+    {
+      "ts_code": "688127.SH",
+      "stock_name": "蓝特光学",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "A级客户/生态卡位：在苹果及头部安卓潜望式镜头的精密光学元件上份额稳固，粘性高",
+            "技术路线精准：All-in玻璃光学，精准踩中玻塑混合镜头升级及车载激光雷达需求爆发"
+          ],
+          "top_risks": [
+            "极高的客户集中度风险：业绩与单一超级大客户的产品创新周期深度绑定",
+            "高端产能扩张爬坡风险：资金投入巨大且良率提升存在不确定性，易导致阶段性亏损或交付逾期"
+          ],
+          "suggestion_basis": "公司是光学元器件领域的专精特新‘隐形冠军’，技术实力毋庸置疑，近期已走出底部。但由于其订单高度依赖少数客户的新机周期，且当前价格已兑现部分预期，投资者需密切关注即将到来的旗舰机型备货验证节点。若无进一步催化剂，需防冲高回落"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "观望",
+          "target_price_low": 33.5,
+          "target_price_high": 46.9,
+          "safety_margin": "当前价格89.48元，相比乐观估值上限（46.9元）仍溢价约90%，相比中观估值下限（33.5元）溢价超160%，几乎无安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:32:21"
+    },
+    {
+      "ts_code": "688807.SH",
+      "stock_name": "优迅股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "国内光通信电芯片细分龙头，直接受益于AI驱动的光模块景气周期",
+            "技术与产品已进入主流光模块厂商供应链，客户粘性强，国产替代空间大"
+          ],
+          "top_risks": [
+            "高速产品研发及量产进度可能不及国际龙头，导致份额提升受限",
+            "代工产能与先进制程可获取性受地缘政治扰动，影响交付和成本"
+          ],
+          "suggestion_basis": "公司处于高景气赛道，技术布局契合产业升级方向，市场行为显示短期筹码结构改善，非财务维度整体健康，建议积极关注"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 225.0,
+          "target_price_high": 375.0,
+          "safety_margin": "当前价449.8元远高于目标价上限375元，溢价幅度约20%，不具备安全边际；若利润不及预期，股价可能向185元低点回归。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:36:59"
+    },
+    {
+      "ts_code": "688301.SH",
+      "stock_name": "奕瑞科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国内数字化X线探测器绝对龙头，技术壁垒与客户粘性强，持续受益于国产替代与设备更新",
+            "研发投入强度高，产品线拓展逻辑清晰，高端与工业市场打开成长天花板"
+          ],
+          "top_risks": [
+            "红杉等早期资本大幅减持，短期筹码压力与市场信心受挫",
+            "股价经历大幅下跌后仍在寻底，中期趋势偏空，供应链地缘政治风险不可忽视"
+          ],
+          "suggestion_basis": "基本面国产替代逻辑扎实，但红杉大幅减持及中期空头技术形态尚未修复，短期压力与长期价值并存，需等待量价企稳或基本面新催化"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 110.0,
+          "target_price_high": 150.0,
+          "safety_margin": "当前价120.54元处于目标价区间的偏低位置，约在区间35%分位。距离下限约8.7%下跌空间，距离中枢130元有7.8%上涨空间，安全边际不明显，性价比中性。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:40:54"
+    },
+    {
+      "ts_code": "688400.SH",
+      "stock_name": "凌云光",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国内机器视觉龙头，享受智能制造与国产替代双重红利",
+            "软件算法自研率高，已在消费电子检测领域构筑较强品牌与工程壁垒"
+          ],
+          "top_risks": [
+            "客户集中度过高，苹果产业链资本开支波动可能显著冲击业绩",
+            "高端视觉芯片与传感器进口依赖，地缘政治可能引发供应链中断"
+          ],
+          "suggestion_basis": "公司卡位高景气赛道，技术实力较强；但短期股价反弹后，需警惕大客户依赖及重要股东减持带来的波动风险，中长期关注新领域拓展进度与核心器件国产替代进程"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 27.6,
+          "target_price_high": 41.4,
+          "safety_margin": "当前价格69.09元，远高于目标价区间上限41.4元，存在-40%以上的潜在下跌空间，安全边际严重不足。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:44:41"
+    },
+    {
+      "ts_code": "688018.SH",
+      "stock_name": "乐鑫科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "全球IoT Wi-Fi MCU生态与市占率龙头，开发者粘性极强",
+            "技术高度自研，在RISC-V及AIoT领域具备先发优势"
+          ],
+          "top_risks": [
+            "全球消费电子及IoT需求疲软可能导致短期订单波动",
+            "Wi-Fi MCU赛道竞争加剧（高通、瑞昱、国产新锐）压缩毛利率"
+          ],
+          "suggestion_basis": "公司处于长周期物联网与智能化浪潮的关键节点，技术壁垒与生态壁垒深厚，非财务角度显示治理稳健、政策加持、市场行为出现企稳信号，基本面健康度较高"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 124.8,
+          "target_price_high": 152.5,
+          "safety_margin": "当前价127.96元位于目标价区间下沿附近，潜在上涨空间约19%，但下限仅低3%，安全边际一般；股价需进一步下探至115元以下才具备较强安全垫。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:49:31"
+    },
+    {
+      "ts_code": "600517.SH",
+      "stock_name": "国网英大",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 00:51:24"
+    },
+    {
+      "ts_code": "688333.SH",
+      "stock_name": "铂力特",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "极深的技术与工艺认证护城河，在航空航天金属增材制造领域近乎垄断",
+            "业务纯粹聚焦，战略定力强，商业模式从单机销售向全链条服务延伸，客户粘性极强"
+          ],
+          "top_risks": [
+            "客户高度集中于航空航天国防赛道，业绩对单一行业景气度及型号迭代敏感性极高",
+            "短期股价波动剧烈，V型反转后的巨量换手意味着高博弈性，筹码结构极不稳定"
+          ],
+          "suggestion_basis": "公司基本面质地极其优异，是典型的长坡厚雪标的。但近期市场行为显示股价在极短时间经历了暴涨暴跌，筹码交换剧烈，短期博弈色彩浓厚。当前价格处于快速修复后的高波动期，投资需更加注重短期市场情绪风险与基本面长期价值的平衡。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 72.0,
+          "target_price_high": 96.0,
+          "safety_margin": "当前股价107.28元，高于目标价上限96元，溢价约11.7%，无安全边际。相对于下限72元，潜在下行空间达32.9%，风险收益比极差。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 00:55:58"
+    },
+    {
+      "ts_code": "603127.SH",
+      "stock_name": "昭衍新药",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 00:57:49"
+    },
+    {
+      "ts_code": "301338.SZ",
+      "stock_name": "凯格精机",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "锡膏印刷机细分龙头+半导体封装设备第二极，技术路线受益国产替代强政策红利",
+            "研发强度与专利布局在专用机械领域领先，战略定力强"
+          ],
+          "top_risks": [
+            "内部关联方在高位大幅集中减持，释放极端负面信号，且股价已现断崖式下跌",
+            "半导体封装新业务尚处放量初期，核心技术人才流失及客户验证周期长构成中期不确定性"
+          ],
+          "suggestion_basis": "公司基本面质地良好、赛道受益国产替代，但内部人在股价高位集中减持并伴随股价腰斩式暴跌，量价与筹码信号极其负面，短期风险显著高于机会，需等待减持消退、量价企稳及中期信号修复后方可评估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 43.6,
+          "target_price_high": 61.0,
+          "safety_margin": "当前价格169元较目标价上限61元仍有177%的下跌空间，完全不具备安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 01:02:22"
+    },
+    {
+      "ts_code": "301369.SZ",
+      "stock_name": "联动科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "在分立器件测试领域技术自主可控并进入国际头部客户，国产替代地位稳固",
+            "深度契合半导体设备国产化及新质生产力政策，享受长期政策红利"
+          ],
+          "top_risks": [
+            "客户集中度偏高，下游封测周期波动可能造成业绩起伏",
+            "部分核心芯片依赖进口且替代验证仍需时间，供应链中断风险尚存"
+          ],
+          "suggestion_basis": "公司基本盘扎实，技术路线清晰，政策环境友好，但近期股价在无量能准备下急速拉升，短期情绪过热；在无财务数据支持判断估值是否合理的情况下，建议中性，可等待回调或进一步基本面确认"
+        },
+        "fin": {
+          "status": "error",
+          "detail": "Connection error."
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:21:36"
+    },
+    {
+      "ts_code": "002044.SZ",
+      "stock_name": "美年健康",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "全国性连锁体检网络构建的渠道和品牌壁垒",
+            "企业团检市场的稳固客户关系与高复购率"
+          ],
+          "top_risks": [
+            "高悬的政策监管与医疗纠纷风险，对品牌和经营冲击极大",
+            "核心医生人才流失导致的诊断质量下滑与持续经营风险"
+          ],
+          "suggestion_basis": "尽管拥有稳固的体检网络基本盘和客户粘性，但非财务层面面临医生人才流失和严格医疗监管两大长期根本性风险。近期大股东减持和疲弱的市场走势进一步强化了短期谨慎信号。需等待治理改善信号或明确的业绩反转催化剂。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 4.0,
+          "target_price_high": 5.0,
+          "safety_margin": "当前价格5.6元高于目标价区间上限，安全边际不足，建议等待回调或业绩明确改善信号。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:25:14"
+    },
+    {
+      "ts_code": "603950.SH",
+      "stock_name": "长源东谷",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "康明斯体系深度绑定，商用车发动机核心部件铸件粘性极高",
+            "重资产高壁垒赛道，新进入者极难获得主机厂安全件定点资质"
+          ],
+          "top_risks": [
+            "前五大客户高度集中，存在单一客户车型切换导致的份额丢失风险",
+            "新能源重卡渗透加速带来柴油机赛道估值及需求双重压制"
+          ],
+          "suggestion_basis": "短期因设备更新和国六升级仍有业绩韧性，但市场对柴油机零部件赛道长期前景持谨慎态度。技术面处于弱势区域，主要交易价值为博弈政策驱动的反弹，而非趋势反转。关注下游重卡排产量及公司新能源铸件转型进度"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 63.2,
+          "target_price_high": 86.9,
+          "safety_margin": "当前价格65.8元位于区间下沿附近，仅比下限高约4%，向上弹性有限，向下若业绩不及预期，估值收缩至30倍则对应股价47.4元，潜在跌幅约28%，安全边际不足。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:28:50"
+    },
+    {
+      "ts_code": "301392.SZ",
+      "stock_name": "汇成真空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "深度绑定苹果产业链，享有全球最顶尖消费电子客户的订单弹性",
+            "在真空镀膜系统集成端具备国产替代的稀缺性"
+          ],
+          "top_risks": [
+            "致命性客户集中风险：业绩完全受制于苹果系厂商的设备投资周期",
+            "核心零部件供应链脆弱，受制于海外供给"
+          ],
+          "suggestion_basis": "近期市场行为显示资金强烈看多，有炒作风口（如MR）迹象，且治理与ESG尚可；但基本面存在核心客户高度集中和供应链卡脖子的硬伤，一旦苹果产业需求放缓或地缘政治恶化，基本面将剧烈恶化。适合风险偏好较高的投资者跟随趋势，但中长期价值基础不稳。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "回避",
+          "target_price_low": 40.0,
+          "target_price_high": 60.0,
+          "safety_margin": "当前价格210.61元，较目标价上限60元仍有71.5%的下跌空间，安全边际为负，无任何安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:32:39"
+    },
+    {
+      "ts_code": "301150.SZ",
+      "stock_name": "中一科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "极薄铜箔技术成熟，深度绑定国内头部电池企业",
+            "受益于新能源及锂电材料政策强力支持，成长赛道明确"
+          ],
+          "top_risks": [
+            "大客户集中度极高，若丢失主要订单将造成业绩巨震",
+            "铜价波动及行业扩产过剩竞争加剧压缩加工费空间"
+          ],
+          "suggestion_basis": "公司主业竞争力清晰且量价短期偏多，但下游风险集中且行业处于激烈扩产周期，需跟踪订单稳定性和加工费趋势再做方向性判断"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 25.9,
+          "target_price_high": 38.9,
+          "safety_margin": "当前价格63.98元显著高于目标价上限38.9元，溢价超60%，安全边际严重不足。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:36:25"
+    },
+    {
+      "ts_code": "688516.SH",
+      "stock_name": "奥特维",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 03:38:03"
+    },
+    {
+      "ts_code": "301489.SZ",
+      "stock_name": "思泉新材",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "已切入主流消费电子品牌供应链，具备客户粘性",
+            "产品矩阵覆盖散热/磁材/防护，可提供综合解决方案"
+          ],
+          "top_risks": [
+            "股价高位剧烈波动叠加高管减持信号，市场风险加剧",
+            "核心客户集中度高，且技术路线面临潜在替代威胁"
+          ],
+          "suggestion_basis": "公司质地中等，处于成长期的中游供应商，但近期市场行为显示风险释放过程中，内部人减持削弱信心"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 58.0,
+          "target_price_high": 97.0,
+          "safety_margin": "当前价格171.51元较目标价上限仍高出76%，安全边际严重不足。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:41:44"
+    },
+    {
+      "ts_code": "002158.SZ",
+      "stock_name": "汉钟精机",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "cached"
+        },
+        "fin": {
+          "status": "cached"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "cached"
+        }
+      },
+      "analyzed_at": "2026-06-20 03:43:15"
+    },
+    {
+      "ts_code": "603052.SH",
+      "stock_name": "可川科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "深度绑定国际及国内头部消费电子和新能源汽车客户，渠道壁垒较高",
+            "产品集成化与自动化水平提升，份额有扩大潜力"
+          ],
+          "top_risks": [
+            "单一客户和单一行业依赖度过高，抗周期波动能力弱",
+            "技术壁垒不高，面临龙头厂商挤压和价格战风险"
+          ],
+          "suggestion_basis": "公司基本面中等，受益于下游高景气但自身竞争优势不够突出，叠加价格近期大幅波动且股东交易信号混乱，建议等待更明确的业绩催化或技术面确认后再判断"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 50.0,
+          "target_price_high": 120.0,
+          "safety_margin": "当前价格95.68元处于目标价区间的中位附近，距下限有约47.7%的潜在下行空间，距上限约25.4%的上行空间，安全边际不足，需防范高估值回调。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:47:05"
+    },
+    {
+      "ts_code": "002929.SZ",
+      "stock_name": "润建股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "全国性服务网络及运营商准入资质构成客户粘性壁垒",
+            "受益数字经济和5G持续建设，下游需求具备长期确定性"
+          ],
+          "top_risks": [
+            "客户高度集中于三大运营商，议价能力弱且应收账款规模可能较大",
+            "股价处于中期空头趋势，短期仍面临技术面抛压"
+          ],
+          "suggestion_basis": "公司主业稳定但缺乏爆发性增长及技术壁垒，且当前市场行为显著偏空，风险收益比不突出"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 69.5,
+          "target_price_high": 93.0,
+          "safety_margin": "当前价格62.18元低于目标价区间下限（69.5元），隐含约12%的上行空间；若市场对一季报悲观过度，存在估值修复的安全边际。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:50:31"
+    },
+    {
+      "ts_code": "688158.SH",
+      "stock_name": "优刻得",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "中立第三方云定位，避免数据竞争嫌疑，对部分金融政企客户具有吸引力",
+            "入选国家级专精特新‘小巨人’，享受持续政策红利与信创市场机会"
+          ],
+          "top_risks": [
+            "市场份额低，面临阿里云、腾讯云、华为云等巨头激烈挤压，成长空间受限",
+            "无实际控制人治理结构可能影响重大决策效率，核心人才流失风险高"
+          ],
+          "suggestion_basis": "公司具备政策风口与AI催化逻辑，但行业竞争格局不佳，缺乏规模壁垒与清晰盈利改善路径，整体风险收益比较低，需观察业务趋势能否超预期突破"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 13.3,
+          "target_price_high": 22.2,
+          "safety_margin": "当前股价38.63元较目标价上限溢价74%，完全缺乏安全边际，即使给予更高PS溢价仍需业绩超预期验证。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:54:28"
+    },
+    {
+      "ts_code": "603698.SH",
+      "stock_name": "航天工程",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "航天央企背景，技术完全自研且国内领先，品牌信任度高",
+            "深度绑定国家煤炭清洁高效利用战略，长期需求基础稳固"
+          ],
+          "top_risks": [
+            "煤化工行业强政策周期，新项目审批节奏不可控导致订单波动",
+            "客户集中度偏高，个别大型项目延期或变更将对经营造成扰动"
+          ],
+          "suggestion_basis": "非财务维度看，公司技术壁垒扎实、治理稳定、市场行为短期偏多，但行业周期性和政策不确定性制约估值空间，整体呈中风险中性特征"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 6.6,
+          "target_price_high": 10.0,
+          "safety_margin": "当前价格33.03元显著高于目标价上限10元，溢价超230%，处于极度高估区间，无任何安全边际可言。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 03:58:20"
+    },
+    {
+      "ts_code": "301316.SZ",
+      "stock_name": "慧博云通",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "员工规模大，可承接大客户综合外包需求",
+            "覆盖软件与移动端双赛道，客户获客面较广"
+          ],
+          "top_risks": [
+            "大股东持续大规模减持，信心不足",
+            "核心人才流失严重，冲击交付稳定性"
+          ],
+          "suggestion_basis": "公司处于竞争激烈的外包赛道，缺乏核心技术壁垒，叠加股东减持与人才流失风险，基本面偏弱，仅凭短期技术反弹难以扭转中期隐忧"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 8.0,
+          "target_price_high": 12.0,
+          "safety_margin": "当前价格42.78元较目标价上限12.0元仍有72%下行空间，安全边际严重不足。即使考虑最乐观情景（净利润1亿，给予60倍PE），目标价也仅约23.5元，仍较现价折价45%。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 04:01:25"
+    },
+    {
+      "ts_code": "605389.SH",
+      "stock_name": "长龄液压",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "液压中央回转接头细分市场龙头，技术领先且客户粘性强",
+            "受益于国产替代与国家强基政策，竞争格局向好"
+          ],
+          "top_risks": [
+            "下游工程机械行业周期性波动及客户高度集中风险",
+            "电动化对液压部分功能潜在替代的中长期挑战"
+          ],
+          "suggestion_basis": "公司基本面优质，但估值已反映较多乐观预期，当前股价处于近期高位，量价虽强但需关注后续需求兑现；综合考虑，中性评级"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 25.0,
+          "target_price_high": 40.0,
+          "safety_margin": "当前价格91.42元处于目标价上限的2.3倍以上，完全透支了任何乐观预期，毫无安全边际可言，下行风险极大。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 04:05:19"
+    },
+    {
+      "ts_code": "000697.SZ",
+      "stock_name": "炼石航空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "手握NADCAP等稀缺工艺认证，具备进入欧美OEM供应链的核心准入壁垒",
+            "国内航空大飞机战略及国产替代提供长期需求支撑"
+          ],
+          "top_risks": [
+            "历史收购整合失败带来的持续商誉及治理隐患尚未出清",
+            "高度集中的客户结构叠加需求传导滞后效应，经营脆弱性高"
+          ],
+          "suggestion_basis": "非财务维度显示公司虽赛道高壁垒且受政策强力支持，但治理缺陷、高客户集中度及技术路线风险共同构成中高风险组合；近期量价行为偏空，资金面未给出反转信号，需待治理改善及订单密度上升后方可重估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 2.0,
+          "target_price_high": 3.5,
+          "safety_margin": "当前价格11.5元，远高于目标价上限3.5元，溢价超过228%，完全无安全边际，股价存在大幅下跌的风险。"
+        },
+        "flow": {
+          "status": "cached"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 05:56:58"
+    },
+    {
+      "ts_code": "301363.SZ",
+      "stock_name": "美好医疗",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "全球家用呼吸机组件领域的稳固地位和长期客户关系",
+            "精密制造纵向一体化能力带来的成本与质量优势"
+          ],
+          "top_risks": [
+            "大客户高度集中带来的订单波动风险",
+            "员工持股平台大规模减持反映的对短期估值或前景的分歧"
+          ],
+          "suggestion_basis": "基本面具备细分赛道竞争力，但当前面临客户集中度高、内部人大举减持以及技术破位三重压力；需等待减持潮消退、订单可见度改善及股价有效筑底后再做决策"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 9.8,
+          "target_price_high": 13.1,
+          "safety_margin": "当前价格19.81元远超目标价区间，溢价幅度达51%~102%，安全边际严重不足。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升初期阶段，主力（超大单+大单）7日与15日持续净流入吸筹，小单持续流出清洗浮筹，6月18日出现放量突破，短期趋势共振转强。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:23:14"
+    },
+    {
+      "ts_code": "002906.SZ",
+      "stock_name": "华阳集团",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国内HUD细分领域龙头，技术迭代与定点项目储备丰富",
+            "政策强力支持智能座舱国产替代，订单能见度高行业需求明确"
+          ],
+          "top_risks": [
+            "核心芯片与光机部件海外依赖带来断供风险",
+            "智能驾驶新方案可能颠覆当前HUD技术路线"
+          ],
+          "suggestion_basis": "公司是智能座舱产业链优质标的，非财务维度竞争优势明显，但需关注技术迭代与供应链安全风险；近期市场行为转强提供交易性窗口，但中长期仍需业绩验证"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "推荐",
+          "action": "持有（若已持仓）或 观望（若无持仓，等待中报验证）",
+          "target_price_low": 31.2,
+          "target_price_high": 40.6,
+          "safety_margin": "当前价29.19元低于目标区间下限6.4%，存在初步安全边际。若盈利兑现，潜在上行空间约34%。需注意估值扩张依赖市场风险偏好回升。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升初期阶段，主力净流入主导，7日与3日趋势共振看多，1日小幅流出为正常洗盘，散户持续流出形成鲜明对手盘。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:26:45"
+    },
+    {
+      "ts_code": "002208.SZ",
+      "stock_name": "合肥城建",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "高风险趋势",
+          "top_advantages": [
+            "合肥市国资背景，土地获取及融资具备天然信用优势，在区域市场生存能力强",
+            "深耕本地，对合肥市场需求把控精准，品牌在区域内有一定辨识度"
+          ],
+          "top_risks": [
+            "行业持续深调，作为区域中小型房企抗周期能力弱，若市场底晚于预期，流动性压力将骤增",
+            "极度依赖区域单一市场，无异地分散风险能力，政策调控的系统性风险无法对冲"
+          ],
+          "suggestion_basis": "非财务维度的市场面呈现短期技术反弹行情，但基本面缺乏成长性与非对称拿地优势。在整体行业去杠杆和行业生态重构的背景下，单纯的区域地产商估值逻辑仍需重构。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 4.4,
+          "target_price_high": 7.4,
+          "safety_margin": "当前价格18.77元，较目标价上限仍有60%下跌空间，完全缺乏安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升阶段中期，主力7日净流入2.81亿且6/7天流入，散户大幅净流出3.99亿，筹码集中，趋势共振向上",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:30:24"
+    },
+    {
+      "ts_code": "603868.SH",
+      "stock_name": "飞科电器",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "极为稳固的细分市场龙头品牌地位和遍布全国的立体化渠道（护城河宽阔）",
+            "供应链高度自主可控且规模效应显著，具备强大的性价比壁垒"
+          ],
+          "top_risks": [
+            "产品结构相对单一，电动剃须刀占比过高，面临增长天花板和品类周期风险",
+            "品牌高端化升级承压，持续受到飞利浦及互联网新兴品牌的两端挤压"
+          ],
+          "suggestion_basis": "公司基本面（品牌、渠道、供应链）极为扎实，属于稳健的现金牛型企业，非财务健康度风险极低。但当前股价技术面走弱，在中长期增长面临品类天花板的背景下，市场短期内缺乏明显的向上催化剂，需待估值消化或出现新的增长故事"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 28.0,
+          "target_price_high": 35.0,
+          "safety_margin": "当前价格34.44元接近目标价区间上沿35元，安全边际极为有限。若出现业绩不及预期，股价下行风险较大。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "派发末期向砸盘过渡，主力连续7日净流出，1日价涨5.97%属典型诱多出货，散户接盘信号强烈。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:33:56"
+    },
+    {
+      "ts_code": "301232.SZ",
+      "stock_name": "飞沃科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "作为‘国家高新技术企业’，在高强度紧固件领域具备技术工艺积淀和国产替代潜力。",
+            "近期市场行为显示出强劲的量价反转信号，短期获得资金青睐。"
+          ],
+          "top_risks": [
+            "客户和下游行业集中度过高，业绩受单一行业（如风电）周期波动影响巨大。",
+            "公司及治理信息高度不透明，存在大量‘信息不足’项，构成非财务层面的信息不对称风险。"
+          ],
+          "suggestion_basis": "公司基本面在细分赛道有一定优势，且近期市场行为偏多。但非财务维度的关键信息大量缺失，特别是客户结构、实控人行为和治理情况不明，使得长期风险评估困难。目前的市场强势更多源于短期交易信号，而非清晰的基本面左侧改善。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 8.5,
+          "target_price_high": 17.0,
+          "safety_margin": "当前价格141.56元，远高于净资产给予的合理价值上限。即便给予创业板流动性溢价，安全边际为负值，价格需下跌80%以上才触及传统价值区间。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于主力拉升共振阶段：7日与3日连续主力大幅净流入，价格同步放量上攻，散户持续抛售，筹码向主力集中，多周期信号高度一致。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:37:44"
+    },
+    {
+      "ts_code": "002990.SZ",
+      "stock_name": "盛视科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "国内智慧口岸无可争议的技术与市占率双料龙头，政策护城河极深",
+            "量价形态与内部人增持共振显示极强多头信号，无质押暴雷风险"
+          ],
+          "top_risks": [
+            "地方财政压力可能导致口岸项目招标延后，产生季度业绩确认上的空窗期波动",
+            "短期股价拉升过快后存在获利盘抛压，需要换手消化高位浮筹"
+          ],
+          "suggestion_basis": "极深的政策与技术护城河，叠加稳定的高层治理结构与强劲的市场量价底部反转信号，公司基本面非财务维度极优，当前随行业催化剂有望开启主升浪。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "减仓/回避",
+          "target_price_low": 18.5,
+          "target_price_high": 28.0,
+          "safety_margin": "目前价格55.78元远超目标价上限28元（溢价高达99%），股价已脱离基本面支撑，无安全边际可寻。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升期确认：7日主力净流入2.2亿，价格涨22.5%，散户持续离场，量价共振极强，短期洗盘不改升势。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:41:35"
+    },
+    {
+      "ts_code": "301589.SZ",
+      "stock_name": "诺瓦星云",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "全球LED显示控制领域绝对龙头，市占率与生态壁垒极强，订单稳定性极高。",
+            "精准卡位‘超高清视频’与‘数字经济’新质生产力赛道，政策红利持续性强。"
+          ],
+          "top_risks": [
+            "核心芯片（FPGA）对美国供应商存在‘卡脖子’依赖，构成最大的供应链风险。",
+            "股价处于高位区间，虽量价信号偏多，但一旦下游LED行业需求放缓或芯片供应出问题，估值面临回调压力。"
+          ],
+          "suggestion_basis": "公司在LED显示控制领域具备垄断级竞争优势，技术和生态壁垒突出，并成功切入视频处理新赛道。当前量价行为显示中期趋势转强。长期看好其作为‘新质生产力’核心标的的增长潜力。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 170.0,
+          "target_price_high": 210.0,
+          "safety_margin": "当前价格156.73元处于目标价区间下限附近，安全边际一般，需盈利兑现验证；若全年净利润不及4亿，PE将被动抬升至35倍以上，则估值偏高。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "坐庄处于拉升初期，主力连续净流入，超大单由流出转为流入，散户持续卖出，筹码高度集中，上涨动力强。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:45:34"
+    },
+    {
+      "ts_code": "300739.SZ",
+      "stock_name": "明阳电路",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "客户认证壁垒高，与西门子、施耐德等工业巨头长期紧密合作，替换成本大",
+            "HDI与刚挠结合板技术匹配汽车电子、医疗等高端场景，受益于下游需求扩张"
+          ],
+          "top_risks": [
+            "行业竞争格局稳固，公司市场份额提升难度大，规模效应不明显",
+            "高端材料与设备进口依赖度较高，面临供应安全和成本波动风险"
+          ],
+          "suggestion_basis": "基本面稳健但缺乏突出市占率提升驱动，短期股价深V反弹后面临均线压制，需观察中期量能持续性，建议谨慎跟踪"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "减仓",
+          "target_price_low": 12.0,
+          "target_price_high": 18.0,
+          "safety_margin": "当前价格33.99元，远超目标价上限18元，安全边际为负，距合理估值中枢下跌空间约47%~65%。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处下跌通道中后段的技术反弹期，7日边际改善但15日主力大幅出货格局未改，散户接盘迹象明显，需审慎确认反转。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:49:06"
+    },
+    {
+      "ts_code": "605060.SH",
+      "stock_name": "联德股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "全球顶级压缩机客户的深度绑定，构成极高的认证壁垒与订单确定性",
+            "铸造至精加工一体化能力，形成同行难以短期复制的工艺闭环"
+          ],
+          "top_risks": [
+            "客户集中度偏高，受单一海外巨头资本开支周期影响明显",
+            "铸造行业核心技工青黄不接，人才储备面临长期考验"
+          ],
+          "suggestion_basis": "基本面质地优秀，技术壁垒清晰，但股价经历盘整后方向选择待确认，且需警惕客户集中带来的周期性波动；适合在安全边际内关注，不追高"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 30.1,
+          "target_price_high": 42.2,
+          "safety_margin": "当前价格52.73元显著高于目标价上限，溢价约25%~75%，缺乏安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升初期，主力资金7日与3日持续净流入，小单持续流出，形成经典的机构驱动上涨结构。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:52:56"
+    },
+    {
+      "ts_code": "002373.SZ",
+      "stock_name": "千方科技",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "车路云与AIoT双主线位于新质生产力政策强风口，长期受益于交通数字化转型",
+            "宇视科技在AI视觉领域保有较强的产品化与渠道能力，具备独立估值锚点"
+          ],
+          "top_risks": [
+            "大股东连续减持动摇市场信心，即便基本面尚可，短期估值承压明显",
+            "业务高度依赖ToG财政预算，目前宏观环境下订单增长与回款质量面临双重挑战"
+          ],
+          "suggestion_basis": "公司长期赛道逻辑未破坏，政策催化剂明确；但当下量价破位叠加内部人连续减持，市场行为偏空，立即重仓介入的胜率不高，适合等待周线级别筑底或明确订单兑现信号"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 7.6,
+          "target_price_high": 9.5,
+          "safety_margin": "当前价格7.76元已基本处于目标价下限附近，安全边际一般。若跌至7.19元（52周低点），给予PB<1倍，对应破净状态，安全边际增厚；上行需依赖利润修复，当前缺乏明确催化剂。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "短线处于吸筹后期向拉升过渡阶段，主力连续3日回流，小单持续卖出，筹码正向机构集中；中线派发砸盘结束，趋势扭转但仍有压力。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 07:56:46"
+    },
+    {
+      "ts_code": "002885.SZ",
+      "stock_name": "京泉华",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "深度绑定光伏逆变器头部客户，具备认证壁垒和规模优势",
+            "切入新能源车和储能等高增长赛道，产品矩阵拓宽有望提升成长天花板"
+          ],
+          "top_risks": [
+            "核心股东及管理层大规模减持，强化市场对估值高估或基本面疲软的担忧",
+            "客户集中度偏高，若光伏行业增速放缓或大客户切换供应商，或将导致业绩波动"
+          ],
+          "suggestion_basis": "基本面受益于新能源大趋势，业务质地较好，但近期技术面和内部人交易信号显著偏空，大量减持对市场情绪有较强压制，短期缺乏向上催化剂，需等待减持风险释放和趋势明确后方可重新评估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 11.0,
+          "target_price_high": 13.3,
+          "safety_margin": "当前价格42.61元较目标价上限13.3元仍有69%下跌空间，安全边际极度不足，追高风险巨大。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于派发周期末期的短期强势反弹中，3日主力资金共振流入形成动量对冲，但7日超大单仍为净流出，且15日中期主力派发结构未变，需审慎观察反弹持续性。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:00:19"
+    },
+    {
+      "ts_code": "300900.SZ",
+      "stock_name": "广联航空",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "军工航空高壁垒赛道，深度绑定头部总装厂，订单稳定性极强",
+            "在大型复材工装及中大型无人机领域具备稀缺的平台级设计制造能力"
+          ],
+          "top_risks": [
+            "客户高度集中于少数航空央企，型号依赖性风险突出",
+            "高性能碳纤维原材料进口依赖未完全解除，地缘政治可能扰动供应链"
+          ],
+          "suggestion_basis": "长期受益于国防现代化与国产替代，但短期股价宽幅震荡且客户集中度风险偏高，适合追踪型验证右侧信号再决策"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 3.8,
+          "target_price_high": 6.1,
+          "safety_margin": "当前价格35.18元远高于目标价区间上限6.1元，溢价幅度达480%~826%，完全无安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于派发后期至砸盘初期的过渡阶段，7日主力净流出但3日出现回流修复，15日明确出货结构，短期反弹暂视为技术修复，需观察3日信号持续性。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:04:15"
+    },
+    {
+      "ts_code": "605168.SH",
+      "stock_name": "三人行",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "深耕校园营销细分领域，具备差异化渠道优势",
+            "与大品牌国企/央企客户关系稳固，收入基本盘相对扎实"
+          ],
+          "top_risks": [
+            "对头部互联网媒体平台依赖度较高，供应链成本波动风险",
+            "大客户预算调整及行业政策变化可能导致业绩波动"
+          ],
+          "suggestion_basis": "公司业务模式成熟，客户质量尚可，但缺乏显著护城河与高成长性；近期市场行为偏多但缺乏基本面强力改善证据，综合考虑建议中性看待"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出/回避",
+          "target_price_low": 18.0,
+          "target_price_high": 27.0,
+          "safety_margin": "当前股价54.16元远超乐观情形目标价（18~27元）100%以上，完全无安全边际，属于资金博弈型定价。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期确认，主力连续7日抢筹2.33亿，三层周期共振向上，散户恐慌出逃筹码被机构通吃。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:07:33"
+    },
+    {
+      "ts_code": "603556.SH",
+      "stock_name": "海兴电力",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "智能电表基本盘稳固，优质现金流支撑转型，且渠道覆盖国内外双市场",
+            "深度受益于新型电力系统建设及电网设备更新，具备长期成长政策红利"
+          ],
+          "top_risks": [
+            "国内配网业务体量尚小，面临传统强手的规模与资质压制，第二增长曲线能否顺利放大存在不确定性",
+            "近期股价处于中期下行通道，量价行为偏空，缺乏内部人增持等实质性信心支撑，短期市场情绪承压"
+          ],
+          "suggestion_basis": "公司基本面稳健，政策赛道正确，但配网转型存在验证周期，且技术面中期趋势已走弱。在当前缺乏新的订单催化剂和内部人信号时，观望性价比更高。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "推荐",
+          "action": "观望",
+          "target_price_low": 28.0,
+          "target_price_high": 35.0,
+          "safety_margin": "当前价格23.12元，处于目标价下限附近，具备约21%的潜在上涨空间，安全边际较足。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于吸筹末期，股价下跌中主力持续净流入，超大单与大单联合吸筹，小单大幅流出，筹码向机构集中。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:11:42"
+    },
+    {
+      "ts_code": "300731.SZ",
+      "stock_name": "科创新源",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "作为华为、中兴等通信巨头密封件核心供应商，认证壁垒和客户黏性强，新进入者难以替代",
+            "受益于新基建和国产替代政策，在通信基站防水密封细分领域拥有高市占率和持续增长需求"
+          ],
+          "top_risks": [
+            "大客户高度集中：前两大客户贡献营收可能超50%，一旦丢单影响巨大",
+            "股价近期出现极端调整，从87.6跌至53元，背后可能有未披露的风险或业绩预期下调，短期波动风险较大"
+          ],
+          "suggestion_basis": "基本面在通信密封细分市场有较强卡位，长期需求趋势明确，但客户集中度高带来经营波动风险；市场行为虽在低位反弹，但前期暴跌或反映潜在业绩或市场情绪裂痕，需等待更多信息确认底部，暂时中性看待"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": null,
+          "target_price_high": null,
+          "safety_margin": "当前股价 63.4 元，远超合理估值范围，无安全边际可言；即使按照极度乐观的 2 倍 PB 估算，潜在跌幅超过 85%，风险极高。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升初期，7日/3日/1日趋势共振且主力加速流入，散户筹码持续集中，最强信号为近3日主力资金阶梯式放量抢筹。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:15:08"
+    },
+    {
+      "ts_code": "301015.SZ",
+      "stock_name": "百洋医药",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "头部国内第三方医药商业化平台，具备全渠道品牌运营能力",
+            "轻资产运营，商业模式具备较强规模化复制潜力"
+          ],
+          "top_risks": [
+            "核心商业化产品被上游收回或终止合作导致的供应链断供风险",
+            "主力品种受药品集采政策影响，毛利率和销量存在双重压力"
+          ],
+          "suggestion_basis": "技术和政策面具备长期逻辑，但供应链和客户的极高依赖度带来了根本性的业绩脆弱性；市场面近期有短暂技术性企稳，但周线级别反转尚需时间确认"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 21.28,
+          "target_price_high": 26.9,
+          "safety_margin": "当前股价21.28元正好处于保守估值下限，下跌空间有限但上行空间约10%~26%，安全边际尚可但弹性不足。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "买入",
+          "summary": "处于拉升初期，大单持续流入主导趋势，散户离场洗盘，三周期共振看多。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:18:45"
+    },
+    {
+      "ts_code": "301191.SZ",
+      "stock_name": "菲菱科思",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国内稀缺的大型网络设备ODM产能与深度绑定大客户关系，具备显著的规模护城河",
+            "直接受益于AI/大数据催化下的数据中心网络扩容浪潮，需求景气度长期向好"
+          ],
+          "top_risks": [
+            "核心芯片完全依赖美系供应链，地缘政治断供风险无法消除，是企业生存的致命威胁",
+            "客户集中度过高导致经营自主权弱，叠加近期股价暴跌与内部人减持，市场信心脆弱"
+          ],
+          "suggestion_basis": "行业长期逻辑坚实，但公司处于微笑曲线中游，面临上下游双重挤压。当前受大盘及行业情绪影响股价大幅波动，在芯片风险未根本缓和、股价未收复周线均线前，操作价值更多是波段博弈而非长线价值投资"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 35.0,
+          "target_price_high": 50.0,
+          "safety_margin": "当前价格110.98元较目标价上限50元仍有122%的向下折价空间，完全不具备安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "股价反弹过程中主力资金持续流出，处于派发末期，散户接盘迹象显著，高度警惕诱多风险。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:22:56"
+    },
+    {
+      "ts_code": "688486.SH",
+      "stock_name": "龙迅股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性偏看好",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国产高速视频接口芯片稀缺标的，具备完整自研IP，深度受益国产替代与AI终端升级。",
+            "Fabless轻资产模式下技术迭代敏捷，且已成功切入多家头部面板厂和消费品牌，客户粘性较高。"
+          ],
+          "top_risks": [
+            "下游消费电子和面板周期波动可能造成订单可见度下降，业绩波动风险较大。",
+            "地缘政治导致的供应链中断风险和EDA工具限制，虽是远期风险但不可忽视。"
+          ],
+          "suggestion_basis": "公司处于国产高速接口芯片的有利赛道，政策与产业趋势共振，技术储备和客户结构健康；短期股价因除权处于弱势区，但低位放量显示市场承接意愿。主要不确定性来自行业周期和外部环境，整体可给予中性偏看好的评价，适合作为国产半导体主题的长期跟踪标的，短期不宜追高，可逢低关注。"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 39.0,
+          "target_price_high": 55.0,
+          "safety_margin": "当前价格56.79元已超出目标价上限，潜在溢价约3.3%，缺乏安全边际；若市场情绪回落或业绩不及预期，估值下修至目标价下限的空间高达31.3%。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于吸筹末期向拉升阶段过渡，主力资金连续流入，散户持续卖出，1/3/7日趋势共振上行，信号强烈。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:26:45"
+    },
+    {
+      "ts_code": "300337.SZ",
+      "stock_name": "银邦股份",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "技术壁垒较高，在铝合金复合材料与军工多金属复合领域客户粘性强",
+            "政策支持方向明确，受益于汽车轻量化与军工材料国产替代"
+          ],
+          "top_risks": [
+            "关键股东大规模、持续减持，内部人信号极为负面",
+            "高端工艺设备进口依赖与扩产瓶颈，制约业绩弹性"
+          ],
+          "suggestion_basis": "公司在细分材料领域具备技术与客户护城河，长期趋势有催化；但近期内部人密集减持与扩产瓶颈增加不确定性，整体风险收益平衡"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 3.59,
+          "target_price_high": 5.98,
+          "safety_margin": "当前股价12.86元，较目标价区间上限5.98元仍有115%的溢价，安全边际极差，下行风险巨大。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "观望",
+          "summary": "处于派发中期但短期出现主力回流迹象，小单流出，派发进程暂缓，转为观望。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:31:19"
+    },
+    {
+      "ts_code": "002392.SZ",
+      "stock_name": "北京利尔",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "耐火材料整体承包模式商业模式优异，客户粘性极强，构成宽护城河",
+            "行业绝对龙头，成本、技术、市场网络优势显著，受益于行业集中度提升"
+          ],
+          "top_risks": [
+            "强周期性，业绩与单一依靠的钢铁行业景气度高度挂钩",
+            "近期的反弹属于超跌还是趋势反转难以确认，若下游需求无实质改善，上涨可能为短期资金行为"
+          ],
+          "suggestion_basis": "公司基本盘稳固，护城河清晰，长期价值突出。但短期驱动因素不足，对钢铁周期依赖度大。近期价量行为转好是一个积极信号，但需要确认其能否持续，基本面上需等待更明确的钢铁需求复苏信号"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "持有",
+          "target_price_low": 8.0,
+          "target_price_high": 10.5,
+          "safety_margin": "当前价格8.81元位于目标价区间中等偏低位置，距下限约9.2%的空间，具备一定安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升初期，主力连续强力流入，散户抛售提供流动性，7日/3日/1日趋势共振向上，最确定性看多信号。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:34:56"
+    },
+    {
+      "ts_code": "000917.SZ",
+      "stock_name": "电广传媒",
+      "strategy": "V型反转",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "背靠湖南广电强大生态，广告与影视内容资源独特",
+            "头部创投平台达晨提供业绩弹性与资产增值空间"
+          ],
+          "top_risks": [
+            "传统有线电视用户加速流失，转型5G进程缓慢且盈利模式不明",
+            "广告行业周期下行叠加影视监管，主业持续承压"
+          ],
+          "suggestion_basis": "公司非财务端显示传统主业萎缩、技术壁垒低、政策依赖度高，虽有创投亮点但业绩波动大；量价行为偏空，缺乏明确上行催化剂，宜观察反转信号或政策拐点"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 5.82,
+          "target_price_high": 7.28,
+          "safety_margin": "当前股价7.06元已接近目标价区间上限，上行空间极为有限，且若亏损扩大导致净资产进一步缩水，目标价下限存在下移风险，安全边际不足。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "处于派发中期，7日主力净流出、价涨散户接盘，短期3日出现主力回流但未形成连续动量，需警惕诱多。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:38:55"
+    },
+    {
+      "ts_code": "600110.SH",
+      "stock_name": "诺德股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "锂电铜箔技术领先,深度绑定头部电池客户",
+            "产能持续扩张,规模优势强化"
+          ],
+          "top_risks": [
+            "实控人股权质押比例极高,治理风险突出",
+            "高端设备进口依赖与铜价波动影响利润弹性"
+          ],
+          "suggestion_basis": "基本面技术实力与客户结构良好,但治理瑕疵明显且短期股价高位放量,风险收益比不佳,建议等待回调或质押风险化解后再评估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": null,
+          "target_price_high": null,
+          "safety_margin": "无法计算。当前价格处于52周高点（18.42元）下方4.6%处，但自52周低点（3.23元）已上涨444%，获利盘巨大。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "卖出",
+          "summary": "拉升末期进入派发初期，主力3日持续流出且1日极端放量，股价连续大涨形成典型拉高出货，散户踊跃接盘，强烈卖出信号。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:42:30"
+    },
+    {
+      "ts_code": "000032.SZ",
+      "stock_name": "深桑达A",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "央企信创龙头，在安全可信云领域具有稀缺的生态位",
+            "订单能见度高，深度绑定国产替代政策红利"
+          ],
+          "top_risks": [
+            "PKS技术路线依赖过重，长期技术演进存在不确定性",
+            "短期股价急涨透支业绩预期，市场情绪波动风险极高"
+          ],
+          "suggestion_basis": "基本面质地优秀，长期受益于政策红利，但近期市场行为表现为情绪驱动的超买状态，追高性价比不高，宜等待深度回调后关注"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "观望/回避",
+          "target_price_low": 8.5,
+          "target_price_high": 14.0,
+          "safety_margin": "当前价格24.6元，远高于目标价区间上限（14元），即使按目标价上限测算下跌空间亦高达43%。安全边际严重不足，当前价格已包含过多的科技题材溢价。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "处于拉升末期向派发初期过渡阶段，近两日出现价涨主力加速流出的顶部背离，超大单3日翻空，散户接盘迹象明显，建议逢高减仓锁定利润。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:46:02"
+    },
+    {
+      "ts_code": "002171.SZ",
+      "stock_name": "楚江新材",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "铜加工国内龙头地位稳固，军工第二增长极技术壁垒高",
+            "客户分散、订单稳定，抗周期能力较强"
+          ],
+          "top_risks": [
+            "铜价波动及环保政策趋严影响成本端",
+            "军工业务受国防采购节奏影响，业绩可能波动"
+          ],
+          "suggestion_basis": "主业稳健、军工业务赋予增长弹性，技术领先，量价趋势良好，非财务维度显示公司治理优秀且政策友好，整体基本面健康"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "回避",
+          "target_price_low": 6.59,
+          "target_price_high": 9.88,
+          "safety_margin": "当前价格15.38元远高于目标价上限9.88元，溢价55.6%，安全边际严重不足，投资风险较高。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初中期，7日与3日形成趋势共振，主力（超大单+大单）持续大力买入，1日小回调为正常洗盘，中期资金生态健康。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:49:52"
+    },
+    {
+      "ts_code": "001696.SZ",
+      "stock_name": "宗申动力",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "国内摩托车发动机市场品牌积淀深，客户粘性高",
+            "中大排量发动机技术成熟，受益消费升级与出口增长"
+          ],
+          "top_risks": [
+            "国内禁限摩政策与电动化替代中长期压制行业空间",
+            "短期股价累计涨幅过大，量价背离后存在技术性回调风险"
+          ],
+          "suggestion_basis": "业务基本面稳健但行业天花板偏低，近期股价大幅拉升已充分反映短期利好，后续需关注订单持续性及电动化转型进展"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "减仓",
+          "target_price_low": 11.3,
+          "target_price_high": 14.2,
+          "safety_margin": "当前价格24.31元远高于目标价上限14.2元，溢价超70%，毫无安全边际，下行风险显著。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "主升浪启动期：7日/3日/1日资金全面共振流入，连续7日超大单主导净流入共17.41亿，且每日价格均上涨，量价齐升结构完美，无派发迹象。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:53:29"
+    },
+    {
+      "ts_code": "688256.SH",
+      "stock_name": "寒武纪",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "全自研指令集与软硬件栈生态壁垒，国内AI芯片稀缺的独立技术路线",
+            "政策强力背书，智算中心国产替代主力，信创产业红利明确"
+          ],
+          "top_risks": [
+            "先进代工供应链存在被切断的致命风险，无国内等效替代",
+            "客户集中度过高，运营商与智算中心订单波动对业绩敏感度极高"
+          ],
+          "suggestion_basis": "技术稀缺性与政策确定性构成长期逻辑，但中短期面临制裁升级、客户波动与激烈商业竞争，在无财务数据验证情况下需高度警惕估值溢价与事件性回撤风险"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "推荐",
+          "action": "观望",
+          "target_price_low": 1432,
+          "target_price_high": 2149,
+          "safety_margin": "当前价格1507.46元，位于目标价区间低端附近，安全边际一般，若实现利润预测上限则仍有42%上行空间。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升期主升浪，7日+3日+1日趋势共振，超大单突击买入，散户持续卖出，动能极强",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 08:57:51"
+    },
+    {
+      "ts_code": "300024.SZ",
+      "stock_name": "机器人",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "—",
+          "overall_health": "—",
+          "top_advantages": [],
+          "top_risks": [],
+          "suggestion_basis": ""
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "回避",
+          "target_price_low": 9.84,
+          "target_price_high": 14.76,
+          "safety_margin": "当前价格17.85元，较目标价上限14.76元仍溢价21%，较下限溢价81%，无安全边际，已明显高估。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "坐庄处于拉升期，7日/3日/1日主力资金共振净流入，散户被清洗，无背离信号，看涨情绪强烈。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:01:38"
+    },
+    {
+      "ts_code": "002741.SZ",
+      "stock_name": "光华科技",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "PCB化学品龙头地位稳固，客户粘性强",
+            "锂电材料与回收打开第二增长曲线，政策高度支持"
+          ],
+          "top_risks": [
+            "锂电业务盈利受原材料价格波动影响大",
+            "短期股价涨幅过快，存在技术性回调风险"
+          ],
+          "suggestion_basis": "基本面稳健，长期受益国产替代与新能源回收，但当前股价已大幅快速拉升，估值可能透支短期预期，建议等待回调或业绩兑现信号"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出/回避",
+          "target_price_low": 6.5,
+          "target_price_high": 12.5,
+          "safety_margin": "当前价格41.3元远超目标价上限，潜在下行空间超过70%，毫无安全边际。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "减持",
+          "summary": "处于拉升向派发转换的预警期：7日线仍为净流入显示拉升惯性，但近3日主力机构（超大单与大单）呈现巨量分歧，1日价涨主力大幅净流出，触发派发初期背离信号。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:05:30"
+    },
+    {
+      "ts_code": "688729.SH",
+      "stock_name": "屹唐股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "干法去胶设备国内绝对龙头，市占率与客户壁垒高，直接受益于国产替代和全球半导体扩产",
+            "产品线横向拓展至快速热处理和刻蚀，打开更大市场空间，且获得国家重大专项支持"
+          ],
+          "top_risks": [
+            "核心零部件仍严重依赖美国及日本供应链，地缘政治恶化可能造成设备交付中断",
+            "近期股价短期涨幅过大，量价有加速见顶迹象，需警惕市场情绪降温后的回调风险"
+          ],
+          "suggestion_basis": "公司处于高景气赛道且具备较强护城河，但供应链安全隐患和价格短期超买构成主要制约，建议等待更合适的价格区间和基本面催化确认"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 11.5,
+          "target_price_high": 23.0,
+          "safety_margin": "当前价格33.07元较目标价上限23元仍溢价43.8%，无任何安全边际，下行风险极大。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期中期，超大单主导连续净流入，7日与3日趋势共振向上，1日涨停虽伴随大单流出但为加速信号而非见顶。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:09:33"
+    },
+    {
+      "ts_code": "600392.SH",
+      "stock_name": "盛和资源",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "海外稀土资源布局（美国MP矿、格陵兰）构建了独特的资源壁垒",
+            "稀土全产业链一体化优势，从矿到催化材料深加工，抗周期能力强"
+          ],
+          "top_risks": [
+            "重要股东高位大幅减持，可能指向股价透支或基本面不及预期",
+            "海外资源供应受地缘政治与项目审批进度影响，结构性不确定性较高"
+          ],
+          "suggestion_basis": "公司基本盘优质，但短期股价涨幅巨大且伴随内部人套现信号，追高性价比不足；建议等待回调或资源端重大利好落地后再评估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "回避",
+          "action": "卖出",
+          "target_price_low": 14.4,
+          "target_price_high": 21.6,
+          "safety_margin": "当前价格31.66元较悲观目标价14.4元高出119%，较乐观目标价21.6元高出46%。即使不考虑盈利预测的不可靠性，从估值倍数看，当前价格极度缺乏安全边际，已完全脱离历史均值。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "吸筹转入拉升初期：7日趋势共振强烈，超大单主导净流入，散户筹码持续向主力转移。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:13:33"
+    },
+    {
+      "ts_code": "600259.SH",
+      "stock_name": "中稀有色",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "中性",
+          "overall_health": "低风险趋势",
+          "top_advantages": [
+            "掌握国家级战略资源开采冶炼资质，护城河极深",
+            "受益于新能源及人形机器人带来的稀土永磁长期需求增长"
+          ],
+          "top_risks": [
+            "稀土价格受宏观经济和政策波动影响较大",
+            "短期股价涨幅过大，技术性调整风险累积"
+          ],
+          "suggestion_basis": "公司基本面质地优秀，战略资源龙头地位稳固，长期逻辑清晰；但短期内股价涨幅显著，市场情绪过热，追高风险较大，需等待调整后的布局时机"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 25.0,
+          "target_price_high": 38.0,
+          "safety_margin": "当前价格116.28元，较目标价上限溢价约206%，安全边际为负，投资风险极高。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于主升拉升期，超大单近7日净流入6.65亿持续主导，三周期全线净流入形成强势共振，1日涨停单日超大单净额是7日均值的6.8倍。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:17:33"
+    },
+    {
+      "ts_code": "600397.SH",
+      "stock_name": "江钨装备",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "高风险趋势",
+          "top_advantages": [
+            "股价短期动能强劲，市场关注度极高",
+            "传统能源保供背景下存在阶段性经营韧性"
+          ],
+          "top_risks": [
+            "煤炭行业长期受双碳政策压制，成长性匮乏",
+            "股价短期涨幅过大，筹码结构脆弱，存在回调风险"
+          ],
+          "suggestion_basis": "公司基本面乏善可陈，技术、客户和成长性均无亮点，近期暴涨更多由资金驱动，政策与行业风险高悬，仅适合短线博弈，中长期投资价值有限"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 0.11,
+          "target_price_high": 0.16,
+          "safety_margin": "当前价格20.2元，较目标价上限0.16元溢价高达12525%，完全无安全边际，属典型泡沫定价。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "拉升初期，主力资金持续大幅净流入，量价共振，散户筹码积极交出，趋势强劲看多。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:21:41"
+    },
+    {
+      "ts_code": "688598.SH",
+      "stock_name": "金博股份",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "谨慎",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "光伏碳/碳热场材料绝对龙头，技术壁垒和规模优势显著，是光伏硅片高效化趋势的核心受益者",
+            "碳纤维预制体自研自产、CVD工艺成熟，成本及交付能力远超竞争对手，具备强国产替代和出海扩张能力"
+          ],
+          "top_risks": [
+            "客户集中度极高且与光伏行业扩产节奏深度绑定，一旦下游产能过剩或大客户订单骤减，将面临量价双杀",
+            "短期股价连续大幅上涨已脱离基本面可解释区间，情绪退潮后可能出现剧烈回调"
+          ],
+          "suggestion_basis": "公司非财务基本面稳固，技术护城河和政策产业逻辑清晰，中长期成长空间存在；但极端的价格波动、高位放量和过高的市场情绪使得当前风险收益比不理想，需等待估值消化和市场情绪降温后再评估"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "强烈回避",
+          "action": "卖出",
+          "target_price_low": 18.6,
+          "target_price_high": 37.2,
+          "safety_margin": "当前价格59.75元，较目标价上限37.2元溢价60.6%，安全边际极低。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期主升浪，7日/3日/1日趋势形成强烈共振，主力超大单与大单连续3日同步大幅流入，小单持续恐慌性出逃，筹码高度集中。",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:25:41"
+    },
+    {
+      "ts_code": "600366.SH",
+      "stock_name": "宁波韵升",
+      "strategy": "强势突破",
+      "latest_pnl": null,
+      "scan_date": "2026-06-19",
+      "analyses": {
+        "fund": {
+          "status": "ok",
+          "investment_suggestion": "看好",
+          "overall_health": "中风险趋势",
+          "top_advantages": [
+            "钕铁硼磁性材料行业景气向上，公司位于技术及客户第二梯队，深度绑定新能源头部客户",
+            "八音琴业务隐形冠军地位稳固，提供稳定现金流"
+          ],
+          "top_risks": [
+            "稀土原材料价格波动侵蚀毛利，且上游供应集中度高",
+            "行业产能扩张竞争加剧，若下游需求增速放缓可能导致磁材价格承压"
+          ],
+          "suggestion_basis": "公司主营贴合新质生产力和双碳主线，技术能力处于行业中上，近期市场行为放量突破彰显资金青睐，非财务维度整体质地较好，中期具备韧性，但需关注原材料及产能消化节奏"
+        },
+        "fin": {
+          "status": "ok",
+          "overall_rating": "中性",
+          "action": "观望",
+          "target_price_low": 14.0,
+          "target_price_high": 18.5,
+          "safety_margin": "当前价格14.91元位于目标价区间中枢附近，安全边际一般。若市场回调至13.5元以下（对应前瞻PE 28倍以内），安全边际将显著提升。"
+        },
+        "flow": {
+          "status": "ok",
+          "rating": "强势买入",
+          "summary": "处于拉升期，主力连续7日大幅净流入4.81亿元，量价齐升，散户持续出货，筹码集中度提高，上升趋势强劲",
+          "risk_level": "—"
+        },
+        "news": {
+          "status": "ok",
+          "sentiment": "—",
+          "summary": ""
+        },
+        "ind": {
+          "status": "ok",
+          "suggestion": "—",
+          "summary": ""
+        }
+      },
+      "analyzed_at": "2026-06-20 09:29:28"
+    }
+  ]
+}

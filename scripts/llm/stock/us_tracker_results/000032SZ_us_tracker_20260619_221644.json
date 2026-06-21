@@ -1,0 +1,132 @@
+{
+  "ts_code": "000032.SZ",
+  "generated_at": "2026-06-19T22:16:44.648237",
+  "stock_name": "深桑达A",
+  "industry": "建筑工程",
+  "ai_analysis": {
+    "stock_code": "000032.SZ",
+    "stock_name": "深桑达A",
+    "industry": "建筑工程",
+    "sub_sector": "数字与信息基础设施建设/集成服务",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "云计算与数据基础设施（实际主营为数据中心建设及数字服务）",
+      "us_search_scope": "美股数据中心基础设施、关键电力与冷却解决方案、IDC运营商板块",
+      "mapping_gap": "用户输入的美股TSLA、NVDA属于半导体和新能源车，与深桑达A主营（数字基建/洁净室/数据中心）无直接行业关联，系统自动排除并重新锁定VRT及其他强相关IDC标的",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "核心供应商/核心设备提供商",
+        "mapping_strength": 8,
+        "relationship_detail": "Vertiv是全球数据中心关键基础设施（电源、热管理）龙头，为中大型IDC提供UPS、精密空调等核心设备。深桑达A在国内数据中心EPC及数字服务领域处于领先地位，其承建和运营的数据中心项目高度依赖此类电力与温控设备，VRT的订单景气度和利润率直接反映全球IDC建设资本开支强度，与深桑达A的业务量具强正相关。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "EQIX",
+        "us_name": "Equinix",
+        "mapping_type": "行业龙头/下游客户对标",
+        "mapping_strength": 7,
+        "relationship_detail": "Equinix是全球最大的零售托管IDC运营商，与深桑达A所在的中国电子云及数据中心运营业务形成商业模式对标。Equinix的租金增长率、上架率和股价走势反映了全球对算力基础设施的需求热度，这种需求逻辑会通过跨国企业客户传导至国内深桑达A的重点项目。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "DLR",
+        "us_name": "Digital Realty Trust",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "Digital Realty是全球最大的批发型IDC运营商，其估值变化是全球数字地产投资的风向标。深桑达A作为中国电子旗下的数字城市与IDC建设平台，受益于相同的AIGC算力爆发和云化迁移大逻辑，两者处于同一宏观产业链条。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "温和上涨后小幅回吐，整体振幅约3.3%",
+        "underlying_driver": "市场消化AI算力投资周期见顶的担忧，但VRT作为卖铲人业绩韧性较强，订单积压持续高位，抵消了部分宏观卖压。",
+        "transmission_path": "VRT反映全球IDC基础设施资本开支热度，其强势走势表明核心设备需求未减，直接映射深桑达A在国内数据中心EPC总包和设备集成的收入确认预期稳定。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT的稳健表现缓解了对IDC产业链上游需求下滑的担忧，对深桑达A形成温和的情绪和估值支撑。"
+      },
+      {
+        "us_code": "EQIX",
+        "us_name": "Equinix",
+        "recent_3d_change_pct": -0.85,
+        "recent_3d_volatility": "窄幅震荡，先涨后跌",
+        "underlying_driver": "市场对REITs利率敏感性及云厂商自建数据中心分流份额的担忧导致股价承压。",
+        "transmission_path": "作为全球最成熟的零售IDC运营商，其股价偏弱可能令市场调低对国内第三方IDC运营服务的估值预期，但深桑达A更偏向于为政府及国企建设专有云/私有云，受公有云冲击的逻辑略有不同。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "估值对标情绪上略有拖累，但深桑达A的政务云和央国企客户需求具有独立性。"
+      },
+      {
+        "us_code": "DLR",
+        "us_name": "Digital Realty Trust",
+        "recent_3d_change_pct": -0.42,
+        "recent_3d_volatility": "低波动横盘",
+        "underlying_driver": "等待利率进一步明确方向，批发型IDC需求尚可，但股价缺乏向上催化。",
+        "transmission_path": "批发型IDC的市场热度直接影响对大规模算力中心建设的信心，中性偏弱走势未给深桑达A提供额外的正向牵引。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "影响甚微，属于行业大背景下的微幅偏空情绪。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1.0,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "公司2026Q1营收虽增长128%至超128亿，但净利润为-8240万，显示毛利率承压且费用及资产减值可能侵蚀利润。基本面处于增收不增利的扩张阶段，难以独立走出业绩驱动行情。",
+      "offsetting_factor": "政策独立性（信创/央企数字化/数据要素改革受国内政策支配），与美股消费级/互联网级IDC需求存在结构性分层。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "2026Q1季报后展望及AI相关订单更新",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若VRT上调全年指引或披露超预期的大型GPU集群项目订单，将对深桑达A构成实质性正面催化；若提及供应链消化或成本压力，则可能引发负向共振。",
+        "action_signal": "紧密关注VRT管理层对AI资本开支可持续性的论述。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、钢等IDC建设工程基础材料及电力设备元器件价格上涨，进一步压缩本就处于泥潭的工程总包利润。",
+        "trigger_level": "LME铜价持续高于10500美元/吨",
+        "suggested_action": "若铜价高位叠加公司毛利率无改善迹象，应降低仓位回避利润端的不确定性。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT因宏观系统性风险大幅回调（跌幅超8%），国内对相关IDC产业链的整体估值容忍度会大幅下降。",
+        "trigger_level": "VRT跌破115美元",
+        "suggested_action": "应设置深桑达A的联动止损保护，防止情绪性杀跌。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性略偏多（VRT强势对冲EQIX/DLR弱势）",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望（偏防守）",
+      "rating_basis": "虽然核心映射标的VRT走势较稳且对数字基建有正向映射，但深桑达A自身财务数据显示增收不增利，且在建工程转固可能带来折旧压力，内资对亏损科技股的情绪修复较弱；加上EQIX等运营商偏弱，IDC下游运营端估值未扩张。导致行情更多是跟风脉冲而非独立反转。",
+      "entry_signal": "1. 深桑达A放量站上关键均线切日线级别MACD金叉；2. VRT同步创出近期新高。满足双重信号确认。",
+      "exit_signal": "VRT单日跌幅超5%或跌破20日均线，对应减仓深桑达A。",
+      "key_watch_level": "VRT股价126美元（短期支撑）及深桑达A自身营收净利拐点（单季净利润转正）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "VRT映射虽正向但力度中等，难以带动深桑达A走出独立反转；A股标的缺乏利润支撑，目前仅适合观察等待右侧信号。",
+      "position_advice": "轻仓试探或不高于总仓位1成，待确认净利润边际回暖后再考虑加仓。",
+      "stop_loss_signal": "VRT跌破115美元或自身单日放量下跌超5%。",
+      "take_profit_signal": "受到VRT大涨催化快速冲高至前期密集成交区且量能无法持续放大时兑现。"
+    }
+  }
+}

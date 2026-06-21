@@ -1,0 +1,119 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-20T19:17:41.656905",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688795.SH",
+    "stock_name": "摩尔线程",
+    "industry": "半导体",
+    "sub_sector": "GPU设计/国产算力",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "GPU设计、高性能计算芯片",
+      "us_search_scope": "美股GPU及AI算力芯片设计商、数据中心基础设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "英伟达是全球GPU和AI加速计算芯片的绝对龙头，其产品架构、CUDA生态定义了行业标准。摩尔线程作为国产GPU设计公司，直接对标英伟达的消费级GeForce RTX及数据中心A系列/H系列GPU。英伟达的业绩指引、产品迭代速度及地缘政治限制直接决定全球GPU产业的估值体系和国产替代的空间。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "mapping_type": "产业链下游",
+        "mapping_strength": 6,
+        "relationship_detail": "维谛技术是数据中心关键基础设施提供商，覆盖电源、热管理等。其订单景气度直接反映全球算力数据中心（英伟达GPU的主要部署场景）的资本开支强度和建设速度。维谛技术的走势代表了市场对AI数据中心物理基础设施需求的预期，该预期若走强，意味着GPU需求（包括国产替代需求）的底层驱动力强劲。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "先跌后涨再跌，呈窄幅横盘震荡，体现多空分歧但方向未决",
+        "underlying_driver": "市场等待即将发布的新一季度财报及下一代算力架构消息，同时消化全球AI监管政策的不确定性。小幅波动表明市场对当前高估值存在谨慎，但未出现大规模资金出逃。",
+        "transmission_path": "作为全球GPU估值锚，英伟达横盘将弱化A股GPU板块的情绪驱动，使得摩尔线程的股价更多回归自身基本面（如国产替代进度、新品流片进展）。若英伟达因业绩超预期或新品发布大涨，会打开摩尔线程的估值想象空间；若暴跌则将对板块估值形成压制。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "高",
+        "impact_reasoning": "处于窄幅震荡，方向未明，影响中性。但其任何异动都会对摩尔线程产生高影响力。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "维谛技术",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上涨，5月9日有较大涨幅，后小幅回调，整体向上动能较强",
+        "underlying_driver": "全球AI数据中心建设的持续高景气度得到订单验证，市场对基础设施的强劲需求持有信心。",
+        "transmission_path": "数据中心基础设施需求旺盛，验证了下游对算力（尤其是AI大模型训练/推理所需的GPU服务器）的高资本开支。这为上游GPU芯片（包括英伟达及作为国产替代的摩尔线程）提供了坚实的长期需求保障，属于基本面利好情绪传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "反映了行业长期需求逻辑坚实，能给予摩尔线程正向的情绪和估值支撑。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "作为国产GPU的龙头之一，其上市定价和走势更多由国内信创、国产替代政策及自身技术突破（如游戏卡性能、AI算力卡兼容性）等内因驱动，与美股的短期波动不完全同步。",
+      "offsetting_factor": "国产替代的长期叙事及国内算力基建的独立景气度，足以对冲美股GPU龙头的短期横盘影响。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达季度财报发布及新品路线图更新",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若业绩超预期且指引强劲，将大幅提振全球AI及GPU板块情绪，为摩尔线程带来正向映射和高开机会；若不及预期，将引发板块回调。",
+        "action_signal": "重点关注英伟达财报中对数据中心业务营收的指引及对中国市场的评论。"
+      },
+      {
+        "us_code": "VRT",
+        "event": "重大数据中心订单公告或行业资本开支上调",
+        "expected_date": "持续关注",
+        "potential_impact": "将再次确认算力基础设施的高景气，强化包括摩尔线程在内的算力硬件股需求逻辑。",
+        "action_signal": "若VRT出现放量跳空上涨，可视为对A股算力板块的加仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "英伟达若跌破关键技术位（如前期整理平台底部），可能引发全球半导体板块的获利了结潮。",
+        "trigger_level": "NVDA股价跌破360美元。",
+        "suggested_action": "若有效跌破，应降低摩尔线程的仓位，尤其警惕因外部情绪导致的低开。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "英伟达若发布低成本、高性价比的下一代GPU，可能削弱国产GPU的相对性价比优势。",
+        "trigger_level": "英伟达发布新品性能大幅提升且价格激进的消息。",
+        "suggested_action": "重新评估摩尔线程的竞争格局，若出现则应转为观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "核心判断理由：1) 核心映射标的英伟达处于方向选择前的横盘，对A股不构成拖累；2) 下游映射标的VRT的强势验证了AI算力基础设施的长期高景气，为摩尔线程提供了坚实的产业背景；3) 摩尔线程作为稀缺的国产GPU标的，具备强独立逻辑，可走出分化行情。",
+      "entry_signal": "在英伟达未大幅破位的前提下，摩尔线程若因市场整体震荡回踩关键支撑位，是介入良机。",
+      "exit_signal": "英伟达财报暴雷或VRT出现连续放量下跌，表明底层算力硬件需求逻辑被证伪。",
+      "key_watch_level": "英伟达股价360美元支撑位，摩尔线程自身IPO上市初期的成交量堆积价位。"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射信号整体偏积极（下游高景气），核心对标未释放风险。A股自身具备国产替代的强逻辑，建议投资者立足中线，持有底仓。",
+      "position_advice": "维持核心仓位，若出现非理性下跌可适度加仓做波段。",
+      "stop_loss_signal": "英伟达收盘价有效跌破360美元，或半导体设备/材料ETF（如SOXX/SMH）出现放量破位下跌。",
+      "take_profit_signal": "英伟达财报大幅超预期，带动摩尔线程连续大涨并远离估值合理区间，或出现重大国产替代政策利好兑现时，可分批止盈。"
+    }
+  }
+}

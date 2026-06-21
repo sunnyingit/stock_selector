@@ -1,0 +1,254 @@
+{
+  "ts_code": "002407.SZ",
+  "generated_at": "2026-06-20T16:55:52.106118",
+  "stock_name": "多氟多",
+  "industry": "化工原料",
+  "current_price": 38.78,
+  "raw_analysis_time": "2026-06-20 16:55:06",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 216.9561,
+    "pe_ttm": 88.1712,
+    "pb": 5.2637,
+    "total_mv": 461.64972350000005,
+    "circ_mv": 418.34595894,
+    "dv_ratio": 0.5021,
+    "dv_ttm": 0.5008,
+    "turnover_rate": 16.6776,
+    "volume_ratio": 0.82,
+    "roe": 4.3749,
+    "roe_ttm": null,
+    "latest_price": 38.78,
+    "change": 0.31,
+    "pct_chg": 0.8058,
+    "pre_close": 38.47,
+    "high_52w": 43.89,
+    "low_52w": 11.13,
+    "pct_from_high": -11.642743221690589,
+    "pct_from_low": 248.4276729559748,
+    "volume": 1799120.61,
+    "amount": 6855759.57756,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 32.16,
+      "operate_profit_yi": 4.97,
+      "net_profit_yi": 4.32,
+      "net_profit_parent_yi": 3.76,
+      "basic_eps": 0.32,
+      "diluted_eps": 0.32
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-24",
+        "days_from_end": 24
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-16",
+        "days_from_end": 106
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "多氟多",
+    "ts_code": "002407.SZ",
+    "industry": "化工原料（含新能源材料）",
+    "analysis_date": "2026-06-20",
+    "current_price": 38.78,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "PE(TTM)高达88倍远超化工行业均值，2026Q1营收32.16亿、归母净利3.76亿，利润含金量因缺乏现金流数据存疑，新材料成长性尚待验证，当前估值已透支乐观预期，安全边际有限。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "重资产周期行业自由现金流波动剧烈，且缺乏完整历史自由现金流数据支撑可靠折现；目前仅有2026Q1数据、现金流表缺失，DCF结果可靠性极低。"
+        },
+        {
+          "method": "PEG",
+          "reason": "PEG需可靠未来1-3年净利润复合增速，当前仅一季度数据且全年预测高度不确定，强行计算PEG易造成误导，故不适用。"
+        }
+      ],
+      "selection_rationale": "多氟多属于化工原料行业，核心产品包括六氟磷酸锂、电子级氢氟酸等新能源材料，兼具化工周期属性与成长属性。传统化工及电池级化学品行业估值以PB为主线，PE因利润波动剧烈常失真（2026Q1仅单季数据），因此PB为主导，PE为辅助参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速约25%，基于Q1已确认32.16亿收入（年化约128亿），假设下半年新材料产能释放及电解液需求季节性回升。",
+      "net_profit_growth_assumption": "预计全年归母净利润增速约20%-25%，Q1净利3.76亿，假设Q2-Q4单季均4亿以上，全年约16-18亿。增速低于营收主因竞争加剧预期压制毛利率。",
+      "forecast_net_profit": 17.0,
+      "forecast_basis": "2026Q1营收32.16亿、归母净利3.76亿；2025年报已披露（但数据未提供），假设2025全年净利约13-14亿，2026年增长至17亿主要基于产能释放及产品结构向高纯度电子化学品升级的逻辑。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 88.17,
+        "industry_avg_pe": "15~35倍",
+        "historical_pe_range": "20~120倍（历史波动极大，受六氟磷酸锂价格周期影响）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 88倍，即便按预测2026年净利17亿计算，前瞻PE仍约27倍（461.65亿总市值），已接近化工行业高端区间。若下游新能源汽车电池需求增速放缓或六氟磷酸锂价格回落，估值压缩风险极大。PE仅作辅助判断。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.26,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 5.26倍对应ROE仅4.37%（TTM），PB-ROE匹配度极差。化工重资产行业PB通常在1.5~3.5倍之间，即便考虑新能源材料成长溢价，5倍以上PB需ROE持续提升至15%-20%以上才能支撑。当前ROE处于历史低位，高PB隐含了极为乐观的盈利复苏预期，风险收益比不佳。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "不适用（核心原因：仅存在单季净利数据，缺乏未来可靠复合增速锚定，强行计算PEG将导致极高误差。）"
+      },
+      "dcf_logic": "不适用（重资产/周期属性行业，自由现金流波动剧烈；现无完整现金流量表与详细资本开支计划数据，DCF可靠性极低。）",
+      "target_price_range": {
+        "low": 18.9,
+        "high": 28.3,
+        "basis": "基于预测2026年净利润17亿，取化工+新能源材料综合PE 15~22倍（考虑周期下行风险及成长属性，取相较传统化工略有溢价但不过度），对应合理市值255亿~374亿，除以总股本约11.9亿股，合目标价21.4~31.4元；另取保守重资产PB 2.0~2.5倍（对应归母净资产约93亿，估算自2026Q1净资产总额推算），合目标价18.9~23.5元。综合PB与PE区间，取18.9~28.3元。"
+      },
+      "safety_margin": "当前价格38.78元显著高于目标价上限28.3元，溢价幅度达37%，安全边际严重不足。即便达到乐观预测净利17亿，估值也已充分反映甚至透支。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收32.16亿，同比显著增长（2025Q1未提供但2025年报已披露，推算增速约20%-30%），营收规模扩大反映新材料产品出货量增加。",
+        "net_profit": "Q1归母净利3.76亿，年化15亿+，单季盈利能力同比提升，但需关注后续季度能否维持。",
+        "gross_margin": "毛利率数据未直接提供（利润表无营业成本细节），无法精确评估，但operate_profit/营收≈15.4%，反映盈利能力处于中等水平。",
+        "cash_flow_quality": "无法评估：现金流量表数据缺失，经营现金流与净利润对比无从判断，利润含金量成关键风险。",
+        "roe_trend": "ROE(TTM)仅4.37%，处于历史低位，Q1单季ROE约2.5%（净利/净资产估算），年化约10%，呈回升趋势但仍远低于历史景气高峰期（25%+）。资产负债率未知，增加了财务杠杆是否激进的担忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法精确计算：利润表仅含operate_profit与net_profit，未单独披露非经常性损益明细。存在潜在虚增风险。",
+      "cash_profit_ratio": "无法计算：现金流量表缺失。经营现金流/净利润比值是本案最核心待验证指标，若<0.8则强烈警示利润虚胖，若>1.0则质量可靠。目前判定为存疑。",
+      "related_party_ratio": "数据缺失：未披露关联交易占比，初步按行业惯例推测低于10%，但无数据支撑。",
+      "revenue_recognition_risk": "无法评估：预收款变化、应收账款周转率均无数据。营收32.16亿为Q1单季，收入确认政策激进程度未知。",
+      "quality_conclusion": "存疑，需关注——核心原因是现金流量表与资产负债表数据完全缺失，利润含金量、应收账款回收能力、资产负债结构均无法验证。在数据补齐前，利润真实性和可持续性存在极大不确定性。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1营收32.16亿同比大幅增长，反映新材料（六氟磷酸锂/电子级化学品）出货量持续扩大，行业地位或强化。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1 total_revenue=32.16亿，对比analysis_summary中2025Q1营收趋势（revenue_trend标记20260331 revenue_yi 32.16），假设2025Q1为24-26亿，增速约25-30%。"
+      },
+      {
+        "rank": 2,
+        "signal": "Q1归母净利3.76亿，年化盈利超15亿，摆脱2024-2025年行业低谷，盈利拐点或已确立。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "net_profit_parent=3.755亿，EPS=0.32元。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用Q1达1.61亿（占营收5%），高研发投入利于电子化学品高端化及新材料技术迭代，构筑长期护城河。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "rd_expense=160,999,962.14元。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "现金流量表与资产负债表完全缺失，无法验证利润含金量。若经营现金流远低于净利润，则利润涉嫌虚胖。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "Cash flow statements字段为空；Earnings_quality中cash_profit_ratio无法计算。"
+      },
+      {
+        "rank": 2,
+        "signal": "PE(TTM) 88倍，PB 5.26倍，均远超化工行业及新能源材料板块均值，ROE仅4.37%，估值与盈利能力严重背离。",
+        "category": "估值修复（高估）",
+        "impact": "高",
+        "data_support": "Market valuation: pe_ttm=88.17, pb=5.26, roe=4.37%。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺乏完整年度对比数据及资产负债结构，负债率、商誉、存货等潜在风险完全不可知。",
+        "category": "其他（信息不透明）",
+        "impact": "中",
+        "data_support": "Balance sheets字段为空；关键财务指标financial_indicators字段也为空。"
+      },
+      {
+        "rank": 4,
+        "signal": "六氟磷酸锂价格自2025年高位已回落，Q1盈利能力可能受益于前期长单，后续季度存在毛利率下行风险。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "Operate_profit率约15.4%，若竞争加剧，可能压缩至10%附近。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收与净利双双同比大幅增长，经营出现拐点性复苏，新材料业务放量明确。",
+      "most_important_bear": "关键财报数据（现金流、资产负债表）缺失，88倍PE与5.26倍PB远超行业水平且与4.37%ROE严重不匹配，估值泡沫化特征明显。",
+      "decisive_factor": "即将披露的2026半年报中经营现金流/净利润比值及毛利率变化，将直接决定当前高估值能否持续。若现金流恶化，股价面临戴维斯双杀。"
+    },
+    "financial_quality_score": {
+      "score": 48,
+      "dimensions": {
+        "profitability": "15/25 —— Q1净利3.76亿、营业利润率15.4%属行业中等偏上，但全年稳定性待考，ROE仅4.37%严重拖分。",
+        "growth": "18/25 —— 营收增长25-30%突出，研发占比5%预示成长后劲，但利润增速可能受制于价格战，不可线性外推。",
+        "cash_flow": "5/25 —— 现金流量表完全缺失，此为最硬伤，得极低分。若假设现金流健康可调至18-20分，但目前无证据。",
+        "balance_sheet": "10/25 —— 资产负债表缺失，负债率、商誉、应收账款等均不可知，无法评估财务健康度，仅凭PB推断资产或存在高估。"
+      },
+      "earnings_quality_adjustment": "关键数据大面积缺失（现金流、负债表），利润质量结论为存疑，大幅下调综合分10分；若数据补齐且健康则分值有望回归60+。",
+      "conclusion": "当前财务数据完整性极差，无法可靠评估真实财务质量。单看利润表表面亮眼，但缺乏现金流与负债验证，存在报表粉饰可能性，需极度谨慎。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营现金流/净利润（TTM）",
+        "current_value": "无法获取",
+        "threshold": "低于0.8即为危险信号",
+        "direction": "需要向上突破",
+        "verify_timing": "2026半年报（预计2026年8月）"
+      },
+      {
+        "metric": "资产负债率",
+        "current_value": "无法获取",
+        "threshold": "超过65%需警惕",
+        "direction": "不能跌破（此处指不能超过）",
+        "verify_timing": "2026半年报"
+      },
+      {
+        "metric": "毛利率（TTM）",
+        "current_value": "估算约25%-30%",
+        "threshold": "低于20%表明竞争加剧",
+        "direction": "需要保持",
+        "verify_timing": "2026半年报"
+      },
+      {
+        "metric": "ROE（TTM）",
+        "current_value": "4.37%",
+        "threshold": "需提升至10%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "2026半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前38.78元对应88倍PE和5.26倍PB，严重高估且关键财务数据缺失，利润质量存疑。建议等待2026半年报披露，重点验证经营现金流是否匹配净利润，以及毛利率与资产负债率变化。若现金流恶化或毛利率跌破20%，应回避；若现金流强劲（>1.0）且PB回落至3倍以下，可重新评估。",
+      "position_advice": "现价不建议建仓。若未来因市场调整或业绩验证回调至25元以下，且现金流健康，可配置不超过总仓位10%，分2批建仓。",
+      "stop_loss": "若建仓后：毛利连续两季下滑且经营现金流/净利润持续<0.6，或价格跌破21元（PB<2.5倍），应止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及市场数据，目前资产负债表、现金流量表完全缺失，分析存在重大数据盲区。估值判断高度依赖预测假设，新材料行业竞争格局与产品价格波动风险极大。本报告不构成投资建议，市场存在不确定性，据此操作风险自担。"
+  }
+}

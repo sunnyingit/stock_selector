@@ -1,0 +1,20 @@
+{
+  "ts_code": "000697.SZ",
+  "stock_name": "炼石航空",
+  "generated_at": "2026-06-20T13:52:24.950231",
+  "raw_news_count": 25,
+  "ai_analysis": {
+    "error": "JSON解析失败",
+    "stock_name": "炼石航空",
+    "ts_code": "000697.SZ",
+    "raw_response": "",
+    "total_news_count": 25,
+    "analyzed_news_count": 20,
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:50:21",
+      "news_time_range": "Fri, 05 Ju 至 Wed, 29 Ma"
+    }
+  }
+}

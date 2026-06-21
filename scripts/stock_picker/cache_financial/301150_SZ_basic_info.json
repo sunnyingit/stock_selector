@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 03:32:42",
+    "expires_at": "2026-06-27 03:32:42",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "301150.SZ",
+    "symbol": "301150",
+    "name": "中一科技",
+    "industry": "电气设备",
+    "market": "创业板",
+    "exchange": "SZSE",
+    "list_date": "20220421"
+  }
+}

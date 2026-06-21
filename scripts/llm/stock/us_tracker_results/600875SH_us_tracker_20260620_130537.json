@@ -1,0 +1,94 @@
+{
+  "ts_code": "600875.SH",
+  "generated_at": "2026-06-20T13:05:37.843727",
+  "stock_name": "东方电气",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "600875.SH",
+    "stock_name": "东方电气",
+    "industry": "电气设备",
+    "sub_sector": "发电设备及电力电子",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "发电设备（火电/核电/水电/风电）及电力电子、电站工程",
+      "us_search_scope": "美股中发电设备、电力系统、电力电子、电气基础设施相关公司",
+      "mapping_gap": "最直接的全球发电设备对标GE Vernova (GEV) 缺乏本期走势数据，采用数据中心电力电子标杆Vertiv (VRT) 作为间接映射",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "行业龙头/间接映射",
+        "mapping_strength": 7,
+        "relationship_detail": "Vertiv 是全球数据中心电力分配、UPS、热管理龙头，东方电气在电力电子（逆变器、变频器、储能PCS）及工业电源领域与其技术路线与终端市场（数据中心、工业电力基础设施）存在重叠，VRT的订单景气度可反映电力电子设备整体需求，进而影响东方电气相关业务预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先涨后跌，日内波动较大，5月9日涨幅2.5%后10日回吐部分涨幅",
+        "underlying_driver": "市场对AI数据中心资本开支持续性的乐观情绪与获利了结盘交织；季度业绩指引上调及大型云厂商订单拉动股价，但估值高位引发波动",
+        "transmission_path": "数据中心电力基础设施需求→电力电子设备（UPS、配电、冷却）→东方电气电力电子板块及储能PCS业务受益于同类需求增长，且国内东数西算及智算中心建设带来订单预期",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT作为全球数据中心电力电子标杆，其正向走势提示电力电子赛道高景气，东方电气部分业务与数据中心电源设备同属电力电子技术范畴，存在订单共振可能，但东方电气主营仍以发电设备为主，影响幅度有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.5,
+      "confidence": "中",
+      "key_driver_us": "VRT（数据中心电力电子景气度）",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1营收174.7亿元，净利15.85亿元，受益于国内火电、核电及抽水蓄能投资加速，订单饱满，内资主导定价，与美股数据中心主题联动较弱",
+      "offsetting_factor": "国内电源建设政策独立，大型发电设备客户主要为国家电网、南方电网及发电集团，市场化程度与美股科技资本开支联动低"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "数据中心季度订单数据或云厂商资本开支指引更新",
+        "expected_date": "2026-05-15至06-01",
+        "potential_impact": "若指引上调，将增强电力电子板块情绪，可能带动东方电气相关业务估值修复，幅度约2%-5%",
+        "action_signal": "关注VRT财报后反应及国内东数西算招标公告"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、硅钢等原材料价格持续上涨，侵蚀发电设备毛利率",
+        "trigger_level": "沪铜连续合约突破85000元/吨",
+        "suggested_action": "若铜价快速攀升，考虑对东方电气进行减仓操作"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "国内火电审批收紧或核电项目建设延迟",
+        "trigger_level": "国家能源局发布新政策限制新上火电项目",
+        "suggested_action": "政策出台后评估在手订单影响，若占比超30%则减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的VRT虽走势偏多，但东方电气核心业务为发电设备，与数据中心电力电子关联度有限，自身基本面强劲，具备独立行情能力；短期外部正向情绪可支撑估值，但缺乏直接传导，故建议观望，等待更明确的内生催化。",
+      "entry_signal": "若东方电气确认获得大型核电或抽水蓄能订单，且VRT持续走强，可视为共振介入点",
+      "exit_signal": "若VRT单日跌幅超过5%且连续两日不修复，或国内电站项目招标大幅低于预期",
+      "key_watch_level": "VRT 120美元支撑位；东方电气前次高点和20日均线"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股情绪偏多但传导有限，A股自身基本面强劲但缺乏短期催化，等待新订单或政策催化",
+      "position_advice": "维持现有仓位，不加仓不减仓",
+      "stop_loss_signal": "若东方电气跌破20日均线且成交量放大，止损减仓",
+      "take_profit_signal": "若快速拉升至前高附近而VRT走弱，可部分止盈"
+    }
+  }
+}

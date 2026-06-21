@@ -1,0 +1,463 @@
+{
+  "ts_code": "002044.SZ",
+  "generated_at": "2026-06-20T03:22:07.004337",
+  "stock_name": "美年健康",
+  "industry": "医疗保健",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 76.8235,
+    "pe_ttm": 71.7211,
+    "pb": 2.7773,
+    "total_mv": 219.1982184,
+    "circ_mv": 216.95674559999998,
+    "dv_ratio": 0.2411,
+    "dv_ttm": 0.2411,
+    "turnover_rate": 8.1106,
+    "volume_ratio": 3.21,
+    "roe": -3.1827,
+    "roe_ttm": null,
+    "latest_price": 5.6,
+    "change": 0.37,
+    "pct_chg": 7.0746,
+    "pre_close": 5.23,
+    "high_52w": 8.88,
+    "low_52w": 4.81,
+    "pct_from_high": -36.936936936936945,
+    "pct_from_low": 16.424116424116423,
+    "volume": 3142241.82,
+    "amount": 1768560.4877,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002044.SZ",
+      "name": "美年健康",
+      "industry": "医疗保健",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 03:21:38",
+    "business": {
+      "description": "以健康体检服务为核心,并集健康咨询、健康评估、健康干预于一体。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260408",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 12297100.0,
+          "change_ratio": 0.3174
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 33119
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 5.6,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260529",
+          "open": 5.75,
+          "high": 5.85,
+          "low": 5.64,
+          "close": 5.69,
+          "vol": 1852520.18,
+          "amount": 1058398.942
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260601",
+          "open": 5.62,
+          "high": 5.8,
+          "low": 5.54,
+          "close": 5.7,
+          "vol": 1303178.06,
+          "amount": 737989.289
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260602",
+          "open": 5.66,
+          "high": 5.67,
+          "low": 5.47,
+          "close": 5.5,
+          "vol": 1143862.36,
+          "amount": 631706.955
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260603",
+          "open": 5.46,
+          "high": 5.47,
+          "low": 5.29,
+          "close": 5.32,
+          "vol": 1274930.9,
+          "amount": 683267.19
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260604",
+          "open": 5.27,
+          "high": 5.64,
+          "low": 5.24,
+          "close": 5.48,
+          "vol": 1562608.56,
+          "amount": 852642.253
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260605",
+          "open": 5.47,
+          "high": 5.52,
+          "low": 5.3,
+          "close": 5.33,
+          "vol": 1034188.06,
+          "amount": 555025.782
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260608",
+          "open": 5.21,
+          "high": 5.33,
+          "low": 5.11,
+          "close": 5.17,
+          "vol": 1021638.2,
+          "amount": 532561.714
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260609",
+          "open": 5.19,
+          "high": 5.28,
+          "low": 5.1,
+          "close": 5.28,
+          "vol": 852222.58,
+          "amount": 443396.02582
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260610",
+          "open": 5.21,
+          "high": 5.23,
+          "low": 5.0,
+          "close": 5.01,
+          "vol": 1099330.58,
+          "amount": 558664.46167
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260611",
+          "open": 4.98,
+          "high": 4.98,
+          "low": 4.82,
+          "close": 4.86,
+          "vol": 899155.0,
+          "amount": 438981.77841
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260612",
+          "open": 4.92,
+          "high": 5.03,
+          "low": 4.85,
+          "close": 4.96,
+          "vol": 827346.0,
+          "amount": 408838.55526
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260615",
+          "open": 4.97,
+          "high": 5.05,
+          "low": 4.95,
+          "close": 5.04,
+          "vol": 858148.14,
+          "amount": 429218.08577
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260616",
+          "open": 5.01,
+          "high": 5.08,
+          "low": 4.94,
+          "close": 5.05,
+          "vol": 906178.57,
+          "amount": 453913.33556
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260617",
+          "open": 5.06,
+          "high": 5.3,
+          "low": 4.96,
+          "close": 5.23,
+          "vol": 1402357.39,
+          "amount": 723843.89458
+        },
+        {
+          "ts_code": "002044.SZ",
+          "trade_date": "20260618",
+          "open": 5.23,
+          "high": 5.75,
+          "low": 5.19,
+          "close": 5.6,
+          "vol": 3142241.82,
+          "amount": 1768560.4877
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 5.69,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 5.33,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 4.96,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 5.6,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260408",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 12297100.0,
+          "change_ratio": 0.3174
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "美年健康",
+    "ts_code": "002044.SZ",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "健康体检服务",
+          "revenue_contribution": "约95%以上",
+          "characteristics": "以B2B企业团检为主，B2C个人体检为辅，提供标准化及定制化体检套餐，服务网络覆盖全国"
+        }
+      ],
+      "business_model": "连锁体检服务平台，B2B/B2C混合模式，以企业健康福利采购为主要收入来源",
+      "market_rank": "民营体检行业双寡头之一",
+      "market_share_estimate": "民营体检市场份额约25%-30%",
+      "brand_strength": "强",
+      "regional_coverage": "全国性布局，覆盖300余城市，旗下体检中心超600家"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "健康体检大数据平台",
+          "description": "基于海量体检数据的健康风险评估与个性化干预方案生成系统",
+          "patent_count": 0
+        },
+        {
+          "name": "影像AI辅助诊断系统",
+          "description": "引入AI技术辅助影像学筛查，如肺结节、眼底病变等",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "设备高度依赖外部采购（CT、MRI、超声等大型医疗设备），软件平台部分自研",
+      "import_risk": "高",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在连锁管理、客户服务流程标准化方面领先，但核心诊断技术同质化严重，主要依赖设备提供商和医疗人才",
+      "rnd_personnel_ratio": "估计低于5%",
+      "rnd_positioning": "作为医疗服务终端，研发投入强度显著低于创新药或器械公司，重点在服务模式创新和数字化"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "企业客户（B端）",
+          "proportion_estimate": "70%-80%"
+        },
+        {
+          "type": "个人客户（C端）",
+          "proportion_estimate": "20%-30%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "企业团检合同通常按年签订，订单可见度约3-12个月，具有较强的季节性",
+      "order_acquisition_mode": "直销与招投标",
+      "repeat_purchase_rate": "企业客户续约率高，个人客户复购率受服务体验影响较大",
+      "key_customers": []
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "对大型医疗设备（GE、西门子、飞利浦等）、体外诊断试剂供应商依赖度极高",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "核心瓶颈在于优质医生资源的获取与留存，而非设备采购；低线城市设备配置存在短板",
+      "outsourcing_ratio": "低，核心体检服务均在自有或控股体检中心完成",
+      "key_talent_dependence": "对资深影像科、检验科医生依赖度极高，核心人才流失直接影响分院诊断质量与口碑",
+      "ecosystem_dependence": "依赖于公立医院人才输出的行业生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "健康中国",
+        "疾病预防关口前移"
+      ],
+      "policy_support_signals": [
+        "受益于国家鼓励社会办医和健康体检普及的政策导向",
+        "无显著的针对性政府补贴或税收优惠",
+        "未入选国家级专精特新或制造业单项冠军"
+      ],
+      "regulatory_risk": "高",
+      "regulatory_risk_detail": "医疗行业监管趋严，放射诊疗许可、医疗废物处理等合规要求高；曾有分院违规事件历史，面临持续的监管高压"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "俞熔及其一致行动人",
+      "pledge_ratio_estimate": "较高",
+      "recent_trading": "近半年重要股东杭州灏月企业管理有限公司大额减持约1229.7万股",
+      "governance_violations": [
+        "2020年曾因商誉减值测试不规范等收到监管关注函",
+        "部分分院历史上存在违规执业问题"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "相对稳定，但曾经历大规模并购扩张后转为内部整合消化",
+      "strategic_execution": "过往通过并购快速壮大的战略遭遇商誉减值阵痛，当前聚焦精细化运营与数字化转型"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "体检行业技术路径成熟，不涉及颠覆性技术路线更替风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "大型医疗设备依赖进口（GE、西门子等），地缘政治极端情况下存在断供或维护中断可能"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户结构为分散的企业和个人，无明显单一依赖风险"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "高",
+        "description": "医疗执业许可、放射安全、广告宣传等面临严格监管，合规成本高，负面事件可能重创品牌"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "资深医生是服务质量的保障，民营机构在医生职称评定、学术地位上吸引力弱于公立医院，人才流失和招聘难是长期痛点"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "医疗纠纷是行业固有风险，体检漏诊误诊可能引发大规模诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "高",
+      "esg_incidents": [
+        "历史上发生过体检漏诊等负面事件，损害社会声誉",
+        "2020年商誉减值暴露治理与并购决策风险"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日价格从5.69急跌至4.86后反弹至5.6，整体呈现高位快跌后的超跌修复形态，尚未扭转下行通道",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "缺少量比数据，但从末两日反弹看，成交量显著放大（较前日翻倍），显示低位有资金博弈反弹",
+      "weekly_ma7_position": "下方",
+      "weekly_ma7_detail": "缺少准确的7周均线数据，但日线显示当前价格5.6处于近期所有成交均价附近，反弹至前期平台底部，中期趋势仍偏弱",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年4月8日，杭州灏月企业管理有限公司公告减持1229.7万股，属大额减持，对二级市场构成明显抛压和负面信号",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "前期出现大股东大额减持，股价经历快速下跌，虽有超跌反弹，但中期均线系统空头排列，筹码结构已被破坏，量价配合显示为弱势反弹，主力资金态度偏谨慎。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AI辅助诊断提升效率与客单价",
+        "timeline": "1-3年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "健康管理（干预）业务收入占比提升",
+        "timeline": "2-5年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全国性连锁体检网络构建的渠道和品牌壁垒",
+        "企业团检市场的稳固客户关系与高复购率"
+      ],
+      "top_risks": [
+        "高悬的政策监管与医疗纠纷风险，对品牌和经营冲击极大",
+        "核心医生人才流失导致的诊断质量下滑与持续经营风险"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "尽管拥有稳固的体检网络基本盘和客户粘性，但非财务层面面临医生人才流失和严格医疗监管两大长期根本性风险。近期大股东减持和疲弱的市场走势进一步强化了短期谨慎信号。需等待治理改善信号或明确的业绩反转催化剂。"
+    }
+  }
+}

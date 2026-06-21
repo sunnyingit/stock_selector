@@ -1,0 +1,184 @@
+{
+  "ts_code": "688521.SH",
+  "generated_at": "2026-06-19T22:39:52.065168",
+  "stock_name": "芯原股份",
+  "industry": "半导体",
+  "current_price": 274.0,
+  "raw_analysis_time": "2026-06-19 22:38:56",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 45.7899,
+    "total_mv": 1441.007922,
+    "circ_mv": 1441.007922,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 5.4878,
+    "volume_ratio": 1.37,
+    "roe": -10.3844,
+    "roe_ttm": null,
+    "latest_price": 274.0,
+    "change": 16.54,
+    "pct_chg": 6.4243,
+    "pre_close": 257.46,
+    "high_52w": 303.55,
+    "low_52w": 81.1,
+    "pct_from_high": -9.73480480975128,
+    "pct_from_low": 237.8545006165228,
+    "volume": 288612.76,
+    "amount": 7852239.558,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 8.36,
+      "operate_profit_yi": -3.33,
+      "net_profit_yi": -3.41,
+      "net_profit_parent_yi": -3.41,
+      "basic_eps": -0.65,
+      "diluted_eps": -0.65
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-23",
+        "days_from_end": 54
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "芯原股份",
+    "ts_code": "688521.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "current_price": 274.0,
+    "overall_rating": "回避",
+    "confidence": 0.75,
+    "summary": "公司持续亏损，研发费用率畸高吞噬利润，当前PB高达45.8倍且ROE为负，估值极度透支未来数年增长预期，短期不具备安全边际，建议规避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~45倍（盈利正半导体设计公司）",
+        "historical_pe_range": "N/A（公司持续亏损，PE为负无参考意义）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "2026Q1每股亏损0.65元，TTM净利润为负，市盈率指标失效。相较于盈利的半导体同行，公司即便扭亏，也需赋予极高的增长预期才能支撑当前1441亿市值，估值风险巨大。"
+      },
+      "pb_analysis": {
+        "current_pb": 45.79,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB高达45.79倍，而ROE为-10.38%，净资产不仅未能创造价值反而在快速消耗。对轻资产IP公司而言，该PB隐含了极高的无形资产溢价，但持续亏损证伪了溢价合理性，存在严重的估值泡沫。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "净利润为负且无明确扭亏时间表，PEG失效。即便市场给予其未来2年翻倍增长的预期，当前价格已包含最乐观假设，一旦成长不及预期，将面临戴维斯双杀。"
+      },
+      "dcf_logic": "缺少现金流数据，但常识判断：年化营收约33亿、净利润为负且研发投入巨大，自由现金流大概率持续为负，内在价值远低于当前市值。",
+      "target_price_range": {
+        "low": 80.0,
+        "high": 120.0,
+        "basis": "基于5~7倍PS估值（参考亏损半导体IP公司），以年化营收33.5亿元计，合理市值167~235亿，对应总股本约5.26亿股，目标价80~120元。"
+      },
+      "safety_margin": "当前价格274元远超目标价上限120元，安全边际为负，不具备任何买入保护垫。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1实现营收8.36亿元，规模尚可，但同比/环比趋势不明。",
+        "net_profit": "归母净利润-3.41亿元，每股亏损0.65元，盈利能力大幅落后营收，高额研发投入为主要拖累项。",
+        "gross_margin": "毛利率未披露，营业利润-3.33亿元，推测毛利较低或期间费用高企，难以实现盈亏平衡。",
+        "cash_flow_quality": "经营现金流未披露，无法评估利润含金量。",
+        "roe_trend": "ROE为-10.38%，净资产持续消耗，盈利能力无改善迹象。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用4.39亿元，占营收比例高达52.5%，极度重视技术壁垒构筑，长期有望在Chiplet/先进制程IP领域实现突破。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "rd_expense: 439332309.14元，total_revenue: 835739470.03元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026Q1归母净利润-3.41亿元，连续亏损且亏损额度较营收规模偏大，尚无明确的扭亏拐点信号，基本面极其脆弱。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "net_profit_parent: -340842945.2元"
+      },
+      {
+        "signal": "研发费用高达4.39亿元，费用化率若偏高将直接吞噬利润，且未见到营收同步高速增长，投入产出效率存疑。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "rd_expense: 439332309.14元，operate_profit: -332708840.36元"
+      },
+      {
+        "signal": "PB高达45.79倍，ROE为-10.38%，估值泡沫显著，面临长期杀估值风险。",
+        "category": "估值风险",
+        "impact": "高",
+        "data_support": "PB: 45.7899, ROE: -10.3844%"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 18,
+      "dimensions": {
+        "profitability": "4/25，营收尚可但因高额研发及运营成本导致巨亏，盈利能力极弱。",
+        "growth": "10/25，缺乏增长对比数据，若全行业高景气下仍未盈利，反映成长质地不佳。",
+        "cash_flow": "0/25，未提供现金流量表，无法打分。",
+        "balance_sheet": "4/25，高PB对应负ROE，预示资产负债表存在大量无形资产或商誉，真实净资产质量堪忧。"
+      },
+      "conclusion": "财务质量极差。公司处于典型的高研发投入亏损期，营收无法覆盖成本，净资产持续消耗，且估值严重脱离基本面，投资性价比极低。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营收是否突破10亿元并保持环比持续增长",
+        "current_value": "8.36亿",
+        "threshold": "10亿",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率能否回升至40%以上",
+        "current_value": "N/A",
+        "threshold": "40%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流何时转正",
+        "current_value": "N/A",
+        "threshold": "转正",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出/回避",
+      "reason": "当前芯原股份基本面持续恶化，巨额亏损与极高PB构成‘双杀’隐患。即便看好其AI IP长期前景，也需等待盈利拐点确认及估值回归合理区间后再考虑介入。目前无持仓者坚决回避，持仓者宜反弹减仓。",
+      "position_advice": "零仓位。不建议任何左侧布局，等待连续两个季度经调整净利润转正后再考虑。",
+      "stop_loss": "现有持仓者若跌破前低244元（52周低点与近期支撑计算）应无条件止损。"
+    },
+    "risk_disclaimer": "本分析基于公开的2026年一季报有限数据，财务信息不完整，结论具有局限性。股市有风险，投资需谨慎，本内容不构成投资建议。"
+  }
+}

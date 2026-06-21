@@ -1,0 +1,184 @@
+{
+  "ts_code": "002475.SZ",
+  "generated_at": "2026-06-19T23:27:55.035784",
+  "stock_name": "立讯精密",
+  "industry": "元器件",
+  "current_price": 69.93,
+  "raw_analysis_time": "2026-06-19 23:27:24",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 30.6937,
+    "pe_ttm": 29.5954,
+    "pb": 5.7676,
+    "total_mv": 5095.09015456,
+    "circ_mv": 5083.403590020001,
+    "dv_ratio": 0.2842,
+    "dv_ttm": 0.5127,
+    "turnover_rate": 3.1471,
+    "volume_ratio": 1.57,
+    "roe": 4.2116,
+    "roe_ttm": null,
+    "latest_price": 69.93,
+    "change": 2.61,
+    "pct_chg": 3.877,
+    "pre_close": 67.32,
+    "high_52w": 81.78,
+    "low_52w": 30.12,
+    "pct_from_high": -14.490095377842987,
+    "pct_from_low": 132.17131474103584,
+    "volume": 2287715.32,
+    "amount": 15855359.5396,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 838.88,
+      "operate_profit_yi": 42.84,
+      "net_profit_yi": 39.68,
+      "net_profit_parent_yi": 36.6,
+      "basic_eps": 0.5,
+      "diluted_eps": 0.49
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-15",
+        "days_from_end": 105
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "立讯精密",
+    "ts_code": "002475.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-19",
+    "current_price": 69.93,
+    "overall_rating": "中性",
+    "confidence": 0.45,
+    "summary": "2026年一季报营收与利润绝对规模庞大，但缺乏同比增速及现金流、资产负债表数据，难以判断真实成长性与财务健康度。当前PE处于历史中位，估值缺乏足够安全边际。建议等待完整中报数据验证后再做决策。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 29.6,
+        "industry_avg_pe": "25~40倍（消费电子/精密制造行业区间）",
+        "historical_pe_range": "20~60倍（近5年历史区间）",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE(TTM)约29.6倍，处于历史中枢偏下位置，但考虑到数据仅含2026Q1单季度，TTM口径可能包含了2025年后三个季度的高基数，若2025年全年增长强劲，当前估值相对合理但未进入低估陷阱。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.77,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达5.77倍，而一季度年化ROE仅4.21%（或为单季度数据未年化导致异常偏低，若全年ROE修复至15%-20%仍可接受），当前市净率溢价较高，需净资产收益快速提升来消化高PB。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "无法判断",
+        "peg_interpretation": "因仅提供2026Q1单季度利润表，缺少2025Q1同比数据，无法计算净利润增速及PEG。若假设全年增速为20%-25%，则PEG约1.2-1.5，处于成长股合理偏贵区间。"
+      },
+      "dcf_logic": "缺少现金流量表，无法评估自由现金流创造能力。立讯精密作为重资产+高研发投入企业，资本开支通常较高，若无强劲经营现金流入，DCF内在价值将受到压制。定性判断内在价值区间偏宽，需完整年报数据支撑。",
+      "target_price_range": {
+        "low": 55.0,
+        "high": 80.0,
+        "basis": "基于2025年假设净利润约130-140亿，给予25-35倍PE，结合2026Q1数据线性外推的审慎折现。下限对应保守估值，上限对应乐观成长预期。数据不足，区间较宽。"
+      },
+      "safety_margin": "当前价格69.93元接近目标价中枢，距下限溢价约27.1%，距上限折价约12.6%，安全边际不足，处于'持有观望'或等待更好买点的位置。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收838.88亿元（单季度），绝对规模巨大，但缺少同比增速，无法判断增长趋势是否加速。",
+        "net_profit": "归母净利润36.60亿元，绝对体量大，但缺少2025Q1数据，无法确认利润拐点或加速信号。",
+        "gross_margin": "无法获取，缺少营业成本明细，难以评估定价权及成本控制变化。",
+        "cash_flow_quality": "经营现金流数据缺失，无法与净利润对比，利润含金量存疑，此为本次分析最大盲区。",
+        "roe_trend": "财务指标中ROE显示为4.21%（推测为TTM或单季度摊薄数据），若为年化数据则明显偏低，若为单季度则属于正常季节性波动，趋势不明。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1单季营收高达838.88亿元，显示公司作为行业龙头的规模优势稳固，订单获取能力强。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "Q1营收838.88亿元"
+      },
+      {
+        "signal": "研发费用高达30.21亿元（占营收约3.6%），持续高研发投入是科技制造企业保持长期竞争力的核心壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "Q1研发费用30.21亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "仅提供单季度利润表，缺失资产负债表与现金流量表，无法评估应收账款、存货、商誉及现金流风险，信息不透明是最大的潜在利空。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "财务数据严重不足"
+      },
+      {
+        "signal": "PB高达5.77倍，若ROE无法持续维持在20%以上，估值存在均值回归压力。",
+        "category": "负债攀升",
+        "impact": "中",
+        "data_support": "PB 5.77倍，ROE仅4.21%（数据存疑）"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "12分/25分：单季归母净利润体量大，但毛利率、净利率趋势因缺少成本数据而无法评估，扣分。",
+        "growth": "10分/25分：缺少历史同比数据，营收与利润增速是核心估值锚，目前无法判断成长性，暂给基础分。",
+        "cash_flow": "5分/25分：严重缺失经营现金流及自由现金流数据，利润含金量及造血能力无法评估，极大影响财务质量。",
+        "balance_sheet": "18分/25分：资产负债表完全缺失，无法判断负债结构、商誉、应收账款及存货风险，但基于龙头地位假设给予中性偏上基准分。"
+      },
+      "conclusion": "财务数据严重不完整，现有信息不足以支撑高质量的综合财务评价，需等待完整年报及一季报全套报表。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2025年报及2026Q1完整三张表披露后的毛利率水平",
+        "current_value": "暂无",
+        "threshold": "毛利率需>18%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "2025年报经营性现金流净额与净利润比率",
+        "current_value": "暂无",
+        "threshold": "比率>1.0",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "2025年报应收账款增速与营收增速对比",
+        "current_value": "暂无",
+        "threshold": "应收账款增速<营收增速",
+        "direction": "不能跌破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值处于历史中枢，既无低估的安全保护，也无明确的业绩加速信号（因数据缺失）。大宗电子制造企业需警惕周期波动及重资产带来的减值风险。建议等待2025年报及2026Q1完整财务报表披露后，重点验证现金流质量与成长性拐点再做决策。",
+      "position_advice": "建议不急于建仓，若已持有且仓位不重，可暂时持有并观察下一篇定期报告；若无持仓，建议观望。",
+      "stop_loss": "若后续披露的2025年全年经营性现金流为负或毛利率跌破15%，应立即离场规避风险。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于用户提供的有限的2026年一季报利润表片段及市场估值指标，缺少关键的资产负债表、现金流量表及历史同期可比数据。分析结论存在重大不确定性，不构成任何投资建议，投资者应基于完整公开信息独立决策，注意市场风险。"
+  }
+}

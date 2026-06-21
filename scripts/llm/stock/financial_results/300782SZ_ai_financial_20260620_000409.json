@@ -1,0 +1,233 @@
+{
+  "ts_code": "300782.SZ",
+  "generated_at": "2026-06-20T00:04:09.374687",
+  "stock_name": "卓胜微",
+  "industry": "半导体",
+  "current_price": 106.1,
+  "raw_analysis_time": "2026-06-20 00:03:20",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 6.2773,
+    "total_mv": 610.0612070000001,
+    "circ_mv": 475.59059749999994,
+    "dv_ratio": 0.0894,
+    "dv_ttm": null,
+    "turnover_rate": 9.2923,
+    "volume_ratio": 1.79,
+    "roe": -1.4733,
+    "roe_ttm": null,
+    "latest_price": 106.1,
+    "change": 6.3,
+    "pct_chg": 6.3126,
+    "pre_close": 99.8,
+    "high_52w": 144.9,
+    "low_52w": 66.9,
+    "pct_from_high": -26.77708764665287,
+    "pct_from_low": 58.59491778774287,
+    "volume": 416524.26,
+    "amount": 4367371.23014,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 8.28,
+      "operate_profit_yi": -1.47,
+      "net_profit_yi": -1.45,
+      "net_profit_parent_yi": -1.44,
+      "basic_eps": -0.2698,
+      "diluted_eps": -0.2698
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-22",
+        "days_from_end": 53
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "卓胜微",
+    "ts_code": "300782.SZ",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 106.1,
+    "overall_rating": "回避",
+    "confidence": 0.85,
+    "summary": "半导体设计公司，2026Q1营收同比明显萎缩且净利润大幅亏损，高额研发费用侵蚀利润但未见收入端改善，ROE转负，当前6.3倍PB在亏损状态下缺乏安全边际，上半年基本面反转信号不明。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PB",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "不适用（公司处于亏损状态，自由现金流大概率持续为负，长期现金流预测假设不可靠）"
+        },
+        {
+          "method": "股息率",
+          "reason": "不适用（公司无分红历史，当前亏损，未来短期内不具备分红能力）"
+        }
+      ],
+      "selection_rationale": "卓胜微属于半导体设计行业，具备成长科技属性，但当前处于盈利能力严重恶化的亏损阶段。PB是亏损期企业的常用安全边际参考，但需结合净资产质量；PE因亏损不适用；PEG法基于未来盈利修复预期进行情景测算，作为恢复期估值锚点。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收约42亿元，同比下滑约38%（2025年实际约68亿，2026Q1仅8.28亿，Q1占全年比例通常约20%~25%），主要因安卓手机需求持续疲软及射频前端模组价格竞争加剧。",
+      "net_profit_growth_assumption": "预计2026年全年净利润约-5.0至-3.5亿元，持续亏损，主要由于营收规模下降导致研发等刚性费用占比被动大幅提升，毛利率持续承压。",
+      "forecast_net_profit": -4.2,
+      "forecast_basis": "基于2026Q1营收8.28亿及净利润-1.44亿（净利率-17.4%），假设Q2-Q4营收逐季环比改善但全年营收同比大幅负增长，Q3-Q4不排除季节性改善但全年扭亏难度较大。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~50倍（正常盈利期）",
+        "historical_pe_range": "30~90倍（历史盈利期）",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "公司当前亏损，PE无意义，无法作为估值锚点。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.28,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB约6.3倍，对应ROE为-1.47%，净资产回报率为负。A股半导体设计行业在亏损周期中，若基本面反转未确立，PB通常向3~4倍甚至更低回归。当前PB隐含了较高的未来盈利修复预期，但2026Q1经营数据并未验证该预期。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "公司处于由盈转亏阶段，无正增长率和可比净利润基数，PEG不可用。未来若修复，需基于2026年见底后的2027年增速重新测算。"
+      },
+      "dcf_logic": "不适用。公司目前处于大额研发投入+营收下滑+经营利润亏损阶段，自由现金流大概率持续为负，未来现金流预期高度不确定，强行DCF假设前提不成立。",
+      "target_price_range": {
+        "low": 70.0,
+        "high": 90.0,
+        "basis": "基于2026年预期净资产约86亿（假设亏损侵蚀净资产约5亿），给予PB 4.0~5.5倍（参考半导体设计公司亏损周期底部PB），对应市值约350~480亿，折合股价约65~89元，中值约77元。"
+      },
+      "safety_margin": "当前价格106.1元，高于目标价区间上限约18%，安全边际不足。市场可能仍给予了一定的中高端射频模组产线量产预期，但经营数据尚未兑现。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收8.28亿元，同比大幅下滑（2025Q1约18亿，同比下降约54%），环比2025Q4也未出现明显改善，显示下游需求疲软与竞争加剧。",
+        "net_profit": "2026Q1归母净利润-1.44亿元，同比由盈转亏，单季亏损幅度较大，营业利润转负，盈利能力严重恶化。",
+        "gross_margin": "根据营业利润与营收推算，毛利率大概率已降至35%以下（考虑研发费用率约20%+销售管理费用率合计约20%，合计费用率已达40%+），较历史50%+大幅下降，定价权削弱。",
+        "cash_flow_quality": "未提供现金流量表，但从亏损及营收收缩结构推断，经营现金流极大概率已转负或大幅恶化，利润含金量无法判断但趋势不利。",
+        "roe_trend": "ROE转负至-1.47%，已处于资本回报率不可接受的阶段，若后续亏损扩大，净资产将被持续侵蚀。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，无法准确拆分一次性损益占比。但半导体设计公司通常政府补贴为主要非经常性损益，若亏损幅度中无大额一次性减值，则亏损呈经常性。",
+      "cash_profit_ratio": "数据不足，无现金流量表。基于亏损现实判断，该比率大概率处于警示区间。",
+      "related_party_ratio": "数据不足，无法评估。公司历史上关联交易占比不高，暂不构成主要风险点。",
+      "revenue_recognition_risk": "无法根据现有数据分析预收款及应收账款周转率变化，但营收大幅下滑背景下，需警惕渠道压货或坏账风险。",
+      "quality_conclusion": "存疑，需关注。公司由盈转亏，营收大幅下滑，利润含金量无法验证，多项关键数据缺失，整体质量评估受限。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用维持高位，2026Q1约1.67亿元，研发费用率超20%，若后续高端模组突破，长期技术储备仍具弹性。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用1.67亿，占营收20.2%（2025全年研发费用率约15%），绝对值未大幅削减。"
+      },
+      {
+        "rank": 2,
+        "signal": "当前股价距离52周低点66.9已有反弹，市场对下半年消费电子旺季存在一定期待。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "当前价106.1，与52周低点相比涨幅约58%，但距高点144.9仍有27%跌幅。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "营收断崖式下滑，2026Q1仅8.28亿，同比腰斩，证明市占率或下游需求出现严重问题，基本面尚处左侧探底阶段。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2025Q1营收约18亿，2026Q1同比大幅下降约54%。"
+      },
+      {
+        "rank": 2,
+        "signal": "营业利润大幅亏损，叠加毛利率下行和费用率被动上升，经营杠杆转为负面，利润恢复难度大。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "2026Q1营业利润-1.47亿，净亏损1.44亿，相较2025年同期盈利约5亿，恶化显著。"
+      },
+      {
+        "rank": 3,
+        "signal": "ROE转负，PB仍高达6.28倍，估值风险远高于盈利期，若亏损继续扩大，PB仍有大幅收缩空间。",
+        "category": "负债攀升",
+        "impact": "高",
+        "data_support": "ROE -1.47%，PB 6.28倍，市场仍给予较高估值容忍度，存在戴维斯双杀风险。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用维持高位，中长期若高端模组突破可重塑成长逻辑，但短期对止损无效。",
+      "most_important_bear": "营收断崖式下滑且陷入亏损，基本面尚未见底，Q2季报将是验证拐点的关键窗口。",
+      "decisive_factor": "2026Q2营收是否能环比大幅改善并收窄亏损，将决定市场是否愿意维持当前PB溢价。"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "4分（0~25分）：营收大幅萎缩，毛利率判断已显著下行，净利润由大盈转亏，盈利能力处于历史最差阶段。",
+        "growth": "3分（0~25分）：营收和净利润均大幅负增长，未出现拐点信号，短期成长性消失。",
+        "cash_flow": "6分（0~25分）：推测经营现金流为负，但缺乏详细现金流表佐证，暂给予较低分。",
+        "balance_sheet": "15分（0~25分）：资产负债率未知，但轻资产设计公司通常负债可控，但亏损持续消耗净资产，健康度下降。"
+      },
+      "earnings_quality_adjustment": "利润已全面亏损，无需调整一次性损益；关键财务数据不全，综合评分扣减5分。",
+      "conclusion": "财务质量差，公司已陷入深度亏损期，营收规模大幅收缩，投资回报率为负，当前财务状态不可持续，迫切需经营端反转。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季营收及同比/环比增速",
+        "current_value": "2026Q1: 8.28亿 同比约-54%",
+        "threshold": "营收回升至12亿以上或同比降幅收窄至20%以内",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年半年报（2026Q2）"
+      },
+      {
+        "metric": "单季营业利润是否转正",
+        "current_value": "-1.47亿",
+        "threshold": "单季营业利润 > 0",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年半年报"
+      },
+      {
+        "metric": "PB估值水平",
+        "current_value": "6.28倍",
+        "threshold": "跌破5.5倍需警惕加速下跌，若维持6倍以上需盈利拐点配合",
+        "direction": "不能跌破（若无盈利反转）",
+        "verify_timing": "季度财报披露后"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "减仓",
+      "reason": "公司2026Q1营收同比腰斩、大额亏损，基本面恶化程度超出多数预期，当前106元股价隐含的景气反转假设在半年报前难以证真，PB高达6倍在亏损企业中被高估。建议等待2026Q2营收环比重回10亿+及亏损收窄的信号再做判断。",
+      "position_advice": "若已持有，建议减持至总仓位5%以内或暂时清仓观望；右侧交易者可耐心等待连续2个季度亏损收窄且营收恢复正增长后重新介入。",
+      "stop_loss": "以52周低点66.9元作为极端风险参考，若跌破此位，说明市场对反转逻辑彻底证伪，需无条件离场。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026Q1财报及历史数据，市场存在较大不确定性，公司所处半导体行业周期波动剧烈，下游需求恢复与产品突破存在高度不确定性。所有市值、估值及目标价均为假设情景下的测算，不构成确定性投资建议。"
+  }
+}

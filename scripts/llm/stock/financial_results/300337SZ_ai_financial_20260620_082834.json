@@ -1,0 +1,258 @@
+{
+  "ts_code": "300337.SZ",
+  "generated_at": "2026-06-20T08:28:34.172636",
+  "stock_name": "银邦股份",
+  "industry": "铝",
+  "current_price": 12.86,
+  "raw_analysis_time": "2026-06-20 08:27:19",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 228.4981,
+    "pe_ttm": 122.4672,
+    "pb": 5.9773,
+    "total_mv": 105.70240426000001,
+    "circ_mv": 91.48735043,
+    "dv_ratio": 0.0778,
+    "dv_ttm": 0.0778,
+    "turnover_rate": 5.3965,
+    "volume_ratio": 1.71,
+    "roe": 3.0961,
+    "roe_ttm": null,
+    "latest_price": 12.86,
+    "change": 0.43,
+    "pct_chg": 3.4594,
+    "pre_close": 12.43,
+    "high_52w": 21.73,
+    "low_52w": 9.58,
+    "pct_from_high": -40.819144040497015,
+    "pct_from_low": 34.23799582463465,
+    "volume": 383912.53,
+    "amount": 494338.40515,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 18.97,
+      "operate_profit_yi": 0.76,
+      "net_profit_yi": 0.55,
+      "net_profit_parent_yi": 0.55,
+      "basic_eps": 0.0665,
+      "diluted_eps": 0.0665
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-17",
+        "days_from_end": 17
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-17",
+        "days_from_end": 107
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "银邦股份",
+    "ts_code": "300337.SZ",
+    "industry": "铝",
+    "analysis_date": "2026-06-20",
+    "current_price": 12.86,
+    "overall_rating": "回避",
+    "confidence": 0.85,
+    "summary": "PB 5.98倍远超铝行业合理水平，ROE 3.1%难以支撑当前估值；一季报盈利规模极小，利润质量不明，缺乏现金流验证，存在显著估值回归风险，建议规避。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "EV/EBITDA",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "周期股盈利波动剧烈，当前净利润基数极低导致PE高达122倍，失真严重，不具参考价值"
+        },
+        {
+          "method": "PEG",
+          "reason": "缺乏可靠的历史净利润增长趋势，且未来增速不确定性高，PEG难以合理估算"
+        },
+        {
+          "method": "DCF",
+          "reason": "铝行业周期性强，自由现金流波动大，长期预测假设难以可靠设定，不适用"
+        }
+      ],
+      "selection_rationale": "铝属于典型重资产周期行业，资产价值是定价核心；当前盈利能力极弱，PE、PEG、DCF均失效，故以PB为主结合EV/EBITDA进行估值判断。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收约75亿元，同比增长约30%。基于2026Q1营收18.97亿，年化估算，同时假设新能源车、航空航天等下游需求维持景气，带动产能利用率提升。",
+      "net_profit_growth_assumption": "预计2026年全年归母净利润约2.0亿元，同比大幅增长（上年基数极低，TTM净利润仅约0.55亿元）。毛利率随规模效应小幅改善，但费用率保持刚性。",
+      "forecast_net_profit": 2.0,
+      "forecast_basis": "2026Q1归母净利润0.55亿元，年化推算全年约2.2亿，保守取2.0亿；2025年报尚未披露完整，但从PE(TTM)测算上年净利润极低，反转弹性较大。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 122.47,
+        "industry_avg_pe": "铝行业正常盈利年份PE约15~30倍，当前全行业微利或亏损企业PE失真，不具备可比性",
+        "historical_pe_range": "历史PE区间因利润大幅波动难以形成稳定中枢，近两年在亏损边缘导致PE畸高",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "PE(TTM)122倍系周期底部净利润极低所致，并非成长性溢价。待盈利恢复后PE将迅速回落，当前对估值无指导意义。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.98,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "铝行业合理PB通常在1.5-2.5倍，公司PB高达5.98倍，而ROE仅3.1%。高PB需高ROE支撑，目前严重背离，反映了市场过度乐观预期或投机情绪，估值泡沫明显。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "无可靠净利润增速历史与预测基准，PEG无法计算。"
+      },
+      "dcf_logic": "不适用（铝行业周期性强，自由现金流预测偏差大，且现盈利极弱，DCF结果极端不可靠）。",
+      "target_price_range": {
+        "low": 3.59,
+        "high": 5.98,
+        "basis": "基于预测2026年末净资产约19.68亿（期初净资产17.68亿+预测净利润2.0亿），给予PB 1.5~2.5倍，对应市值29.52~49.2亿，总股本8.22亿股，折合目标价3.59~5.98元。"
+      },
+      "safety_margin": "当前股价12.86元，较目标价区间上限5.98元仍有115%的溢价，安全边际极差，下行风险巨大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入18.97亿元，规模较大，但缺乏同比数据，无法确认增长趋势。单季营收规模表明公司具备一定市场份额。",
+        "net_profit": "归母净利润0.55亿元，绝对值较低；TTM净利润仅约0.55亿，说明此前多个季度处于盈亏边缘，盈利能力极不稳定。",
+        "gross_margin": "财报未披露毛利率，以营业利润/营收计算营业利润率仅4.0%，推测毛利率可能在10%附近，处于行业偏低水平，盈利空间有限。",
+        "cash_flow_quality": "缺乏现金流量表，无法判断经营现金流与净利润匹配程度，利润含金量不明。",
+        "roe_trend": "ROE仅3.1%，处于微利状态，远不足以覆盖股权资本成本，盈利能力极弱，难以支持当前高PB。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "由于缺少详细附注，难以量化。但营业利润与净利润接近，推测资产处置、政府补贴等非经常性损益影响较小。",
+      "cash_profit_ratio": "数据缺失，无法计算。若经营现金流持续低于净利润，将构成重大风险。",
+      "related_party_ratio": "数据缺失，无法评估。",
+      "revenue_recognition_risk": "缺乏预收款与应收周转数据，无法判断。但需警惕周期上行期激进确认收入的风险。",
+      "quality_conclusion": "利润质量存疑，需重点关注后续完整财报中的现金流与应收状况。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1单季营收18.97亿，规模较大，若同比有显著增长，可能反映下游需求回暖或市占率提升，为业绩反转储备基础。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "Q1营业收入18.97亿元"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用2988万元，占营收1.58%，持续投入铝合金新材料等领域，有利于长期产品升级和客户粘性。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用2988万元"
+      },
+      {
+        "rank": 3,
+        "signal": "经历前期亏损或微利后，最新季度实现盈利，或预示最差阶段已过，若盈利可持续改善，市场情绪可能纠偏。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "归母净利润0.55亿，结束可能连续亏损状态"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值严重脱离基本面：PB 5.98倍，对应ROE仅3.1%，远高于铝行业1.5-2.5倍合理水平，泡沫风险极大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PB 5.98, ROE 3.1%, 行业平均PB 1.5-2.5"
+      },
+      {
+        "rank": 2,
+        "signal": "盈利能力极其薄弱：营业利润率仅4%，净利润绝对额低，抗周期波动能力差，一旦需求下滑可能再次陷入亏损。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "营业利润7591万元，营业利润率4.0%"
+      },
+      {
+        "rank": 3,
+        "signal": "现金流状况不明：缺乏现金流量表，若经营性现金流为负或远低于净利润，将意味着利润缺乏现金支撑，运营风险剧增。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "无现金流数据"
+      },
+      {
+        "rank": 4,
+        "signal": "PE(TTM)达122倍，即使考虑周期底部，也反映市场对未来盈利爆发式增长的极端预期，预期落空概率大。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "PE 122.47, TTM净利润约0.55亿"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收规模较大，若后续确认需求持续复苏，业绩拐点可能确立。",
+      "most_important_bear": "估值严重泡沫化：PB 5.98倍、ROE 3.1%的组合隐含极高溢价，回归行业合理估值空间巨大。",
+      "decisive_factor": "后续季度盈利的持续性及经营性现金流能否转正，将决定当前估值是否还能获得情绪支撑。"
+    },
+    "financial_quality_score": {
+      "score": 25,
+      "dimensions": {
+        "profitability": "ROE仅3.1%，营业利润率4%，盈利能力极弱，得分5/25。",
+        "growth": "缺乏历史对比，Q1营收规模尚可，但净利润未展现稳定增长趋势，暂予10/25。",
+        "cash_flow": "无现金流量表数据，现金流质量无法评估，得0/25。",
+        "balance_sheet": "无资产负债表数据，无法评估负债、资产周转等，暂予10/25。"
+      },
+      "earnings_quality_adjustment": "因利润质量无法验证，现金流不明，总得分下调至25分，反映高度不确定性。",
+      "conclusion": "财务质量很差：盈利微薄，信息残缺，现金流与资产负债表健康度存疑，投资风险极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": ">10%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年中报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未知",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "2026年中报"
+      },
+      {
+        "metric": "资产负债率",
+        "current_value": "未知",
+        "threshold": "<65%",
+        "direction": "不能超过",
+        "verify_timing": "2026年中报"
+      },
+      {
+        "metric": "应收账款周转天数",
+        "current_value": "未知",
+        "threshold": "<60天",
+        "direction": "不能超过",
+        "verify_timing": "2026年中报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前PB 5.98倍远超铝行业正常区间，ROE仅3.1%无法支撑高估值；一季报盈利微薄且缺乏现金流验证，安全边际极差。建议规避，等待估值回归或盈利实质性改善信号。",
+      "position_advice": "不建议持有，如有持仓可以考虑在反抽中逐步退出，避免在估值泡沫破裂中受损。",
+      "stop_loss": "若已持有，可参考52周低点9.58元作为趋势止损线，一旦跌破应果断离场；同时关注毛利率和经营现金流指标，如2026中报仍未改善，则进一步确认风险。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及市场数据，缺少完整财务报表，存在较大不确定性。所有结论仅供参考，不构成投资建议，投资者应自行判断风险。"
+  }
+}

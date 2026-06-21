@@ -1,0 +1,240 @@
+{
+  "ts_code": "001696.SZ",
+  "generated_at": "2026-06-20T00:25:53.130059",
+  "stock_name": "宗申动力",
+  "industry": "摩托车",
+  "current_price": 24.31,
+  "raw_analysis_time": "2026-06-20 00:25:13",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 41.8257,
+    "pe_ttm": 45.5703,
+    "pb": 5.0083,
+    "total_mv": 278.35603939,
+    "circ_mv": 216.69571781000002,
+    "dv_ratio": 0.8227,
+    "dv_ttm": 0.8227,
+    "turnover_rate": 13.938,
+    "volume_ratio": 0.83,
+    "roe": 3.1351,
+    "roe_ttm": null,
+    "latest_price": 24.31,
+    "change": 0.09,
+    "pct_chg": 0.3716,
+    "pre_close": 24.22,
+    "high_52w": 28.0,
+    "low_52w": 13.98,
+    "pct_from_high": -13.178571428571434,
+    "pct_from_low": 73.89127324749641,
+    "volume": 1242408.25,
+    "amount": 2997555.33469,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 30.68,
+      "operate_profit_yi": 2.01,
+      "net_profit_yi": 1.79,
+      "net_profit_parent_yi": 1.72,
+      "basic_eps": 0.1499,
+      "diluted_eps": 0.1499
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宗申动力",
+    "ts_code": "001696.SZ",
+    "industry": "摩托车",
+    "analysis_date": "2026-06-20",
+    "current_price": 24.31,
+    "overall_rating": "回避",
+    "confidence": 0.78,
+    "summary": "估值严重偏高，盈利质量存在隐忧。当前PE(TTM)高达45.5倍，一季度净利润年化推算难以支撑高估值，且缺乏现金流和资产负债表数据验证利润含金量，安全边际堪忧。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "摩托车行业属于周期性重资产行业，自由现金流波动剧烈，且缺乏完整现金流量表数据，DCF估值不适用。"
+        },
+        {
+          "method": "PEG",
+          "reason": "公司盈利增速虽可能为正，但基于TTM数据估算的PEG不具备指导意义，作为辅助参考。"
+        }
+      ],
+      "selection_rationale": "宗申动力属于摩托车制造业，资产较重且具有周期性。净资产（PB）是核心估值锚，同时参考PE以评估市场情绪，但PE在周期高点易失真。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速约12%，达到115.6亿元。基于2026年一季报营收30.68亿，考虑到行业温和复苏及公司航空动力等新业务拓展，但缺乏在手订单等详细数据，仅做线性外推。",
+      "net_profit_growth_assumption": "预计2026年全年净利润增速约15%，达到7.6亿元。一季度归母净利润1.72亿，假设全年利润分布与历史持平，但需警惕下半年周期波动风险。",
+      "forecast_net_profit": 7.6,
+      "forecast_basis": "基于2026Q1单季数据年化推算，并结合摩托车行业内销平稳、出口增长的行业背景做出谨慎假设。具体数据锚定为一季度归母净利润1.72亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 45.57,
+        "industry_avg_pe": "20~30倍",
+        "historical_pe_range": "15~55倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM) 45.57倍，远高于行业合理中枢。即使以2026年预测净利润7.6亿计算，动态PE仍高达36.5倍，估值缺乏吸引力。摩托车制造作为成熟行业，难以支撑如此高倍数。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.0,
+        "pb_conclusion": "严重高估",
+        "pb_interpretation": "当前PB高达5.0倍，而公司最近一期（2026Q1）ROE年化仅约12%（基于净资产推算），PB-ROE严重不匹配。通常重资产制造业ROE在10%-15%时，PB在1.5-2.5倍较为合理，当前市净率存在巨大泡沫。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 2.43,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于2026年预测净利润增速15%计算，PEG约为2.43（36.5/15），显著大于1，表明当前估值已透支未来增长。即使给予乐观增速，仍属高估。"
+      },
+      "dcf_logic": "不适用（重资产周期股，且缺乏完整的自由现金流数据支撑模型构建。摩托车行业受宏观经济和出口政策影响极大，DCF假设不可靠）",
+      "target_price_range": {
+        "low": 11.5,
+        "high": 16.0,
+        "basis": "基于2026年预测净利润7.6亿元，给予重资产周期行业合理PE 17-23倍（参考行业历史中位数及当前市场环境），对应目标市值区间为129亿-175亿，折算目标价约11.5元-16.0元。"
+      },
+      "safety_margin": "当前价格24.31元，与目标价区间上限16.0元相比，仍有约34%的下跌空间。安全边际严重不足，现价介入风险极高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1实现营业收入30.68亿元，单季收入尚可，但同比增速未知，无法判断加速或放缓。",
+        "net_profit": "2026Q1归母净利润1.72亿元，年化推算全年约6.88亿，但TTM PE高达45.5倍，盈利与估值剪刀差巨大。",
+        "gross_margin": "未提供毛利率数据，无法评估定价权与成本控制能力，构成分析重大缺失。",
+        "cash_flow_quality": "未提供现金流量表，无法判断经营性现金流与净利润的匹配程度，利润含金量无法验证，这是核心风险点。",
+        "roe_trend": "ROE仅3.14%（单季年化约12.56%），处于制造业中等偏下水平，难以支撑5倍的市净率。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算（未披露扣非净利润及非经常性损益明细，但作为制造业公司，需警惕政府补贴等非经常性损益对利润的粉饰）",
+      "cash_profit_ratio": "无法计算（未提供现金流量表，经营性现金流净额未知，无法评估利润现金保障倍数）",
+      "related_party_ratio": "无法计算（未披露关联交易明细）",
+      "revenue_recognition_risk": "无法评估（未提供应收账款及预收款项变动数据），需警惕潜在的激进赊销风险。",
+      "quality_conclusion": "存疑，需关注。由于核心的现金流量表和资产负债表数据完全缺失，完全无法评估利润的真实质量，存在潜在的利润泡沫风险。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026年一季报营业收入达30.68亿元，绝对规模较大，显示公司业务体量尚可，行业地位稳固。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1 total_revenue: 30.68亿"
+      },
+      {
+        "rank": 2,
+        "signal": "公司研发费用8301.78万元，占营收比例约2.7%，显示在航空动力等新业务上有持续投入，是潜在增长点。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1 rd_expense: 8301.78万"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值严重偏离基本面，PE(TTM)高达45.57倍，PB高达5.0倍，但ROE仅3.14%（单季年化12.56%），PB-ROE严重不匹配，泡沫特征显著。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE: 45.57, PB: 5.0, ROE(TTM): 3.14%"
+      },
+      {
+        "rank": 2,
+        "signal": "缺乏资产负债表和现金流量表数据，无法评估公司真实杠杆水平、现金流状况及应收/存货风险，信息不透明本身就是重大风险。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "现金流量表与资产负债表数据全部缺失"
+      },
+      {
+        "rank": 3,
+        "signal": "52周最高价为28元，当前价格24.31元，距高点已下跌13%，呈现高位回调趋势，动能衰减。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "52周高: 28元, 最新价: 24.31元"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026年一季报营收体量30.68亿，显示公司业务基本盘相对稳定。",
+      "most_important_bear": "估值严重虚高，PE(TTM)45.57倍与5.0倍PB难以被平庸的ROE水平支撑，存在强烈的估值回归风险。",
+      "decisive_factor": "当前最关键的制约因素是极度高企的估值与缺失的财务透明度（无现金流与负债数据），任何基本面分析在此估值下都面临巨大下行风险。"
+    },
+    "financial_quality_score": {
+      "score": 42,
+      "dimensions": {
+        "profitability": "盈利能力一般（15/25分），单季营收规模可观，但年化ROE处于行业中游，缺乏突出亮点。",
+        "growth": "成长性不明（10/25分），缺乏同比数据，仅靠单季数据无法确认增长趋势，且线性外推假设存在极大不确定性。",
+        "cash_flow": "现金流无法评估（2/25分），核心数据缺失，直接拉低财务安全底线。",
+        "balance_sheet": "资产负债表无法评估（5/25分），数据缺失，无法判断资产质量与偿债风险。"
+      },
+      "earnings_quality_adjustment": "因无法获取现金流、一次性损益及资产负债表数据，存在信息黑箱风险，整体评分下调10分。",
+      "conclusion": "财务数据严重缺失，核心盈利质量与负债状况成谜，仅就已知指标而言，财务质量评级为较弱。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "PE(TTM)",
+        "current_value": "45.57",
+        "threshold": "35倍",
+        "direction": "需要向下修复",
+        "verify_timing": "年报/半年报"
+      },
+      {
+        "metric": "PB",
+        "current_value": "5.0",
+        "threshold": "2.5倍",
+        "direction": "需要向下修复",
+        "verify_timing": "年报/半年报"
+      },
+      {
+        "metric": "经营性现金流/净利润",
+        "current_value": "N/A",
+        "threshold": "大于1",
+        "direction": "需要向上突破1",
+        "verify_timing": "半年报/年报"
+      },
+      {
+        "metric": "年化ROE",
+        "current_value": "12.56% (年化)",
+        "threshold": "15%",
+        "direction": "需要向上突破",
+        "verify_timing": "年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前24.31元的价格对应45.5倍PE和5倍PB，已达到严重高估区域，目标价上限也仅为16元。由于核心财务数据缺失，无法识别利润中的水分与潜在的债务风险，属于信息不对称下的高风险投资。建议持仓者利用反弹减仓，未入场者坚决回避。",
+      "position_advice": "不建议持有任何仓位。",
+      "stop_loss": "若已持有，应将股价跌破20元整数关口或PE(TTM)持续高于45倍且业绩无超预期增长，作为无条件止损信号，这与跟踪指标PB无法修复至2.5倍以下相对应。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于严重缺失的历史财报数据（仅含2026Q1简要利润表），大部分核心财务指标无法计算，估值模型存在高度不确定性。当前市场价格包含高度投机情绪，分析结论为强烈高估，不构成任何投资建议，投资者需自行承担据此操作的风险。"
+  }
+}

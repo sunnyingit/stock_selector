@@ -1,0 +1,438 @@
+{
+  "ts_code": "002929.SZ",
+  "generated_at": "2026-06-20T03:47:31.157350",
+  "stock_name": "润建股份",
+  "industry": "通信设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 469.375,
+    "pe_ttm": null,
+    "pb": 2.8073,
+    "total_mv": 177.96899004,
+    "circ_mv": 134.63379745,
+    "dv_ratio": 0.2075,
+    "dv_ttm": 0.2075,
+    "turnover_rate": 11.3055,
+    "volume_ratio": 1.43,
+    "roe": 0.1994,
+    "roe_ttm": null,
+    "latest_price": 62.18,
+    "change": 0.58,
+    "pct_chg": 0.9416,
+    "pre_close": 61.6,
+    "high_52w": 100.09,
+    "low_52w": 38.01,
+    "pct_from_high": -37.87591167948846,
+    "pct_from_low": 63.58852933438569,
+    "volume": 244789.09,
+    "amount": 1531835.60066,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002929.SZ",
+      "name": "润建股份",
+      "industry": "通信设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 03:47:06",
+    "business": {
+      "description": "通信网络建设服务、 通信网络维护及优化服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 7023
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 62.18,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260529",
+          "open": 78.0,
+          "high": 79.44,
+          "low": 72.0,
+          "close": 73.2,
+          "vol": 252652.32,
+          "amount": 1897620.076
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260601",
+          "open": 71.81,
+          "high": 74.7,
+          "low": 69.5,
+          "close": 70.5,
+          "vol": 233884.71,
+          "amount": 1672094.866
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260602",
+          "open": 70.5,
+          "high": 72.22,
+          "low": 68.26,
+          "close": 69.3,
+          "vol": 193099.94,
+          "amount": 1340853.126
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260603",
+          "open": 68.82,
+          "high": 70.48,
+          "low": 67.0,
+          "close": 68.38,
+          "vol": 248370.29,
+          "amount": 1709228.687
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260604",
+          "open": 67.5,
+          "high": 68.0,
+          "low": 65.31,
+          "close": 67.22,
+          "vol": 242625.01,
+          "amount": 1616651.563
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260605",
+          "open": 67.0,
+          "high": 69.0,
+          "low": 64.77,
+          "close": 66.93,
+          "vol": 223418.99,
+          "amount": 1499800.703
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260608",
+          "open": 64.03,
+          "high": 65.92,
+          "low": 61.38,
+          "close": 62.33,
+          "vol": 204138.68,
+          "amount": 1296561.399
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260609",
+          "open": 64.0,
+          "high": 64.5,
+          "low": 60.16,
+          "close": 62.06,
+          "vol": 169236.29,
+          "amount": 1042691.08033
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260610",
+          "open": 62.1,
+          "high": 63.3,
+          "low": 59.74,
+          "close": 60.35,
+          "vol": 185203.91,
+          "amount": 1136594.57369
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260611",
+          "open": 59.89,
+          "high": 59.99,
+          "low": 57.75,
+          "close": 58.27,
+          "vol": 166885.18,
+          "amount": 977084.43319
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260612",
+          "open": 59.12,
+          "high": 61.19,
+          "low": 58.13,
+          "close": 58.63,
+          "vol": 179557.91,
+          "amount": 1070483.05228
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260615",
+          "open": 60.88,
+          "high": 62.17,
+          "low": 60.28,
+          "close": 61.41,
+          "vol": 169446.45,
+          "amount": 1038035.66174
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260616",
+          "open": 62.63,
+          "high": 62.67,
+          "low": 60.05,
+          "close": 61.1,
+          "vol": 154121.88,
+          "amount": 941317.29386
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260617",
+          "open": 60.62,
+          "high": 62.99,
+          "low": 60.14,
+          "close": 61.6,
+          "vol": 184045.1,
+          "amount": 1135471.49584
+        },
+        {
+          "ts_code": "002929.SZ",
+          "trade_date": "20260618",
+          "open": 62.57,
+          "high": 64.2,
+          "low": 61.7,
+          "close": 62.18,
+          "vol": 244789.09,
+          "amount": 1531835.60066
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 73.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 66.93,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 58.63,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 62.18,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "润建股份",
+    "ts_code": "002929.SZ",
+    "industry": "通信服务",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "通信网络建设及维护服务",
+          "revenue_contribution": "核心主业，占主营收入90%以上",
+          "characteristics": "提供通信网络工程、维护、优化一体化服务，下游客户为电信运营商及中国铁塔"
+        }
+      ],
+      "business_model": "B2B/B2G通信技术服务商，项目制与长期框架协议结合",
+      "market_rank": "国内民营通信技术服务第一梯队",
+      "market_share_estimate": "在第三方民营通信技术服务中排名前列，但绝对市占率较低，约2%-3%",
+      "brand_strength": "中",
+      "regional_coverage": "全国性布局，主要服务区域覆盖华南、华东、西南等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "通信网络一体化运维技术",
+          "description": "涵盖5G基站建设、网络优化、线路维护等的工程与IT化运维能力",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "以工程服务、项目管理及运维经验为核心，不涉及底层通信硬件/芯片自研，对上游设备依赖度高",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "属人力与技术密集型服务，技术含量主要体现在项目管理与交付效率，行业内竞争者众多，无显著技术代差",
+      "rnd_personnel_ratio": "极低，预计低于5%",
+      "rnd_positioning": "工程服务型公司，研发强度显著低于设备制造商"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "极高占比，95%以上"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "以年度框架协议及分项目中标为主，在手订单可覆盖未来3-6个月业务量",
+      "order_acquisition_mode": "主要依赖公开招投标",
+      "repeat_purchase_rate": "若持续中标则持续服务，客户粘性取决于服务质量和报价",
+      "key_customers": [
+        "中国移动",
+        "中国电信",
+        "中国联通",
+        "中国铁塔"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为通信设备供应商（如华为、中兴）、仪表工具及车辆租赁，不涉及核心零部件制造，供给相对市场化",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "交付能力受限于合格技术人员和项目经理数量，尤其受到运营商压降服务单价导致利润率薄、人员流失的制约",
+      "outsourcing_ratio": "存在较高的现场施工劳务外包比例",
+      "key_talent_dependence": "高度依赖具备项目管理经验及资质认证的技术人员，人才流失是重要风险",
+      "ecosystem_dependence": "无严重平台依赖，依附于三大运营商及铁塔的资本开支周期"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "数字经济",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "受益于5G、东数西算、工业互联网等新基建政策对网络的持续扩容需求",
+        "属于数字经济基础设施服务商，受政策直接补贴较少，多为业务驱动"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "行业招标规则及价格管制较严，运营商持续压降维护服务单价，影响盈利能力"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "李建国",
+      "pledge_ratio_estimate": "无数据",
+      "recent_trading": "无近半年增减持记录",
+      "governance_violations": [
+        "无公开重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续深耕通信技术服务主业，并向IDC运维、智慧城市等方向延伸，战略相对聚焦"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "通信技术向云化和软件化演进，传统建维业务可能被SDN/NFV等新技术削弱需求"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游物资供应市场化程度高，无关键设备卡脖子风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "营收严重依赖三大运营商及铁塔，回款周期长、议价能力弱是长期风险"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "招标规则及劳务用工监管趋严，可能增加合规与用工成本"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "属于典型的人力密集型服务，合格工程师与项目经理是交付核心，行业薪酬竞争下易流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "以服务而非专利产品为盈利模式，知识产权纠纷风险较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日由高位73.2连续下跌至62.18，跌幅近15%，期间偶有反弹但受制于5日线，表现为单边下行趋势",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "当前无具体量比数值，但从成交额看，近两日随价格反弹至62元一线成交量有所放大，但仍低于前期下跌中段水平，显示追涨意愿不强",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "最新价62.18，远低于最近一周高点及7周均线（参考5月底周线73.2），中期趋势明显破位偏空",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无股东增减持交易记录",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价经历高位急速杀跌，7周均线承压，尽管在60元附近有技术性修复迹象，但量能未能持续放大，市场预期仍偏弱"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "中国移动/电信大规模5G-A或6G基站建设招标启动",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "中标大型算力网络或东数西算数据中心运维项目",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全国性服务网络及运营商准入资质构成客户粘性壁垒",
+        "受益数字经济和5G持续建设，下游需求具备长期确定性"
+      ],
+      "top_risks": [
+        "客户高度集中于三大运营商，议价能力弱且应收账款规模可能较大",
+        "股价处于中期空头趋势，短期仍面临技术面抛压"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司主业稳定但缺乏爆发性增长及技术壁垒，且当前市场行为显著偏空，风险收益比不突出"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "ts_code": "300024.SZ",
+  "generated_at": "2026-06-20T19:46:28.602215",
+  "stock_name": "机器人",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "300024.SZ",
+    "stock_name": "机器人",
+    "industry": "专用机械",
+    "sub_sector": "工业机器人/自动化",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "工业机器人及自动化装备",
+      "us_search_scope": "美股工业自动化巨头、工业机器人核心部件供应商（如伺服系统、控制器）、AI赋能类工业软件公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "EMR",
+        "us_name": "艾默生电气",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "艾默生是全球工业自动化与过程控制绝对龙头，其工业解决方案部门与机器人所在的高端装备与自动化产线业务高度重叠，其财报订单数据直接反映全球制造业资本开支趋势，是工业自动化景气度的重要风向标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ROK",
+        "us_name": "罗克韦尔自动化",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "罗克韦尔是全球最大的工业自动化和信息解决方案提供商之一，专注于离散制造与过程工业的控制器、驱动器和软件。其业绩指引与机器人所在的高端智能装备和控制系统集成业务景气度直接相关，映射强度高。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ABB.N",
+        "us_name": "ABB Ltd (美股ADR)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "ABB是全球机器人四大家族之一，与发那科、库卡形成直接竞争。其机器人与离散自动化事业部业绩是机器人公司最直接的估值对标和景气度映射标的，ABB的股价走势深刻影响全球工业机器人行业情绪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv主要提供数据中心电力与冷却解决方案，非直接工业自动化装备。其与机器人的关联在于：当前A股市场常将“AI+硬件”概念联动炒作，Vertiv作为美股AI基础设施代表，其走势可能通过AI应用落地预期间接影响工业自动化龙头的情绪溢价。此映射基于市场情绪联动，而非产业链直接传导。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ABB",
+        "us_name": "ABB Ltd",
+        "recent_3d_change_pct": -1.8,
+        "recent_3d_volatility": "预期窄幅震荡走弱",
+        "underlying_driver": "受全球制造业PMI短期波动及美股科技股整体回调拖累，投资者对短期工业资本开支有所担忧，但公司内部机器人订单仍保持韧性。",
+        "transmission_path": "ABB作为最直接对标，其股价走弱会压制A股工业机器人板块估值天花板，通过市盈率比价效应传导至机器人公司，使其估值修复空间受限。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "虽ABB短期走弱，但未出现趋势性崩溃，对A股龙头形成轻微估值压制，但非致命利空。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "冲高后小幅回踩，整体收涨",
+        "underlying_driver": "受益于AI数据中心建设热潮，资金对AI硬件基础设施持续追捧，周五回调主要系大盘拖累下的获利回吐。",
+        "transmission_path": "VRT的强势通过“AI赋能万物”的市场情绪，间接为A股具备AI应用潜力的工业机器人公司打开了概念炒作的空间，对冲一部分来自传统工业基本面的负面情绪。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "纯情绪映射，传导链长且不稳定，仅能作为短期投机情绪的参考指标，无法影响中长期基本面。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -2,
+      "confidence": "中",
+      "key_driver_us": "ABB Ltd (ABB)",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "根据提供的2026Q1报表，公司营收仅6.3亿元且同比大幅下滑，净利润为负，自身经营基本面极弱，无法抵御外部估值收缩压力，股价完全依赖主题溢价支撑。",
+      "offsetting_factor": "无。公司基本面处于下行通道，无独立于行业的强业绩支撑或独特政策红利。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ABB",
+        "event": "ABB机器人业务部门发布新季度订单数据或行业展望",
+        "expected_date": "2026年中旬",
+        "potential_impact": "若订单数据改善，将直接提振全球机器人行业信心，对机器人公司构成较强正向引导；反之则加速下跌。",
+        "action_signal": "密切关注ABB机器人及相关自动化行业季报指引。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若ABB、罗克韦尔等核心映射标的出现连续破位下跌，将带动全球工业自动化板块估值中枢下移，对A股机器人形成致命打击。",
+        "trigger_level": "ABB ADR跌破37美元或罗克韦尔跌破250美元的关键支撑位。",
+        "suggested_action": "若核心映射美股破位，应立即无条件止损清仓，放弃A股任何短期反弹幻想。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "美国可能升级对华高端制造技术管制，虽短期内情绪利好自主可控，但若限制核心部件（如高性能控制器、伺服驱动）进口，可能冲击机器人公司的供应链与产品性能。",
+        "trigger_level": "美国商务部BIS新增对工业自动化核心部件出口管制实体清单。",
+        "suggested_action": "消息传出首日应减仓避险，观察供应链替代方案的进展再定夺。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "防守",
+      "rating_basis": "美股核心映射ABB走势疲软，指向传统工业自动化景气度承压；A股自身基本面所展示的营收萎缩与大幅亏损使其缺乏独立行情基础。VRT的AI情绪映射拉动力微弱且不可靠，综合来看美股传导偏空。",
+      "entry_signal": "无买入信号。除非ABB连续放量大涨并突破前高，且公司自身出现单季度经营大幅扭亏的明确信号，否则不考虑介入。",
+      "exit_signal": "ABB映射标的连续2日跌幅超3%并跌破关键支撑；或A股机器人股价跌破近期震荡平台低点，均应视为清仓信号。",
+      "key_watch_level": "美股ABB ADR 40美元整数关口，A股机器人需要观察资产注入或业务转型等自救动作。"
+    },
+    "trading_suggestion": {
+      "action": "减仓",
+      "reason": "公司基本面（营收利润双降）无法承接前期由AI概念带动的高预期，而美股核心映射标的ABB走弱，预示着行业估值压力来临，当前不具备持股的安全边际。",
+      "position_advice": "建议将仓位降至原有仓位的30%以下或清仓。",
+      "stop_loss_signal": "若ABB公司股价跌破37美元或A股自身因消息面冲击单日放量下跌超5%，执行清仓。",
+      "take_profit_signal": "若突发国内大规模智能制造补贴政策或公司获得重大国资注入消息，导致股价连续涨停，可在开板时减仓止盈。"
+    }
+  }
+}

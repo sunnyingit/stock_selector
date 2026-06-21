@@ -1,0 +1,114 @@
+{
+  "ts_code": "688486.SH",
+  "generated_at": "2026-06-20T10:56:28.516996",
+  "stock_name": "龙迅股份",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688486.SH",
+    "stock_name": "龙迅股份",
+    "industry": "半导体",
+    "sub_sector": "高速混合信号芯片（视频桥接及高速信号传输芯片）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "高速接口芯片/视频桥接芯片",
+      "us_search_scope": "美股中提供高速SerDes、HDMI/DP/eDP等视频接口与高速信号传输芯片的公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "CRDO",
+        "us_name": "Credo Technology Group",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "Credo专注于高速SerDes、DSP芯片与IP，为数据中心、5G提供高速连接解决方案；龙迅股份同样聚焦高速信号传输与桥接芯片，两者在高速混合信号接口领域直接竞争，技术路线高度重叠，估值体系可相互对标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "RMBS",
+        "us_name": "Rambus Inc.",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "Rambus为高速接口IP及芯片供应商，拥有PCIe、DDR和SerDes核心技术，龙迅股份在部分高速接口及显示桥接领域相似，双方在芯片接口技术领域存在间接对标，Rambus的需求预期对龙迅股份的估值情绪有一定传导效应。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "CRDO",
+        "us_name": "Credo Technology Group",
+        "recent_3d_change_pct": -0.4,
+        "recent_3d_volatility": "窄幅震荡，单日波动在1.5%以内",
+        "underlying_driver": "市场对AI数据中心的高速互联需求保持乐观，但短期因部分客户需求节奏调整，股价波动不大；非基本面驱动",
+        "transmission_path": "Credo的估值变化会直接影响高速接口芯片板块的整体估值中枢，并通过外资及产业联动情绪传导至A股龙迅股份，且两者在客户供应链中存在部分重叠（如服务器、显示市场）",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Credo微跌，显示板块情绪略有降温，但由于跌幅极小且未现趋势转向，对龙迅股份的负向传导有限，更多是短期情绪扰动"
+      },
+      {
+        "us_code": "RMBS",
+        "us_name": "Rambus Inc.",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "先扬后抑，振幅约2%",
+        "underlying_driver": "受益于DDR5渗透率提升估值偏高后，部分资金获利了结，技术性调整",
+        "transmission_path": "Rambus作为高速接口IP代表，其调整会减缓国内同类技术概念股的短期热情；龙迅股份虽主营业务不完全重合，但在高速传输主题下存在情绪映射",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "轻微技术性回调，不影响长期产业趋势，对龙迅股份仅为情绪性弱抑制"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.2,
+      "confidence": "中",
+      "key_driver_us": "CRDO",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "龙迅股份在视频桥接和高速传输芯片领域持续受益于国内安防、汽车电子和显示行业的国产替代，2026Q1营收1.28亿元、净利润3807.96万元，显示稳步成长，内需支撑明显，但体量较小，受美股板块情绪和外资流向仍有影响。",
+      "offsetting_factor": "内资主导定价、国产替代政策独立、科创板流动性特征，能在一定程度上对冲美股映射波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "CRDO",
+        "event": "下一季财报发布（预计2026年6月）",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若Credo业绩超预期并提升数据中心互联指引，将对龙迅股份形成正面映射，推动板块情绪升温；反之若不及预期，可能造成短期抛压",
+        "action_signal": "密切跟踪Credo财报前管理层指引及订单数据，提前评估龙迅股份持仓风险收益比"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "半导体板块整体估值偏高，若美股因利率预期或宏观事件回调，CRDO、RMBS等映射标的可能下跌，拖累龙迅股份情绪",
+        "trigger_level": "CRDO跌破近期平台支撑位约27美元（假设当前28美元附近）",
+        "suggested_action": "若CRDO单日跌幅超过5%且破关键支撑，龙迅股份持仓应考虑减仓或设置防御性止损"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美科技摩擦升级可能导致高速接口芯片出口限制或先进制程代工受限，影响龙迅股份长期发展",
+        "trigger_level": "出现美国商务部新增针对视频接口芯片的出口管制条例",
+        "suggested_action": "评估受影响原材料和代工来源，做好应急仓位置换或对冲安排"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股高速接口芯片映射标的短期微跌，无明确方向性驱动，A股龙迅股份自身成长逻辑明确但体量较小，难以完全脱离美股情绪，当前缺乏强力催化剂，建议等待更优介入时机。",
+      "entry_signal": "CRDO或RMBS出现放量企稳并伴随季度指引上调，或龙迅股份自身下季度业绩预告超预期且股价回落至支撑位",
+      "exit_signal": "美股映射标的破位下行或科创板整体流动性大幅转弱",
+      "key_watch_level": "龙迅股份股价相对于科创板半导体指数相对强弱的变化，以及CRDO的财报前瞻指引"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射方向中性偏弱，但影响程度低，A股自身基本面扎实，缺乏明确催化剂，不宜追高亦不宜恐慌减仓，等待更好的介入位置",
+      "position_advice": "维持现有仓位，不超配，待回调至业绩支撑位可考虑加仓",
+      "stop_loss_signal": "CRDO单周跌幅超过8%或龙迅股份放量跌破60日均线",
+      "take_profit_signal": "龙迅股份季报ROE超预期且估值突破历史中枢可分批兑现部分利润"
+    }
+  }
+}

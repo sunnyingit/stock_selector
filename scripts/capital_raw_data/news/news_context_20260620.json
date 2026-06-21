@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "export_date": "20260620",
+    "data_time": "2026-06-20 20:09:05",
+    "total_hits": 42
+  },
+  "summary": {
+    "high_priority_count": 16,
+    "medium_priority_count": 26,
+    "top_groups": [
+      "国家队直接动作",
+      "央行/金融高层",
+      "社保/主权基金"
+    ]
+  },
+  "high_priority": [
+    {
+      "datetime": "2025-09-02 07:00:00",
+      "title": "中央汇金扫货路线图 大举增持ETF，1.28万亿规模创新高 - 21财经",
+      "source": "google_中央汇金增持ETF",
+      "channels": "21财经",
+      "weight": 5,
+      "hit_groups": [
+        "国家队直接动作"
+      ],
+      "hit_keywords": [
+        "中央汇金"
+      ]
+    },
+    {
+      "datetime": "2025-07-21 07:00:00",
+      "title": "中央汇金豪买！二季度增持多只宽基ETF - 东方财富",
+      "source": "google_中央汇金增持ETF",
+      "channels": "东方财富",
+      "weight": 5,
+      "hit_groups": [
+        "国家队直接动作"
+      ],
+      "hit_keywords": [
+        "中央汇金"
+      ]
+    },
+    {
+      "datetime": "2026-01-20 08:00:00",
+      "title": "昨天（20260120）估算去年中报中“中央汇金”为最大持有人的四大沪深300 ETF、三大中证500 ETF和四大... - 雪球",
+      "source": "google_中央汇金增持ETF",
+      "channels": "雪球",
+      "weight": 5,
+      "hit_groups": [
+        "国家队直接动作"
+      ],
+      "hit_keywords": [
+        "中央汇金"
+      ]
+    },
+    {
+      "datetime": "2025-08-30 07:00:00",
+      "title": "基金半年报显示 中央汇金大举增持股票ETF - 中国基金报",
+      "source": "google_中央汇金增持ETF",
+      "channels": "中国基金报",
+      "weight": 5,
+      "hit_groups": [
+        "国家队直接动作"
+      ],
+      "hit_keywords": [
+        "中央汇金"
+      ]
+    },
+    {
+      "datetime": "2025-11-16 08:00:00",
+      "title": "中央汇金最新持仓曝光，单季度暴增2000亿元 - 新浪财经",
+      "source": "google_中央汇金增持ETF",
+      "channels": "新浪财经",
+      "weight": 5,
+      "hit_groups": [
+        "国家队直接动作"
+      ],
+      "hit_keywords": [
+        "中央汇金"
+      ]
+    }
+  ],
+  "medium_priority": [
+    {
+      "datetime": "2026-03-27 07:00:00",
+      "title": "社保基金持仓账本来了 现身77只个股前十大股东 - 证券时报",
+      "source": "google_社保基金买入A股",
+      "channels": "证券时报",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-04-24 07:00:00",
+      "title": "社保基金重仓+机构高关注股来了（附名单） - 东方财富",
+      "source": "google_社保基金买入A股",
+      "channels": "东方财富",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-03-21 07:00:00",
+      "title": "社保基金最新持仓出炉 - 21财经",
+      "source": "google_社保基金买入A股",
+      "channels": "21财经",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-05-04 07:00:00",
+      "title": "社保基金一季度持仓大盘点！重仓50强名单出炉，多只龙头被长期持有超10年 - 新浪财经",
+      "source": "google_社保基金买入A股",
+      "channels": "新浪财经",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-05-04 07:00:00",
+      "title": "社保基金一季度持仓大盘点！重仓50强名单出炉，多只龙头被长期持有超10年 - 证券时报",
+      "source": "google_社保基金买入A股",
+      "channels": "证券时报",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-04-02 07:00:00",
+      "title": "社保基金持仓曝光：16股连续持有超5年，新建仓这些股 - 证券时报",
+      "source": "google_社保基金买入A股",
+      "channels": "证券时报",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2025-08-22 07:00:00",
+      "title": "社保基金掘金图浮现 - 证券时报",
+      "source": "google_社保基金买入A股",
+      "channels": "证券时报",
+      "weight": 4,
+      "hit_groups": [
+        "社保/主权基金"
+      ],
+      "hit_keywords": [
+        "社保基金"
+      ]
+    },
+    {
+      "datetime": "2026-06-18 07:00:00",
+      "title": "财联社C50风向指数调查：5月资金面或小幅收敛但不收紧，物价回升削弱市场降息预期 - 财联社",
+      "source": "google_央行降准降息",
+      "channels": "财联社",
+      "weight": 4,
+      "hit_groups": [
+        "央行/金融高层"
+      ],
+      "hit_keywords": [
+        "降息"
+      ]
+    },
+    {
+      "datetime": "2026-03-06 08:00:00",
+      "title": "中国人民银行：今年将灵活高效运用降准降息等货币政策工具--2026年全国两会 - 人民网财经",
+      "source": "google_央行降准降息",
+      "channels": "人民网财经",
+      "weight": 4,
+      "hit_groups": [
+        "央行/金融高层"
+      ],
+      "hit_keywords": [
+        "降准",
+        "降息",
+        "货币政策"
+      ]
+    },
+    {
+      "datetime": "2026-01-15 08:00:00",
+      "title": "官方定调！降准降息还有空间！盘后，央行接连出手！ - 证券时报",
+      "source": "google_央行降准降息",
+      "channels": "证券时报",
+      "weight": 4,
+      "hit_groups": [
+        "央行/金融高层"
+      ],
+      "hit_keywords": [
+        "降准",
+        "降息"
+      ]
+    }
+  ]
+}

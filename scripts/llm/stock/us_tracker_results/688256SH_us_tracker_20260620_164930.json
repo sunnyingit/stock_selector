@@ -1,0 +1,112 @@
+{
+  "ts_code": "688256.SH",
+  "generated_at": "2026-06-20T16:49:30.287765",
+  "stock_name": "寒武纪",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688256.SH",
+    "stock_name": "寒武纪",
+    "industry": "半导体",
+    "sub_sector": "AI芯片/ASIC设计",
+    "analysis_date": "2026-05-12",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "AI芯片设计（训练/推理ASIC）",
+      "us_search_scope": "美股AI芯片设计公司、数据中心基础设施供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "英伟达是全球AI GPU及通用AI计算方案龙头，寒武纪则以ASIC路线主攻国内AI推理与训练市场，两者虽技术路径不同但同属AI算力芯片核心赛道，NVDA的估值和订单预期直接定调全球AI芯片投资情绪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv是数据中心电力、制冷及基础设施解决方案头部厂商，其订单和股价反映全球数据中心资本开支景气度，寒武纪的AI芯片最终部署于数据中心，VRT走势可作为验证AI算力需求强度的间接指标。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，先微跌后反弹再小幅回落，振幅约2.5%",
+        "underlying_driver": "宏观利率预期波动与AI支出持续性分歧，部分获利回吐，但无基本面恶化",
+        "transmission_path": "NVDA作为AI芯片估值锚，其波动通过全球半导体ETF和A股AI板块情绪传导至寒武纪，但因寒武纪产品多集中国内信创及政企市场，直接订单关联度有限，更多是行业情绪映射。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA三日累计微跌，未形成明确方向，对寒武纪引涨或引跌动能均有限。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步走高，5月9日放量拉升后小幅回落，走势稳健",
+        "underlying_driver": "数据中心基础设施订单强劲，反映AI算力部署加速，市场风险偏好回暖时资金涌入数据中心配套股",
+        "transmission_path": "VRT强势表明下游数据中心高景气，寒武纪作为AI算力芯片供应商将间接受益于国内数据中心建设的乐观预期，强化需求逻辑。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT的连续走强提升了AI产业链热度，为寒武纪提供正向情绪和基本面验证。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "寒武纪2026年一季度实现营收28.85亿、净利润10.13亿，历史性扭亏为盈，业绩爆发打破长期亏损叙事，展现出强独立行情潜力，与美股情绪联动性将阶段性减弱。",
+      "offsetting_factor": "内资增量主导、国产替代政策闭环、自身业绩兑现驱动独立估值体系"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达FY25Q4财报发布",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若财报超预期且指引强劲，将全面提振全球AI芯片板块，寒武纪有望高开跟随；若不及预期可能短期下压情绪，但寒武纪自身盈利或提供缓冲。",
+        "action_signal": "密切关注NVDA财报日前后的A股AI板块成交量变化，若放量上攻可顺势加仓。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若纳斯达克AI板块出现系统性回调，NVDA跌破关键支撑可能拖累寒武纪情绪，尽管基本面独立，但短期仍可能跟跌。",
+        "trigger_level": "NVDA跌破370美元或单日跌幅超5%",
+        "suggested_action": "若寒武纪同步跌破20日均线且无自身利好，可减仓至半仓观察。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内GPU/ASIC新进入者或海外巨头降价可能压缩寒武纪份额与毛利率",
+        "trigger_level": "季度财报毛利率环比下滑超5个百分点",
+        "suggested_action": "重新评估增长逻辑，若毛利率持续承压则转为防守。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股映射综合偏多（VRT强于NVDA弱势），且寒武纪自身业绩反转提供强力基本面支撑，应优先考虑A股内生逻辑而非被动跟随美股波动；当前适合积极布局，利用美股震荡中的情绪低点介入。",
+      "entry_signal": "寒武纪股价回踩20日或30日均线且成交量极度萎缩时，是低吸良机",
+      "exit_signal": "单季净利润环比下滑超过30%或NVDA连续两周收于60日均线之下",
+      "key_watch_level": "寒武纪日线前低及一季度业绩后跳空缺口上沿支撑，NVDA关键位370美元"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股AI基础设施热度持续（VRT新高），自身盈利大幅改善，短期波动无碍中期上行；已持仓者可持有不动，轻仓者可在情绪低点适度加仓。",
+      "position_advice": "维持现有仓位，总仓位控制在50%-60%，保留部分现金以待不确定性。",
+      "stop_loss_signal": "寒武纪收盘价跌破一季度净利润公告后最高价的0.9倍（即自高点回落超10%且连续三日无法收复）",
+      "take_profit_signal": "季度净利润连续两季环比增速低于20%，或美股AI硬件股集体出现顶部放量长阴时，分批止盈"
+    }
+  }
+}

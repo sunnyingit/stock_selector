@@ -1,0 +1,575 @@
+{
+  "ts_code": "688516.SH",
+  "generated_at": "2026-06-19T23:57:50.588794",
+  "stock_name": "奥特维",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 43.7829,
+    "pe_ttm": 48.9203,
+    "pb": 5.2938,
+    "total_mv": 194.62179944,
+    "circ_mv": 194.2701806,
+    "dv_ratio": 3.4046,
+    "dv_ttm": 2.1059,
+    "turnover_rate": 6.9492,
+    "volume_ratio": 1.83,
+    "roe": 2.2548,
+    "roe_ttm": null,
+    "latest_price": 61.72,
+    "change": 1.32,
+    "pct_chg": 2.1854,
+    "pre_close": 60.4,
+    "high_52w": 127.5,
+    "low_52w": 31.08,
+    "pct_from_high": -51.5921568627451,
+    "pct_from_low": 98.5842985842986,
+    "volume": 218734.66,
+    "amount": 1354009.491,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688516.SH",
+      "name": "奥特维",
+      "industry": "专用机械",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 23:56:40",
+    "business": {
+      "description": "公司主要从事高端智能装备的研发、设计、生产和销售，报告期内公司产品主要应用于晶体硅光伏行业和锂动力电池行业。公司应用于晶体硅光伏行业的设备主要包括常规串焊机、多主栅串焊机、硅片分选机、贴膜机、激光划片机等，应用于锂动力电池行业的设备主要是模组生产线、PACK 生产线、模组 PACK 生产线。另外，公司还销售设备配套的备品备件，提供设备改造升级服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260619",
+          "holder_name": "葛志勇",
+          "in_de": "DE",
+          "change_vol": 486687.0,
+          "change_ratio": 0.1546
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 290000.0,
+          "change_ratio": 0.0921
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "周永秀",
+          "in_de": "DE",
+          "change_vol": 14000.0,
+          "change_ratio": 0.0044
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 290000.0,
+          "change_ratio": 0.0921
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "葛志勇",
+          "in_de": "DE",
+          "change_vol": 733313.0,
+          "change_ratio": 0.233
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 1545200.0,
+          "change_ratio": 0.4909
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 1545200.0,
+          "change_ratio": 0.4909
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 4478
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 61.72,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260528",
+          "open": 71.73,
+          "high": 72.2,
+          "low": 68.0,
+          "close": 70.32,
+          "vol": 102923.43,
+          "amount": 721588.709
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260529",
+          "open": 70.5,
+          "high": 71.05,
+          "low": 64.16,
+          "close": 64.49,
+          "vol": 129327.1,
+          "amount": 858228.652
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260601",
+          "open": 65.19,
+          "high": 65.49,
+          "low": 61.5,
+          "close": 61.71,
+          "vol": 114639.79,
+          "amount": 726527.289
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260602",
+          "open": 62.28,
+          "high": 62.33,
+          "low": 57.47,
+          "close": 58.5,
+          "vol": 136029.92,
+          "amount": 801670.535
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260603",
+          "open": 58.8,
+          "high": 60.68,
+          "low": 57.76,
+          "close": 58.44,
+          "vol": 108185.6,
+          "amount": 641063.933
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260604",
+          "open": 58.01,
+          "high": 59.79,
+          "low": 56.39,
+          "close": 58.58,
+          "vol": 114895.19,
+          "amount": 672689.663
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260605",
+          "open": 59.2,
+          "high": 59.8,
+          "low": 56.15,
+          "close": 58.34,
+          "vol": 135077.74,
+          "amount": 781516.447
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260608",
+          "open": 57.0,
+          "high": 58.29,
+          "low": 53.4,
+          "close": 54.42,
+          "vol": 100521.22,
+          "amount": 557748.662
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260609",
+          "open": 55.13,
+          "high": 55.8,
+          "low": 53.86,
+          "close": 55.5,
+          "vol": 89751.29,
+          "amount": 491701.444
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260610",
+          "open": 54.99,
+          "high": 55.3,
+          "low": 52.39,
+          "close": 54.39,
+          "vol": 86451.87,
+          "amount": 462622.386
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260611",
+          "open": 54.45,
+          "high": 54.45,
+          "low": 51.57,
+          "close": 52.91,
+          "vol": 93274.75,
+          "amount": 491224.943
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260612",
+          "open": 53.8,
+          "high": 56.41,
+          "low": 53.57,
+          "close": 53.83,
+          "vol": 86824.08,
+          "amount": 474946.948
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260615",
+          "open": 53.74,
+          "high": 56.2,
+          "low": 52.71,
+          "close": 55.83,
+          "vol": 99500.06,
+          "amount": 550183.766
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260616",
+          "open": 56.21,
+          "high": 60.33,
+          "low": 55.11,
+          "close": 60.26,
+          "vol": 143006.7,
+          "amount": 831941.884
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260617",
+          "open": 60.01,
+          "high": 61.61,
+          "low": 58.5,
+          "close": 60.4,
+          "vol": 173561.96,
+          "amount": 1041159.332
+        },
+        {
+          "ts_code": "688516.SH",
+          "trade_date": "20260618",
+          "open": 61.1,
+          "high": 65.3,
+          "low": 58.89,
+          "close": 61.72,
+          "vol": 218734.66,
+          "amount": 1354009.491
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 64.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 58.34,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 53.83,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 61.72,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260619",
+          "holder_name": "葛志勇",
+          "in_de": "DE",
+          "change_vol": 486687.0,
+          "change_ratio": 0.1546
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 290000.0,
+          "change_ratio": 0.0921
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "周永秀",
+          "in_de": "DE",
+          "change_vol": 14000.0,
+          "change_ratio": 0.0044
+        },
+        {
+          "ann_date": "20260619",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 290000.0,
+          "change_ratio": 0.0921
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "葛志勇",
+          "in_de": "DE",
+          "change_vol": 733313.0,
+          "change_ratio": 0.233
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 1545200.0,
+          "change_ratio": 0.4909
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "李文",
+          "in_de": "DE",
+          "change_vol": 1545200.0,
+          "change_ratio": 0.4909
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "奥特维",
+    "ts_code": "688516.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "光伏设备",
+          "revenue_contribution": "约85%",
+          "characteristics": "包括常规串焊机、多主栅串焊机、硅片分选机、激光划片机等，是该领域全球龙头"
+        },
+        {
+          "name": "锂电设备",
+          "revenue_contribution": "约10%",
+          "characteristics": "主要为模组PACK线、模组生产线等，处于市场拓展阶段"
+        },
+        {
+          "name": "备件及服务",
+          "revenue_contribution": "约5%",
+          "characteristics": "设备改造升级与备品备件销售"
+        }
+      ],
+      "business_model": "B2B高端智能装备供应商，以定制化自动化设备为主",
+      "market_rank": "国内光伏组件设备龙头，串焊机细分领域全球第一",
+      "market_share_estimate": "全球串焊机市占率超60%",
+      "brand_strength": "强",
+      "regional_coverage": "国内为主，出口至东南亚、欧洲、北美等地区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "超高速多主栅串焊技术",
+          "description": "实现高精度、高强度焊接，节拍行业领先",
+          "patent_count": 0
+        },
+        {
+          "name": "硅片在线检测与分选技术",
+          "description": "融合机器视觉与AI算法，自动识别瑕疵",
+          "patent_count": 0
+        },
+        {
+          "name": "激光划片与叠焊技术",
+          "description": "用于半片、叠瓦组件生产，提高电池效率",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心机械、运动控制、视觉及软件平台全部自研，光学镜头等少量部件采用进口但可本土替代",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "串焊机产能、精度、兼容性等指标领先同行，占据全球主要市场份额",
+      "rnd_personnel_ratio": "约22%",
+      "rnd_positioning": "高于专用设备行业平均水平，研发投入强度居光伏设备前列"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约95%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单充足，可覆盖未来1-2年生产，目前已披露的在手订单超百亿元",
+      "order_acquisition_mode": "招投标、战略框架协议",
+      "repeat_purchase_rate": "高，头部组件企业持续扩产带来复购",
+      "key_customers": [
+        "隆基绿能",
+        "晶科能源",
+        "天合光能",
+        "晶澳科技",
+        "宁德时代"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "伺服电机、PLC等控制类器件部分外采，但国产替代成熟率高；高精度检测模块存在少量进口，但整体风险可控",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "订单高速增长期可能面临产能不足压力，但公司通过新建厂房和扩大装配团队已缓解",
+      "outsourcing_ratio": "约30%",
+      "key_talent_dependence": "光学、算法及资深装配调试工程师为核心人才，存在行业人才竞争压力",
+      "ecosystem_dependence": "高度依赖下游光伏行业景气度及电池技术升级周期"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "双碳",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "国家重点高新技术企业，享受15%企业所得税优惠",
+        "入选国家级专精特新“小巨人”企业",
+        "承担多项省级重大科技专项，获得研发经费补贴",
+        "光伏及锂电设备属于设备更新重点领域，有望获得采购政策支持"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "设备制造无特殊严苛监管，主要受安全生产及环保常规监管"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "葛志勇、李文",
+      "pledge_ratio_estimate": "极低，无大规模质押",
+      "recent_trading": "近三个月内，实控人葛志勇、李文及高管周永秀两次公告减持，合计约224万股，信号负面",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "从单一串焊机向硅片分选、锂电模组PACK线延伸，战略推进效果良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光伏电池朝向TOPCon、HJT等技术迭代，要求串焊设备适配新工艺及薄片化，若研发未及时跟进可能影响竞争力"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心零部件国产化率高，外部依赖度小，暂无断供威胁"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占收入比例较高，若下游光伏产能过剩或客户缩减资本开支，订单可能减少"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "政策持续鼓励清洁能源发展，监管环境宽松"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "自动化及光伏设备行业人才争夺激烈，关键技术岗位离职可能影响产品开发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "公司拥有大量自主知识产权，未发现重大知识产权诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日股价先由71元区域大幅下挫至51.57元低点，后半段放量反弹至61.72元，整体呈下降后反弹的震荡格局，尚未恢复至下跌前水平",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近三个交易日成交量显著放大，6月18日成交21.87万手，约为前期均量的两倍，活跃度明显提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "基于近四周收盘价估算的7周均线约59.6元，当前价格61.72元已站上均线，中期趋势边际转强",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "实际控制人葛志勇、李文及高管周永秀于5月8日和6月19日密集公告减持，累计净减持约224万股，显示内部人短期信心不足",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "尽管股价出现技术性反弹且成交量放大，但主力下行走势尚未扭转，叠加持续的实控人减持，市场情绪整体谨慎偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "下游组件厂启动新一轮TOPCon、HJT产能扩建，拉动设备采购需求",
+        "timeline": "2026年下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "锂电模组PACK线获得宁德时代等核心客户批量订单，打开第二增长曲线",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "光伏串焊机全球龙头，技术壁垒与市场份额优势突出",
+        "在手订单充裕，未来1-2年收入透明度高"
+      ],
+      "top_risks": [
+        "实控人及高管连续大幅减持，削弱市场信任",
+        "光伏行业面临产能过剩隐忧，可能抑制后续设备资本开支"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司凭借技术优势和市场地位具备长期竞争力，但当前内部人减持信号强烈，叠加行业周期不确定性，短期内宜保持谨慎"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 08:04:52",
+    "expires_at": "2026-06-27 08:04:52",
+    "data_version": "1.0"
+  },
+  "data": {
+    "income": [
+      {
+        "report_period": "20260331",
+        "basic_eps": 0.05,
+        "diluted_eps": 0.05,
+        "total_revenue": 1062397688.29,
+        "operate_profit": 10126199.74,
+        "net_profit": 10730696.9,
+        "net_profit_parent": 10998376.65,
+        "rd_expense": 7975001.61
+      }
+    ],
+    "balance": [],
+    "cashflow": [],
+    "indicator": []
+  }
+}

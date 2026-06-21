@@ -1,0 +1,114 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-20T13:20:55.116874",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "ai_analysis": {
+    "stock_code": "600392.SH",
+    "stock_name": "盛和资源",
+    "industry": "小金属",
+    "sub_sector": "稀土及稀有金属开采与冶炼",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土开采与冶炼加工",
+      "us_search_scope": "美股稀土采选、冶炼分离及稀土永磁材料生产商，全球稀土产业链核心企业",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "MP Materials运营美国最大的稀土矿Mountain Pass，与盛和资源同处稀土开采与分离环节，直接竞争全球非中国稀土市场份额。盛和资源在格陵兰等地的海外矿权与MP形成资源端对标，稀土价格、出口管制及地缘政策对两者产生同步影响。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 7,
+        "relationship_detail": "REMX跟踪全球稀土及战略金属公司，成分股包括MP、Lynas等，反映全球稀土行业整体表现，对A股稀土板块具有情绪和估值映射作用。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp",
+        "recent_3d_change_pct": 2.5,
+        "recent_3d_volatility": "先涨后小幅回落，整体维持强势",
+        "underlying_driver": "中国宣布加强对稀土永磁技术的出口限制，市场预期全球稀土供应趋紧，推动海外稀土替代概念股上涨",
+        "transmission_path": "中国稀土出口管制将减少海外有效供给，推升海外稀土价格，直接利好MP Materials等非中国供应商；对盛和资源而言，虽出口可能受限，但其海外矿权可通过海外子公司实现销售，且国内稀土价格可能因供给收缩而共振上行，形成正向传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "出口限制对盛和资源短期出口量有负面冲击，但价格弹性及海外资产收益可部分对冲，影响幅度中等。"
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "recent_3d_change_pct": 1.8,
+        "recent_3d_volatility": "震荡走高，尾盘略有抛压",
+        "underlying_driver": "稀土行业情绪回暖，资金回补ETF",
+        "transmission_path": "行业ETF走强反映全球资金对稀土板块的偏好回升，通过北向资金和市场情绪间接提振A股稀土板块风险偏好。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "ETF情绪传导多为短期波动，对盛和资源直接影响较小。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "MP Materials",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "最新财报显示营收同比增长33.8%，但净利润增速仅3.27%，成本端压力或价格传导不畅；自身业绩弹性较弱，未形成完全独立行情。",
+      "offsetting_factor": "国内稀土开采总量控制指标及集团整合预期提供一定独立性，但短期难以完全脱离外部情绪影响。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials二季度运营报告及稀土价格指引",
+        "expected_date": "2026-07",
+        "potential_impact": "若销量及价格指引超预期，可能进一步强化全球稀土供应紧张逻辑，对盛和资源形成正向拉动",
+        "action_signal": "密切关注MP报告前的股价异动，作为A股加仓的先行指标"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "北美稀土产品价格若因需求不及预期冲高回落，将逆转当前正向传导",
+        "trigger_level": "MP股价单日跌幅超过5%或氧化镨钕价格跌破关键心理价位",
+        "suggested_action": "减持至半仓以下，等待价格企稳"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "中国稀土出口政策若出现松动，海外竞争格局可能恶化",
+        "trigger_level": "官方公布扩大出口配额或取消临时管制",
+        "suggested_action": "快速减仓，转向纯内需驱动标的"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股稀土龙头受出口限制消息提振走强，为盛和资源提供短期情绪支撑，但其自身利润增长疲弱，基本面弹性不足，且出口管制政策存在双向不确定性，追涨性价比较低。建议等待更明确的行业需求拐点或稀土价格趋势性上涨信号。",
+      "entry_signal": "盛和资源放量突破短期均线平台，同时MP Materials维持20日均线上方运行",
+      "exit_signal": "MP Materials单日大跌超5%或国内稀土价格指数跌破前期整理低点",
+      "key_watch_level": "MP股价36美元前高阻力与盛和资源12元附近的筹码密集区"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "海外情绪偏多但传导强度有限，A股自身业绩增速不匹配，短期可能跟随高开但延续性存疑，追高风险大于机会",
+      "position_advice": "已有仓位可继续持有，总仓位不超过三成；新仓等待回调至关键技术支撑再考虑",
+      "stop_loss_signal": "盛和资源收盘价跌破10.5元或MP Materials跌破30美元支撑",
+      "take_profit_signal": "短期快速拉升至13元上方且成交量异常放大时逐步止盈"
+    }
+  }
+}

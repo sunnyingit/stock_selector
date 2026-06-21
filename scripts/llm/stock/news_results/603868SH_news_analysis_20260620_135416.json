@@ -1,0 +1,312 @@
+{
+  "ts_code": "603868.SH",
+  "stock_name": "飞科电器",
+  "generated_at": "2026-06-20T13:54:16.653048",
+  "raw_news_count": 28,
+  "ai_analysis": {
+    "stock_name": "飞科电器",
+    "ts_code": "603868.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:53:00",
+    "total_news_count": 28,
+    "analyzed_news_count": 20,
+    "valid_news_count": 6,
+    "expired_news_count": 14,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "中性",
+    "sentiment_basis": "基于T1~T3有效新闻的综合判断：近48小时内新闻以融资买入和常规调研为主，无明显多空倾向；T2新闻中2025年净利润上涨为弱利好但市场或已消化；T3新闻量少且信号衰减。整体缺乏足够新增信息支撑明确方向，多空力量接近平衡。",
+    "confidence": 0.55,
+    "bullish_count": 2,
+    "bearish_count": 1,
+    "neutral_count": 3,
+    "sentiment_score": {
+      "bullish_weighted_score": 3.2,
+      "bearish_weighted_score": 1.4,
+      "net_score": 1.8,
+      "bull_bear_ratio": "2.3:1",
+      "score_note": "新闻4（T2，★★）和新闻3（T1，★）为利好加权，新闻11（T4）被排除；新闻5（T3）被降权；新闻1、新闻2为中性。过期的新闻7-新闻20已被排除不计入评分。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "中性",
+      "signal_description": "中性信号：近48小时有效新闻不足以形成明确方向，融资买入为常规交易数据，投资者调研无实质内容，整体信号偏中性；市场或等待更多催化剂。",
+      "upside_condition": "若后续发布超预期新品销量或重大订单公告，可触发短期偏多行情。",
+      "downside_condition": "若主力资金持续流出或出现业绩预警，可能引发偏空走势。",
+      "time_window": "T+0~T+3（短线震荡，方向不明）",
+      "limit_up_signal": "无（触发条件：突发超级利好如国资大额增持或百亿级订单，当前概率极低）",
+      "limit_down_signal": "无（触发条件：黑天鹅事件如财务造假或实控人风险，当前未见迹象）",
+      "key_uncertainty_factors": [
+        "大盘整体情绪和流动性环境",
+        "小家电板块轮动节奏",
+        "公司后续有无实质性经营改善公告",
+        "融资余额变动趋势",
+        "过往利空消息（如产品质量投诉、广告效率争议）是否被市场再次关注"
+      ]
+    },
+    "summary": "中性（弱信号）：48小时内仅有融资买入和常规调研等中性事件，T2净利润上涨利好已被市场部分消化，整体缺乏新增催化，短线大概率维持震荡，需持续跟踪新品动销及机构调研后是否有实质动作。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "飞科电器6月18日获融资买入1677.45万元，融资余额1.33亿元",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 23:56",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布不到48小时，市场尚未充分消化，权重系数1.0",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": "新闻5为6月11日融资数据，属后续更新但非重复",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，融资买入为常规资金面数据，无明确方向指示意义",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "融资买入1677万元属常规规模，融资余额1.33亿处于正常区间，既非大幅加仓也非恐慌减仓，对股价影响有限。T1时效内，权重较高但信号强度弱。"
+      },
+      {
+        "rank": 2,
+        "title": "小家电板块6月18日涨0.02%，飞科电器领涨，主力资金净流出6349.72万元",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 08:50",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布不到48小时，股价已反映当日涨跌，需区分盘中与盘后影响",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，板块微涨但主力资金大幅净流出，多空交织，信号混乱",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "飞科虽领涨板块，但主力资金净流出6349万元远超融资买入，显示机构分歧。该条为当日行情回顾，已被股价消化。作为T1新闻，信号多空抵消，整体中性。"
+      },
+      {
+        "rank": 3,
+        "title": "【调研快报】飞科电器接待投资者调研",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 07:48",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布不到48小时，市场可能尚未充分消化调研后续影响，权重系数1.0",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "偏中性，调研本身无明确利好利空，需跟踪后续是否释放积极信号",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "投资者调研为常规投关活动，无实质性内容披露，信号偏中性但略有偏多倾向（暗示机构关注度提升）。T1时效内，可作为后续催化剂的前置信号，当前影响有限。"
+      },
+      {
+        "rank": 4,
+        "title": "飞科电器2025年净利润同比上涨 董事长李丐腾却年薪下降至361万",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-16 09:05",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布4天，市场已部分消化，权重系数0.7，冲击力从★★★下调至★★",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "财报",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T2时效衰减，市场或已部分消化净利润上涨利好",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "净利润同比上涨为基本面利好，但董事长降薪细节或暗示内部成本控制或业绩压力，整体信号正面但幅度有限。经历4个交易日，股价或已在波动中反映。T2降权后★★，偏多但不强烈。"
+      },
+      {
+        "rank": 5,
+        "title": "飞科电器6月11日获融资买入1381.57万元，融资余额1.21亿元",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-11 23:57",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布9天，市场大概率已消化，权重系数0.4，参考价值有限",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "为融资数据系列报道的较早版本，与新闻1性质重复，以新闻1为T1最新数据",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，T3时效衰减至参考价值有限，且已被后续融资数据覆盖",
+        "impact_time_window": "参考价值有限（T3）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "9天前的融资数据，市场已充分消化，且被新闻1更新数据覆盖。T3降权至★，基本失去短线参考意义，仅保留融资趋势观察价值。"
+      },
+      {
+        "rank": 6,
+        "title": "股票行情快报：飞科电器（603868）6月8日主力资金净卖出257.34万元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-08 12:04",
+        "fetched_at": "2026-06-20 13:53",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布12天，超过充分消化期（5个交易日后），权重系数0.4，仅作背景参考",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_signal": "偏空信号但已过期，T3时效衰减至参考价值有限",
+        "impact_time_window": "参考价值有限（T3）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "12天前的资金流出数据，已过充分消化期（超过5个交易日），市场已有足够时间反应。依据规则A，already_priced_in强制标为已反映，impact_stars_adjusted降为★，不应作为当前操作依据。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "2025年净利润同比上涨（T2，时效衰减至★★，偏多）",
+        "投资者调研暗示机构关注度提升（T1，★，中性偏多）"
+      ],
+      "negative_factors": [
+        "主力资金在6月18日净流出6349万元（T1，★★，中性偏空信号）"
+      ],
+      "neutral_factors": [
+        "融资买入1677万元为常规资金面数据（T1，★★）",
+        "融资数据持续更新但无异常波动（T1→T3趋势观察）"
+      ],
+      "expired_factors": [
+        "新闻7-20均已过期（超过30天或已被充分消化），包括：6月3日主力净买入、5月14日主力净卖出、副总裁调整、新品吹风机开售（4月25日，超55天）、产品质量投诉（3月3日，超109天）、联营企业纯米科技挂牌（2月10日，超130天，属重大事件但已充分消化）、王一博代言官宣（1月28日，超143天）、广告效率争议（1月27日，超144天）、戴森竞争分析（2025年10月，超8个月）、AWE展会亮相（2025年3月，超15个月）、爆款电须刀卖不动（2025年2月，超16个月）、2024上半年业绩颓势（2024年10月，超20个月）。以上均不计入当前舆情评分。"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "T1：6月18日融资买入和主力资金流出造成短线多空博弈",
+          "T1：投资者调研后若有机构研报发布，或形成短线催化"
+        ],
+        "signal": "中性偏震荡，短线无明确方向信号"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "T2：2025年净利润上涨为基本面偏多因素，但市场或已部分定价",
+          "T1延续：若调研后机构上调评级，可能形成中线偏多催化"
+        ],
+        "signal": "偏多但动能有限，需依赖后续实质性利好"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "纯米科技挂牌（T4，已过期，2月10日事件）若联营企业业绩改善，可能对飞科有间接正向影响，但该事件已过4个月，市场反应充分，仅作背景参考。",
+          "新品布局及代言人效应（T4，已过期）能否转化为收入增长，是中长期观察重点。"
+        ],
+        "signal": "中性偏多但不确定性高，需持续跟踪基本面改善"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "主力资金持续流出逆转融资买入温和态势，形成资金面压力",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，若连续3日主力净流出超5000万，可能引发短线恐慌抛压",
+          "trigger_condition": "连续3个交易日主力资金净卖出超5000万"
+        },
+        {
+          "risk": "过去利空事件（产品质量、广告效率）被媒体重新聚焦，引发负面舆情",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，若主流财经跟进，可能触发短期信任危机",
+          "trigger_condition": "主流财经媒体再次报道质量或营销问题"
+        },
+        {
+          "risk": "小家电板块整体转弱或大盘出现系统性风险",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，若板块跌幅超2%且成交放大，个股可能跟随下行",
+          "trigger_condition": "小家电板块指数单日跌幅超2%"
+        }
+      ],
+      "tail_risk": "极端情景：若发现2025年报存在财务瑕疵或公司突然发布业绩预警，可能触发恐慌性抛售。前提：监管质询或公司主动预警公告发布。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）无足够新增信息支撑明确操作方向。T1新闻以中性融资数据和调研为主，T2净利润上涨利好已部分消化，整体信号强度不足以支持买入或卖出决策。建议观望，持续跟踪后续公告及机构调研纪要。",
+      "entry_strategy": "暂不建议介入；若后续T1有效新闻中出现★级及以上利好（如大额订单、新品爆量、机构大幅增持），且大盘配合，可考虑分批试探性买入，并设置止损于介入日前低下方；若T1出现明确利空，应继续观望。",
+      "position_size": "当前建议空仓观望，无仓位建议。若未来信号转好且触发上述条件，可配置不超过1成仓位作为试探，严格止损。",
+      "key_watch_points": [
+        "未来48小时内是否有机构调研纪要或研报发布",
+        "融资余额是否持续增长突破1.5亿",
+        "主力资金是否由净流出转为净流入",
+        "公司是否有新品发布或大额订单公告",
+        "大盘环境及小家电板块指数走向"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:53:26",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 28 Ja"
+    }
+  }
+}

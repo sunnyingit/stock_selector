@@ -1,0 +1,226 @@
+{
+  "ts_code": "688516.SH",
+  "generated_at": "2026-06-19T23:57:30.253380",
+  "stock_name": "奥特维",
+  "industry": "专用机械",
+  "current_price": 61.72,
+  "raw_analysis_time": "2026-06-19 23:56:44",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 43.7829,
+    "pe_ttm": 48.9203,
+    "pb": 5.2938,
+    "total_mv": 194.62179944,
+    "circ_mv": 194.2701806,
+    "dv_ratio": 3.4046,
+    "dv_ttm": 2.1059,
+    "turnover_rate": 6.9492,
+    "volume_ratio": 1.83,
+    "roe": 2.2548,
+    "roe_ttm": null,
+    "latest_price": 61.72,
+    "change": 1.32,
+    "pct_chg": 2.1854,
+    "pre_close": 60.4,
+    "high_52w": 127.5,
+    "low_52w": 31.08,
+    "pct_from_high": -51.5921568627451,
+    "pct_from_low": 98.5842985842986,
+    "volume": 218734.66,
+    "amount": 1354009.491,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 10.32,
+      "operate_profit_yi": 1.05,
+      "net_profit_yi": 0.86,
+      "net_profit_parent_yi": 0.85,
+      "basic_eps": 0.27,
+      "diluted_eps": 0.26
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "奥特维",
+    "ts_code": "688516.SH",
+    "industry": "专用机械（光伏设备）",
+    "analysis_date": "2026-06-19",
+    "current_price": 61.72,
+    "overall_rating": "回避",
+    "confidence": 0.8,
+    "summary": "光伏设备行业景气下行，PE(TTM)仍高达48.9倍且ROE仅2.25%显示盈利能力大幅减弱，一季报营收与利润数据缺乏同比高增长弹性，且缺乏资产负债表与现金流数据交叉验证，估值与盈利质量存在较大不确定性。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "当前仅提供单季度利润表且缺乏多年完整现金流数据，光伏设备行业周期性较强，自由现金流波动剧烈，DCF假设难以可靠建立。"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润因行业周期波动可能出现大幅负增长或失真，基于不稳定的增速计算PEG会产生严重误导，故不适用。"
+        }
+      ],
+      "selection_rationale": "奥特维主营光伏设备，属典型重资产/强周期行业。在行业下行期，盈利能力（ROE）大幅缩水至2.25%，PE容易因利润失真而被动抬高，因此以PB作为主导估值方法更能反映资产支撑，PE作为辅助参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "假设2026年全年营收同比下滑10%~15%，主要基于当前光伏全产业链产能过剩、下游资本开支缩减，且一季报单季营收仅约10.3亿（年化推算约41亿），较2025年前高景气基数可能出现收缩。",
+      "net_profit_growth_assumption": "假设2026年全年净利润同比下滑20%~30%，源于毛利率承压及研发费用等刚性支出维持高位，一季报净利率已压缩至约8.2%，盈利能力较历史高光期显著收窄。",
+      "forecast_net_profit": 4.0,
+      "forecast_basis": "基于2026Q1归母净利润0.85亿元简单年化约3.4亿元，考虑设备交付下半年通常略好于上半年，给予2026全年4.0亿元中性偏保守预测；对比2025年高峰期的利润水平存在显著回落。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 48.92,
+        "industry_avg_pe": "15~25倍",
+        "historical_pe_range": "20~80倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM)处于历史中位偏上但绝对水平仍高达近49倍。在行业景气下行、利润可能环比持续恶化的背景下，PE基于滞后的历史利润具有迷惑性，若以2026年预测净利润计算前瞻PE将升至48.6倍以上，显著高于成熟制造业合理估值，高估明显。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.29,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅2.25%，却维持5.29倍PB，隐含的盈利回报极低（ROE/PB不足0.5%），远低于符合价值投资的估值水准。在光伏设备进入产能消化周期后，资产减值风险上升，高PB难以得到支撑，估值偏贵。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "因净利润增速预计大幅下滑甚至转负，PEG模型在利润收缩期会完全失效，故不适用。"
+      },
+      "dcf_logic": "不适用（周期底部现金流可能快速恶化，且缺少充足历史自由现金流数据支持假设）。",
+      "target_price_range": {
+        "low": 28.5,
+        "high": 38.5,
+        "basis": "基于2026年预测净利润4.0亿元，并参考行业出清期PB通常向1.0~1.5倍或对应历史底部PE区域回归，结合一季报净资产（约36.8亿推算）给予PB 2.0~2.7倍，对应市值约73~100亿，折合目标价区间。若采用PE法，给予15~20倍悲观盈利周期下的合理估值，对应市值60~80亿，价格区间下限亦在此范围。"
+      },
+      "safety_margin": "当前价格61.72元远高于目标价区间上限，缺乏安全边际，下行风险大于上行空间。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度总营收10.32亿，单季规模偏小，在缺少2025同比数据情况下，初步推算存在环比与同比双降可能。",
+        "net_profit": "归母净利润仅0.85亿，对应净利率8.2%，相比历史高位超15%的净利率大幅萎缩，盈利能力恶化明显。",
+        "gross_margin": "毛利率数据缺失，但从净利率骤降及研发费用绝对额高企（1.01亿）推断，毛利率大概率已大幅收窄。",
+        "cash_flow_quality": "缺乏现金流量表数据，无法判断经营现金流与净利润的匹配程度，利润含金量待验证。",
+        "roe_trend": "ROE仅2.25%（年化），较以往超20%以上的水平出现断崖式下滑，已降至低于社会平均资金成本之下，资产回报质量堪忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "利润表未详细拆分资产处置、政府补贴等一次性科目，无法给出准确比例，但基于8.5%的低利润率，任何额外非经常性收益都可能掩盖真实主营亏损。",
+      "cash_profit_ratio": "暂无现金流量表数据，无法计算；若经营现金流远逊净利润，将形成严重警讯。",
+      "related_party_ratio": "无关联交易披露数据，尚无法评估该风险。",
+      "revenue_recognition_risk": "作为光伏设备商，若验收周期拉长可能导致应收账款大幅增加和坏账风险暴露。由于缺失资产负债表及现金流（应收、预收、存货走势），无法确认收入确认是否激进，但下游客户资金链吃紧加大了潜在的确认风险。",
+      "quality_conclusion": "存疑，需关注——利润率大幅压缩且审计数据不完整，暗示利润质量可能脆弱。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季报虽遇冷但归母净利润仍为正值，未出现亏损，说明公司具备一定基础订单支撑生存底线。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026Q1归母净利润0.85亿，经营利润1.05亿。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "ROE在52周高位大幅回落至2.25%，反映出严重的盈利滑坡与资产回报率崩塌，周期下行特征明显。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "收盘价61.72对应的52周高低点分别为127.50和31.08，ROE仅2.25%。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用率过高挤压净利率，在营收未大幅增长情况下侵蚀核心利润，一季报研发投入高达1.01亿，占比营收约9.8%，对比仅0.85亿净利润，研发刚性支出构成利润敏感性风险。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "研发费用1.01亿，收入10.32亿，净利润0.85亿。"
+      },
+      {
+        "rank": 3,
+        "signal": "PE估值倍数近49倍脱离基本面，在盈利下降周期中将面临持续的“杀估值”压力。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE(TTM) 48.92，市净率PB 5.29。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "尚无非ST或连续亏损风险，一季报经营性利润仍录得正值。",
+      "most_important_bear": "ROE断崖式下坠至2.25%，标志着强周期下行与资产回报率瓦解，当前高阶估值逻辑崩塌。",
+      "decisive_factor": "ROE与毛利率能否在二季度企稳回升，以及下游光伏资本开支是否见底，是决定股价能否止跌的关键。"
+    },
+    "financial_quality_score": {
+      "score": 58,
+      "dimensions": {
+        "profitability": "12/25分，净利率、ROE均显著走低，盈利疲软亟需扭转。",
+        "growth": "10/25分，强增长基因已消失，预计2026年营收与利润负增长。",
+        "cash_flow": "15/25分，缺乏实表现金流数据，暂以中性偏谨慎评分。",
+        "balance_sheet": "21/25分，无具体负债表但上市平台再融资能力提供一定缓冲，财务体质暂未恶化至危机水平。"
+      },
+      "earnings_quality_adjustment": "下游行业风险骤升令资产质量不确定性增大，且缺乏现金流与应收款数据，综合下调5分。",
+      "conclusion": "财务质量中等偏弱，盈利与成长维度的下降压力显著，存在较多待验证因素。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE（净资产收益率）",
+        "current_value": "2.25%",
+        "threshold": "6%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "暂无数据",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款周转天数",
+        "current_value": "暂无数据",
+        "threshold": "环比不升超20%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "减仓",
+      "reason": "当前PE(TTM) 49倍叠加ROE萎缩至2.25%，盈利能力与估值严重不匹配；缺乏现金流数据印证利润质量，且光伏设备周期下跌尚未见底，预测净利润继续下滑。建议利用反弹或流动性逢高减仓锁定利润。",
+      "position_advice": "若已有持仓，建议逐步降至低配或清仓，等待基本面右侧信号出现再考虑介入；新建仓建议回避。",
+      "stop_loss": "若2026年中报ROE未回升至5%以上或经营现金流持续为负，需坚决离场；价格跌破前低31.08元将引发技术性止损盘。"
+    },
+    "risk_disclaimer": "本分析基于有限的一季报及市场信息，缺乏完整的资产负债表与现金流量表支撑，估值与财务质量结论存在数据完整性风险。市场及个股走势受不可预见因素影响，历史分析与预测模型均有局限性，不构成具体买卖建议，投资者需审慎决策。"
+  }
+}

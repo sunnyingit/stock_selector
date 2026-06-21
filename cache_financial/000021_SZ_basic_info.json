@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 16:43:53",
+    "expires_at": "2026-06-27 16:43:53",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "000021.SZ",
+    "symbol": "000021",
+    "name": "深科技",
+    "industry": "元器件",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "19940202"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "ts_code": "688521.SH",
+  "stock_name": "芯原股份",
+  "generated_at": "2026-06-20T13:33:35.568110",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "芯原股份",
+    "ts_code": "688521.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:32:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 20,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于有效新闻（T1~T2）综合判断：T1层有3条偏多新闻（国际专利申请、芯片概念爆发、MCU涨价潮），均属一般利好；T1中1条中性（技术演讲）；T2层16条基金浮盈新闻均为中性噪音，无新增利空，整体情绪偏暖。但事件冲击力多为一般级别，无极端驱动。",
+    "confidence": 0.65,
+    "bullish_count": 3,
+    "bearish_count": 0,
+    "neutral_count": 17,
+    "sentiment_score": {
+      "bullish_weighted_score": 6.0,
+      "bearish_weighted_score": 0.0,
+      "net_score": 6.0,
+      "bull_bear_ratio": "3:0",
+      "score_note": "T1利好新闻（1条专利、1条芯片爆发、1条MCU涨价）各计★★，权重1.0，合计6分；T2层16条基金持仓浮盈新闻因时效衰减且属于股价结果性信息，均评为中性★，不计入多空评分；无利空新闻。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，近48小时内芯片行业景气消息与公司技术专利构成一般性催化，但缺乏重磅订单或业绩支撑，动能中等；大量T2基金持仓信息为滞后数据，已反映在前期股价中，对短线影响微弱。",
+      "upside_condition": "芯片板块情绪持续升温，或公司后续发布重大合同/业绩预告，形成接力催化",
+      "downside_condition": "行业炒作降温，大盘调整，或专利消息被市场视为常规进展而无实质利好",
+      "time_window": "T+0~T+3（短线）",
+      "limit_up_signal": "弱，触发涨停需极强板块联动或突发重大利好（如超大订单），当前消息面难以支撑",
+      "limit_down_signal": "无，无明显利空，跌停风险极低",
+      "key_uncertainty_factors": [
+        "芯片概念板块整体情绪持续性",
+        "专利消息对公司营收的实际贡献度",
+        "大盘及创业板系统性风险",
+        "MCU涨价趋势能否转化为公司业绩"
+      ]
+    },
+    "summary": "偏多（中等信号）：近48小时内国际专利申请、芯片概念爆发及MCU涨价潮构成短线催化，若行业热度维持或可支撑股价小幅上行，但缺乏公司层面重磅利好，需警惕板块情绪退潮及消息真实性削弱影响。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "芯原股份公布国际专利申请：“宿主系统文件数据共享方法、装置、介质、程序产品及终端”",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 21:37",
+        "fetched_at": "2026-06-20 13:32",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于约16小时前，市场尚未充分消化，维持原始冲击力评级",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "专利",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，T1有效，但专利公告非重大突破，属常规技术进展，对股价驱动力有限",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司披露国际专利申请，显示在文件共享领域的研发储备，属技术性利好，但未涉及核心芯片IP突破或商业化落地，冲击力一般；来源非官方公告，可信度中等，需交叉验证。"
+      },
+      {
+        "rank": 2,
+        "title": "集微大会演讲分享：《芯原定制芯片设计平台和Chiplet解决方案》",
+        "source": "集微网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 10:48",
+        "fetched_at": "2026-06-20 13:32",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "约27小时前发布，未明显反映在股价中",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，技术宣讲本身不构成实质性利好或利空",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司高管在行业会议上的技术方案宣讲，展示其设计平台与Chiplet能力，有助于塑造技术形象，但无具体订单或合作公告，对股价影响中立。"
+      },
+      {
+        "rank": 3,
+        "title": "万亿市值仅差一步！芯片概念大爆发，“寒王”股价再创新高",
+        "source": "21财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 07:00",
+        "fetched_at": "2026-06-20 13:32",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于约54小时前，仍在48小时窗口内，市场对芯片板块热度有持续反应",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，芯片整体板块爆发为个股创造良好情绪环境，但非公司直接事件，驱动力有限",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "报道聚焦寒武纪等龙头创股价新高，芯片概念集体走强，芯原股份作为板块成员间接受益，可带动短线跟风情绪，但无公司层面催化，走势易随板块分化回落。"
+      },
+      {
+        "rank": 4,
+        "title": "国产MCU涨价潮起，科创芯片设计ETF易方达涨5.33%",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 05:57",
+        "fetched_at": "2026-06-20 13:32",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布于约56小时前，仍在48小时窗口，但接近边界，影响可能开始衰减",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，国产MCU涨价为产业链带来正面预期，但芯原股份并非主要MCU厂商，受益程度需理性评估",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "MCU涨价潮提升芯片设计公司景气预期，但芯原股份主营业务为IP授权和芯片定制，与MCU直接关联度有限，情绪驱动大于实质业绩提振。"
+      },
+      {
+        "rank": 5,
+        "title": "芯原股份股价涨3.05%，泰康基金旗下2只基金重仓，合计持有4.41万股浮盈赚取33.5万元",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 05:34",
+        "fetched_at": "2026-06-20 13:32",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已超72小时，市场已大部分消化，降级为短期有效，权重下调",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，基金持仓数据为股价上涨后的结果性统计，不产生新增驱动",
+        "impact_time_window": "参考价值有限（T2）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该条及以下多条新闻均为不同基金公司在6月17日股价上涨3.05%后的浮盈计算，属于回溯性信息，时效性已降至T2，市场已定价完毕，对当前股价无推升作用。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "国际专利申请公布（T1，一般利好，技术储备正面）",
+        "芯片概念板块爆发，龙头创新高（T1，行业情绪利好）",
+        "国产MCU涨价潮起（T1，产业链景气度提升）"
+      ],
+      "negative_factors": [],
+      "neutral_factors": [
+        "集微大会Chiplet方案演讲（T1，中性技术展示）",
+        "多只基金因6月17日股价上涨浮盈报道（T2，共16条，滞后噪声信息）"
+      ],
+      "expired_factors": [],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "国际专利申请公告",
+          "芯片概念爆发新闻",
+          "MCU涨价报道"
+        ],
+        "signal": "偏多，短线情绪支撑"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "基金持仓浮盈报道（已反映，无新增催化）"
+        ],
+        "signal": "中性，若无新消息，股价大概率回归基本面"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "暂无T3以上时效内的重大趋势性事件"
+        ],
+        "signal": "方向不明，依赖公司后续订单及行业政策"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "芯片板块情绪快速退潮",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若龙头股回调，芯原股份可能跟随下跌，但无独立利空，跌幅或可控",
+          "trigger_condition": "寒武纪等龙头高位放量回落，板块ETF资金流出"
+        },
+        {
+          "risk": "消息真实性或夸大影响",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若市场意识到专利及涨价消息对公司实质业绩提升有限，可能出现获利了结",
+          "trigger_condition": "公司后续公告平淡，或行业数据证伪涨价持续性"
+        }
+      ],
+      "tail_risk": "极端情景：若突发中美科技制裁升级或公司核心客户流失（当前无依据），可能触发强烈看空，但现有消息面未显示此类风险"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前48小时内有效新闻多为一般性行业利好和常规专利公告，缺乏公司层面强催化，且大量T2基金持仓信息为滞后噪音，无法构成明确买入信号。建议观望，等待更实质的订单、业绩或战略合作公告再做决策。",
+      "entry_strategy": "若芯片板块持续强势且公司量能配合突破关键阻力，可考虑轻仓试探；否则保持观望。止损参考为近期平台下沿，止盈需结合后续消息面评估。",
+      "position_size": "轻仓或零仓位，当前消息面不足以支持重仓；若已持仓可继续持有，但不宜加仓",
+      "key_watch_points": [
+        "公司是否有重大订单或合作协议公告",
+        "2026年半年度业绩预告或快报",
+        "芯片板块龙头（如寒武纪）走势及资金流向",
+        "专利申请后续商业化进展"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:32:34",
+      "news_time_range": "Fri, 19 Ju 至 Wed, 20 Au"
+    }
+  }
+}

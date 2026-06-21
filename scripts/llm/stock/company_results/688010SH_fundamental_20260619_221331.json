@@ -1,0 +1,546 @@
+{
+  "ts_code": "688010.SH",
+  "generated_at": "2026-06-19T22:13:31.880337",
+  "stock_name": "福光股份",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 640.7697,
+    "pe_ttm": 560.0413,
+    "pb": 4.7275,
+    "total_mv": 81.03543952,
+    "circ_mv": 81.03543952,
+    "dv_ratio": 0.1117,
+    "dv_ttm": 0.1117,
+    "turnover_rate": 10.2755,
+    "volume_ratio": 0.82,
+    "roe": -1.0481,
+    "roe_ttm": null,
+    "latest_price": 50.47,
+    "change": 2.59,
+    "pct_chg": 5.4094,
+    "pre_close": 47.88,
+    "high_52w": 52.5,
+    "low_52w": 26.0,
+    "pct_from_high": -3.866666666666669,
+    "pct_from_low": 94.11538461538461,
+    "volume": 164985.65,
+    "amount": 818308.942,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688010.SH",
+      "name": "福光股份",
+      "industry": "元器件",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:12:45",
+    "business": {
+      "description": "军用特种光学镜头及光电系统、民用光学镜头、光学元组件等产品的科研生产。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260520",
+          "holder_name": "中融(福建)投资有限公司",
+          "in_de": "IN",
+          "change_vol": 841502.0,
+          "change_ratio": 0.5241
+        },
+        {
+          "ann_date": "20260513",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 2646082.0,
+          "change_ratio": 1.648
+        },
+        {
+          "ann_date": "20260417",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 590926.0,
+          "change_ratio": 0.368
+        },
+        {
+          "ann_date": "20260414",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 1579838.0,
+          "change_ratio": 0.9839
+        },
+        {
+          "ann_date": "20260324",
+          "holder_name": "中融(福建)投资有限公司",
+          "in_de": "IN",
+          "change_vol": 1542211.0,
+          "change_ratio": 0.9605
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1855
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 50.47,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260528",
+          "open": 44.5,
+          "high": 47.0,
+          "low": 43.85,
+          "close": 43.95,
+          "vol": 64324.82,
+          "amount": 287705.643
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260529",
+          "open": 43.7,
+          "high": 43.75,
+          "low": 36.79,
+          "close": 37.15,
+          "vol": 142045.78,
+          "amount": 559609.442
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260601",
+          "open": 37.61,
+          "high": 38.11,
+          "low": 35.85,
+          "close": 35.94,
+          "vol": 75318.85,
+          "amount": 277910.715
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260602",
+          "open": 36.09,
+          "high": 37.33,
+          "low": 34.51,
+          "close": 36.23,
+          "vol": 72220.35,
+          "amount": 259783.415
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260603",
+          "open": 36.38,
+          "high": 38.4,
+          "low": 35.71,
+          "close": 36.51,
+          "vol": 77979.96,
+          "amount": 288976.764
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260604",
+          "open": 36.2,
+          "high": 37.17,
+          "low": 35.63,
+          "close": 36.38,
+          "vol": 51230.33,
+          "amount": 185913.067
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260605",
+          "open": 35.33,
+          "high": 38.2,
+          "low": 34.73,
+          "close": 36.65,
+          "vol": 60921.7,
+          "amount": 222340.11
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260608",
+          "open": 35.0,
+          "high": 35.78,
+          "low": 33.44,
+          "close": 34.05,
+          "vol": 57251.88,
+          "amount": 198221.822
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260609",
+          "open": 34.39,
+          "high": 34.8,
+          "low": 33.72,
+          "close": 34.43,
+          "vol": 38985.05,
+          "amount": 133688.157
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260610",
+          "open": 34.03,
+          "high": 34.83,
+          "low": 32.78,
+          "close": 33.23,
+          "vol": 47947.46,
+          "amount": 161007.8
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260611",
+          "open": 33.0,
+          "high": 39.88,
+          "low": 32.93,
+          "close": 39.87,
+          "vol": 160324.38,
+          "amount": 609216.837
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260612",
+          "open": 41.0,
+          "high": 47.84,
+          "low": 41.0,
+          "close": 47.84,
+          "vol": 237433.01,
+          "amount": 1078052.94
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260615",
+          "open": 45.6,
+          "high": 45.6,
+          "low": 41.3,
+          "close": 43.5,
+          "vol": 238256.34,
+          "amount": 1033225.321
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260616",
+          "open": 43.12,
+          "high": 45.74,
+          "low": 42.6,
+          "close": 44.41,
+          "vol": 178155.71,
+          "amount": 790723.886
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260617",
+          "open": 44.34,
+          "high": 49.66,
+          "low": 43.5,
+          "close": 47.88,
+          "vol": 191256.82,
+          "amount": 905335.114
+        },
+        {
+          "ts_code": "688010.SH",
+          "trade_date": "20260618",
+          "open": 47.62,
+          "high": 52.5,
+          "low": 46.99,
+          "close": 50.47,
+          "vol": 164985.65,
+          "amount": 818308.942
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 37.15,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 36.65,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 47.84,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 50.47,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260520",
+          "holder_name": "中融(福建)投资有限公司",
+          "in_de": "IN",
+          "change_vol": 841502.0,
+          "change_ratio": 0.5241
+        },
+        {
+          "ann_date": "20260513",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 2646082.0,
+          "change_ratio": 1.648
+        },
+        {
+          "ann_date": "20260417",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 590926.0,
+          "change_ratio": 0.368
+        },
+        {
+          "ann_date": "20260414",
+          "holder_name": "福建省国有资产管理有限公司",
+          "in_de": "DE",
+          "change_vol": 1579838.0,
+          "change_ratio": 0.9839
+        },
+        {
+          "ann_date": "20260324",
+          "holder_name": "中融(福建)投资有限公司",
+          "in_de": "IN",
+          "change_vol": 1542211.0,
+          "change_ratio": 0.9605
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "福光股份",
+    "ts_code": "688010.SH",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "军用特种光学镜头及光电系统",
+          "revenue_contribution": "约60-70%",
+          "characteristics": "为军用光电装备提供核心光学组件，技术壁垒高，客户粘性强"
+        },
+        {
+          "name": "民用光学镜头",
+          "revenue_contribution": "约20-25%",
+          "characteristics": "覆盖安防、车载、机器视觉等领域，竞争激烈，但定制化需求增长快"
+        },
+        {
+          "name": "光学元组件",
+          "revenue_contribution": "约10-15%",
+          "characteristics": "包括精密光学镜片、滤光片等，部分对外销售，属产业链延伸"
+        }
+      ],
+      "business_model": "B2G/B2B产品型+解决方案型军工及高端民用光学供应商",
+      "market_rank": "国内军用特种光学镜头领域头部企业之一，科创板唯一纯光学军工标的",
+      "market_share_estimate": "军品细分领域约10-15%，民品市场份额较小",
+      "brand_strength": "中",
+      "regional_coverage": "总部福建，覆盖全国军工及民用客户，部分产品出口"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高精度光学镜头设计与制造",
+          "description": "具备从光学设计到精密加工的全流程能力，覆盖可见光、红外、激光等波段",
+          "patent_count": 150
+        },
+        {
+          "name": "超高清变焦与智能光电系统",
+          "description": "在军用变焦、超高清、多光谱融合等领域有技术积累",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "核心技术全部自研，具备较强自主可控能力，符合军工国产替代要求",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "军品光学镜头是少数获得批量列装资质的民营企业之一，技术门槛极高",
+      "rnd_personnel_ratio": "约25-30%",
+      "rnd_positioning": "研发强度高于行业平均，持续投入光学前沿技术"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端（军方及军工集团）",
+          "proportion_estimate": "约60-70%"
+        },
+        {
+          "type": "大型民企（安防、车载等）",
+          "proportion_estimate": "约20-25%"
+        },
+        {
+          "type": "中小企/其他",
+          "proportion_estimate": "约5-15%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "军品订单周期长，在手订单通常覆盖12-18个月，可见度高",
+      "order_acquisition_mode": "军品以招投标和型号定型配套为主，民品以框架协议和直销为主",
+      "repeat_purchase_rate": "军品复购率极高，一旦定型列装将长期采购",
+      "key_customers": [
+        "中国兵器工业集团",
+        "中国航天科工集团",
+        "中国电子科技集团",
+        "海康威视等安防龙头"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为光学玻璃、精密金属件、光电传感器等；光学玻璃受国外厂商（如肖特、OHARA）影响有限，国产替代已较成熟",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高精度非球面镜片和特殊镀膜产能可能受限，属行业共性问题",
+      "outsourcing_ratio": "约15-20%，主要集中在机械加工和部分普通光学元件",
+      "key_talent_dependence": "光学设计工程师和精密加工技工是关键人才，行业人才稀缺，依赖度较高",
+      "ecosystem_dependence": "对军方项目体系和军工集团生态有较强依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新",
+        "军工国防",
+        "信创",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "作为军工光学核心供应商，直接受益于国防装备列装加速",
+        "享受高新技术企业所得税优惠和军工配套税收减免",
+        "参与多项国家型号项目，部分产品纳入《武器装备目录》",
+        "具备专精特新小巨人资质"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "军品业务受国防采购体制影响大，若采购节奏放缓或型号调整，短期业绩可能波动"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "实际控制人为公司创始团队，但国有股东（福建省国有资产管理有限公司）持有较大比例",
+      "pledge_ratio_estimate": "低于10%，质押风险较低",
+      "recent_trading": "近3个月国资股东连续三次减持合计约480万股，中融投资两次增持约237万股；整体净减持约243万股",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司持续聚焦光学主业，军品民品双线推进，未见频繁跨界"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光学技术迭代相对较慢，但如量子光学、计算成像等颠覆性技术若成熟可能冲击现有路线"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "光学玻璃和精密部件国产化率高，但对高端镀膜设备等关键装备仍需进口，存在极小风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "军品业务占比较高，且客户集中于少数军工集团，单一型号或客户变动影响大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "军品采购节奏和定价受政策影响强，装备采购体制调整可能带来业绩波动"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "光学设计人才稀缺，若核心技术人员流失，将影响产品研发和技术优势"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "公司持有充足专利，未发现重大知识产权诉讼或纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近8个交易日从33.23元强势拉升至50.47元，涨幅约52%，创阶段新高，且伴随涨停板，趋势显著",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月11日至18日日均成交量约17万手，较6月初的5-7万手大幅放大，量比估计2.5-3倍，属显著放量",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格50.47远高于7周均线（估计约38-39元），中期趋势明显偏多，属强势突破状态",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "国资股东近3个月合计减持约480万股，中融投资增持约237万股，整体净减持约243万股；减持方为国有股东，可能存在国资结构调整或高位减持动机",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破、中期均线向上，市场情绪积极，但需警惕国资减持信号带来的短期获利盘压力"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "军品新型号获批并进入批量列装",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "民用高端镜头（车载/机器视觉）获得大客户认证并放量",
+        "timeline": "未来3-6个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "军品光学领域技术壁垒极高，已获军方批量列装资质，替代难度极大",
+        "政策强力支持，国产替代+国防装备加速列装双轮驱动"
+      ],
+      "top_risks": [
+        "客户高度集中，单一大客户或型号调整将对收入产生重大冲击",
+        "国资大股东持续减持虽不直接影响经营但动摇市场信心，且若减持趋势持续，股权结构稳定性可能受损"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司技术壁垒与政策红利构成长期护城河，近期量价齐升反映市场预期向好，但国资减持与客户集中度风险不容忽视；建议关注减持节奏和军品订单兑现情况"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "ts_code": "688127.SH",
+  "generated_at": "2026-06-20T10:53:42.951230",
+  "stock_name": "蓝特光学",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "688127.SH",
+    "stock_name": "蓝特光学",
+    "industry": "元器件",
+    "sub_sector": "光学元器件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "光学棱镜、透镜、玻璃晶圆（消费电子/车载/ARVR）",
+      "us_search_scope": "美股中光子学与精密光学元件制造商，包括激光与光学组件、3D传感光学元件、AR/VR光学方案供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "COHR",
+        "us_name": "Coherent Corp.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Coherent是全球最大的激光器与光学元件综合供应商之一，产品覆盖精密光学棱镜、透镜及晶圆级光学元件，直接应用于消费电子3D传感、激光雷达与AR/VR光波导，与蓝特光学的玻璃晶圆和棱镜业务高度重合，为全球光学元件定价与需求的风向标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "LITE",
+        "us_name": "Lumentum Holdings Inc.",
+        "mapping_type": "核心客户/竞争对手",
+        "mapping_strength": 8,
+        "relationship_detail": "Lumentum是VCSEL和3D传感光学元件的龙头，蓝特光学的非球面透镜和微棱镜在结构光/ToF模组中为其潜在供应商或同一生态链企业，其业绩指引直接反映手机/AR光学零部件采购节奏。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MKSI",
+        "us_name": "MKS Instruments, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "MKS Instruments提供面向半导体和先进制造的光学子系统与精密运动控制，其光学业务涉及高精度透镜与棱镜，与蓝特光学在精密光学元件制造领域构成间接竞争与供应链对标关系。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "COHR",
+        "us_name": "Coherent Corp.",
+        "recent_3d_change_pct": null,
+        "recent_3d_volatility": "数据缺失，无法获取近3天具体数值，仅基于同期行业基本面推断走势平稳，振幅有限",
+        "underlying_driver": "全球工业激光与消费电子光学需求温和复苏，但光通信资本开支略显疲软，整体光学元件板块横盘整固",
+        "transmission_path": "Coherent作为全球光学元件定价锚，其精密光学部门订单与毛利率变化直接映射至国内玻璃晶圆、棱镜供应商的出口与间接供货预期，影响蓝特光学海外客户（如AMS、意法半导体等）的采购量价。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "若Coherent走势平稳，显示海外光学元件需求没有剧烈收缩或扩张，蓝特光学短期缺乏外部强催化。"
+      },
+      {
+        "us_code": "LITE",
+        "us_name": "Lumentum Holdings Inc.",
+        "recent_3d_change_pct": null,
+        "recent_3d_volatility": "数据缺失，无法获取近3天具体数值，仅基于逻辑推断",
+        "underlying_driver": "3D传感和光通信双业务驱动，近期可能受手机新品周期预期支撑",
+        "transmission_path": "Lumentum的VCSEL出货与展望是手机光学零组件备货的领先指标，蓝特光学配套的非球面透镜和微棱镜订单往往滞后2-4周反映，LITE股价上行可带动A股光学元件估值修复。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "LITE若有正面前瞻指引将利多蓝特，但因数据缺失暂无法确认方向，假设中性。"
+      },
+      {
+        "us_code": "MKSI",
+        "us_name": "MKS Instruments, Inc.",
+        "recent_3d_change_pct": null,
+        "recent_3d_volatility": "数据缺失，无法获取近3天具体数值，仅基于逻辑推断",
+        "underlying_driver": "半导体设备光学模块需求稳健，但工业自动化端承压",
+        "transmission_path": "MKSI的激光与光学子系统景气度反映半导体及高端制造对精密光学的投入，间接影响蓝特光学在半导体光学元件领域的开拓预期。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "因无极端波动，对蓝特光学情绪传导有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "低",
+      "key_driver_us": "COHR",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "蓝特光学2026Q1营收4.51亿，净利润1.3亿，增长态势良好，受益于智能手机多摄/潜望式棱镜渗透和车载摄像头扩张，订单能见度较高；但若海外光学龙头大幅走弱，仍可能拖累估值情绪。",
+      "offsetting_factor": "内资主导科创板配置，且公司深度绑定国内舜宇/欧菲光/联创电子等模组厂，受苹果MR等海外催化虽有关联，但实际业绩仍以国内与韩系客户为主，美股波动传导需通过韩/台供应链间接影响，有一定缓冲。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AAPL",
+        "event": "苹果WWDC 2026（可能发布新一代Vision Pro或AR眼镜）",
+        "expected_date": "2026-06-09",
+        "potential_impact": "若发布AR/VR新硬件，蓝特光学作为玻璃晶圆核心供应商之一，有望获情绪提振，推动股价冲高5-10%。",
+        "action_signal": "关注WWDC前1-2周AR光学概念热度，若美股COHR/LITE同步走强，可考虑加仓。"
+      },
+      {
+        "us_code": "LITE",
+        "event": "Lumentum FY26Q3财报",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若3D传感业务指引上调，预示下半年手机光学需求强劲，利多蓝特光学。",
+        "action_signal": "财报后若COHR/LITE双涨，A股光学板块可能高开，可顺势持有。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若Coherent因宏观衰退预期单日跌超5%，将触发全球光学股票抛售情绪，蓝特光学作为科创板标的波动弹性大，可能跟跌。",
+        "trigger_level": "COHR单日跌幅≥5%",
+        "suggested_action": "若COHR出现放量破位，蓝特光学破20日均线则减仓至半仓，破30日均线清仓观望。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内光学元件产能扩张超预期，如水晶光电、舜宇等加大棱镜/玻璃晶圆投资，可能侵蚀毛利。",
+        "trigger_level": "蓝特光学单季度毛利率环比下降超3个百分点",
+        "suggested_action": "若毛利率预警，无论美股如何，应降低配置。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "当前美股光学元件龙头走势不明，缺乏强方向性映射；蓝特光学自身业绩稳健但估值已部分反映成长预期，向上需等待新产品周期或北美大客户订单落地，短期跟随大盘和科创50波动概率较大。",
+      "entry_signal": "COHR或LITE出现连续两日放量上涨且突破前高，同时蓝特光学缩量回踩60日均线不破时介入。",
+      "exit_signal": "COHR单周跌超8%且跌破200日线，或蓝特光学发布业绩预告不及预期时离场。",
+      "key_watch_level": "蓝特光学股价关键技术位20元（支撑），美股COHR 45美元（支撑）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射标的缺乏短期明确驱动信号，且数据缺失无法精确定位情绪方向，宜等待Lumentum财报或苹果发布会等催化明朗后再行动。",
+      "position_advice": "若已持有，维持底仓2-3成，不宜加仓；空仓者暂观望。",
+      "stop_loss_signal": "蓝特光学收盘跌破19.5元或COHR单日跌幅超过5%",
+      "take_profit_signal": "短期急拉至23元以上且偏离5日线超过15%可部分止盈"
+    }
+  }
+}

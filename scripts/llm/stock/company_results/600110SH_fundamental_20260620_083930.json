@@ -1,0 +1,466 @@
+{
+  "ts_code": "600110.SH",
+  "generated_at": "2026-06-20T08:39:30.479355",
+  "stock_name": "诺德股份",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 5.4062,
+    "total_mv": 304.87128413,
+    "circ_mv": 304.87128413,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 28.4031,
+    "volume_ratio": 4.48,
+    "roe": 0.7113,
+    "roe_ttm": null,
+    "latest_price": 17.57,
+    "change": 0.35,
+    "pct_chg": 2.0325,
+    "pre_close": 17.22,
+    "high_52w": 18.42,
+    "low_52w": 3.23,
+    "pct_from_high": -4.614549402823026,
+    "pct_from_low": 443.9628482972136,
+    "volume": 4928456.25,
+    "amount": 8656454.158,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600110.SH",
+      "name": "诺德股份",
+      "industry": "电气设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:38:57",
+    "business": {
+      "description": "热缩、冷缩材料,铜箔、履铜板及铜箔工业生产的专用设备,石油和化工产品,合成橡胶等高技术、新材料、新产品的开发、生产与经营;辐射加工;非标设备和机械配件加工;本企业产品及相关产品的安装、施工和技术咨询、技术服务;有色金属贸易(国家限定的禁止除外)。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3086
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 17.57,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260529",
+          "open": 11.7,
+          "high": 12.66,
+          "low": 11.51,
+          "close": 12.66,
+          "vol": 2771037.92,
+          "amount": 3438621.25
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260601",
+          "open": 12.61,
+          "high": 13.19,
+          "low": 12.2,
+          "close": 12.37,
+          "vol": 3124310.63,
+          "amount": 3944595.53
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260602",
+          "open": 12.18,
+          "high": 12.32,
+          "low": 11.33,
+          "close": 11.84,
+          "vol": 2119837.17,
+          "amount": 2491723.513
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260603",
+          "open": 11.52,
+          "high": 12.73,
+          "low": 11.52,
+          "close": 12.04,
+          "vol": 2227040.45,
+          "amount": 2708973.514
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260604",
+          "open": 11.89,
+          "high": 11.9,
+          "low": 11.26,
+          "close": 11.54,
+          "vol": 1766155.33,
+          "amount": 2028672.301
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260605",
+          "open": 11.42,
+          "high": 11.95,
+          "low": 10.87,
+          "close": 11.29,
+          "vol": 1840851.96,
+          "amount": 2105342.285
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260608",
+          "open": 10.7,
+          "high": 11.27,
+          "low": 10.52,
+          "close": 10.74,
+          "vol": 1333557.48,
+          "amount": 1443431.573
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260609",
+          "open": 11.0,
+          "high": 11.81,
+          "low": 10.99,
+          "close": 11.81,
+          "vol": 1025252.42,
+          "amount": 1187682.999
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260610",
+          "open": 12.38,
+          "high": 12.58,
+          "low": 11.8,
+          "close": 12.2,
+          "vol": 2238090.55,
+          "amount": 2727269.912
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260611",
+          "open": 12.21,
+          "high": 12.45,
+          "low": 11.88,
+          "close": 12.22,
+          "vol": 1732584.17,
+          "amount": 2115208.282
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260612",
+          "open": 12.52,
+          "high": 13.44,
+          "low": 12.3,
+          "close": 12.94,
+          "vol": 2798251.52,
+          "amount": 3628316.808
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260615",
+          "open": 13.6,
+          "high": 14.23,
+          "low": 13.59,
+          "close": 14.23,
+          "vol": 699018.23,
+          "amount": 978672.131
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260616",
+          "open": 15.65,
+          "high": 15.65,
+          "low": 15.65,
+          "close": 15.65,
+          "vol": 108116.08,
+          "amount": 169201.665
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260617",
+          "open": 17.22,
+          "high": 17.22,
+          "low": 17.22,
+          "close": 17.22,
+          "vol": 162235.95,
+          "amount": 279370.306
+        },
+        {
+          "ts_code": "600110.SH",
+          "trade_date": "20260618",
+          "open": 17.5,
+          "high": 18.42,
+          "low": 17.0,
+          "close": 17.57,
+          "vol": 4928456.25,
+          "amount": 8656454.158
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 12.66,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 11.29,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 12.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 17.57,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "诺德股份",
+    "ts_code": "600110.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "锂电铜箔",
+          "revenue_contribution": "约80%-85%",
+          "characteristics": "动力电池及储能电池核心负极集流体材料,下游需求强劲,薄型化趋势明显"
+        },
+        {
+          "name": "电子铜箔",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "用于印制电路板(PCB),消费电子及通信领域"
+        },
+        {
+          "name": "电线电缆及热缩材料",
+          "revenue_contribution": "约3%-5%",
+          "characteristics": "传统业务,份额逐步收缩"
+        }
+      ],
+      "business_model": "B2B工业品供应商,以锂电铜箔为主要产品,面向动力电池厂商提供定制化解决方案",
+      "market_rank": "国内锂电铜箔行业前三",
+      "market_share_estimate": "~12%",
+      "brand_strength": "强",
+      "regional_coverage": "全国布局,主要生产基地分布于青海、惠州、黄石等地,海外市场正在拓展"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "极薄锂电铜箔制造技术",
+          "description": "可量产6μm及以下极薄铜箔,具备4.5μm铜箔技术储备",
+          "patent_count": 300
+        },
+        {
+          "name": "添加剂与生箔工艺",
+          "description": "特有的添加剂配方及电沉积工艺,提升抗拉强度和延伸率",
+          "patent_count": 150
+        }
+      ],
+      "tech_independence": "核心工艺自主可控,但高端生产设备(如阴极辊)仍部分依赖日本、韩国进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "是国内少数实现极薄铜箔规模化量产的企业之一,技术指标与海外龙头诺基亚相当,领先于多数国内同行",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发强度处于行业中上水平,持续投入复合铜箔等前沿技术"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/上市动力电池企业",
+          "proportion_estimate": "约80%"
+        },
+        {
+          "type": "国企/央企背景电池客户",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "PCB及电子厂商",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "通常在手订单可覆盖未来3-6个月生产,长协订单占比逐步提高",
+      "order_acquisition_mode": "战略合作、框架协议、部分招投标",
+      "repeat_purchase_rate": "约90%以上(电池客户粘性高)",
+      "key_customers": [
+        "宁德时代",
+        "比亚迪",
+        "中创新航",
+        "孚能科技"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料电解铜及铜线,国内供应充足,但价格受国际大宗商品市场影响大",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高端生箔机、阴极辊的进口依赖构成扩产瓶颈,进口设备交货周期长",
+      "outsourcing_ratio": "极低,核心生产环节完全自控",
+      "key_talent_dependence": "对电化学工艺工程师和铜箔研发人才依赖度较高,存在人才流失风险",
+      "ecosystem_dependence": "与下游头部电池企业深度绑定,具备一定客户生态壁垒"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "双碳",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "新能源汽车及储能产业补贴间接拉动上游铜箔需求",
+        "15%高新技术企业所得税优惠",
+        "承担国家及地方重大科技专项铜箔研发项目",
+        "子公司入选省级专精特新企业"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "铜箔生产涉及电镀工艺,废水处理及重金属排放受到日益严格的环保监管,面临一定合规成本上升风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "不稳定",
+      "controller_name": "陈立志",
+      "pledge_ratio_estimate": "约70%",
+      "recent_trading": "近半年无公开增减持记录",
+      "governance_violations": [
+        "2022年因关联方资金占用及信息披露违规被交易所警示"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "近年来坚定聚焦铜箔主业,大幅扩张锂电铜箔产能,战略执行度较高,但质押风险影响市场信心"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "复合铜箔(PET铜箔)技术可能对传统电解铜箔形成替代,公司虽在布局,但技术路径未定"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端生箔设备依赖日本、韩国供应商,地缘政治或贸易摩擦可能导致交付延迟,影响产能扩张"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户收入占比超60%,若主要客户自建铜箔产能或更换供应商,将造成较大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "环保标准趋严,电镀废水处理成本上升;新能源汽车补贴退坡可能间接传导至铜箔加工费"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "极薄铜箔工艺人才稀缺,被竞争对手挖角风险存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局较为完善,近年无重大技术诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "高",
+      "esg_incidents": [
+        "2022年关联方资金占用及信披违规"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日价格先跌后急涨,6月8日低点10.74后快速拉升,连续三日涨停至17.22,最后交易日冲高回落收17.57,短期极度强势但高位分歧加大",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量急剧放大,量比估算约2.8倍,显示多空搏杀激烈,有拉高出货嫌疑",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前收盘价17.57远高于近四周估算均线13.62,中期趋势仍呈多头,但偏离度较大",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无公开的董监高增减持记录,但实控人高比例质押隐含潜在平仓风险",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价急涨后高位放量收阴,量价背离;结合治理层面质押压力,筹码有松动迹象,整体偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "极薄铜箔渗透率加速提升,4.5μm产品批量供货",
+        "timeline": "6-12个月",
+        "probability": "高"
+      },
+      {
+        "catalyst": "新能源车销量超预期带动铜箔加工费反弹",
+        "timeline": "3-6个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "锂电铜箔技术领先,深度绑定头部电池客户",
+        "产能持续扩张,规模优势强化"
+      ],
+      "top_risks": [
+        "实控人股权质押比例极高,治理风险突出",
+        "高端设备进口依赖与铜价波动影响利润弹性"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "基本面技术实力与客户结构良好,但治理瑕疵明显且短期股价高位放量,风险收益比不佳,建议等待回调或质押风险化解后再评估"
+    }
+  }
+}

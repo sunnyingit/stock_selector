@@ -1,0 +1,464 @@
+{
+  "ts_code": "301638.SZ",
+  "generated_at": "2026-06-19T22:19:01.224281",
+  "stock_name": "南网数字",
+  "industry": "软件服务",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 133.7897,
+    "pe_ttm": 120.9329,
+    "pb": 7.5091,
+    "total_mv": 842.6073029999999,
+    "circ_mv": 66.31201,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 10.4784,
+    "volume_ratio": 1.56,
+    "roe": 0.6905,
+    "roe_ttm": null,
+    "latest_price": 26.5,
+    "change": 1.18,
+    "pct_chg": 4.6603,
+    "pre_close": 25.32,
+    "high_52w": 35.59,
+    "low_52w": 17.5,
+    "pct_from_high": -25.540882270300653,
+    "pct_from_low": 51.42857142857142,
+    "volume": 262206.32,
+    "amount": 680765.42423,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301638.SZ",
+      "name": "南网数字",
+      "industry": "软件服务",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-19 22:18:06",
+    "business": {
+      "description": "为电力能源等行业客户提供数字化建设综合解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2829
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 26.5,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260528",
+          "open": 26.6,
+          "high": 27.26,
+          "low": 26.48,
+          "close": 27.13,
+          "vol": 191344.07,
+          "amount": 516461.877
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260529",
+          "open": 27.2,
+          "high": 29.22,
+          "low": 26.69,
+          "close": 28.2,
+          "vol": 417859.69,
+          "amount": 1178131.164
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260601",
+          "open": 28.76,
+          "high": 29.15,
+          "low": 27.55,
+          "close": 27.87,
+          "vol": 289995.31,
+          "amount": 817805.704
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260602",
+          "open": 27.3,
+          "high": 27.4,
+          "low": 25.88,
+          "close": 27.05,
+          "vol": 268365.45,
+          "amount": 716353.377
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260603",
+          "open": 26.8,
+          "high": 27.18,
+          "low": 26.38,
+          "close": 26.69,
+          "vol": 209633.94,
+          "amount": 560822.582
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260604",
+          "open": 26.3,
+          "high": 26.46,
+          "low": 25.82,
+          "close": 26.03,
+          "vol": 186811.09,
+          "amount": 486319.252
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260605",
+          "open": 25.9,
+          "high": 26.16,
+          "low": 25.3,
+          "close": 25.42,
+          "vol": 178853.28,
+          "amount": 459820.191
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260608",
+          "open": 24.78,
+          "high": 25.15,
+          "low": 24.0,
+          "close": 24.39,
+          "vol": 190901.01,
+          "amount": 469554.748
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260609",
+          "open": 24.75,
+          "high": 24.95,
+          "low": 24.1,
+          "close": 24.55,
+          "vol": 131566.3,
+          "amount": 321037.60968
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260610",
+          "open": 24.25,
+          "high": 24.35,
+          "low": 23.38,
+          "close": 23.72,
+          "vol": 158508.42,
+          "amount": 376518.67414
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260611",
+          "open": 23.72,
+          "high": 23.9,
+          "low": 23.2,
+          "close": 23.55,
+          "vol": 125467.01,
+          "amount": 294574.20574
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260612",
+          "open": 24.0,
+          "high": 24.88,
+          "low": 23.61,
+          "close": 24.6,
+          "vol": 227973.13,
+          "amount": 558354.03062
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260615",
+          "open": 24.8,
+          "high": 25.1,
+          "low": 24.41,
+          "close": 24.94,
+          "vol": 167480.38,
+          "amount": 414891.97413
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260616",
+          "open": 24.8,
+          "high": 25.21,
+          "low": 24.59,
+          "close": 25.09,
+          "vol": 143566.31,
+          "amount": 358451.97264
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260617",
+          "open": 25.0,
+          "high": 25.96,
+          "low": 24.82,
+          "close": 25.32,
+          "vol": 177989.5,
+          "amount": 453055.29025
+        },
+        {
+          "ts_code": "301638.SZ",
+          "trade_date": "20260618",
+          "open": 25.2,
+          "high": 26.53,
+          "low": 25.2,
+          "close": 26.5,
+          "vol": 262206.32,
+          "amount": 680765.42423
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 28.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 25.42,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 24.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 26.5,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "南网数字",
+    "ts_code": "301638.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "电力能源数字化解决方案",
+          "revenue_contribution": "主营收入占比超过90%",
+          "characteristics": "为以南方电网为主的电力系统提供数字电网、智慧能源、网络安全等综合数字化服务，具有高度定制化和强行业绑定特征"
+        }
+      ],
+      "business_model": "B2B（面向大型央企集团）解决方案提供商，以项目制和长期服务合同为主要交付模式",
+      "market_rank": "国内电力数字化领域第一梯队，南方电网体系内的核心数字化平台",
+      "market_share_estimate": "在南方电网数字化投资中份额超过50%，全国电力数字化市场约占8%-10%",
+      "brand_strength": "强",
+      "regional_coverage": "以粤港澳大湾区为核心，辐射南方五省区，正逐步拓展至其他区域电网及海外市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "数字电网技术平台",
+          "description": "依托云数智一体化的“南网云”架构，集成物联网、大数据、人工智能等技术，实现电网全环节数字化映射与智能调控",
+          "patent_count": 0
+        },
+        {
+          "name": "自主可控智能传感与计量",
+          "description": "研发了支持国产芯片的智能电表、智能传感终端及边缘计算设备，推动核心感知层自主可控",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心软件平台自研，物联网终端国产化率持续提升，但部分高端芯片和算法仍依赖外部合作",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "背靠南方电网复杂场景，在数字电网、全域物联网等领域的实践领先于国家电网及地方能源集团，具备行业标杆地位",
+      "rnd_personnel_ratio": "研发人员占比约35%（基于2829总人数估算）",
+      "rnd_positioning": "研发强度在电力IT行业中处于高位，侧重于应用型创新与国产化适配"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约90%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约5%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "依托南方电网‘十四五’后期及‘十五五’数字化规划，长期战略订单可见度达2-3年，在手项目覆盖未来12个月以上",
+      "order_acquisition_mode": "战略合作框架下的直接委托与邀请招标为主，竞争性招标为辅",
+      "repeat_purchase_rate": "极高，作为南方电网数字化核心支撑单位，复购率和业务渗透率持续提升",
+      "key_customers": [
+        "中国南方电网有限责任公司及其各省级电网公司",
+        "南方电网综合能源股份有限公司",
+        "地方能源局及政府信息中心"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为服务器、通信模组、芯片及基础软件供应商，硬件部分多采用信创目录产品，软件依赖少数合作伙伴",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端芯片（AI训练/推理）的供货周期和国产替代进度是潜在瓶颈，纯软件集成环节无显著瓶颈",
+      "outsourcing_ratio": "非核心的实施与运维环节约有20%-30%的工作量外包给生态合作伙伴",
+      "key_talent_dependence": "对掌握电力系统分析、AI算法及网络安全的高端复合型人才有较强依赖，人才竞争主要集中在与互联网大厂及能源央企之间",
+      "ecosystem_dependence": "深度嵌入中国电科、华为等信创生态，未来发展需要持续兼容国产技术栈"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "双碳",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "作为南方电网数字化转型的核心力量，获得集团内部各项政策资源倾斜",
+        "受益于能源行业信创和基础设施国产化替代的强制性政策要求",
+        "承担了南方电网新型电力系统数字技术支撑平台等国家级试点示范项目",
+        "具备‘专精特新小巨人’或类似省级以上创新平台资质"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "电力数据涉及国家安全，数据安全与跨境监管严格，但公司作为内资央企子公司，合规风险低，反而构成业务护城河"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国南方电网有限责任公司（通过旗下产业投资平台绝对控股）",
+      "pledge_ratio_estimate": "约为0%，大股东不存在质押",
+      "recent_trading": "近半年无公开记录显示控股股东或管理层实施增减持",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "以支撑南方电网数字化转型为核心，战略定力强，未发生与主业无关的跨界并购或重大变更。过去数年均能较好完成集团赋予的‘数字电网’建设任务。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "技术路线紧跟国家和南方电网信创战略，由集团统一规划，试错成本低，但若国网系或互联网巨头推出全新数字能源平台架构，长期存在被替代的可能。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "AI芯片等高端硬件若面临更严格的出口限制，将延缓部分智能分析和高性能计算业务的部署，但可通过降效替代或等待国产化填补应对。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "收入高度依赖南方电网体系，若其数字化投资节奏放缓或引入外部竞争者，将对公司短期业绩造成重大冲击。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "网络安全和数据安全法规日趋严格，构成行业准入壁垒，对公司有利，不会产生负面冲击。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "IT行业薪酬竞争激烈，长期面临人才被头部互联网及新兴AI公司挖角的风险，可能影响核心系统的迭代速度。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "作为软硬一体解决方案商，大部分软件代码为标准平台集成，较少发生外部知识产权纠纷。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15个交易日股价在经历一轮超25%的急跌后，在23.5元附近获得支撑，最后5个交易日连续温和收涨，呈现‘超跌后企稳修复’态势，但上方28元-29元关口构成显著压力。",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "近4个交易日反弹伴随的成交量未显著高于下跌中段成交量，显示当前反弹主要基于空头衰竭，而非大规模增量多头资金入场，市场仍在观望。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "本周收盘价26.5元，已重新回到约25.6元的7周均线上方，中期下跌趋势得到初步遏制，若能站稳，中期底部将得以确认。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "数据显示近半年暂无公开的股东交易记录，内部人对当前估值没有表达出急切的增持或减持意图。结合央企背景，缺乏信号本身属于中性情况。",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "价格在恐慌性下跌后出现自然修复，但缺少量价配合和内部人明确看多信号。市场当前处于方向选择期，等待基本面或资金面的进一步指引。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "南方电网‘十五五’数字化规划启动，官宣加大智能电网投资",
+        "timeline": "未来6-12个月",
+        "probability": "高"
+      },
+      {
+        "catalyst": "自主可控智能终端获得集团外或海外电网客户首个批量订单",
+        "timeline": "未来12-24个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "作为南方电网数字化转型的‘亲儿子’，拥有近乎垄断的订单来源和极强的业务护城河",
+        "代表了国家推动的能源数字化与国产替代（新质生产力）方向，政策确定性极高"
+      ],
+      "top_risks": [
+        "高度捆绑单一客户（南方电网），缺乏外部客户验证，存在大客户依赖风险",
+        "作为创业板公司，已过高速增长概念期，若无跨区域/跨行业突破，可能陷入‘估值无想象空间’的困局"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本盘极其稳固，风险可控，长期增长逻辑清晰。但结合市场行为看，技术面筹码尚在修复初期，缺乏见底后立即反转的强力信号，且公司未展现出能够打破估值天花板的跨区域扩张能力。"
+    }
+  }
+}

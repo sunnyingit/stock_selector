@@ -1,0 +1,251 @@
+{
+  "ts_code": "688158.SH",
+  "generated_at": "2026-06-20T10:44:27.011390",
+  "stock_name": "优刻得",
+  "industry": "软件服务",
+  "current_price": 38.63,
+  "raw_analysis_time": "2026-06-20 10:43:41",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 7.3491,
+    "total_mv": 177.97038013,
+    "circ_mv": 158.33428757,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 8.9954,
+    "volume_ratio": 1.49,
+    "roe": 0.1133,
+    "roe_ttm": null,
+    "latest_price": 38.63,
+    "change": 1.43,
+    "pct_chg": 3.8441,
+    "pre_close": 37.2,
+    "high_52w": 53.4,
+    "low_52w": 19.35,
+    "pct_from_high": -27.65917602996254,
+    "pct_from_low": 99.63824289405684,
+    "volume": 368699.37,
+    "amount": 1407468.368,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 4.39,
+      "operate_profit_yi": 0.05,
+      "net_profit_yi": 0.03,
+      "net_profit_parent_yi": 0.03,
+      "basic_eps": 0.01,
+      "diluted_eps": 0.01
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 21
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-10",
+        "days_from_end": 100
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-16",
+        "days_from_end": 47
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "优刻得",
+    "ts_code": "688158.SH",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-20",
+    "current_price": 38.63,
+    "overall_rating": "中性",
+    "confidence": 0.5,
+    "summary": "云计算业务营收保持扩张，但净利润仍处盈亏平衡边缘，当前PS估值接近行业中枢，缺乏明显安全边际；利润质量因数据有限存疑，需等待现金流及毛利率细节验证。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PS",
+      "secondary_method": "EV/EBITDA",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "净利润仅274万元，TTM市盈率高达千倍以上，失真严重，不适用"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润基数过低，增速指标无意义，无法计算有效PEG"
+        },
+        {
+          "method": "DCF",
+          "reason": "公司自由现金流为负且缺乏历史数据，DCF假设较多，可靠性极低"
+        }
+      ],
+      "selection_rationale": "公司处于云服务成长早期，营收高增长但盈利能力极弱，市场以PS为主要定价锚；同时采用EV/EBITDA辅助衡量经营效能。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速25%~30%，基于云计算行业需求扩张及公司份额提升，且2026Q1营收4.39亿元，已呈现恢复态势（虽无去年同比数据，但参考过往季度呈增长趋势）。",
+      "net_profit_growth_assumption": "预计净利润增速无法以常规增速衡量，2026年全年净利润预计5000万元左右，主要依赖规模摊薄研发与固定成本，净利率有望提升至约2.5%。",
+      "forecast_net_profit": 0.5,
+      "forecast_basis": "假设2025年全年营收约15亿元，2026年全年营收20亿元（增速33%），毛利率提升至25%，研发费用率下降至15%，实现微盈。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "不适用",
+        "historical_pe_range": "不适用",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "当前净利润极低，市盈率已失真，无法作为估值依据。"
+      },
+      "pb_analysis": {
+        "current_pb": 7.3491,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 7.3倍，而ROE仅为11.33%，PB-ROE匹配度差，市净率显著高于软件行业平均水平，主要由营收与成长预期支撑，潜在风险较大。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润基数过低，PEG无法反映真实成长性，建议改用PS增长率等指标。"
+      },
+      "dcf_logic": "不适用（公司自由现金流为负且无足够历史数据）。",
+      "target_price_range": {
+        "low": 34.7,
+        "high": 52.1,
+        "basis": "基于2026年预测营收20亿元，给予PS 8~12倍（参考科创板云计算可比公司PS倍数），对应市值160~240亿元，总股本约4.607亿股，计算得目标价34.7~52.1元。"
+      },
+      "safety_margin": "当前股价38.63元，处于目标价区间下沿附近，涨幅空间有限（从-10%至+35%），安全边际一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收4.39亿元，环比增长态势良好（无历史对比，推测优于去年四季度），规模效应初显。",
+        "net_profit": "归母净利润274万元，实现微利，较此前可能亏损状态明显改善，但仍极度依赖后续收入增长。",
+        "gross_margin": "未披露毛利率，从极低净利润率推断毛利率可能约20%~25%，利润空间较薄，成本端压力较大。",
+        "cash_flow_quality": "无现金流量表数据，无法直接判断利润含金量，需警惕经营现金流是否为负或持续低于净利润。",
+        "roe_trend": "ROE 11.33%（基于年报或TTM），较去年同期可能提升，表明盈利能力有所恢复，但总体仍偏低。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "因数据不足，无法精确判断，但一季度利润极低，若有政府补贴或投资收益将对利润产生重大影响，需后续详细披露。",
+      "cash_profit_ratio": "无数据，无法计算；需关注年报经营性现金流表现。",
+      "related_party_ratio": "未披露，暂无风险评估。",
+      "revenue_recognition_risk": "云计算行业普遍采用预充值模式，收入确认较为保守；但需观察应收账款周转情况，无数据无法深入分析。",
+      "quality_conclusion": "存疑，需关注：缺乏现金流数据，利润极薄，单一季度不足以证明持续盈利能力，建议等待半年报验证。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1实现归母净利润274万元，扭亏或保持盈利，为近年可能首次持续盈利，标志着经营转折。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "一季度净利润274万元，营业利润509万元。"
+      },
+      {
+        "rank": 2,
+        "signal": "营收规模达4.39亿元，若全年保持则该季度占比合理，预示全年营收可能突破20亿元，规模扩张路径清晰。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "Q1营收4.39亿，假设无季节性，年化约17.6亿，考虑增长实际可能超20亿。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用4938万元，占营收11.3%，持续高投入为长期技术护城河奠定基础。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用4938万，同比或环比持平，凸显技术驱动战略。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "净利润极低，净利率不足1%，一旦营收增速放缓或成本上升，将再度陷入亏损。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1净利润274万，净利率仅0.6%，利润安全垫薄。"
+      },
+      {
+        "rank": 2,
+        "signal": "PB高达7.35倍，远超行业平均，估值对业绩波动高度敏感，下行风险大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "当前PB 7.35，ROE仅11.3%，高估值需高成长持续支撑。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺乏现金流数据，若经营现金流为负，利润质量将大幅打折，无法支撑当前市值。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "无现金流量表，无法验证利润现金含量。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "公司一季度归母净利润扭亏（或保持盈利），释放经营质量改善的积极信号，若趋势持续则基本面将逐步修复。",
+      "most_important_bear": "净利润仅274万元，净利率极低，抗风险能力弱，任何成本端或需求端波动都可能使公司重归亏损。",
+      "decisive_factor": "后续营收增速能否维持30%以上并带动净利率持续提升，是决定估值能否支撑的核心变量。"
+    },
+    "financial_quality_score": {
+      "score": 42,
+      "dimensions": {
+        "profitability": "10分，净利润率极低，盈利稳定性差，但至少实现正盈利。",
+        "growth": "15分，营收或处于高增长阶段，但缺乏同比数据，成长确定性待验证。",
+        "cash_flow": "5分，无现金流数据，按最差假设得分极低，隐含现金流风险。",
+        "balance_sheet": "12分，推测资产负债率适中，但高PB与低ROE存在矛盾，资产质量一般。"
+      },
+      "earnings_quality_adjustment": "因利润质量存疑（无现金流验证、净利率极低），综合下调8分，导致得分偏低。",
+      "conclusion": "财务质量总体较弱，主要拖累项为盈利稳定性与现金流不确定性，需半年报补充数据后重新评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季营收同比增速",
+        "current_value": "未知",
+        "threshold": "25%以上",
+        "direction": "需要保持",
+        "verify_timing": "半年报披露时"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": ">25%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报披露时"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "无数据",
+        "threshold": ">1.0",
+        "direction": "需要保持",
+        "verify_timing": "半年报披露时"
+      },
+      {
+        "metric": "研发费用率",
+        "current_value": "11.3%",
+        "threshold": "不超过15%",
+        "direction": "不能跌破（规模效应下占比应适度下降）",
+        "verify_timing": "半年报披露时"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前股价位于PS 8~12倍目标区间的下沿附近，短期向上弹性不足；且利润仅刚跨过盈亏平衡线，现金流及毛利率细节不明，风险收益比一般。建议等待2026年半年报确认营收增速>30%、毛利率改善及经营现金流转正后，再决策是否参与。",
+      "position_advice": "若半年报验证积极信号，可配置不超过总仓位10%，分两批建仓，避免一次性重仓。",
+      "stop_loss": "若后续单季营收环比下滑超10%，或毛利率跌破20%，应止损离场。"
+    },
+    "risk_disclaimer": "本分析基于有限的2026年一季报财务数据与市场价格，存在大量假设和缺失信息，不构成投资建议。云服务行业竞争激烈，公司盈利能力脆弱，投资者需审慎评估自身风险承受能力。"
+  }
+}

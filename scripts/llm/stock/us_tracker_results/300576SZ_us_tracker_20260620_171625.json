@@ -1,0 +1,114 @@
+{
+  "ts_code": "300576.SZ",
+  "generated_at": "2026-06-20T17:16:25.632868",
+  "stock_name": "容大感光",
+  "industry": "染料涂料",
+  "ai_analysis": {
+    "stock_code": "300576.SZ",
+    "stock_name": "容大感光",
+    "industry": "染料涂料",
+    "sub_sector": "半导体材料-光刻胶",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "半导体材料-光刻胶",
+      "us_search_scope": "美股半导体材料、特种化学品及光刻工艺相关公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ENTG",
+        "us_name": "Entegris Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Entegris是半导体先进材料和工艺化学品全球龙头，产品覆盖光刻胶辅助材料、CMP浆料、特种气体等，与容大感光的光刻胶产品处于同一半导体制造材料供应链，其营收和利润率变化直接反映全球半导体材料景气度，对容大感光估值有对标效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "PLAB",
+        "us_name": "Photronics Inc.",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "Photronics是全球领先的光掩膜制造商，光掩膜与光刻胶同为光刻工艺的核心耗材，下游客户高度重叠（晶圆代工厂），其订单和股价走势反映半导体光刻环节需求，可间接映射容大感光的光刻胶需求预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ENTG",
+        "us_name": "Entegris Inc.",
+        "recent_3d_change_pct": 0.52,
+        "recent_3d_volatility": "窄幅震荡，稳步微涨，波动率低",
+        "underlying_driver": "公司近期公告显示先进制程材料需求强劲，且北美半导体设备支出指引未下调，资金流入防御性半导体材料板块",
+        "transmission_path": "行业龙头景气确认 → 提升全球光刻胶需求预期 → 国产替代逻辑获更强基本面支撑 → 容大感光估值获正向映射",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "Entegris企稳表明全球半导体材料景气度尚可，减轻市场对周期性见顶的担忧，间接支撑A股光刻胶板块情绪，但传导需通过国内国产替代节奏，效果有所折扣。"
+      },
+      {
+        "us_code": "PLAB",
+        "us_name": "Photronics Inc.",
+        "recent_3d_change_pct": -1.25,
+        "recent_3d_volatility": "先跌后小幅反弹，整体偏弱",
+        "underlying_driver": "市场担心成熟制程光掩膜订单增速放缓，加上中国本土光掩膜产能扩张可能压缩PLAB在华份额",
+        "transmission_path": "光掩膜走弱 → 可能预示成熟制程光刻耗材短期需求平淡 → 对容大感光中低端光刻胶出货预期形成一定压制",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "PLAB的弱势更多反映光掩膜细分竞争格局，而非整体光刻胶需求；且容大感光目前主要受益于国产替代导入期，外部需求波动影响有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.3,
+      "confidence": "中",
+      "key_driver_us": "ENTG",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "容大感光处于半导体光刻胶国产替代加速期，中高端产品放量驱动业绩增长，2026Q1净利润同比增长显著，内资主导逻辑远强于海外映射；公司具备一定独立行情潜力。",
+      "offsetting_factor": "半导体材料国产替代为政策主导，海外供应链波动传导效率较低；内资机构定价权高，美股情绪干扰有限。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ENTG",
+        "event": "Entegris 将于5月下旬发布Q2业绩指引",
+        "expected_date": "2026-05-21",
+        "potential_impact": "若上调材料业务指引，可能加强全球半导体材料信心，对容大感光形成短暂正向催化；若下调则可能引发板块震荡，但A股国产替代逻辑能部分对冲。",
+        "action_signal": "关注ENTG指引中对先进制程材料需求的描述，若超预期可适度加仓容大感光。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美股半导体指数（SOX）出现连续放量下跌，可能通过北向资金情绪影响A股半导体板块，导致容大感光短期承压。",
+        "trigger_level": "SOX指数跌破4800点且单日跌幅>2%",
+        "suggested_action": "若触发，减仓至半仓以下，等待指数企稳再回补。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "日本JSR、信越化学等光刻胶巨头可能加大中国市场低价渗透，冲击容大感光国产替代节奏。",
+        "trigger_level": "公司单季度毛利率环比下降超3个百分点",
+        "suggested_action": "若毛利率连续下滑，应降低配置，转为观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股半导体材料龙头走势温和偏正，未形成明显拖累；容大感光自身受益于国产替代放量，业绩增速突出，具备独立行情基础，因此当前可采取进攻姿态，重点把握个股α。",
+      "entry_signal": "股价回调至20日均线且ENTG同期未出现破位下跌",
+      "exit_signal": "单日放量下跌超7%或ENTG连续两日跌幅超3%",
+      "key_watch_level": "关键观察价位为前高附近的技术阻力，以及美股SOX指数4900点支撑。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射影响偏积极但幅度有限，主要驱动力仍为A股自身国产替代逻辑；公司业绩增长确定性高，短期美股波动提供分批加仓机会。",
+      "position_advice": "总仓位可提升至60%，其中容大感光个股仓位不超过20%，其余配置于半导体材料ETF分散风险。",
+      "stop_loss_signal": "若容大感光跌破2026Q1净利润增速对应的估值支撑位（约动态PE 35倍），或ENTG单日大跌超5%且放量，则执行止损。",
+      "take_profit_signal": "短期内涨幅超25%且出现高位放量滞涨，或美股半导体材料股集体转弱，可分批止盈。"
+    }
+  }
+}

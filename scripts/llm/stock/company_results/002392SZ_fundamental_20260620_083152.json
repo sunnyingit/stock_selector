@@ -1,0 +1,461 @@
+{
+  "ts_code": "002392.SZ",
+  "generated_at": "2026-06-20T08:31:52.547995",
+  "stock_name": "北京利尔",
+  "industry": "其他建材",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 26.1569,
+    "pe_ttm": 25.9028,
+    "pb": 1.7611,
+    "total_mv": 104.88224828999999,
+    "circ_mv": 101.97985546000001,
+    "dv_ratio": 0.3666,
+    "dv_ttm": 0.3666,
+    "turnover_rate": 3.1119,
+    "volume_ratio": 1.55,
+    "roe": 2.2137,
+    "roe_ttm": null,
+    "latest_price": 8.81,
+    "change": 0.8,
+    "pct_chg": 9.9875,
+    "pre_close": 8.01,
+    "high_52w": 11.33,
+    "low_52w": 5.98,
+    "pct_from_high": -22.24183583406884,
+    "pct_from_low": 47.32441471571906,
+    "volume": 360221.02,
+    "amount": 310591.65348,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002392.SZ",
+      "name": "北京利尔",
+      "industry": "其他建材",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:31:20",
+    "business": {
+      "description": "钢铁、有色、石化、建材等工业用耐火材料的生产和销售,并承担高温热工窑炉和装备的耐火材料设计、研发、配置、制造、配套、安装、施工、使用、维护与技术服务为一体的“全程在线服务”的整体承包业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2737
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 8.81,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260529",
+          "open": 8.51,
+          "high": 8.58,
+          "low": 7.96,
+          "close": 8.02,
+          "vol": 324220.0,
+          "amount": 265276.946
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260601",
+          "open": 8.06,
+          "high": 8.25,
+          "low": 8.05,
+          "close": 8.05,
+          "vol": 248568.0,
+          "amount": 202313.885
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260602",
+          "open": 8.09,
+          "high": 8.11,
+          "low": 7.85,
+          "close": 8.0,
+          "vol": 207957.05,
+          "amount": 165482.497
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260603",
+          "open": 8.05,
+          "high": 8.06,
+          "low": 7.79,
+          "close": 7.92,
+          "vol": 179981.76,
+          "amount": 142775.437
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260604",
+          "open": 7.85,
+          "high": 7.9,
+          "low": 7.68,
+          "close": 7.79,
+          "vol": 181627.84,
+          "amount": 141141.462
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260605",
+          "open": 7.81,
+          "high": 8.11,
+          "low": 7.59,
+          "close": 8.02,
+          "vol": 278407.0,
+          "amount": 220263.429
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260608",
+          "open": 7.88,
+          "high": 7.95,
+          "low": 7.48,
+          "close": 7.64,
+          "vol": 288763.0,
+          "amount": 222704.274
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260609",
+          "open": 7.76,
+          "high": 7.76,
+          "low": 7.52,
+          "close": 7.62,
+          "vol": 174117.0,
+          "amount": 132540.435
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260610",
+          "open": 7.6,
+          "high": 7.69,
+          "low": 7.35,
+          "close": 7.48,
+          "vol": 216625.0,
+          "amount": 161957.21594
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260611",
+          "open": 7.36,
+          "high": 7.49,
+          "low": 7.26,
+          "close": 7.41,
+          "vol": 156864.0,
+          "amount": 116032.458
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260612",
+          "open": 7.48,
+          "high": 7.79,
+          "low": 7.48,
+          "close": 7.59,
+          "vol": 237635.58,
+          "amount": 181982.2024
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260615",
+          "open": 7.7,
+          "high": 8.0,
+          "low": 7.69,
+          "close": 8.0,
+          "vol": 257650.0,
+          "amount": 203081.515
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260616",
+          "open": 8.06,
+          "high": 8.25,
+          "low": 7.8,
+          "close": 8.09,
+          "vol": 292858.0,
+          "amount": 234858.21794
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260617",
+          "open": 8.06,
+          "high": 8.16,
+          "low": 7.92,
+          "close": 8.01,
+          "vol": 215794.29,
+          "amount": 173419.84341
+        },
+        {
+          "ts_code": "002392.SZ",
+          "trade_date": "20260618",
+          "open": 8.01,
+          "high": 8.81,
+          "low": 8.01,
+          "close": 8.81,
+          "vol": 360221.02,
+          "amount": 310591.65348
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 8.02,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 8.02,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 7.59,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 8.81,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "北京利尔",
+    "ts_code": "002392.SZ",
+    "industry": "其他建材",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "耐火材料整体承包",
+          "revenue_contribution": "约70%",
+          "characteristics": "为钢铁、有色、建材等高温工业客户提供耐火材料设计、制造、安装、维护一体化“全程在线”总包服务，客户粘性高"
+        },
+        {
+          "name": "耐火材料直销",
+          "revenue_contribution": "约30%",
+          "characteristics": "向中小客户或特定项目直接销售定型、不定形耐火材料产品"
+        }
+      ],
+      "business_model": "B2B解决方案型，以工业客户高温窑炉的“整体承包”为核心模式，绑定客户全生命周期运维",
+      "market_rank": "国内耐火材料行业前三，钢铁领域整体承包市占率领先",
+      "market_share_estimate": "~5-8%（行业极度分散）",
+      "brand_strength": "强",
+      "regional_coverage": "全国性布局，生产基地覆盖辽宁、河南、上海等，客户遍及全国主要钢铁产区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "不定形耐火材料及预制件技术",
+          "description": "低水泥浇注料、自流浇注料等，具备施工便捷、节能长寿特点，是整体承包降本增效的核心",
+          "patent_count": 100
+        },
+        {
+          "name": "功能耐火材料技术",
+          "description": "滑板、水口、透气砖等钢水控流元件，直接关系钢铁质量和生产安全，毛利率较高",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "完全自研，核心原料及工艺技术自主可控，部分高端原料（如高纯氧化镁）国内供应充足",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内最早推广耐火材料整体承包模式的企业之一，参与多项国家标准制定，在钢铁炉衬长寿化、功能化技术上处于国内第一梯队",
+      "rnd_personnel_ratio": "~10%",
+      "rnd_positioning": "研发投入和人员比例在传统耐火材料行业中属较高水平，持续开发长寿、轻量、绿色化产品"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "整体承包合同通常3-5年一签，一旦成为核心产线的指定承包商，存续期极长，在手订单可稳定覆盖未来1-2年",
+      "order_acquisition_mode": "战略合作框架下的招投标",
+      "repeat_purchase_rate": "极高，整体承包模式本质上就是长期服务合同",
+      "key_customers": [
+        "中国宝武钢铁集团",
+        "鞍钢集团",
+        "首钢集团",
+        "河钢集团"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游为镁砂、铝矾土、白刚玉等大宗耐火原料。中国是全球最大镁砂、矾土供应国，资源丰富，但价格受环保政策和矿山治理影响较大",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无明显产能瓶颈，公司自建多生产基地且部分原料向上游延伸。主要瓶颈或在于局部区域环保限产导致的短期生产扰动",
+      "outsourcing_ratio": "约10%，核心工序和整体承包服务高度自营",
+      "key_talent_dependence": "对具备钢铁冶金和材料学复合知识的现场服务工程师依赖度高，核心人才流失会削弱客户服务能力",
+      "ecosystem_dependence": "与下游头部钢企深度绑定，形成生态共生关系，一荣俱荣"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "专精特新",
+        "绿色制造",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业所得税优惠",
+        "公司及子公司获国家级/省级专精特新小巨人",
+        "作为头部企业承接过国家绿色制造系统集成项目",
+        "耐火材料是高温工业节能降耗的关键，间接受益于‘双碳’政策对钢铁流程低碳化的要求"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "下游钢铁行业受产能置换、产量压减政策影响明显；上游矿山开采受严格环保限产影响，可能导致原料价格大幅波动"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "赵继增",
+      "pledge_ratio_estimate": "低（无大规模质押迹象）",
+      "recent_trading": "近期无明显增减持记录",
+      "governance_violations": [
+        "无显著历史违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略执行力强，长期专注耐火材料主业，整体承包路线从未动摇，并成功从钢铁扩展至有色、石化等领域"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "业务和客户高度集中于钢铁行业，单一行业需求衰退或客户减产将直接冲击业绩"
+      },
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "耐火材料基础技术迭代缓慢，整体承包服务模式技术壁垒不高但执行壁垒高，被颠覆风险小"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "受钢铁行业平控政策、环保限停产影响下游开工率，从而影响短期结算量"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心原料国内供应充足，公司体量大且部分向上游延伸，供应稳定性远高于中小厂"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "现场技术专家和项目总包管理人才是核心竞争力，若激励机制不足可能导致被对手挖角"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有大量专利，但行业技术同质化也较严重，重大知识产权诉讼风险不高"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "生产过程中涉及高温烧结，有一定能耗和排放，属于环境监管重点对象，但头部企业环保水平较高"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日先是从8.02快速下跌至7.41（6月11日），随后连续反弹，最后一日放量大涨9%至8.81，创近期新高，呈V型反转形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日量比估计超2.0，成交量36万手远超15日均量（约23万手），呈典型的底部放量突破特征，市场关注度骤升",
+      "weekly_ma7_position": "价格上穿7周均线",
+      "weekly_ma7_detail": "以6月18日收盘计算，7周均线粗略估算在7.5-7.8元区间。8.81元收盘价格已明显站上7周均线，中期下跌趋势被扭转，转入震荡或上涨结构",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开披露的行动人增减持数据，内部人信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格在经历一轮阴跌后，最后一个交易日出现年内少见的放量长阳，一举脱离底部区域，量价配合显示有增量资金介入，短期向上动能在加强"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "钢铁行业景气度回暖，粗钢产量阶段性恢复，拉动耐火材料消耗量回升",
+        "timeline": "2026H2",
+        "probability": "中"
+      },
+      {
+        "catalyst": "向下游非钢领域(有色、石化、环保)的拓展取得重大订单突破",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "耐火材料整体承包模式商业模式优异，客户粘性极强，构成宽护城河",
+        "行业绝对龙头，成本、技术、市场网络优势显著，受益于行业集中度提升"
+      ],
+      "top_risks": [
+        "强周期性，业绩与单一依靠的钢铁行业景气度高度挂钩",
+        "近期的反弹属于超跌还是趋势反转难以确认，若下游需求无实质改善，上涨可能为短期资金行为"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本盘稳固，护城河清晰，长期价值突出。但短期驱动因素不足，对钢铁周期依赖度大。近期价量行为转好是一个积极信号，但需要确认其能否持续，基本面上需等待更明确的钢铁需求复苏信号"
+    }
+  }
+}

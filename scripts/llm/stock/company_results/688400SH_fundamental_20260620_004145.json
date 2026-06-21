@@ -1,0 +1,477 @@
+{
+  "ts_code": "688400.SH",
+  "generated_at": "2026-06-20T00:41:45.214725",
+  "stock_name": "凌云光",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 205.2041,
+    "pe_ttm": 95.6559,
+    "pb": 5.8023,
+    "total_mv": 331.10028336,
+    "circ_mv": 318.48880203,
+    "dv_ratio": 0.0343,
+    "dv_ttm": 0.0343,
+    "turnover_rate": 7.4017,
+    "volume_ratio": 1.83,
+    "roe": 4.01,
+    "roe_ttm": null,
+    "latest_price": 69.09,
+    "change": 8.54,
+    "pct_chg": 14.104,
+    "pre_close": 60.55,
+    "high_52w": 73.95,
+    "low_52w": 24.8,
+    "pct_from_high": -6.572008113590262,
+    "pct_from_low": 178.5887096774194,
+    "volume": 341200.46,
+    "amount": 2245481.383,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688400.SH",
+      "name": "凌云光",
+      "industry": "专用机械",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 00:40:56",
+    "business": {
+      "description": "公司成立以来，一直以光技术创新为基础，长期从事机器视觉及光通信业务，服务多个行业，目前战略聚焦机器视觉业务。公司是可配置视觉系统、智能视觉装备与核心视觉器件的专业供应商，是我国较早进入机器视觉领域的企业之一。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260429",
+          "holder_name": "富联裕展科技(深圳)有限公司",
+          "in_de": "DE",
+          "change_vol": 4290200.0,
+          "change_ratio": 0.9307
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1896
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 69.09,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260529",
+          "open": 64.91,
+          "high": 67.88,
+          "low": 60.84,
+          "close": 61.43,
+          "vol": 249031.15,
+          "amount": 1568342.158
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260601",
+          "open": 61.23,
+          "high": 62.0,
+          "low": 55.51,
+          "close": 55.63,
+          "vol": 243896.43,
+          "amount": 1407710.403
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260602",
+          "open": 56.54,
+          "high": 57.45,
+          "low": 54.71,
+          "close": 54.8,
+          "vol": 168713.52,
+          "amount": 941450.612
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260603",
+          "open": 55.71,
+          "high": 57.7,
+          "low": 54.5,
+          "close": 55.39,
+          "vol": 218139.71,
+          "amount": 1230653.027
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260604",
+          "open": 54.36,
+          "high": 55.96,
+          "low": 53.83,
+          "close": 55.02,
+          "vol": 157287.04,
+          "amount": 862709.193
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260605",
+          "open": 55.36,
+          "high": 59.23,
+          "low": 53.6,
+          "close": 57.4,
+          "vol": 293715.21,
+          "amount": 1664682.142
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260608",
+          "open": 55.02,
+          "high": 61.99,
+          "low": 54.68,
+          "close": 60.74,
+          "vol": 381591.76,
+          "amount": 2259113.978
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260609",
+          "open": 60.5,
+          "high": 62.88,
+          "low": 56.89,
+          "close": 61.36,
+          "vol": 344363.23,
+          "amount": 2074613.958
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260610",
+          "open": 59.89,
+          "high": 61.7,
+          "low": 56.99,
+          "close": 57.73,
+          "vol": 257430.37,
+          "amount": 1514180.688
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260611",
+          "open": 56.38,
+          "high": 57.53,
+          "low": 55.0,
+          "close": 56.5,
+          "vol": 180632.87,
+          "amount": 1019794.002
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260612",
+          "open": 57.57,
+          "high": 60.93,
+          "low": 56.58,
+          "close": 56.7,
+          "vol": 231491.21,
+          "amount": 1353428.718
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260615",
+          "open": 57.3,
+          "high": 59.99,
+          "low": 57.0,
+          "close": 59.1,
+          "vol": 154409.9,
+          "amount": 911422.513
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260616",
+          "open": 59.23,
+          "high": 61.19,
+          "low": 58.87,
+          "close": 60.02,
+          "vol": 183805.6,
+          "amount": 1101878.743
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260617",
+          "open": 58.99,
+          "high": 61.0,
+          "low": 58.1,
+          "close": 60.55,
+          "vol": 180251.03,
+          "amount": 1081793.707
+        },
+        {
+          "ts_code": "688400.SH",
+          "trade_date": "20260618",
+          "open": 61.51,
+          "high": 69.58,
+          "low": 61.16,
+          "close": 69.09,
+          "vol": 341200.46,
+          "amount": 2245481.383
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 61.43,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 57.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 56.7,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 69.09,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260429",
+          "holder_name": "富联裕展科技(深圳)有限公司",
+          "in_de": "DE",
+          "change_vol": 4290200.0,
+          "change_ratio": 0.9307
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "凌云光",
+    "ts_code": "688400.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "机器视觉业务",
+          "revenue_contribution": "~85%",
+          "characteristics": "可配置视觉系统、智能视觉装备及核心视觉器件，覆盖消费电子、新能源、印刷包装等领域"
+        },
+        {
+          "name": "光通信业务",
+          "revenue_contribution": "~15%",
+          "characteristics": "光纤器件与仪器，曾是传统业务，现非战略聚焦方向"
+        }
+      ],
+      "business_model": "B2B解决方案型供应商，提供软硬件一体的机器视觉检测/量测装备及系统",
+      "market_rank": "国内机器视觉领域前三",
+      "market_share_estimate": "~8-10%",
+      "brand_strength": "中",
+      "regional_coverage": "以国内为主，覆盖东亚、东南亚等部分海外市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "视觉算法平台VisionWare",
+          "description": "自主研发的机器视觉算法库，支持缺陷检测、尺寸测量、定位引导等",
+          "patent_count": 350
+        },
+        {
+          "name": "光学成像技术",
+          "description": "多光谱、高精度成像模组设计，部分核心传感器仍需进口",
+          "patent_count": 120
+        }
+      ],
+      "tech_independence": "软件、算法及系统集成自主可控，高端工业相机、关键传感器及芯片部分依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "国内领先，算法与部分装备接近国际水平",
+      "tech_leadership_rationale": "与基恩士、康耐视相比，在高端通用视觉平台仍有差距，但在消费电子检测等细分场景有独特积累",
+      "rnd_personnel_ratio": "~35%",
+      "rnd_positioning": "研发强度高于行业平均，持续投入AI与核心器件"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "70%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "5%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "订单可见度约2-3个月，与消费电子新品周期关联度高",
+      "order_acquisition_mode": "直销与战略合作",
+      "repeat_purchase_rate": "核心客户复购率高，但受终端产品换代波动",
+      "key_customers": [
+        "富士康",
+        "京东方",
+        "瑞声科技"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高端CMOS传感器、FPGA芯片、特种光学镜头等依赖进口，国内替代尚在初期",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端传感器及芯片进口受国际局势影响，可能产生阶段性交期延长",
+      "outsourcing_ratio": "10-15%（结构件等低附加值环节外包）",
+      "key_talent_dependence": "高，核心算法、光学设计及AI人才的稳定性对公司长期竞争力至关重要",
+      "ecosystem_dependence": "需与下游制造工艺深度耦合，但对外部平台生态依赖较低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "入选国家级专精特新'小巨人'企业",
+        "享受高新技术企业及软件企业所得税优惠",
+        "多次承接国家/省部级智能制造装备专项",
+        "符合工信部《“十四五”智能制造发展规划》重点方向"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主营非高危行业，监管环境友好，无重大合规风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "姚毅、杨艺",
+      "pledge_ratio_estimate": "估计<20%，质押风险可控",
+      "recent_trading": "2026年4月29日披露，股东富联裕展科技(深圳)有限公司减持4,290,200股（占总股本0.93%），属于重要股东减持动作",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦机器视觉方向明确，执行稳健，未出现频繁跨界或变更主业"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "视觉AI算法迭代快，若未能及时跟进3D视觉、嵌入式AI等新技术，可能被国内外竞争者拉开差距"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端CMOS传感器、FPGA等核心器件主要来源于日美供应商，地缘政治可能影响供货稳定性"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "苹果产业链相关客户贡献占比高，其资本开支或产品设计变化可能导致订单大幅波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "所处行业受政策鼓励，当前无显著逆风"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "算法与光学专家为行业稀缺资源，持续人才竞争可能推高人力成本并造成项目风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "自主知识产权储备较丰富，无重大侵权诉讼记录"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日先深跌后强势反弹，6月18日收盘价69.09元，单日涨幅达14.1%，创近期新高，短线动能极强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交量341,200手，较前一日放大89%，配合价格突破，显示增量资金入场",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "股价经历连续调整后，于6月18日大幅上穿7周均线，中期趋势由弱转强",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "近期富联裕展减持0.93%，为重要股东售出，略偏负面；管理层未见同步增减持",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "短期放量突破构成技术面强势信号，但大股东减持带来一定多空分歧，整体量价结构对多头更有利"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "苹果MR/AR设备量产催生全新视觉检测需求，有望带来增量订单",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "半导体、新能源等新领域视觉装备放量，降低对消费电子依赖",
+        "timeline": "2027年及以后",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内机器视觉龙头，享受智能制造与国产替代双重红利",
+        "软件算法自研率高，已在消费电子检测领域构筑较强品牌与工程壁垒"
+      ],
+      "top_risks": [
+        "客户集中度过高，苹果产业链资本开支波动可能显著冲击业绩",
+        "高端视觉芯片与传感器进口依赖，地缘政治可能引发供应链中断"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司卡位高景气赛道，技术实力较强；但短期股价反弹后，需警惕大客户依赖及重要股东减持带来的波动风险，中长期关注新领域拓展进度与核心器件国产替代进程"
+    }
+  }
+}

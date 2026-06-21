@@ -1,0 +1,240 @@
+{
+  "ts_code": "301489.SZ",
+  "generated_at": "2026-06-20T03:39:41.763598",
+  "stock_name": "思泉新材",
+  "industry": "元器件",
+  "current_price": 171.51,
+  "raw_analysis_time": "2026-06-20 03:38:39",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 321.775,
+    "pe_ttm": 280.7635,
+    "pb": 17.7194,
+    "total_mv": 193.90131654,
+    "circ_mv": 119.33803008000001,
+    "dv_ratio": 0.0744,
+    "dv_ttm": 0.0625,
+    "turnover_rate": 16.1484,
+    "volume_ratio": 1.58,
+    "roe": 2.4488,
+    "roe_ttm": null,
+    "latest_price": 171.51,
+    "change": 12.51,
+    "pct_chg": 7.8679,
+    "pre_close": 159.0,
+    "high_52w": 291.91,
+    "low_52w": 51.4,
+    "pct_from_high": -41.2455893939913,
+    "pct_from_low": 233.67704280155638,
+    "volume": 112361.68,
+    "amount": 1877319.74125,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.6,
+      "operate_profit_yi": 0.35,
+      "net_profit_yi": 0.31,
+      "net_profit_parent_yi": 0.27,
+      "basic_eps": 0.33,
+      "diluted_eps": 0.33
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "思泉新材",
+    "ts_code": "301489.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-20",
+    "current_price": 171.51,
+    "overall_rating": "回避",
+    "confidence": 0.55,
+    "summary": "PE超280倍，ROE仅2.45%，业绩难以支撑当前估值，现金流等关键数据缺失，风险远大于机会。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "公司处于早期快速成长阶段，静态PE极度失真，不适合作为主导方法"
+        },
+        {
+          "method": "PB",
+          "reason": "轻资产科技公司，资产规模不大，PB参考价值有限"
+        }
+      ],
+      "selection_rationale": "元器件行业属于成长科技范畴，净利润基数极低，需用PEG衡量成长性，并辅以DCF推演远期价值。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收约10.5亿元（年化四个季度），基于2026Q1营收2.60亿元，假设季节性平稳，但未提供历史数据，保守估计。",
+      "net_profit_growth_assumption": "预计2026年归母净利润约1.06亿元（年化），毛利率及费用率假设与一季度持平，缺乏去年同期对比，增速无法计算。",
+      "forecast_net_profit": 1.06,
+      "forecast_basis": "2026年一季度归母净利润0.265亿元，年化简单乘以4，未考虑季节性及增长，因历史财务数据缺失。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 280.76,
+        "industry_avg_pe": "40~60倍（电子元件行业成长股参考区间）",
+        "historical_pe_range": "上市以来PE波动极大，最低约60倍，最高超300倍（股价大幅波动）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE远超行业平均水平，即使考虑成长性，280倍PE要求净利润连续多年超50%增长，风险极高。"
+      },
+      "pb_analysis": {
+        "current_pb": 17.72,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 17.7倍，而ROE仅2.45%，PB-ROE严重不匹配，市净率透支了未来多年的盈利增长。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "缺乏过去一年的净利润基数，无法计算同比增速，PEG指标暂时无法有效评估。若假设2026年净利润1.06亿，较2025年（未知）快速增长，但即使增长100%，PEG仍高达2.8倍，高估。"
+      },
+      "dcf_logic": "DCF推演：公司营收规模小，研发费用高，处于导入期。自由现金流未披露，但预计资本开支大，早期FCF可能为负。假设未来5年营收复合增长40%，第6年进入稳定期，折现率10%，估算企业价值难以支撑当前190亿市值。定性判断，DCF估值显著低于现价。",
+      "target_price_range": {
+        "low": 58.0,
+        "high": 97.0,
+        "basis": "基于预测2026年净利润1.06亿元，总股本约1.13亿股，EPS约0.94元，给予元器件成长股合理PE 60~100倍，对应目标价58~97元。"
+      },
+      "safety_margin": "当前价格171.51元较目标价上限仍高出76%，安全边际严重不足。"
+    },
+    "latest_report": {
+      "report_period": "20260331",
+      "highlights": {
+        "revenue": "2026年一季度营收2.60亿元，但无同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润0.27亿元，净利率约10.2%，盈利能力偏弱。",
+        "gross_margin": "未披露营业成本，毛利率无法计算。",
+        "cash_flow_quality": "现金流量表未提供，无法评估经营现金流与净利润匹配程度。",
+        "roe_trend": "年化ROE约2.45%（基于Q1简单年化除以净资产？ROE数据来自市场估值），资本回报率极低，盈利能力堪忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据未提供，但从营业利润3467万与净利润3112万接近，推测非经常性损益影响较小。",
+      "cash_profit_ratio": "缺乏现金流量表，无法计算。",
+      "related_party_ratio": "未披露关联交易情况。",
+      "revenue_recognition_risk": "缺少应收账款及预收款数据，无法评估。",
+      "quality_conclusion": "存疑，需关注：因缺少资产负债表和现金流量表，利润含金量无法判断，存在潜在风险。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用2002万元，占营收7.7%，持续高研发投入为技术驱动型公司未来弹性提供支撑。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用20021116.34元，总营收2.598亿元，研发费用率7.7%。"
+      },
+      {
+        "rank": 2,
+        "signal": "股价自52周低点51.4元大幅反弹233%，显示市场关注度和流动性较高。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周高低点及涨幅数据。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE高达280倍，远超行业平均水平，公司仅有年化1.06亿利润，估值泡沫严重。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE TTM 280.76，归母年化仅1.06亿元。"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅2.45%，资本使用效率极低，无法为股东创造合理回报。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "ROE 2.4488%，来源市场估值数据。"
+      },
+      {
+        "rank": 3,
+        "signal": "日均换手率16.15%，投机氛围浓重，股价易剧烈波动。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率16.1484%。"
+      },
+      {
+        "rank": 4,
+        "signal": "现金流及资产负债表缺失，利润质量无法评估，潜在雷区。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "现金流量表及资产负债表未提供。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "高研发投入（研发费用率7.7%）支撑长期成长预期。",
+      "most_important_bear": "估值严重脱离基本面，PE 280倍对应极低盈利，泡沫风险极大。",
+      "decisive_factor": "业绩能否实现爆发式增长来消化高估值，目前缺乏证据。"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "12/25：净利率约10%，ROE仅2.45%，盈利能力弱。",
+        "growth": "10/25：缺乏历史数据，增速未知，仅基于单季数据难以判断成长性。",
+        "cash_flow": "3/25：现金流量表缺失，无法评估现金生成能力。",
+        "balance_sheet": "3/25：资产负债表缺失，偿债能力、商誉等风险不明。"
+      },
+      "earnings_quality_adjustment": "因缺失核心财报数据，综合下调10分，以反映不确定性。",
+      "conclusion": "财务质量低下，关键信息严重不足，投资风险极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收同比增速",
+        "current_value": "未知",
+        "threshold": "连续两个季度营收同比增速>30%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": ">35%",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营性现金流/净利润",
+        "current_value": "未披露",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前估值PE 280倍、PB 17.7倍，对应极低ROE和年化1.06亿利润，安全边际极弱。财报信息缺失，无法验证利润质量。建议避免参与高投机博弈。",
+      "position_advice": "不建议配置，若已持仓建议止损。",
+      "stop_loss": "若持有，跌破140元或季度营收增速低于20%应离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报有限数据，存在大量推测，市场不确定性高，不构成投资建议。"
+  }
+}

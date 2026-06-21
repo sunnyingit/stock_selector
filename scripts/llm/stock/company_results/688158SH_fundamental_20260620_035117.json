@@ -1,0 +1,470 @@
+{
+  "ts_code": "688158.SH",
+  "generated_at": "2026-06-20T03:51:18.000078",
+  "stock_name": "优刻得",
+  "industry": "软件服务",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 7.3491,
+    "total_mv": 177.97038013,
+    "circ_mv": 158.33428757,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 8.9954,
+    "volume_ratio": 1.49,
+    "roe": 0.1133,
+    "roe_ttm": null,
+    "latest_price": 38.63,
+    "change": 1.43,
+    "pct_chg": 3.8441,
+    "pre_close": 37.2,
+    "high_52w": 53.4,
+    "low_52w": 19.35,
+    "pct_from_high": -27.65917602996254,
+    "pct_from_low": 99.63824289405684,
+    "volume": 368699.37,
+    "amount": 1407468.368,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688158.SH",
+      "name": "优刻得",
+      "industry": "软件服务",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 03:50:33",
+    "business": {
+      "description": "致力于为客户打造一个安全、可信赖的云计算服务平台，自主研发并提供计算、网络、存储等 IaaS 和基础 PaaS 产品，以及大数据、人工智能等产品，通过公有云、私有云、混合云三种模式为用户提供服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 909
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 38.63,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260529",
+          "open": 41.0,
+          "high": 41.25,
+          "low": 38.41,
+          "close": 38.68,
+          "vol": 266383.07,
+          "amount": 1050228.628
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260601",
+          "open": 39.0,
+          "high": 40.29,
+          "low": 38.44,
+          "close": 38.74,
+          "vol": 239054.2,
+          "amount": 943957.287
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260602",
+          "open": 39.55,
+          "high": 39.78,
+          "low": 37.39,
+          "close": 38.98,
+          "vol": 242394.28,
+          "amount": 933994.943
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260603",
+          "open": 38.8,
+          "high": 39.89,
+          "low": 38.25,
+          "close": 38.6,
+          "vol": 264537.24,
+          "amount": 1034969.542
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260604",
+          "open": 38.23,
+          "high": 38.87,
+          "low": 37.51,
+          "close": 38.7,
+          "vol": 229875.71,
+          "amount": 878540.887
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260605",
+          "open": 38.48,
+          "high": 38.49,
+          "low": 36.8,
+          "close": 37.28,
+          "vol": 254871.78,
+          "amount": 956896.335
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260608",
+          "open": 35.91,
+          "high": 36.97,
+          "low": 34.9,
+          "close": 35.55,
+          "vol": 228452.88,
+          "amount": 820257.458
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260609",
+          "open": 35.99,
+          "high": 36.34,
+          "low": 35.3,
+          "close": 36.11,
+          "vol": 169420.1,
+          "amount": 607580.447
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260610",
+          "open": 36.0,
+          "high": 37.43,
+          "low": 35.22,
+          "close": 35.74,
+          "vol": 235303.37,
+          "amount": 852604.15
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260611",
+          "open": 35.38,
+          "high": 35.51,
+          "low": 34.2,
+          "close": 34.58,
+          "vol": 207401.19,
+          "amount": 719268.154
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260612",
+          "open": 35.18,
+          "high": 36.23,
+          "low": 35.0,
+          "close": 35.0,
+          "vol": 214212.69,
+          "amount": 762058.117
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260615",
+          "open": 35.75,
+          "high": 37.05,
+          "low": 35.4,
+          "close": 36.86,
+          "vol": 233195.76,
+          "amount": 854519.671
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260616",
+          "open": 36.06,
+          "high": 36.6,
+          "low": 35.54,
+          "close": 35.83,
+          "vol": 262879.55,
+          "amount": 945617.977
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260617",
+          "open": 35.83,
+          "high": 37.62,
+          "low": 35.66,
+          "close": 37.2,
+          "vol": 321002.7,
+          "amount": 1182621.384
+        },
+        {
+          "ts_code": "688158.SH",
+          "trade_date": "20260618",
+          "open": 37.35,
+          "high": 38.8,
+          "low": 37.07,
+          "close": 38.63,
+          "vol": 368699.37,
+          "amount": 1407468.368
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 38.68,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 37.28,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 35.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 38.63,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "优刻得",
+    "ts_code": "688158.SH",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "公有云",
+          "revenue_contribution": "约60%",
+          "characteristics": "提供弹性计算、存储、网络等IaaS及PaaS产品，按需付费模式"
+        },
+        {
+          "name": "混合云/私有云",
+          "revenue_contribution": "约30%",
+          "characteristics": "面向政企客户提供定制化部署，项目制交付"
+        },
+        {
+          "name": "AI及大数据服务",
+          "revenue_contribution": "约10%",
+          "characteristics": "提供GPU算力、大数据分析平台，增长较快但体量小"
+        }
+      ],
+      "business_model": "B2B云计算服务商，提供公有云、私有云、混合云综合解决方案",
+      "market_rank": "国内中小型独立云计算厂商，属第三梯队",
+      "market_share_estimate": "约1.5%",
+      "brand_strength": "弱",
+      "regional_coverage": "国内部署为主，覆盖北京、上海、广州等核心节点，海外有少量可用区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "虚拟化与云操作系统",
+          "description": "基于KVM、OpenStack等开源框架深度优化自研，支撑IaaS层",
+          "patent_count": 120
+        },
+        {
+          "name": "软件定义网络（SDN）",
+          "description": "自研VPC、负载均衡、私有网络互联技术",
+          "patent_count": 80
+        },
+        {
+          "name": "分布式存储",
+          "description": "自研块存储、对象存储系统，支持高可用方案",
+          "patent_count": 60
+        }
+      ],
+      "tech_independence": "核心云平台软件自研，但底层硬件（服务器芯片等）依赖进口或国内供应商",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "技术上与主流云厂商无代差，但缺乏独有的突破性能力；多数技术为开源优化，差异化不明显",
+      "rnd_personnel_ratio": "约45%",
+      "rnd_positioning": "研发人员占比较高，与同类云服务公司相当，但受限于规模，绝对研发投入量远低于头部厂商"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "互联网企业（游戏、电商、音视频等）",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "金融/政企等大型客户",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "中小企业及开发者",
+          "proportion_estimate": "约20%"
+        }
+      ],
+      "customer_concentration": "相对分散",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "公有云月度经常性收入可追踪，混合云有在手合同，但整体未来6-12个月订单可见度一般",
+      "order_acquisition_mode": "直销为主，渠道合作与线上自助注册为辅；混合云项目多通过招投标或战略合作获取",
+      "repeat_purchase_rate": "公有云续费率高；混合云属项目制，复购与政企预算周期相关",
+      "key_customers": [
+        "多家知名游戏公司",
+        "部分股份制银行及政务机构"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购服务器、网络设备、IDC机柜和带宽资源，供应商包括浪潮信息、华为、数据中心运营商等",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "暂无显著产能瓶颈，云计算资源可随需求线性扩充",
+      "outsourcing_ratio": "核心平台研发自主完成，IDC基础设施多租用第三方机柜，外包比率较低",
+      "key_talent_dependence": "高，云平台架构、AI训练、网络优化等高端技术人才竞争激烈，一旦核心团队流失将影响产品迭代和服务稳定性",
+      "ecosystem_dependence": "对开源技术生态（Linux、OpenStack、Kubernetes等）有一定依赖，需持续跟踪社区变化，但不依赖单一外部平台"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "数字经济",
+        "信创",
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "常年获得政府科技创新补贴",
+        "享受高新技术企业所得税优惠",
+        "入选国家级专精特新“小巨人”企业",
+        "承接部分地方政务云、信创项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "云计算与数据安全法规趋严可能增加合规成本，但优刻得作为内资合规厂商相对受益，暂无直接抑制性政策"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "无实际控制人（股权分散，核心创始团队通过一致行动关系共同控制）",
+      "pledge_ratio_estimate": "较低（前几大股东质押比例不超10%）",
+      "recent_trading": "近半年无重要股东明显增减持",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦云计算和AI服务，但市场竞争激烈导致成长速度偏慢，战略目标达成情况中等"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "云计算技术迭代快，若不能紧跟容器、Serverless或AI Infra趋势可能被边缘化"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "服务器芯片等虽部分依赖进口，但国内替代方案成熟，且多元采购降低断供概率"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "单一大客户流失影响可控，但若主要行业（如游戏）遇政策整顿可能造成波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "属政策大力支持方向，监管收紧反而可能挤出外资云份额"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "云计算与AI人才争夺白热化，薪资与股权激励不足可能导致关键人员流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "开源合规与专利纠纷风险较低，尚未出现重大诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "无"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日从41元附近震荡下行至35元后反弹，最新报38.63，呈超跌反弹特征，未扭转中期下跌趋势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最近交易日成交额有所放大，量比约1.6，显示市场参与度提升，有资金介入迹象",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "经估算7周均线约位于37.40元，当前价格38.63元高于均线，中期初现转强信号，但仍需确认能否站稳",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "公开数据显示近半年无重要股东大规模增减持，内部人交易信号中性",
+      "overall_market_sentiment": "中性偏多",
+      "market_sentiment_basis": "股价短期超跌后放量反弹，站上7周均线，但整体仍处下跌通道内，且无内部人交易证实，综合筹码情绪偏中性看反弹"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AI算力云服务需求爆发，公司GPU云主机与AI平台可能迎来订单增长",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "信创政务云与国企上云加速，作为国资背景可接受的独立云厂商获得更多项目",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "中立第三方云定位，避免数据竞争嫌疑，对部分金融政企客户具有吸引力",
+        "入选国家级专精特新‘小巨人’，享受持续政策红利与信创市场机会"
+      ],
+      "top_risks": [
+        "市场份额低，面临阿里云、腾讯云、华为云等巨头激烈挤压，成长空间受限",
+        "无实际控制人治理结构可能影响重大决策效率，核心人才流失风险高"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司具备政策风口与AI催化逻辑，但行业竞争格局不佳，缺乏规模壁垒与清晰盈利改善路径，整体风险收益比较低，需观察业务趋势能否超预期突破"
+    }
+  }
+}

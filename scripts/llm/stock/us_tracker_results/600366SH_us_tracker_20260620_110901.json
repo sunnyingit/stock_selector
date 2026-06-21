@@ -1,0 +1,114 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-20T11:09:01.062141",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "ai_analysis": {
+    "stock_code": "600366.SH",
+    "stock_name": "宁波韵升",
+    "industry": "矿物制品",
+    "sub_sector": "稀土永磁材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土永磁/磁性材料",
+      "us_search_scope": "美股稀土矿企、磁性材料企业及稀土行业ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "mapping_type": "上游供应商",
+        "mapping_strength": 7,
+        "relationship_detail": "MP Materials是美国稀土矿开采与加工龙头，其生产的稀土氧化物（如镨、钕）是钕铁硼永磁的核心原材料。稀土精矿价格和供应格局直接影响宁波韵升的原材料成本与产品定价，形成产业链上下游直接传导关系。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 4,
+        "relationship_detail": "REMX追踪全球稀土及战略金属产业链，包含矿商、加工商及下游应用企业，其走势反映国际资金对稀土行业的整体情绪，对宁波韵升的估值情绪有间接映射作用。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "recent_3d_change_pct": -0.82,
+        "recent_3d_volatility": "先跌后涨再跌，振幅约2.5%，整体震荡偏弱",
+        "underlying_driver": "市场对美国稀土材料需求增速放缓及中美稀土供应链政策不确定性的担忧，同时稀土现货价格维持低位。",
+        "transmission_path": "稀土矿价格疲软→钕铁硼原材料（镨钕）成本下行→宁波韵升短期原材料成本压力减轻，但折射下游需求预期转弱→综合对A股影响为中性偏负，盈利预期可能承压。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "成本端降价利好有限，需求端担忧抵消利好，整体对盈利预期影响中性。"
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "持续小幅下滑，波动率低，卖压温和",
+        "underlying_driver": "全球稀土板块资金流出，新能源材料主题降温，投资者转向防御型资产。",
+        "transmission_path": "稀土行业ETF走弱→全球稀土板块估值中枢下移→通过情绪传导影响A股稀土永磁板块的估值溢价，宁波韵升作为板块龙头可能受到轻微拖累。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "情绪映射强度较弱，更多影响短期资金博弈，不会改变中期基本面逻辑。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.2,
+      "confidence": "中",
+      "key_driver_us": "MP Materials",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "公司2026年一季度营收同比增长14.98%，净利润同比增长117%，显示新能源及风电领域订单饱满，盈利能力提升；但行业仍受稀土价格周期影响，无法完全独立于上游波动。",
+      "offsetting_factor": "国内稀土永磁需求以内需和国产新能源车为主，政策支持力度大，具备一定独立于美股波动的能力；且公司出口占比相对可控，受中美关系直接影响有限。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials季度财报发布及稀土产量指引更新",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若指引上调，反映全球稀土需求强劲，将提振宁波韵升长期需求预期；若指引下调，则可能引发对下游订单的担忧，影响为中等。",
+        "action_signal": "关注MP财报后稀土价格及A股稀土板块反应，若正向确认可视为加仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "镨钕金属价格若连续两周累计跌幅超过8%，将直接压缩宁波韵升产品毛利，且可能预示新能源车产量不及预期。",
+        "trigger_level": "镨钕金属价格跌破55万元/吨（现价假设60万元）",
+        "suggested_action": "跌破触发价位后减仓至半仓以下，并观察下游订单数据是否同步恶化。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "MP Materials及REMX ETF若连续3日累计跌幅超过5%，可能引发市场对稀土永磁板块的系统性抛售，冲击A股情绪。",
+        "trigger_level": "MP股价跌破22美元（现价~24.3）",
+        "suggested_action": "若MP破位且A股宁波韵升同步跌破关键技术支撑，应暂时清仓等待情绪企稳。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股稀土上游标的走势偏弱，情绪上对宁波韵升略施压力，但公司一季度业绩高增长提供了基本面缓冲。当前美股情绪影响程度为中性偏负，A股自身逻辑可部分对冲，因此不宜激进操作，等待更好的介入时机。",
+      "entry_signal": "MP Materials企稳回升并重返10日均线，或国内稀土价格出现拐点信号（如连续两日上涨），同时宁波韵升股价回踩年线且放量上攻。",
+      "exit_signal": "MP周线级别破位下跌，或宁波韵升跌破前期整理平台下沿（关键支撑18元），止损离场。",
+      "key_watch_level": "宁波韵升股价20日均线（约19.5元）及MP Materials 24美元支撑位"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股稀土相关标的短期走弱，情绪面存在负面传导风险，但A股公司自身业绩强劲，下行空间有限。当前多空力量胶着，不宜追高，可等待美股情绪回暖或稀土价格企稳后介入。",
+      "position_advice": "轻仓持有（不超过总仓位20%），等待加仓信号",
+      "stop_loss_signal": "若股价跌破18元（前期箱体下沿）或MP单日跌幅超4%且A股跟随下破5日均线，应止损减半。",
+      "take_profit_signal": "若股价放量突破22元（前期高点）且美股稀土ETF同步反弹，可分批止盈或上移止损至成本。"
+    }
+  }
+}

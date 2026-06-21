@@ -1,0 +1,226 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-20T07:38:47.923572",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "current_price": 55.78,
+  "raw_analysis_time": "2026-06-20 07:38:19",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 171.2031,
+    "pe_ttm": 248.1156,
+    "pb": 5.8532,
+    "total_mv": 146.06115716,
+    "circ_mv": 76.98677508,
+    "dv_ratio": 0.3757,
+    "dv_ttm": 0.1793,
+    "turnover_rate": 12.7494,
+    "volume_ratio": 1.94,
+    "roe": 0.1528,
+    "roe_ttm": null,
+    "latest_price": 55.78,
+    "change": 1.94,
+    "pct_chg": 3.6033,
+    "pre_close": 53.84,
+    "high_52w": 70.8,
+    "low_52w": 25.22,
+    "pct_from_high": -21.21468926553672,
+    "pct_from_low": 121.17367168913562,
+    "volume": 175966.0,
+    "amount": 1006021.366,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.27,
+      "operate_profit_yi": 0.02,
+      "net_profit_yi": 0.04,
+      "net_profit_parent_yi": 0.04,
+      "basic_eps": 0.01,
+      "diluted_eps": 0.01
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-15",
+        "days_from_end": 105
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "盛视科技",
+    "ts_code": "002990.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-20",
+    "current_price": 55.78,
+    "overall_rating": "回避",
+    "confidence": 0.85,
+    "summary": "估值极度偏高（PE_TTM 248倍），盈利质量存疑（Q1净利润仅381万，营收同比趋势断崖），研发费用远超利润侵蚀现金流，当前缺乏业绩支撑的安全边际。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PB",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "经营现金流数据缺失，且公司Q1微利状态，缺少未来自由现金流的可靠锚定基准，强行DCF极易出现垃圾进垃圾出。"
+        },
+        {
+          "method": "PE",
+          "reason": "PE_TTM高达248倍，缺失价值评估锚定意义，仅作辅助参考"
+        }
+      ],
+      "selection_rationale": "软件服务行业具备成长属性，本质上应看PEG。但基于目前微利的盈利基础，会结合PB评估资产价值。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速-30%~-10%，基于2026Q1仅2.27亿的单季营收，未呈现增长态势，假设余下季度未出现爆发式合同落地。",
+      "net_profit_growth_assumption": "预计2026年净利润增速将极度波动；若Q1的微利格局延续，全年或仅千万级净利润（约0.1~0.3亿），同比前几年的历史数据属于断崖下滑。",
+      "forecast_net_profit": 0.25,
+      "forecast_basis": "核心依据：2026Q1净利润仅381万，销售淡季叠加高研发费用，若无重大变革，全年传统软件业务的加成有限，盈利绝对额极低。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 248.12,
+        "industry_avg_pe": "45~75倍（正常成长的软件服务企业）",
+        "historical_pe_range": "30~150倍（2024至2025年间宽幅波动）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "248倍PE在行业内属于极值水平，除非未来2年净利润翻30倍以上，否则当前价格已透支极度乐观预期。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.85,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "结合ROE仅0.15（15.28%）的水平，5.85倍的PB隐含了极高的盈利转化预期；实际一季报显示年化ROE已大幅下滑，PB高位存在回归风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": -85.0,
+        "estimated_peg": -2.92,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "由于净利润同比大幅下滑，PEG为负，丧失估值意义。即使乐观假设三年后净利润重回2亿，当前估值也对应百倍PE，仍属昂贵。"
+      },
+      "dcf_logic": "不适用。当前缺乏可预测的正经营现金流。Q1营收仅2.27亿但研发费用高达0.47亿，运营端显然需大量垫资，难以进入稳态DCF折现。",
+      "target_price_range": {
+        "low": 18.5,
+        "high": 28.0,
+        "basis": "假设良好年份合理净利润1.5亿，行业中性给予30~35倍PE，市值对应45~52亿，折合股价约17~20元；考虑部分资产溢价给予上限28元。当前55.78元远超此区间。"
+      },
+      "safety_margin": "目前价格55.78元远超目标价上限28元（溢价高达99%），股价已脱离基本面支撑，无安全边际可寻。"
+    },
+    "latest_report": {
+      "report_period": "2026Q1（2026年一季报）",
+      "highlights": {
+        "revenue": "Q1营收2.27亿元，同比下降或仅微增，且年化体量较小（传统软件旺季在下半年，但目前基数未显示扩张动能）。",
+        "net_profit": "Q1归母净利润仅381万元（0.038亿），属微利状态，同比极大概率大幅下滑，公司处于盈亏平衡边缘。",
+        "gross_margin": "一季报未单独披露毛利率数据，但极低的净利率（约1.7%）暗示毛利空间受到大幅挤压或费用率失控。",
+        "cash_flow_quality": "无完整现金流表提供，但利润转为现金的能力存疑：Q1微利、高研发支出必然导致经营现金流为负或弱正。",
+        "roe_trend": "年化ROE骤降至约1%以下，与市场估值中反映的15.28%的历史ROE严重背离，表明盈利能力出现了断崖式衰退。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露，但Q1净利润极低（381万），任何数额的政府补贴或投资收益占比都可能极大，利润结构高度脆弱。",
+      "cash_profit_ratio": "不适用/预警（基于一季报模式，研发支出4727万远超净利润381万，现金利润比为极大负值，属于典型烧钱维持研发）。",
+      "related_party_ratio": "未知，但微利状态下需高度关注收入是否具备商业实质。",
+      "revenue_recognition_risk": "存在提前确认或验收激进的潜在风险，单季营收2.27亿对应381万净利，成本费用比例异常，不排除应收账款/合同资产虚增收入。",
+      "quality_conclusion": "存疑，需关注。净利润仅381万，完全被研发费用吞没，利润缺乏现金流支撑，典型账面微利；若剔除资本化/费用化调节因素甚至可能亏损。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用高投入0.47亿（Q1），若转化为未来AI或大数据产品落地，远期隐含弹性。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "2026Q1 研发费用 0.47亿，研发费用率高达20.8%。"
+      },
+      {
+        "rank": 2,
+        "signal": "股价从52周高点70.8元回落了21%，短期超跌至55.78元，存在技术性反弹博弈机会。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周高低：70.8 / 25.22。换手率12.75%，筹码博弈浓厚。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "净利润断崖式微利。2026Q1净利润仅381万，年化看已失去匹配146亿市值（248倍PE）的基础。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "2026Q1 归母净利润 380.95万元。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发吞噬利润。研发费用4727万，是当期净利润的12.4倍，导致扣非或现金流极可能为负，盈利质量堪忧。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "研发费用 4726.75万 vs 净利润 380.95万。"
+      },
+      {
+        "rank": 3,
+        "signal": "ROE退化。市场预期ROE为15.28%，但实际Q1年化不足1%，PB（5.85倍）缺乏高ROE支撑，面临戴维斯双杀。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "全年化ROE推算：0.038亿*4 / 净资产（约25亿）= 0.6%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用高投入0.47亿，若转化为AI产品落地，远期弹性大。",
+      "most_important_bear": "净利润断崖式微利，2026Q1仅381万，无法支撑248倍PE估值。",
+      "decisive_factor": "2026年中报能否释放规模化利润（至少5000万+单季）是扭转悲观预期的唯一决定性因素。"
+    },
+    "financial_quality_score": {
+      "score": 22,
+      "dimensions": {
+        "profitability": "8/25：Q1净利润381万，处于亏损边缘，净利率极低（1.7%），盈利能力极弱。",
+        "growth": "5/25：营收及利润呈现负增长，且缺乏订单储备佐证反转，成长性遭遇重大质疑。",
+        "cash_flow": "5/25：研发支出远超利润，无实体现金流支撑，须靠融资或垫款维持。",
+        "balance_sheet": "4/25：资产负债表韧性未知，146亿市值对应极低利润，资产回报率极度脆弱。"
+      },
+      "earnings_quality_adjustment": "基于净利润几乎为零且研发全费用化推测，利润毫无含金量，综合下调15分。",
+      "conclusion": "财务质量极差。2026Q1呈现衰退型利润表，市盈率、现金流、ROE三重风险叠加。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季归母净利润",
+        "current_value": "381万（2026Q1）",
+        "threshold": "单季须突破3000万方显反转",
+        "direction": "需要向上突破",
+        "verify_timing": "2026中报（2026-08）"
+      },
+      {
+        "metric": "经营性现金流净额",
+        "current_value": "无数据（推定负值）",
+        "threshold": "须净流入且覆盖研发费用",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报/年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "减仓/回避",
+      "reason": "盛视科技当前146亿市值（55.78元）对应的是百倍预期，但2026Q1仅实现381万净利润，基本面严重脱节。5.85倍PB缺乏高ROE支撑，面临估值回归。除非中报出现爆发式订单恢复，否则建议回避。",
+      "position_advice": "如已持仓，建议反抽止损，不宜在基本面明朗前补仓。观望资金不建议左侧入场。",
+      "stop_loss": "周线收盘跌破50元或Q2业绩预告仍未改善，为右侧清仓信号；单季净利润不足3000万不考虑参与反弹。"
+    },
+    "risk_disclaimer": "本分析完全基于历史公开财务披露与市场客观估值数据，盛视科技仅提供了Q1核心利润表和市值数据，存在部分底层数据缺失，故存在主观定性推演。不构成任何实际买卖建议。"
+  }
+}

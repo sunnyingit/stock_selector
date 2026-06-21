@@ -1,0 +1,114 @@
+{
+  "ts_code": "002171.SZ",
+  "generated_at": "2026-06-20T00:18:59.274360",
+  "stock_name": "楚江新材",
+  "industry": "铜",
+  "ai_analysis": {
+    "stock_code": "002171.SZ",
+    "stock_name": "楚江新材",
+    "industry": "铜",
+    "sub_sector": "铜加工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "铜加工（铜板带、铜棒线、铜导体材料）",
+      "us_search_scope": "美股铜矿开采龙头、铜加工制造商、铜相关行业ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "FCX",
+        "us_name": "Freeport-McMoRan Inc.",
+        "mapping_type": "核心供应商",
+        "mapping_strength": 7,
+        "relationship_detail": "FCX是全球最大铜矿生产商之一，其铜精矿产量直接影响全球铜原料供给与价格；楚江新材作为铜加工企业，原材料成本与铜价高度相关，FCX股价反映铜价预期，进而传导至楚江新材的原材料采购成本与产品定价",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MLI",
+        "us_name": "Mueller Industries, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "MLI为北美铜、黄铜及铝合金加工制品的龙头制造商，产品涵盖铜管、铜棒及铜材，与楚江新材同属铜加工细分领域，其盈利变化反映全球铜加工行业需求景气度及加工费趋势，两地估值与市场情绪存在联动",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "FCX",
+        "us_name": "Freeport-McMoRan",
+        "recent_3d_change_pct": -0.85,
+        "recent_3d_volatility": "先跌后涨再回落，日内波幅扩大",
+        "underlying_driver": "美元指数小幅走强施压铜价，叠加市场对全球制造业PMI边际走弱的担忧，但新能源需求长期预期仍提供支撑",
+        "transmission_path": "铜矿价格预期→LME铜价→国内铜现货升贴水→楚江新材原材料成本及库存价值波动；铜加工费（TC/RC）同步受矿端供给影响，进而影响加工利润",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "铜价短期走弱将压低楚江新材产品售价预期，且前期高价库存面临减值风险，但由于加工费相对刚性，实际冲击有限"
+      },
+      {
+        "us_code": "MLI",
+        "us_name": "Mueller Industries",
+        "recent_3d_change_pct": 0.47,
+        "recent_3d_volatility": "窄幅震荡后小幅收涨",
+        "underlying_driver": "MLI公布强劲季度订单数据，建筑用铜管需求超出预期，抵消部分铜价下跌影响",
+        "transmission_path": "铜加工龙头企业盈利预喜→反映全球铜材需求韧性→提升市场对铜加工板块的风险偏好→对楚江新材估值情绪产生正向映射",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "MLI的积极信号对全球铜加工行业情绪有温和提振，但楚江新材以内需为主，海外需求映射有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "FCX",
+      "a_share_own_strength": "weak",
+      "a_share_own_strength_reason": "楚江新材处于铜加工产业链中游，产品同质化程度高，加工费竞争激烈，自身业绩高度依赖铜价走势及下游景气度，缺乏独立定价权，最新季报净利润仅1.4亿元，净利率极低，显示抗周期波动能力不足",
+      "offsetting_factor": "国内铜加工行业受内资主导、国内政策与价格体系影响较大，美联储政策传导路径长；但铜价全球化定价，独立性有限"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "FCX",
+        "event": "LME铜价跌破关键支撑位9500美元/吨",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若铜价加速下行，楚江新材股价可能跟随下探5%-8%",
+        "action_signal": "关注LME铜价及国内SHFE铜价日内走势，若有效跌破则触发减仓"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球铜矿供给恢复超预期或新能源消费不及预期，导致铜价持续下跌，压缩加工企业库存价值与加工利润",
+        "trigger_level": "LME铜价跌破9300美元/吨，或楚江新材股价跌破近期低点支撑",
+        "suggested_action": "若LME铜价连续三日收于9300下方，建议减仓至低配并等待企稳"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内铜加工行业产能集中投放，产品加工费持续走低，可能导致利润进一步收窄",
+        "trigger_level": "公司单季净利率降至0.5%以下",
+        "suggested_action": "定期跟踪加工费指数，若加工费单季跌幅超5%，注意控制仓位"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "FCX驱动铜价短期偏弱，但MLI需求信号略积极，多空交织下美股情绪对该A股指向不明确；楚江新材自身盈利能力薄弱，缺乏独立行情催化，当前铜加工行业难有超额收益，适宜等待更明确的方向性信号",
+      "entry_signal": "LME铜价站稳9800美元/吨且A股铜加工板块集体放量；或公司单季净利环比增长超50%",
+      "exit_signal": "LME铜价跌破9300美元/吨或股价跌破7.5元关键支撑",
+      "key_watch_level": "LME铜价9500美元/吨；楚江新材股价8.0元附近平台"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股铜相关标的涨跌互现，总体情绪中性，映射影响有限；公司自身基本面薄弱，缺乏逆市催化剂，当前风险收益比不理想",
+      "position_advice": "维持低配或空仓等待，总体仓位占比不超过10%",
+      "stop_loss_signal": "股价跌破7.5元或LME铜价跌破9300美元/吨",
+      "take_profit_signal": "短期暂无明确止盈目标，需等待铜价重新确立升势或公司超预期业绩"
+    }
+  }
+}

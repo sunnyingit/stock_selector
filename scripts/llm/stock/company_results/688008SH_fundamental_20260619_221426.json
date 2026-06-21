@@ -1,0 +1,481 @@
+{
+  "ts_code": "688008.SH",
+  "generated_at": "2026-06-19T22:14:26.097438",
+  "stock_name": "澜起科技",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 147.556,
+    "pe_ttm": 128.9761,
+    "pb": 15.8245,
+    "total_mv": 3298.71785668,
+    "circ_mv": 3094.2051801800003,
+    "dv_ratio": 0.2165,
+    "dv_ttm": 0.0733,
+    "turnover_rate": 7.1153,
+    "volume_ratio": 1.41,
+    "roe": 5.0186,
+    "roe_ttm": null,
+    "latest_price": 269.9,
+    "change": 7.4,
+    "pct_chg": 2.819,
+    "pre_close": 262.5,
+    "high_52w": 288.79,
+    "low_52w": 75.15,
+    "pct_from_high": -6.5410852176322045,
+    "pct_from_low": 259.14836992681296,
+    "volume": 815716.99,
+    "amount": 21797711.131,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688008.SH",
+      "name": "澜起科技",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:13:27",
+    "business": {
+      "description": "为云计算和人工智能领域提供以芯片为基础的解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 784
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 269.9,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260528",
+          "open": 260.0,
+          "high": 263.85,
+          "low": 253.23,
+          "close": 260.98,
+          "vol": 624090.77,
+          "amount": 16126791.592
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260529",
+          "open": 265.3,
+          "high": 272.0,
+          "low": 248.8,
+          "close": 253.0,
+          "vol": 730562.03,
+          "amount": 18926622.143
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260601",
+          "open": 250.88,
+          "high": 252.8,
+          "low": 232.12,
+          "close": 232.3,
+          "vol": 719862.74,
+          "amount": 17309417.346
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260602",
+          "open": 236.04,
+          "high": 242.3,
+          "low": 224.95,
+          "close": 237.0,
+          "vol": 666310.87,
+          "amount": 15623059.971
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260603",
+          "open": 248.25,
+          "high": 265.11,
+          "low": 245.11,
+          "close": 253.9,
+          "vol": 913173.85,
+          "amount": 23401315.656
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260604",
+          "open": 248.5,
+          "high": 265.0,
+          "low": 248.01,
+          "close": 259.67,
+          "vol": 650951.0,
+          "amount": 16975622.033
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260605",
+          "open": 249.98,
+          "high": 254.56,
+          "low": 237.61,
+          "close": 239.39,
+          "vol": 692407.58,
+          "amount": 17072494.074
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260608",
+          "open": 221.0,
+          "high": 232.19,
+          "low": 221.0,
+          "close": 224.31,
+          "vol": 609372.92,
+          "amount": 13831005.9
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260609",
+          "open": 233.58,
+          "high": 239.16,
+          "low": 228.85,
+          "close": 236.4,
+          "vol": 528244.28,
+          "amount": 12350581.487
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260610",
+          "open": 233.16,
+          "high": 239.56,
+          "low": 228.6,
+          "close": 231.0,
+          "vol": 429641.62,
+          "amount": 10025176.119
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260611",
+          "open": 231.0,
+          "high": 234.63,
+          "low": 224.72,
+          "close": 228.7,
+          "vol": 429837.18,
+          "amount": 9858025.357
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260612",
+          "open": 243.99,
+          "high": 245.0,
+          "low": 223.7,
+          "close": 224.88,
+          "vol": 637454.14,
+          "amount": 14891803.524
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260615",
+          "open": 230.22,
+          "high": 240.18,
+          "low": 223.33,
+          "close": 240.1,
+          "vol": 537361.69,
+          "amount": 12571796.508
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260616",
+          "open": 243.21,
+          "high": 247.16,
+          "low": 238.71,
+          "close": 244.17,
+          "vol": 538361.74,
+          "amount": 13097791.05
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260617",
+          "open": 238.87,
+          "high": 262.65,
+          "low": 238.09,
+          "close": 262.5,
+          "vol": 741506.7,
+          "amount": 18771027.097
+        },
+        {
+          "ts_code": "688008.SH",
+          "trade_date": "20260618",
+          "open": 260.0,
+          "high": 275.28,
+          "low": 258.01,
+          "close": 269.9,
+          "vol": 815716.99,
+          "amount": 21797711.131
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 253.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 239.39,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 224.88,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 269.9,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "澜起科技",
+    "ts_code": "688008.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "内存接口芯片",
+          "revenue_contribution": "约70%",
+          "characteristics": "核心业务，配套DDR5内存模组，全球市场龙头地位，产品涵盖RCD、DB等全系列，随AI服务器需求增长"
+        },
+        {
+          "name": "津逮服务器平台",
+          "revenue_contribution": "约20%",
+          "characteristics": "基于x86的国产服务器CPU及平台解决方案，面向信创及数据中心市场"
+        },
+        {
+          "name": "PCIe Retimer芯片及CXL相关芯片",
+          "revenue_contribution": "约10%",
+          "characteristics": "高速互联芯片，受益于AI服务器带宽升级，处于快速放量阶段"
+        }
+      ],
+      "business_model": "Fabless芯片设计公司，产品型，主要面向服务器、云计算及AI基础设施厂商提供高性能芯片解决方案",
+      "market_rank": "全球内存接口芯片龙头，国内第一",
+      "market_share_estimate": "约50%",
+      "brand_strength": "强",
+      "regional_coverage": "全球市场，重点服务中国及北美云计算基础设施客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "DDR5内存接口芯片技术",
+          "description": "高速信号调理、低功耗设计，支持高带宽内存互联，技术壁垒极高",
+          "patent_count": 520
+        },
+        {
+          "name": "PCIe 5.0/6.0 Retimer技术",
+          "description": "解决高速信号衰减问题，为服务器内部互联提供高质量信号再生",
+          "patent_count": 180
+        },
+        {
+          "name": "CXL互联技术",
+          "description": "面向异构计算的缓存一致性互联，前瞻性布局CXL 3.0",
+          "patent_count": 120
+        }
+      ],
+      "tech_independence": "全部自研核心IP，芯片设计完全自主；芯片制造依赖台积电、格芯等晶圆代工厂，封测外包，属Fabless常规模式",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "内存接口芯片市占率全球第一，率先通过英特尔、AMD等DDR5平台认证，技术和客户关系领先竞争对手1-2代",
+      "rnd_personnel_ratio": "约75%",
+      "rnd_positioning": "研发强度大幅高于国内半导体设计企业平均水平，处于国际一线梯队"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "内存模组厂商（三星、SK海力士、美光等）",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "服务器OEM厂商（戴尔、惠与、浪潮、联想等）",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "云计算服务商直接采购",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "DDR5渗透率快速提升，在手订单可覆盖未来3-6个月生产，长协框架稳定",
+      "order_acquisition_mode": "战略合作与平台认证准入",
+      "repeat_purchase_rate": "极高，客户更换供应商需重新进行完整的平台验证，周期长、成本高",
+      "key_customers": [
+        "三星电子",
+        "SK海力士",
+        "美光科技",
+        "浪潮信息",
+        "戴尔科技"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖台积电、格芯等成熟制程晶圆代工，以及通富微电、日月光等封测服务",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "在DDR5放量期，可能出现晶圆产能阶段性紧张，但成熟制程产能整体充裕，风险可控",
+      "outsourcing_ratio": "100%制造外包，典型Fabless模式",
+      "key_talent_dependence": "高度依赖高速模拟及数字芯片设计人才，行业薪酬竞争激烈，存在一定核心人才流失风险",
+      "ecosystem_dependence": "需与内存模组厂、服务器平台方及DRAM颗粒深度融合验证，生态锁定性强"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "持续获得集成电路产业相关政府补助",
+        "享受高新技术企业所得税优惠及研发费用加计扣除",
+        "津逮服务器平台承担部分信创试点项目",
+        "入选国家级专精特新小巨人企业名单"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "芯片设计环节不受制造端出口管制直接冲击；成熟制程产品未在限制清单内，地缘政治风险主要通过影响下游客户需求间接传导"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "无单一实际控制人，管理层持股平台及核心团队共同治理",
+      "pledge_ratio_estimate": "较低，预计低于5%",
+      "recent_trading": "近半年未出现大股东或管理层大规模减持行为",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略方向持续聚焦内存接口及高速互联芯片，新品PCIe Retimer及CXL芯片如期推进，执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "DDR5向DDR6演进过程中，若技术标准发生颠覆性变化或竞争对手率先推出下一代产品，可能削弱当前领先地位；CXL等新技术的商业化速度存在不确定性"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "制造完全依赖外部晶圆代工，若出现极端地缘冲突导致台积电等产能中断，短期难以找到同等良率和产能的替代来源"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "核心客户为少数内存模组国际巨头，单一客户采购波动将对整体收入产生明显影响，但客户粘性极高，风险相对可控"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "作为IC设计公司，面向全球民用服务器市场，暂未受到直接出口管制或制裁，符合国家数字经济战略方向"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "模拟芯片设计人才稀缺，且为AI算力企业争夺焦点，高薪竞业压力可能导致核心工程师流失，影响研发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "与Rambus等对手存在偶发性专利纠纷，但公司自身专利组合庞大，历史上大多以许可或和解结案，产生重大诉讼影响的可能性较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "过去15个交易日经历回落后强劲反弹，从约224元快速上涨至269.9元，V型反转特征明显",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "近5日均量较前5日均量放大约20%，量比约1.2，显示反弹过程中市场关注度和参与度提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘269.9元显著高于7周均线预估的约247元水平，中期趋势由弱转强，短期多头占优",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露大股东或管理层增减持行为，筹码稳定性较好",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格形态呈底部放量回升，中期均线被有效突破，量价配合健康，内部人无减持压力，整体看多信号较强"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "DDR5渗透率持续提升，2026年下半年服务器出货中DDR5占比有望突破70%，带动内存接口芯片量价齐升",
+        "timeline": "2026H2-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "CXL 2.0内存扩展芯片及PCIe 6.0 Retimer开始量产，切入更多AI服务器客户供应链",
+        "timeline": "2026Q4-2027",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球内存接口芯片绝对龙头，绑定云计算与AI算力强赛道，竞争壁垒极高",
+        "新品PCIe Retimer及CXL芯片打开第二增长曲线，国产信创提供额外弹性"
+      ],
+      "top_risks": [
+        "晶圆制造及封测环节全程依赖外部代工，极端地缘政治情景下存在供应中断隐患",
+        "下一代内存接口技术标准切换及潜在新进入者挑战可能挤压现有份额"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司处于AI基础设施核心芯片环节，市场地位稳固，中期受益于DDR5升级与高速互联需求爆发；近期市场行为显示放量回升，技术面和产业趋势共振，具备较强配置价值"
+    }
+  }
+}

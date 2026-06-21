@@ -1,0 +1,515 @@
+{
+  "ts_code": "600875.SH",
+  "generated_at": "2026-06-19T22:17:19.095375",
+  "stock_name": "东方电气",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 29.3906,
+    "pe_ttm": 26.4147,
+    "pb": 2.4018,
+    "total_mv": 1126.04211368,
+    "circ_mv": 736.95216496,
+    "dv_ratio": 1.2377,
+    "dv_ttm": 1.2377,
+    "turnover_rate": 4.0526,
+    "volume_ratio": 1.47,
+    "roe": 3.4423,
+    "roe_ttm": null,
+    "latest_price": 32.56,
+    "change": 0.85,
+    "pct_chg": 2.6805,
+    "pre_close": 31.71,
+    "high_52w": 45.38,
+    "low_52w": 15.74,
+    "pct_from_high": -28.250330542089024,
+    "pct_from_low": 106.86149936467599,
+    "volume": 917241.69,
+    "amount": 3021473.614,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600875.SH",
+      "name": "东方电气",
+      "industry": "电气设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:16:22",
+    "business": {
+      "description": "火力发电设备、水力发电设备、风力发电设备、核能发电设备、燃气发电设备等的研发、制造、销售、服务,以及电站设计、电站设备成套技术开发、成套设计销售及服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 18753
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 32.56,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260528",
+          "open": 36.0,
+          "high": 37.25,
+          "low": 35.34,
+          "close": 36.92,
+          "vol": 641059.37,
+          "amount": 2330183.295
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260529",
+          "open": 36.86,
+          "high": 36.86,
+          "low": 35.0,
+          "close": 35.23,
+          "vol": 593522.34,
+          "amount": 2118268.16
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260601",
+          "open": 35.08,
+          "high": 36.33,
+          "low": 34.36,
+          "close": 35.3,
+          "vol": 511328.41,
+          "amount": 1812305.852
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260602",
+          "open": 35.07,
+          "high": 35.09,
+          "low": 32.02,
+          "close": 33.07,
+          "vol": 961847.11,
+          "amount": 3180897.036
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260603",
+          "open": 32.72,
+          "high": 33.97,
+          "low": 32.55,
+          "close": 33.41,
+          "vol": 643251.29,
+          "amount": 2149149.327
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260604",
+          "open": 33.0,
+          "high": 34.28,
+          "low": 32.8,
+          "close": 33.83,
+          "vol": 626725.3,
+          "amount": 2122339.346
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260605",
+          "open": 34.35,
+          "high": 34.52,
+          "low": 32.72,
+          "close": 32.88,
+          "vol": 568040.95,
+          "amount": 1904025.145
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260608",
+          "open": 31.66,
+          "high": 32.4,
+          "low": 30.58,
+          "close": 31.03,
+          "vol": 748614.17,
+          "amount": 2354216.939
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260609",
+          "open": 31.63,
+          "high": 31.86,
+          "low": 30.81,
+          "close": 31.8,
+          "vol": 511880.6,
+          "amount": 1604707.316
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260610",
+          "open": 31.48,
+          "high": 31.55,
+          "low": 29.89,
+          "close": 30.12,
+          "vol": 739060.25,
+          "amount": 2242239.572
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260611",
+          "open": 29.4,
+          "high": 30.0,
+          "low": 29.06,
+          "close": 29.49,
+          "vol": 652403.65,
+          "amount": 1918616.41
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260612",
+          "open": 30.0,
+          "high": 31.23,
+          "low": 30.0,
+          "close": 30.3,
+          "vol": 728228.38,
+          "amount": 2234334.52
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260615",
+          "open": 30.91,
+          "high": 31.3,
+          "low": 30.48,
+          "close": 31.25,
+          "vol": 587148.36,
+          "amount": 1815195.419
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260616",
+          "open": 31.26,
+          "high": 31.54,
+          "low": 30.75,
+          "close": 31.07,
+          "vol": 509017.29,
+          "amount": 1588705.242
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260617",
+          "open": 31.08,
+          "high": 32.44,
+          "low": 31.01,
+          "close": 31.71,
+          "vol": 652946.7,
+          "amount": 2072291.553
+        },
+        {
+          "ts_code": "600875.SH",
+          "trade_date": "20260618",
+          "open": 31.72,
+          "high": 33.99,
+          "low": 31.72,
+          "close": 32.56,
+          "vol": 917241.69,
+          "amount": 3021473.614
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 35.23,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 32.88,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 30.3,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 32.56,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "东方电气",
+    "ts_code": "600875.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "火电设备",
+          "revenue_contribution": "约35%",
+          "characteristics": "包括煤电、气电主机及辅机，国内火电设备龙头企业"
+        },
+        {
+          "name": "水电设备",
+          "revenue_contribution": "约20%",
+          "characteristics": "水轮发电机组，抽水蓄能机组，市场份额领先"
+        },
+        {
+          "name": "核电设备",
+          "revenue_contribution": "约15%",
+          "characteristics": "核岛主设备（压力容器、蒸汽发生器、稳压器等），具备第三代核电制造能力"
+        },
+        {
+          "name": "风电设备",
+          "revenue_contribution": "约10%",
+          "characteristics": "双馈、直驱风机，陆上及海上风电机组"
+        },
+        {
+          "name": "气电设备",
+          "revenue_contribution": "约8%",
+          "characteristics": "燃气轮机及联合循环机组，含自主研发与合作"
+        },
+        {
+          "name": "电站服务与工程总包",
+          "revenue_contribution": "约12%",
+          "characteristics": "电站改造、运维服务及海内外EPC项目"
+        }
+      ],
+      "business_model": "B2B/B2G，重资产装备制造+系统集成+工程服务，以项目制大型设备销售和工程总承包为主",
+      "market_rank": "国内发电设备综合龙头，火电、水电市场份额第一，核电设备第二，风电前八",
+      "market_share_estimate": "火电主机~30%，水电~35%，核电核岛主设备~25%，燃气轮机~15%",
+      "brand_strength": "强",
+      "regional_coverage": "国内市场覆盖全部省份，海外市场遍布东南亚、南亚、非洲、南美等50多个国家"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "600MW及以上超超临界火电技术",
+          "description": "高效洁净燃煤发电技术，参数世界领先",
+          "patent_count": 200
+        },
+        {
+          "name": "1000MW级水轮发电机组",
+          "description": "白鹤滩等百万千瓦机组，世界单机容量最大水电机组",
+          "patent_count": 150
+        },
+        {
+          "name": "CAP1400/华龙一号核电主设备",
+          "description": "第三代核电核岛关键设备自主制造",
+          "patent_count": 100
+        },
+        {
+          "name": "50MW级重型燃气轮机",
+          "description": "自主研制，打破国外垄断，热部件仍需突破",
+          "patent_count": 80
+        },
+        {
+          "name": "海上大功率风电机组",
+          "description": "8~16MW海上风电机组，部分自研",
+          "patent_count": 60
+        }
+      ],
+      "tech_independence": "绝大部分自研，但燃气轮机高温合金、部分控制系统芯片等仍依赖进口，部分风电轴承、主控PLC有进口依赖",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "水电全球第一梯队，火电超超临界全球领先，核电国产化率已达85%以上，重型燃机国内首家实现0-1突破但尚未大规模商用",
+      "rnd_personnel_ratio": "~20%",
+      "rnd_positioning": "研发投入强度约5%，位居发电装备行业前列，承担多项国家重大科技专项"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企（五大发电集团等）",
+          "proportion_estimate": "70%"
+        },
+        {
+          "type": "海外电力公司/EPC",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "地方能源集团及大型民企",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单饱满，预计覆盖未来18~24个月生产，水电、核电长周期订单可见度达3~5年",
+      "order_acquisition_mode": "招投标（国内大型电源项目必须公开招标）",
+      "repeat_purchase_rate": "电站设备单次采购为主，但服务及备品备件复购率高",
+      "key_customers": [
+        "中国华能集团",
+        "国家能源集团",
+        "中国大唐集团",
+        "中国电建",
+        "中核集团",
+        "巴基斯坦原子能委员会"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "大型锻件/铸件、特种钢材、发电机绝缘材料、电气控制元件、轴承、燃气轮机高温合金叶片等；核心锻件来自中国一重、二重等，部分进口；控制系统PLC、IGBT等高端元件进口比例较高",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "大型铸锻件产能紧张，燃气轮机热部件外购受限，核电主锻件国产替代尚在推进，存在一定交付瓶颈",
+      "outsourcing_ratio": "约30%~40%，部分部件如标准件、通用件外协，但核心部件自行加工",
+      "key_talent_dependence": "高级焊接、无损检测、系统集成工程师等依赖较强；燃机、核电等方向领军人才稀缺",
+      "ecosystem_dependence": "对国内外铸锻件供应链存在依赖，对西门子、GE等燃气轮机技术合作方有一定依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "双碳",
+        "新质生产力",
+        "设备更新",
+        "大型清洁能源基地建设"
+      ],
+      "policy_support_signals": [
+        "国家重点支持的火电、水电、核电、风电、燃机设备享受增值税即征即退或留抵退税",
+        "国家重大技术装备保险补偿、首台套保费补贴",
+        "承担国家重大科技专项（如重型燃机自主研制）、核电国家示范工程",
+        "旗下多家子公司获评国家级专精特新小巨人；集团获制造业单项冠军产品等资质"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "大型发电设备制造无特别负面监管，严控煤电项目虽长期有收缩预期，但当前大基地配套火电仍有窗口期，且公司向清洁能源转型占比较高"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国东方电气集团有限公司（国务院国资委）",
+      "pledge_ratio_estimate": "0%（央企基本无质押）",
+      "recent_trading": "近半年无大股东增减持披露，管理层持股极低",
+      "governance_violations": [
+        "近年无重大违规记录，上市公司治理较为规范"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦能源装备主业，六电并举战略清晰，向系统集成和电站服务延伸执行力强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "煤电长期需求下滑可能压制火电设备板块，但公司积极转向清洁能源；重型燃机自主化慢于预期可能错失市场"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端控制系统、燃机热部件、部分风电轴承仍依赖进口，地缘政治下存在备供风险，但国内替代加速"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "客户集中于大型能源央企，单一项目或客户延迟支付可能影响回款，但客户信用等级高"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "清洁能源政策强力支持，无重大监管负面"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高级技术人才面临民企、外资抢夺，但央企薪酬体系逐步改革，吸引力提升"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "少数专利纠纷，但不构成重大风险；燃机自主研制过程曾遭遇技术路线争议，已基本解决"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日从35.23元下跌至最低29.06元，最后三日快速反弹至32.56元，呈现下跌后超跌反弹",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期日均成交量约65万股，6月18日放量至91.7万股，量比估算约1.5~1.8，显示资金进场博弈反弹",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "近四周收盘价分别为35.23、32.88、30.30、32.56，7周均线约34.5元附近，目前股价仍低于均线，中期趋势偏空但乖离率收窄",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无重要股东增减持公开记录，内部人交易信号缺失",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "股价短期超跌后放量反弹，市场关注度提升，但中期均线压制未突破，筹码转移尚需确认，整体中性略偏谨慎"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "核电审批加速及新机组招标，公司有望获得大量核岛主设备订单",
+        "timeline": "2026年下半年-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "重型燃气轮机自主型号通过长周期验证并进入商业投运，打开增量市场",
+        "timeline": "2027-2028年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "大基地及调峰需求驱动抽水蓄能和火电灵活改造订单放量",
+        "timeline": "持续",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "发电设备平台型龙头，水电核电气电全覆盖，抗单一能源政策风险能力强",
+        "央企背景加持，融资便利、政策对接顺畅，订单获取能力突出"
+      ],
+      "top_risks": [
+        "燃机热部件及高端控制元件尚存进口依赖，地缘冲突下可能形成供应瓶颈",
+        "煤电长期需求下行带来火电设备估值压力，市场对传统能源装备资产偏好下降"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "手中有大量清洁能源长周期订单，技术储备支撑长期成长，非财务维度整体健康度较高，且超跌后估值吸引力提升"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "ts_code": "301638.SZ",
+  "generated_at": "2026-06-19T23:58:39.778056",
+  "stock_name": "南网数字",
+  "industry": "软件服务",
+  "current_price": 26.5,
+  "raw_analysis_time": "2026-06-19 23:57:41",
+  "valuation_metrics": {
+    "trade_date": "20260619",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": null,
+    "total_mv": null,
+    "circ_mv": null,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": null,
+    "volume_ratio": null,
+    "roe": 0.6905,
+    "roe_ttm": null,
+    "latest_price": 26.5,
+    "change": 1.18,
+    "pct_chg": 4.6603,
+    "pre_close": 25.32,
+    "high_52w": 35.59,
+    "low_52w": 17.5,
+    "pct_from_high": -25.540882270300653,
+    "pct_from_low": 51.42857142857142,
+    "volume": 262206.32,
+    "amount": 680765.42423,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 10.18,
+      "operate_profit_yi": 1.13,
+      "net_profit_yi": 0.76,
+      "net_profit_parent_yi": 0.77,
+      "basic_eps": 0.0243,
+      "diluted_eps": 0.0243
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 122
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "南网数字",
+    "ts_code": "301638.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-19",
+    "current_price": 26.5,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "成长科技企业，基于2026Q1数据年化预测PE约33倍与高增长预期匹配，但财务数据极度不完整，利润质量无法验证，安全边际有限。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "资产负债表数据缺失，且轻资产公司PB参考价值弱"
+        },
+        {
+          "method": "DCF",
+          "reason": "现金流数据缺失，无法构建可靠自由现金流模型"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "缺乏折旧摊销与债务数据，暂不适用"
+        }
+      ],
+      "selection_rationale": "软件服务行业属于成长科技，业绩波动大但增长预期强，PEG能较好匹配成长性估值，PE作为辅助观察；因数据缺失，PB和DCF暂不可用。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速40%，基于2026Q1已实现10.18亿（年化约40.7亿），且公司上市不久、研发投入占比6.25%驱动产品扩张。",
+      "net_profit_growth_assumption": "预计净利润增速50%，净利率有望从Q1的7.6%随规模效应提升至8%-9%，叠加营收高增。",
+      "forecast_net_profit": 2.5,
+      "forecast_basis": "2026Q1归母净利润0.77亿，假设季节性为全年25%（通常软件Q4集中验收），则全年约3.09亿；但谨慎考虑新上市企业波动，取下限约2.5亿，对应净利率约6.1%（40.7亿营收），低于Q1水平以留安全边际。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "35~50倍（软件服务高成长子行业）",
+        "historical_pe_range": "公司上市不足一年，历史区间参考有限，估计25~60倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "基于预测2026年净利润2.5亿，总股本约3.18亿股，对应EPS 0.786元，当前股价26.5元对应2026E PE约33.7倍，低于行业平均，但考虑到数据不完整，PE合理性需结合后续实际业绩验证。"
+      },
+      "pb_analysis": {
+        "current_pb": null,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "资产负债表数据缺失，无法计算每股净资产，PB估值暂无法使用。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 50.0,
+        "estimated_peg": 0.67,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "预估市盈率33.7倍除以预测净利润增长率50%得出PEG=0.67，低于1，显示成长性未被完全定价；但增速预测依赖假设，需后续季报验证。"
+      },
+      "dcf_logic": "不适用（现金流表缺失，无法估算自由现金流）。",
+      "target_price_range": {
+        "low": 31.5,
+        "high": 39.4,
+        "basis": "基于预测2026年净利润2.5亿，给予主导方法PEG=1对应50倍PE，则目标市值125亿，对应股价39.4元；下限给予40倍PE，对应市值100亿，股价31.5元。"
+      },
+      "safety_margin": "当前股价26.5元，低于目标区间下限31.5元约15.8%，具备一定安全边际，但鉴于盈利预测高度依赖假设，安全边际并不牢固。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收10.18亿元，已实现年化超40亿规模，显示业务规模迅速扩大。",
+        "net_profit": "归母净利润0.77亿元，净利率7.6%，对科技成长初期属正常水平。",
+        "gross_margin": "毛利率数据未披露（利润表无营业成本明细），无法评价。",
+        "cash_flow_quality": "现金流量表缺失，无法评估经营现金流与净利润匹配度。",
+        "roe_trend": "无历史ROE数据，无法判断趋势。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失，无法计算一次性损益占比。",
+      "cash_profit_ratio": "数据缺失，无法计算经营现金流/净利润比值。",
+      "related_party_ratio": "数据缺失，无法评估关联交易风险。",
+      "revenue_recognition_risk": "数据缺失（无应收账款、预收款等信息），无法判断收入确认激进程度。",
+      "quality_conclusion": "存疑，需关注（因财务数据严重不完整，利润质量无法验证）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1营收突破10亿，上市首年即展现规模化能力，有望维持高增长",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收10.18亿元，对应年化约40亿元"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用高达6363万元，占营收6.25%，为未来产品竞争力提供支撑",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用63,636,429.5元"
+      },
+      {
+        "rank": 3,
+        "signal": "当前估值PEG低于1，若增速兑现则存在估值修复空间",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "预测2026E PE 33.7倍，净利润增速50%，PEG 0.67"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "财务数据披露极不完整，资产负债表、现金流量表缺失，无法评估真实财务健康状况",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "仅提供2026Q1利润表，缺少关键三表"
+      },
+      {
+        "rank": 2,
+        "signal": "一季度净利润仅0.77亿元，EPS 0.0243元，绝对盈利规模较小，抗风险能力弱",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "归母净利润7,719万元，净利率7.6%"
+      },
+      {
+        "rank": 3,
+        "signal": "无历史可比数据，无法判断增长趋势的可持续性，存在较高的预测风险",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "无同期同比数据"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收突破10亿，上市首年即展现规模化能力，有望维持高增长",
+      "most_important_bear": "财务数据披露极不完整，资产负债表、现金流量表缺失，无法评估真实财务健康状况",
+      "decisive_factor": "下半年营收能否延续高增长并兑现盈利能力提升，将是决定估值修复的关键。"
+    },
+    "financial_quality_score": {
+      "score": 50,
+      "dimensions": {
+        "profitability": "15分（净利率7.6%中等偏低，但考虑成长初期可接受）",
+        "growth": "20分（一季度营收已显示高增长潜力，但无历史数据支撑，给予较高预设）",
+        "cash_flow": "5分（完全缺失，无法评估）",
+        "balance_sheet": "5分（缺失，无法评估负债及资产质量）"
+      },
+      "earnings_quality_adjustment": "因利润质量数据全部缺失，整体得分受限，反映高度不确定性。",
+      "conclusion": "财务质量因数据缺失而存在重大盲区，投资者需等待完整财报再做判断。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026年半年报营收",
+        "current_value": "10.18亿（Q1）",
+        "threshold": "25亿（半年报累计）",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "2026年半年报归母净利润",
+        "current_value": "0.77亿（Q1）",
+        "threshold": "1.8亿（半年报累计）",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "缺失",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报或年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前PEG测算显示低估，但所有关键财务指标均依赖假设，且资产负债表和现金流数据缺失，存在重大不确定性。建议等待2026年半年报（披露完整三表及同比数据）后再评估，若营收、净利润增速及现金流质量符合预期，可考虑建仓。",
+      "position_advice": "当前不建议立即建仓；若后续数据验证，可配置不超过总仓位10%，分2批建仓。",
+      "stop_loss": "若2026H1营收同比增速低于30%或经营现金流持续为负，建议止损离场。"
+    },
+    "risk_disclaimer": "本分析基于有限的2026年一季报数据，并包含大量假设，市场存在不确定性，不构成投资建议。投资者应结合后续完整财报及行业动态独立判断。"
+  }
+}

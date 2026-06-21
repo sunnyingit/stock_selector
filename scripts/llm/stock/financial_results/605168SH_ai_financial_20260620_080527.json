@@ -1,0 +1,247 @@
+{
+  "ts_code": "605168.SH",
+  "generated_at": "2026-06-20T08:05:27.093241",
+  "stock_name": "三人行",
+  "industry": "互联网",
+  "current_price": 54.16,
+  "raw_analysis_time": "2026-06-20 08:04:52",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 60.1141,
+    "pe_ttm": 89.5707,
+    "pb": 4.1754,
+    "total_mv": 114.17848719999999,
+    "circ_mv": 114.17848719999999,
+    "dv_ratio": 1.3294,
+    "dv_ttm": 1.3294,
+    "turnover_rate": 5.6483,
+    "volume_ratio": 1.56,
+    "roe": 0.403,
+    "roe_ttm": null,
+    "latest_price": 54.16,
+    "change": 3.83,
+    "pct_chg": 7.6098,
+    "pre_close": 50.33,
+    "high_52w": 65.0,
+    "low_52w": 26.6,
+    "pct_from_high": -16.67692307692308,
+    "pct_from_low": 103.60902255639095,
+    "volume": 119076.47,
+    "amount": 641199.758,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 10.62,
+      "operate_profit_yi": 0.1,
+      "net_profit_yi": 0.11,
+      "net_profit_parent_yi": 0.11,
+      "basic_eps": 0.05,
+      "diluted_eps": 0.05
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-18",
+        "days_from_end": 108
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-15",
+        "days_from_end": 46
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三人行",
+    "ts_code": "605168.SH",
+    "industry": "互联网/广告传媒",
+    "analysis_date": "2026-06-20",
+    "current_price": 54.16,
+    "overall_rating": "回避",
+    "confidence": 0.85,
+    "summary": "公司当前微利状态，PE(TTM)高达89.6倍已完全脱离基本面支撑。2026Q1营收同比基数未知但环比降速，净利润仅千万级别对应逾110亿市值，盈利质量无从谈起。在市场缺乏明显业绩拐点信号时，估值泡沫风险极高，建议回避。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "公司当前净利润极低且处于经营周期底部，未来现金流高度不确定，DCF折现率与终值假设不可靠"
+        },
+        {
+          "method": "PEG",
+          "reason": "当前盈利基数过低，无法计算可靠的PEG"
+        }
+      ],
+      "selection_rationale": "三人行为广告传媒服务商，属于轻资产但具周期波动特点的成长科技类公司。近四个季度盈利极其微弱，PE严重失真。以PB为锚审阅净资产支撑度，PE仅做辅助观察。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "基于2026Q1单季营收10.62亿元，假设2026全年营收增速为5%，即营收约45亿元（2025年报显示后续季度通常环比大幅放量，但需确认2025年基数）",
+      "net_profit_growth_assumption": "鉴于Q1仅实现归母净利润0.11亿元，假设全年业绩呈前低后高，依靠下半年回补，预计全年净利润1.5亿元，同比增速10%",
+      "forecast_net_profit": 1.5,
+      "forecast_basis": "一季报为传统淡季（2026Q1营收10.62亿，净利0.11亿），若营收保持小幅增长且费用率随规模摊薄，全年盈利有望修复至1.0~1.5亿元区间。但需警惕客户预算缩减风险。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 89.57,
+        "industry_avg_pe": "15~25倍（广告传媒板块合理区间）",
+        "historical_pe_range": "20~60倍（盈利正常时期）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM)近90倍，而广告行业成熟期PE中枢仅15~25倍。即使以预测2026全年净利1.5亿计算，动态PE也高达76倍，远超行业均值，未反映盈利波动风险。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.18,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "4.18倍PB对于ROE仅0.4%的企业而言极度昂贵。正常投行逻辑下，ROE<5%的公司PB应低于1.5倍。当前PB隐含了对未来ROE跃升至25%+的极乐观预期，缺乏现实依托。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "不适用。公司当前盈利基数极低（季度仅千万利润），微小的盈利波动会导致增速数字翻天覆地变化，PEG失去参考意义。"
+      },
+      "dcf_logic": "不适用（公司经营现金流取决于大客户回款节奏，季度间波动剧烈，且当前处于微利状态，自由现金流基数为负或极低，DCF估值易得出荒谬结果）",
+      "target_price_range": {
+        "low": 18.0,
+        "high": 27.0,
+        "basis": "基于预测2026年净利润1.5亿元，给予合理PE 18~27倍（匹配广告行业中枢），对应合理市值27~40.5亿元，摊薄至约2.11亿股（基于最新股本估算），对应目标价12.8~19.2元区间。结合净资产安全边际，给予18~27元为乐观情形目标（已包含核心客户预算回流预期）。"
+      },
+      "safety_margin": "当前股价54.16元远超乐观情形目标价（18~27元）100%以上，完全无安全边际，属于资金博弈型定价。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收10.62亿元；往年Q1收入占全年比例约15~20%，据此推算全年营收约50~70亿区间，趋势暂稳。",
+        "net_profit": "Q1归母净利润仅0.11亿元，净利润率仅1%左右，主因Q1收入确认淡季叠加固定成本刚性。",
+        "gross_margin": "未直接披露毛利率数据（利润表仅含营业总成本），但从营业利润1012.6万看，毛利率或仅5~7%，表明广告代理业务的议价权极弱。",
+        "cash_flow_quality": "未提供现金流量表数据，无法直接判断经营现金流质量。考虑到广告公司账期特性，回款周期通常60~120天，Q1现金流大概率偏弱。",
+        "roe_trend": "TTM口径ROE仅0.4%，接近原地踏步。净资产创造盈利能力极差，不具备长期投资价值特质。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未提供详细非经常性损益数据。从营业利润（1012.6万）和净利润（1073.1万）高度接近推断，非经常性损益影响较小。",
+      "cash_profit_ratio": "暂无现金流数据，无法计算经营现金流/净利润比值。按行业惯例，若该比值低于0.8则警示利润虚胖，需半年报验证。",
+      "related_party_ratio": "未披露关联交易明细，无法判断合规风险。",
+      "revenue_recognition_risk": "广告代理公司通常按广告投放进度确认收入，坏账风险集中于头部大客户账款。应收款周转率与预收款变化需等完整半年报评估。",
+      "quality_conclusion": "存疑，需关注。利润绝对额过低，任何单项费用波动或坏账计提都可能使全年利润化为乌有，建议等待半年报出具后再审视盈利质量。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "季度营收规模仍维持10亿元级以上，公司作为大型媒介代理商的量级地位暂未旁落，若后续季度回补利润，存在业绩弹性。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1营收10.62亿，若按Q1占全年15%推算，全年有望达到70亿+。"
+      },
+      {
+        "rank": 2,
+        "signal": "52周低点26.6元至今涨幅超100%，市场风险偏好回升，流动性推动估值修复逻辑短期有效。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "价格从52周低点反弹103.6%，换手率5.65%，交投活跃。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用约798万（占营收7.5%），体现数字化投放系统投入，可能提升长期效率。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "2026Q1研发费用798万，在微利状态下仍保持投入。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE(TTM)高达89.6倍，市值逾110亿，而最近四个季度净利润体量极其微小，估值泡沫化严重。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE(TTM) 89.57倍，2026Q1归母净利仅0.11亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅0.4%，净资产几乎不创造价值。按当前PB 4.18倍，投资回收期理论无限长，不具备价值投资基础。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "ROE 0.4%，PB 4.18倍。"
+      },
+      {
+        "rank": 3,
+        "signal": "Q1营业利润仅1012.6万，净利润率约1%，表明佣金率或被压缩，毛利底线面临挑战。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "2026Q1营业利润1012.6万，营收10.62亿。"
+      },
+      {
+        "rank": 4,
+        "signal": "缺乏资产负债表与现金流量表数据，无法排除商誉减值、应收坏账大幅计提等尾部风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "本次分析仅获得利润表，资产负债质量无法评估。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "营收规模仍具大盘基础，若下半年利润显著回补，将触发估值快速切换。",
+      "most_important_bear": "当前PE 89.6倍、ROE 0.4%完全脱离基本面，估值泡沫随时可能破裂。",
+      "decisive_factor": "2026年半年报能否实现净利润同比由负转正且达到0.5亿元以上，是估值能否暂时维持的关键。"
+    },
+    "financial_quality_score": {
+      "score": 25,
+      "dimensions": {
+        "profitability": "3/25。净利润率仅1%，ROE 0.4%，盈利能力极度孱弱。",
+        "growth": "5/25。2026Q1营收与利润基数未知同比变化，但绝对增速大概率低迷，不能支撑成长股逻辑。",
+        "cash_flow": "2/25。缺少现金流量表，但广告行业通常经营现金流滞后于利润，而利润已极低，现金流大概率更差。",
+        "balance_sheet": "15/25。缺少资产负债表，无法量化评估。假设净资产尚为正值且无极端风险。"
+      },
+      "earnings_quality_adjustment": "利润基数过低导致任何非经常性波动都影响极大，且现金流未验证，综合下调15分。",
+      "conclusion": "财务质量处于高危区间。盈利峰值已过，当前处于“增收不增利”甚至“收入待观察”状态，安全垫极薄。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度归母净利润",
+        "current_value": "0.11亿",
+        "threshold": "0.5亿",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "动态PE(TTM)",
+        "current_value": "89.6倍",
+        "threshold": "50倍",
+        "direction": "不能跌破（否则面临戴维斯双杀）",
+        "verify_timing": "实时"
+      },
+      {
+        "metric": "经营现金流净额/净利润比值",
+        "current_value": "未知",
+        "threshold": "0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出/回避",
+      "reason": "公司当前市值114亿对应年化利润可能不足2亿，PE高达近90倍，且ROE仅0.4%。即使给予乐观的1.5亿年利润预期，动态估值仍无安全边际。建议持有者逢高减仓，未持仓者坚决回避。如半年报净利润突增至0.8亿以上可重新审视，但不构成当前买入理由。",
+      "position_advice": "建议不配置任何仓位，等待估值回归至合理区间（PE<25倍）或利润明确反转信号。",
+      "stop_loss": "无止损设置（因不建议买入）。但需牢记若季度净利润连续两季低于0.3亿，当前股价面临腰斩风险。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026Q1利润表及公开市场数据，未获取资产负债表与现金流量表，分析结果存在数据缺失造成的盲区。广告行业高度依赖于大客户预算波动、政策监管及经济周期，当前高估值蕴含巨大下行风险。以上内容不构成任何投资建议，市场存在不确定性，投资者需自行判断并承担相应投资风险。"
+  }
+}

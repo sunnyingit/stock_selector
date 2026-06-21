@@ -1,0 +1,190 @@
+{
+  "ts_code": "000032.SZ",
+  "generated_at": "2026-06-19T22:16:44.767422",
+  "stock_name": "深桑达A",
+  "industry": "建筑工程",
+  "current_price": 24.6,
+  "raw_analysis_time": "2026-06-19 22:16:05",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 4.047,
+    "total_mv": 298.93411051,
+    "circ_mv": 279.93797156000005,
+    "dv_ratio": 0.4568,
+    "dv_ttm": 0.1016,
+    "turnover_rate": 12.9526,
+    "volume_ratio": 1.46,
+    "roe": -1.1099,
+    "roe_ttm": null,
+    "latest_price": 24.6,
+    "change": 1.38,
+    "pct_chg": 5.9432,
+    "pre_close": 23.22,
+    "high_52w": 28.6,
+    "low_52w": 14.96,
+    "pct_from_high": -13.986013986013985,
+    "pct_from_low": 64.43850267379679,
+    "volume": 1473954.82,
+    "amount": 3666822.51186,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 128.13,
+      "operate_profit_yi": 0.38,
+      "net_profit_yi": -0.58,
+      "net_profit_parent_yi": -0.82,
+      "basic_eps": -0.0678,
+      "diluted_eps": -0.0678
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "深桑达A",
+    "ts_code": "000032.SZ",
+    "industry": "建筑工程",
+    "analysis_date": "2026-06-19",
+    "current_price": 24.6,
+    "overall_rating": "回避",
+    "confidence": 0.75,
+    "summary": "2026Q1归母净利润亏损，ROE为负，当前PB高达4倍，远高于传统建筑工程行业水平，估值缺乏基本面支撑，建议回避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "10~15倍（传统建筑工程板块）",
+        "historical_pe_range": "公司因亏损无法参考历史PE，转型期估值波动剧烈",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "公司当期归母净利润为负，无法计算有效PE。即使按乐观预期扭亏，工程主业利润微薄，亦难以支撑超过行业平均的估值倍数。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.047,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB 4.0倍，同行业国企建筑公司PB通常处于0.8~1.5倍区间，公司PB显著偏高。结合ROE为-1.1%的现实，难以产生净资产增值，高PB透支了远期转型预期，风险较大。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "无法计算",
+        "peg_interpretation": "因公司处于亏损状态，无法计算净利润增速及PEG。"
+      },
+      "dcf_logic": "缺乏现金流数据，无法进行标准DCF推演。但从亏损现状及PB溢价看，市场给予的内在价值隐含了极高的未来增长假设，而此次一季报营收体量虽大但盈利能力极弱，自由现金流为负的概率较高，DCF结果将大幅低于当前市值。",
+      "target_price_range": {
+        "low": 12.0,
+        "high": 18.0,
+        "basis": "基于每股净资产约6.08元，参照未亏损建筑工程企业给予2~3倍PB修复估值，对应目标价12~18元。当前股价已严重偏离可论证的账面价值支撑。"
+      },
+      "safety_margin": "当前价格24.6元，远超目标价上限18元，溢价超36%，安全边际严重不足，处于高风险区域。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入128.13亿元，体量较大，但缺乏同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润-8240.58万元，同比变化未知，但亏损状态已持续或再次出现，盈利压力明显。",
+        "gross_margin": "未披露毛利率数据，从营业利润仅3779万元（利润率0.3%）推断，毛利率或维持低位，主业盈利能力薄弱。",
+        "cash_flow_quality": "无现金流数据，无法评估利润含金量。",
+        "roe_trend": "ROE为-1.11%，处于负值，盈利能力较差，且PB高达4倍，说明股东权益报酬为负，资产使用效率极低。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1实现营收128.13亿元，营收体量较大，若后续利润率改善，业绩弹性可观。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "total_revenue: 128.13亿元"
+      },
+      {
+        "signal": "一季度研发费用2.43亿元，对转型期科技属性企业是一个积极信号，有助于未来产品或服务竞争力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "rd_expense: 2.43亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026Q1归母净利润亏损8240万元，ROE为负，基本面疲弱，无法支撑当前近百亿流通市值。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "net_profit_parent: -0.82亿元; ROE: -1.11%"
+      },
+      {
+        "signal": "当前市净率4.0倍，远高于传统建筑工程行业，市场给予过高的转型溢价，一旦预期落空可能面临估值回归风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "PB: 4.047; 行业平均PB通常低于2倍"
+      },
+      {
+        "signal": "缺少资产负债表和现金流数据，无法评估负债水平、应收及商誉减值等风险，信息不透明本身构成风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "本次分析未提供完整三大报表"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 30,
+      "dimensions": {
+        "profitability": "10/25分：营业利润虽为正但归母利润亏损，净利率极低，盈利能力堪忧。",
+        "growth": "10/25分：仅有一期数据，无法判断成长趋势，一季度营收规模较大但盈利能力未体现增长质量。",
+        "cash_flow": "5/25分：无现金流数据，估计收现比较差，利润含金量不明。",
+        "balance_sheet": "5/25分：无资产负债表，但从PB高企看，可能无形资产或商誉较高，财务结构健康度存疑。"
+      },
+      "conclusion": "财务质量较差，核心盈利指标为负，缺乏稳健的现金流和资产结构信息，整体财务风险偏高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度归母净利润能否扭亏为盈",
+        "current_value": "-8240万元（2026Q1）",
+        "threshold": "0",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "单季度毛利率是否回升至15%以上",
+        "current_value": "未知（推测极低）",
+        "threshold": "15%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营活动现金流量净额是否改善至正值",
+        "current_value": "无数据",
+        "threshold": ">0",
+        "direction": "需要保持或转正"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "公司Q1归母净利润亏损，ROE为负，PB高达4倍脱离基本面。在盈利能力未见改善、现金流情况不明的情况下，当前价格缺乏安全边际，不建议参与。若持有，可考虑减仓。",
+      "position_advice": "建议零仓位；已持仓者宜止损退出，不宜补仓。",
+      "stop_loss": "若下季度归母净利润仍为亏损或毛利率进一步下滑，则坚定离场。"
+    },
+    "risk_disclaimer": "本分析仅基于2026年一季报有限数据及市场估值，未包含完整三表及历史对比，存在重大推断成分。市场有不确定性，不构成任何确定投资建议，投资者需自行判断风险。"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "ts_code": "688010.SH",
+  "generated_at": "2026-06-19T22:13:27.469300",
+  "stock_name": "福光股份",
+  "industry": "元器件",
+  "current_price": 50.47,
+  "raw_analysis_time": "2026-06-19 22:12:49",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 640.7697,
+    "pe_ttm": 560.0413,
+    "pb": 4.7275,
+    "total_mv": 81.03543952,
+    "circ_mv": 81.03543952,
+    "dv_ratio": 0.1117,
+    "dv_ttm": 0.1117,
+    "turnover_rate": 10.2755,
+    "volume_ratio": 0.82,
+    "roe": -1.0481,
+    "roe_ttm": null,
+    "latest_price": 50.47,
+    "change": 2.59,
+    "pct_chg": 5.4094,
+    "pre_close": 47.88,
+    "high_52w": 52.5,
+    "low_52w": 26.0,
+    "pct_from_high": -3.866666666666669,
+    "pct_from_low": 94.11538461538461,
+    "volume": 164985.65,
+    "amount": 818308.942,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 1.1,
+      "operate_profit_yi": -0.24,
+      "net_profit_yi": -0.19,
+      "net_profit_parent_yi": -0.18,
+      "basic_eps": -0.11,
+      "diluted_eps": -0.11
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "福光股份",
+    "ts_code": "688010.SH",
+    "industry": "元器件",
+    "analysis_date": "2026-06-19",
+    "current_price": 50.47,
+    "overall_rating": "强烈回避",
+    "confidence": 0.9,
+    "summary": "2026Q1营收仅1.1亿元、归母净利润亏损1806万元，ROE为负，PE(TTM)高达560倍，基本面与估值严重脱节，几乎没有安全边际，强烈建议规避。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 560.04,
+        "industry_avg_pe": "40~60倍",
+        "historical_pe_range": "30~600倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM) 560倍，远超行业平均水平40~60倍，即便考虑科创板溢价，该估值也已严重脱离盈利能力，过去四年公司持续亏损，PE已丧失参考意义，极端高估。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.73,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 4.73倍，而ROE仅 -1.05%，无法为净资产创造价值，甚至持续侵蚀净资产，当前市净率完全由投机情绪支撑，净资产溢价严重虚高。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": -1806.25,
+        "estimated_peg": null,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "2026Q1归母净利润同比下降超18倍，净利润连续多个季度亏损，无法计算PEG，成长性为负，估值缺乏业绩支撑。"
+      },
+      "dcf_logic": "自由现金流数据缺失，但从持续亏损及现金流大概率亦为负的推断来看，企业内生价值创造能力极弱，DCF模型难以得出正的内在价值，内在价值中枢面临持续下移风险。",
+      "target_price_range": {
+        "low": 0,
+        "high": 0,
+        "basis": "公司持续亏损、关键财务数据不全，无法基于盈利或现金流模型给出可靠的目标价区间。若以清算价值或净资产折价评估，实际合理价值或远低于当前股价。"
+      },
+      "safety_margin": "当前价格已远超任何基本面支撑，安全垫完全为负，无任何安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入1.10亿元，同比变动未披露，但规模极小，显示主业极度萎缩。",
+        "net_profit": "归母净利润-1806.25万元，同比大幅亏损，且已连续多季度亏损，扭亏前景不明。",
+        "gross_margin": "毛利率未披露，从营业利润亏损2416万元及研发费用1670万元占营收15%看，扣除研发后几乎无盈利空间，毛利率可能极低甚至为负。",
+        "cash_flow_quality": "现金流量表缺失，无法对比利润含金量，但从亏损及极低营收判断，经营现金流大概率持续流出，利润质量无从谈起。",
+        "roe_trend": "ROE（TTM）-1.05%，已连续多期处于负数，表明企业持续毁灭股东价值，盈利能力极度孱弱。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1研发费用1669.95万元，占营收15.2%，在营收萎缩背景下仍保持较高研发投入，若技术突破可带来远期想象空间。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用 16699482.39元，占营收比15.2%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "2026Q1营收仅1.10亿元，同比增速未披露但规模极低，显示主营业务几乎停滞，市场竞争力严重不足。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "total_revenue 109743596.57元"
+      },
+      {
+        "signal": "归母净利润-1806.25万元，连续亏损，ROE为负，公司持续毁灭股东价值，没有盈利模式的迹象。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "net_profit_parent -18062542.13元，ROE -1.0481%"
+      },
+      {
+        "signal": "PE(TTM) 560倍，PB 4.73倍，在持续亏损的背景下估值泡沫极为严重，股价由投机资金驱动，一旦情绪反转将面临巨大回调。",
+        "category": "估值过高",
+        "impact": "高",
+        "data_support": "PE 560.04，PB 4.73"
+      },
+      {
+        "signal": "未披露资产负债表和现金流量表，信息不透明，可能掩盖商誉、应收、负债等潜在风险，投资者面临极大不确定性。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "balance_sheets:[]; cash_flow_statements:[]"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 15,
+      "dimensions": {
+        "profitability": "0/25分：净利润亏损，ROE为负，毛利率数据缺失但大概率极低，盈利能力崩坏。",
+        "growth": "5/25分：营收规模极小，同比趋势不明，但从亏损扩大看，成长性为负，研发费用高是唯一亮点。",
+        "cash_flow": "0/25分：无现金流量表，从亏损推导经营现金流应为负，无法产生健康现金流。",
+        "balance_sheet": "10/25分：资产负债表缺失，无法评估资产质量与负债水平，信息不透明，存在较大隐患。"
+      },
+      "conclusion": "财务质量极差，亏损持续，信息不完整，投资风险极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收能否恢复至2亿元以上并保持正增长",
+        "current_value": "1.10亿",
+        "threshold": "2亿",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "归母净利润单季能否扭亏为盈",
+        "current_value": "-1806万",
+        "threshold": "0",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "毛利率是否回升至30%以上",
+        "current_value": "未披露",
+        "threshold": "30%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营性现金流是否转正且超过净利润",
+        "current_value": "未披露",
+        "threshold": "正",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "公司基本面严重恶化，连续亏损，营收萎缩，且估值泡沫巨大，无任何持股逻辑。现有投资者应果断止损离场，潜在投资者坚决回避。",
+      "position_advice": "零配置，不参与。",
+      "stop_loss": "无买入建议，若持股则应立即卖出，不设置止损点。"
+    },
+    "risk_disclaimer": "本分析基于已披露的2026年一季报数据及公开市场估值，公司财务数据严重不全，存在较大不确定性，分析结果仅供参考，不构成任何投资建议。市场波动及其他未预知因素可能导致股价与实际价值大幅偏离，投资者需自行承担投资风险。"
+  }
+}

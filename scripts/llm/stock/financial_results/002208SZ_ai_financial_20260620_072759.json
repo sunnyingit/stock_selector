@@ -1,0 +1,248 @@
+{
+  "ts_code": "002208.SZ",
+  "generated_at": "2026-06-20T07:27:59.577654",
+  "stock_name": "合肥城建",
+  "industry": "区域地产",
+  "current_price": 18.77,
+  "raw_analysis_time": "2026-06-20 07:27:20",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 2.5458,
+    "total_mv": 150.77788963,
+    "circ_mv": 150.73667071,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 14.9684,
+    "volume_ratio": 1.5,
+    "roe": -0.4194,
+    "roe_ttm": null,
+    "latest_price": 18.77,
+    "change": 1.19,
+    "pct_chg": 6.7691,
+    "pre_close": 17.58,
+    "high_52w": 26.36,
+    "low_52w": 6.22,
+    "pct_from_high": -28.79362670713202,
+    "pct_from_low": 201.76848874598073,
+    "volume": 1202070.37,
+    "amount": 2198099.33463,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 26.88,
+      "operate_profit_yi": 0.77,
+      "net_profit_yi": 0.49,
+      "net_profit_parent_yi": -0.25,
+      "basic_eps": -0.03,
+      "diluted_eps": -0.03
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 111
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "合肥城建",
+    "ts_code": "002208.SZ",
+    "industry": "区域地产",
+    "analysis_date": "2026-06-20",
+    "current_price": 18.77,
+    "overall_rating": "强烈回避",
+    "confidence": 0.85,
+    "summary": "区域地产公司持续亏损、ROE为负、PB溢价畸高，归母利润被少数股东严重侵蚀，缺乏经营现金流佐证利润质量，当前估值已脱离基本面，投机炒作特征明显，安全边际极差。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE（不适用）",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "归母净利润连续亏损，市盈率无意义"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润亏损，无法计算增长率"
+        },
+        {
+          "method": "DCF",
+          "reason": "地产行业现金流波动大，且无自由现金流数据，不宜强行折现"
+        },
+        {
+          "method": "股息率",
+          "reason": "亏损公司无分红能力"
+        }
+      ],
+      "selection_rationale": "房地产为重资产强周期行业，企业价值与净资产关联度最高，且当前公司持续亏损，PE/PEG等方法失效，故以PB作为主导估值基准。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收约100~110亿元，同比基本持平或小幅下滑，基于区域地产需求疲弱及公司仅披露单季收入26.88亿元（年化约107.5亿），缺乏在手订单及销售增速支撑。",
+      "net_profit_growth_assumption": "预计归母净利润仍将亏损，2026全年亏损约0.8~1.2亿元，因一季度归母亏损2490万元，且营业利润率极低（约2.85%），少数股东持续拿走多数利润，扭亏难度大。",
+      "forecast_net_profit": -1.0,
+      "forecast_basis": "根据2026Q1营业利润7661万元、归母亏损2489万元，推算全年亏损中枢约1亿元，仅做线性外推，未考虑季节性波动及可能的一次性损益。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "10~15倍（行业盈利公司参考）",
+        "historical_pe_range": "不适用（长期亏损）",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "公司归母净利润为负，PE估值无意义。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.5458,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB为2.55倍，远高于行业低迷期区域房企0.3~0.8倍的常见区间。公司ROE为-0.42，净资产持续被侵蚀，如此高溢价与基本面严重背离，存在明显泡沫。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润亏损，无法计算增速与PEG。"
+      },
+      "dcf_logic": "不适用。公司无自由现金流数据，且地产业务现金流受项目结转节奏影响大，盈利不稳定，DCF假设难以成立。",
+      "target_price_range": {
+        "low": 4.4,
+        "high": 7.4,
+        "basis": "基于推算每股净资产约7.37元，给予0.6~1.0倍PB（参照行业低谷期估值习惯），对应股价4.42~7.37元；当前价18.77元严重高于该区间，泡沫显著。"
+      },
+      "safety_margin": "当前价格18.77元，较目标价上限仍有60%下跌空间，完全缺乏安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收26.88亿元，规模尚可，但未披露同比数据，无法判断趋势。",
+        "net_profit": "归母净利润亏损2489万元，而营业利润为正7661万元，说明少数股东权益侵蚀严重，母公司股东实际承担亏损。",
+        "gross_margin": "未披露营业成本，无法直接计算毛利率；由营业利润/营收仅2.85%推断毛利率处于极低水平，盈利能力孱弱。",
+        "cash_flow_quality": "没有现金流量表，无法评估经营现金流与净利润的匹配度，利润含金量存疑。",
+        "roe_trend": "ROE为-0.42，负值且绝对值较大，说明资本回报能力极差，持续损害股东权益。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法获取政府补贴、资产处置收益等明细；从营业利润与净利润差额推测，非经常性损益影响可能不大，但少数股东权益瓜分是主要问题。",
+      "cash_profit_ratio": "无现金流量表数据，无法计算经营现金流/净利润比值；鉴于地产行业常见现金回款滞后，利润质量堪忧。",
+      "related_party_ratio": "未披露关联交易数据，无法评估。",
+      "revenue_recognition_risk": "无预收款、应收账款数据，无法判断收入确认是否激进。",
+      "quality_conclusion": "存疑，需关注——归母净利润为负，少数股东权益占比过大，利润归属结构异常，且缺乏现金流支撑，真实性及持续性存疑。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "营业利润为正，表明公司经营层面尚未严重失血，仍能维持约2.85%的营业利润率。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026Q1营业利润0.766亿元，营收26.88亿元。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "归母净利润持续亏损，且ROE为-0.42，净资产不断缩水，基本面恶化。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1归母净利润-2489万元，ROE -0.4194。"
+      },
+      {
+        "rank": 2,
+        "signal": "少数股东损益大幅挤占利润空间，营业利润几乎被少数股东分走，反映母公司在合作项目中权益过小。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "营业利润7661万元，归母亏损2489万元，差额约1.01亿元全部归属少数股东。"
+      },
+      {
+        "rank": 3,
+        "signal": "估值泡沫严重，PB 2.55倍远高于行业均值，且换手率14.97%，投机氛围浓厚。",
+        "category": "估值修复（反向）",
+        "impact": "高",
+        "data_support": "PB 2.5458，52周低点6.22元时PB约0.84倍。"
+      },
+      {
+        "rank": 4,
+        "signal": "缺乏现金流量表，无法确认利润的现金转化能力，可能存在大量应收或存货减值风险。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "无现金流数据，但地产行业通常经营现金流为负。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "营业利润为正，险守盈亏底线，但尚不能覆盖少数股东利益。",
+      "most_important_bear": "归母净利润亏损且ROE深度为负，净资产持续蒸发，基本面严峻。",
+      "decisive_factor": "少数股东权益侵蚀严重，母公司股东回报极低，市场能否出现重组或注资扭转这一结构是后续关键。"
+    },
+    "financial_quality_score": {
+      "score": 15,
+      "dimensions": {
+        "profitability": "盈利能力评分2/25：归母净利润亏损，营业利润率极低，ROE为负，盈利基础薄弱。",
+        "growth": "成长性评分3/25：仅单季数据，无法看到增长，行业下行背景下营收难有改善，未来预期暗淡。",
+        "cash_flow": "现金流质量评分0/25：无现金流量表，无法评估，给予最低分并警示。",
+        "balance_sheet": "资产负债表健康度评分10/25：推算每股净资产约7.37元，但净资产在减少，且缺乏负债率数据，保守给予较低评分。"
+      },
+      "earnings_quality_adjustment": "利润归属结构严重扭曲，少数股东权益比重大，经营现金流数据缺失，综合下调10分。",
+      "conclusion": "财务质量极差，盈利能力与现金流均处危险水位，仅因缺乏详细表格无法进一步量化，但综合评分为15/100，属于投资禁入级。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "归母ROE",
+        "current_value": "-0.4194",
+        "threshold": ">0",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报、年报"
+      },
+      {
+        "metric": "少数股东权益/净利润比例",
+        "current_value": "约268%（归母亏损背景下）",
+        "threshold": "<50%",
+        "direction": "需要大幅下降",
+        "verify_timing": "每季度财报"
+      },
+      {
+        "metric": "每股净资产",
+        "current_value": "约7.37元",
+        "threshold": "≥7.37",
+        "direction": "不能跌破",
+        "verify_timing": "半年报、年报"
+      },
+      {
+        "metric": "经营现金流/营业收入",
+        "current_value": "无数据",
+        "threshold": ">0",
+        "direction": "需要转正",
+        "verify_timing": "半年报、年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "公司归母净利润持续亏损，PB溢价高达2.55倍，52周低点已反弹逾200%后估值严重透支，且利润结构显示少数股东攫取绝大部分收益，基本面无法支撑当前股价。强烈建议持仓者借高换手率离场，未介入者绝对回避。",
+      "position_advice": "零仓位，不应配置。",
+      "stop_loss": "若持有，应立即止损，不设回撤容忍度；突破触发信号为财报显示归母ROE转正且经营现金流改善，在此之前无任何加仓理由。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及有限公开信息，未获取资产负债表与现金流量表，所有推断需谨慎对待，市场存在不确定性，不构成任何投资建议。"
+  }
+}

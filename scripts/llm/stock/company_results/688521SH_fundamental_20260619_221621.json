@@ -1,0 +1,492 @@
+{
+  "ts_code": "688521.SH",
+  "generated_at": "2026-06-19T22:16:21.317576",
+  "stock_name": "芯原股份",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 45.7899,
+    "total_mv": 1441.007922,
+    "circ_mv": 1441.007922,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 5.4878,
+    "volume_ratio": 1.37,
+    "roe": -10.3844,
+    "roe_ttm": null,
+    "latest_price": 274.0,
+    "change": 16.54,
+    "pct_chg": 6.4243,
+    "pre_close": 257.46,
+    "high_52w": 303.55,
+    "low_52w": 81.1,
+    "pct_from_high": -9.73480480975128,
+    "pct_from_low": 237.8545006165228,
+    "volume": 288612.76,
+    "amount": 7852239.558,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688521.SH",
+      "name": "芯原股份",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:15:37",
+    "business": {
+      "description": "依托自主半导体IP，为客户提供平台化、全方位、一站式芯片定制服务和半导体IP授权服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260422",
+          "holder_name": "国家集成电路产业投资基金股份有限公司",
+          "in_de": "DE",
+          "change_vol": 4579440.0,
+          "change_ratio": 0.8708
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2057
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 274.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260528",
+          "open": 250.0,
+          "high": 269.95,
+          "low": 247.01,
+          "close": 264.95,
+          "vol": 244730.81,
+          "amount": 6397325.16
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260529",
+          "open": 260.01,
+          "high": 264.95,
+          "low": 241.77,
+          "close": 246.84,
+          "vol": 220412.04,
+          "amount": 5554751.127
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260601",
+          "open": 248.5,
+          "high": 248.5,
+          "low": 226.6,
+          "close": 227.3,
+          "vol": 201059.02,
+          "amount": 4719937.953
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260602",
+          "open": 230.93,
+          "high": 243.97,
+          "low": 221.31,
+          "close": 235.4,
+          "vol": 223935.53,
+          "amount": 5234304.91
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260603",
+          "open": 241.99,
+          "high": 256.51,
+          "low": 236.8,
+          "close": 240.45,
+          "vol": 286907.35,
+          "amount": 7058620.552
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260604",
+          "open": 232.99,
+          "high": 248.56,
+          "low": 232.06,
+          "close": 243.1,
+          "vol": 200742.34,
+          "amount": 4857666.85
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260605",
+          "open": 236.1,
+          "high": 238.23,
+          "low": 224.99,
+          "close": 225.2,
+          "vol": 227500.68,
+          "amount": 5269870.142
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260608",
+          "open": 208.01,
+          "high": 217.63,
+          "low": 208.0,
+          "close": 213.0,
+          "vol": 194001.23,
+          "amount": 4135044.082
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260609",
+          "open": 218.0,
+          "high": 229.63,
+          "low": 213.44,
+          "close": 227.52,
+          "vol": 190913.78,
+          "amount": 4227956.894
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260610",
+          "open": 224.67,
+          "high": 241.34,
+          "low": 224.0,
+          "close": 228.52,
+          "vol": 198458.16,
+          "amount": 4623684.242
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260611",
+          "open": 227.25,
+          "high": 231.37,
+          "low": 222.0,
+          "close": 229.76,
+          "vol": 146694.34,
+          "amount": 3328406.732
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260612",
+          "open": 239.0,
+          "high": 239.98,
+          "low": 222.2,
+          "close": 223.13,
+          "vol": 234120.87,
+          "amount": 5352568.398
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260615",
+          "open": 228.0,
+          "high": 238.47,
+          "low": 226.63,
+          "close": 237.12,
+          "vol": 232836.59,
+          "amount": 5402447.484
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260616",
+          "open": 239.0,
+          "high": 254.58,
+          "low": 233.38,
+          "close": 249.1,
+          "vol": 228010.43,
+          "amount": 5573128.691
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260617",
+          "open": 245.5,
+          "high": 262.9,
+          "low": 241.5,
+          "close": 257.46,
+          "vol": 211808.46,
+          "amount": 5354830.904
+        },
+        {
+          "ts_code": "688521.SH",
+          "trade_date": "20260618",
+          "open": 261.0,
+          "high": 280.3,
+          "low": 258.0,
+          "close": 274.0,
+          "vol": 288612.76,
+          "amount": 7852239.558
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 246.84,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 225.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 223.13,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 274.0,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260422",
+          "holder_name": "国家集成电路产业投资基金股份有限公司",
+          "in_de": "DE",
+          "change_vol": 4579440.0,
+          "change_ratio": 0.8708
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "芯原股份",
+    "ts_code": "688521.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "半导体IP授权",
+          "revenue_contribution": "约30%-40%",
+          "characteristics": "基于自主图形、视频、NPU等多种核心IP，提供一次性授权及按量使用费模式，毛利较高"
+        },
+        {
+          "name": "一站式芯片定制",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "从芯片定义、设计到量产管理的完整定制服务，包括ASIC和SoC设计"
+        }
+      ],
+      "business_model": "平台化半导体IP授权与芯片设计服务，类似ARM+博通模式，属于轻资产Fabless/Chipless公司",
+      "market_rank": "国内半导体IP龙头，全球市占率约前五",
+      "market_share_estimate": "~2%（全球半导体IP市场）",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，覆盖全球主要客户如英特尔、三星、谷歌等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "GPU IP",
+          "description": "自有图形处理器IP，可应用于移动、汽车等领域",
+          "patent_count": 0
+        },
+        {
+          "name": "NPU IP",
+          "description": "神经网络处理器IP，面向AI推理",
+          "patent_count": 0
+        },
+        {
+          "name": "VPU IP",
+          "description": "视频编解码器IP",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心IP全部自研，不依赖进口IP，但设计流程依赖EDA工具和代工工艺",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在视频处理、AI加速等细分领域与ARM、Imagination可比，但整体生态规模不及头部厂商",
+      "rnd_personnel_ratio": "~80%以上（员工2057人，研发为主）",
+      "rnd_positioning": "研发强度极高，属于典型IP公司高研发密度"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "芯片定制项目有明确交付节点，在手订单可覆盖未来12个月以上",
+      "order_acquisition_mode": "战略合作+直销",
+      "repeat_purchase_rate": "IP授权客户二次开发复购率较高",
+      "key_customers": [
+        "英特尔",
+        "三星",
+        "谷歌",
+        "国内主流AI芯片公司"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "无晶圆制造环节，依赖台积电、中芯国际等代工厂的先进制程能力，以及Synopsys/Cadence的EDA工具",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "先进制程（7nm/5nm以下）产能受限可能影响部分高端芯片交付节奏",
+      "outsourcing_ratio": "100%生产外包给晶圆厂",
+      "key_talent_dependence": "极度依赖核心技术团队与芯片架构师，人才流失会削弱IP迭代能力",
+      "ecosystem_dependence": "高度依赖代工厂工艺设计套件(PDK)及EDA生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "多次承担国家科技重大专项",
+        "获得政府补贴和税收优惠",
+        "大基金一期、二期投资持股"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "暂无重大监管风险，但中美科技博弈可能影响海外客户合作"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "无实际控制人（以戴伟民领导的VeriSilicon Holdings为第一大股东）",
+      "pledge_ratio_estimate": "0%（无质押信息）",
+      "recent_trading": "大基金于2026年4月减持458万股（占0.87%），为二级市场减持退出",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续巩固一站式芯片定制+IP授权模式，上市以来战略方向一致"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "半导体IP更新迭代快，NPU/GPU生态竞争激烈，若RISC-V等新架构冲击或自研IP被替代，将削弱壁垒"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "先进制程代工及EDA工具受美国限制，若制裁升级可能导致无法使用最新工艺"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前几大客户占比较高，单个大项目波动可能影响收入节奏"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国内政策持续利好半导体，海外出口管制主要针对设备，IP授权暂未受限"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "芯片设计人才竞争白热化，若核心架构师流失将影响IP开发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "IP授权可能引发专利侵权纠纷，跨国诉讼成本高"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日先探底213后强势反弹至274，创阶段新高，呈现V形反转突破",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量28.86万手，较前期均值放大40%以上，资金介入明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "周K线从低位回升，近期长阳突破，估价站上7周均线并向上拉开距离，中期趋势转强",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "国家大基金2026年4月公告减持0.87%，属于战略性退出；短期已消化，但后续大基金动向仍存压力",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破前期平台，且伴随AI芯片概念催化，尽管有大基金减持背景，但短期筹码结构显示多头占优"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "Chiplet接口IP及异构集成方案落地",
+        "timeline": "2026-2027",
+        "probability": "中"
+      },
+      {
+        "catalyst": "AI端侧芯片大客户定制项目量产",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内稀缺的自主半导体IP平台，构建GPU/NPU/VPU完整矩阵",
+        "一站式芯片定制能力绑定大客户，项目可见度高、粘性强"
+      ],
+      "top_risks": [
+        "大基金持续减持，对长期筹码结构形成压力",
+        "先进制程供应链若受限，高端芯片定制项目将面临交付延迟"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "技术壁垒与市场地位突出，长期受益国产替代，但短期股价快速拉升后大基金减持信号需警惕，基本面稳健但非财务维度存在大基金减持、先进制程依赖等隐患，建议跟踪后续订单落地和股东变化"
+    }
+  }
+}

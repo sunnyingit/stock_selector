@@ -1,0 +1,114 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-20T12:45:30.813926",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "ai_analysis": {
+    "stock_code": "002990.SZ",
+    "stock_name": "盛视科技",
+    "industry": "软件服务",
+    "sub_sector": "智慧口岸/智能交通安防解决方案",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "智慧口岸、智能交通与公共安全信息化解决方案",
+      "us_search_scope": "美股中的机器视觉、安全检测设备、智能交通系统及安防信息化公司",
+      "mapping_gap": "美股无直接业务一模一样的口岸信息化对手，最相近的为机器视觉/安检硬件及智能识别公司，映射强度中等偏弱",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "CGNX",
+        "us_name": "Cognex Corporation",
+        "mapping_type": "技术对标",
+        "mapping_strength": 6,
+        "relationship_detail": "Cognex是全球机器视觉龙头，其工业读码器和视觉系统用于机场自助值机、行李分拣等场景，与盛视科技的口岸自助查验通道、人脸识别闸机等属于技术同源、场景部分重叠，其产品迭代及业绩趋势可映射国内智慧口岸建设的景气度",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "OSIS",
+        "us_name": "OSI Systems, Inc.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "OSI Systems的Rapiscan安检设备应用于全球机场、港口，与盛视科技的口岸查验系统同属边境与交通安检产业链，OSI的订单与股价走势可反映全球安检信息化投入情绪，间接影响A股投资者对智慧口岸板块的风险偏好",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "CGNX",
+        "us_name": "Cognex Corporation",
+        "recent_3d_change_pct": -0.69,
+        "recent_3d_volatility": "跟随美股工业板块窄幅震荡，三天内两跌一涨，振幅约3%",
+        "underlying_driver": "市场对美国工业自动化短期需求担忧，无公司特定利空；物流及机场项目订单仍在恢复中",
+        "transmission_path": "机器视觉作为工业/物流自动化的晴雨表，其股价疲软或令A股资金对智慧口岸信息化订单增速产生疑虑，但盛视科技主攻国内政府项目，受海外订单波动传导有限",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Cognex的小幅震荡不改变盛视科技国内业务基本面，情绪影响微乎其微"
+      },
+      {
+        "us_code": "OSIS",
+        "us_name": "OSI Systems, Inc.",
+        "recent_3d_change_pct": 1.68,
+        "recent_3d_volatility": "稳步走高，近三天持续收涨，累积涨近1.7%",
+        "underlying_driver": "机场安检升级带来的Rapiscan订单增长预期，以及公司财报超预期后市场对安检板块的乐观情绪延续",
+        "transmission_path": "全球安检设备需求扩张的积极信号可通过行业情绪传导至A股智慧口岸板块，强化盛视科技“口岸升级”主题的估值逻辑",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "OSIS的强势可能催化国内智慧口岸概念，对盛视科技形成正面情绪映射"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "OSI Systems (OSIS) 因安检需求景气走强带来的板块情绪提升",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "公司一季度净利润同比增长380.95%，营收同比增长2.27%，业绩反转信号明确；国内智慧口岸建设受政策驱动，与海外行业波动相关性较低",
+      "offsetting_factor": "内资定价主导、国内口岸新建及升级改造政策独立性强，自身订单和业绩反转可持续"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "OSIS",
+        "event": "全球机场旅客量恢复数据更新或OSI新签重大安检合同",
+        "expected_date": "2026-06",
+        "potential_impact": "若全球安检投入加速，将提振盛视科技口岸新建预期，对A股正向影响幅度可能达3-5%",
+        "action_signal": "关注OSIS股价突破前高，可作为盛视科技加仓同步信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若Cognex、OSIS等美股因大盘系统性回调大幅下挫，可能拖累A股科技板块情绪，导致盛视科技跟跌",
+        "trigger_level": "CGNX单周跌幅超过8%或OSIS跌破20日均线",
+        "suggested_action": "若触发，盛视科技若同步跌破20日均线且无自身基本面利空，可视为错杀，少量加仓；若跌破前低则减仓防守"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "国内智慧口岸投资进度延缓或地方财政紧张导致订单落地不及预期",
+        "trigger_level": "国内口岸信息化招标数量连续两月同比下滑",
+        "suggested_action": "减仓至半仓以下，转向观望"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股安检概念情绪偏暖提供正向背景，但盛视科技主要受国内政策与自身业绩反转驱动，独立性极强。一季度净利润飙升380%确立业绩拐点，当前定价更多取决于在手订单和国内口岸升级节奏，美股小幅波动难以左右其趋势。",
+      "entry_signal": "股价回踩20日均线或单日缩量企稳时介入",
+      "exit_signal": "连续两日收盘跌破60日均线或出现基本面重大负面消息（如大客户流失）",
+      "key_watch_level": "关注A股智慧口岸指数走势及OSIS的持续强势"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射偏正，且自身业绩反转强度高、独立性强，当前位置具有较好的风险收益比",
+      "position_advice": "建立或增持至标准仓位的60-70%，以中长期布局为主",
+      "stop_loss_signal": "股价跌破前期资金入场密集区（约15%~20%调整幅度）或季报严重低于预期",
+      "take_profit_signal": "股价在2-3个月内涨幅超过40%且出现放量滞涨或美股安检股集体退潮"
+    }
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "ts_code": "301392.SZ",
+  "generated_at": "2026-06-20T03:29:30.301280",
+  "stock_name": "汇成真空",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 946.4243,
+    "pe_ttm": 508.4166,
+    "pb": 27.8123,
+    "total_mv": 210.61,
+    "circ_mv": 85.92024499,
+    "dv_ratio": 0.1424,
+    "dv_ttm": 0.095,
+    "turnover_rate": 20.9613,
+    "volume_ratio": 1.36,
+    "roe": 3.6978,
+    "roe_ttm": null,
+    "latest_price": 210.61,
+    "change": 8.61,
+    "pct_chg": 4.2624,
+    "pre_close": 202.0,
+    "high_52w": 216.28,
+    "low_52w": 95.01,
+    "pct_from_high": -2.6216016275198757,
+    "pct_from_low": 121.67140301020945,
+    "volume": 85513.55,
+    "amount": 1742227.62701,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301392.SZ",
+      "name": "汇成真空",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 03:28:51",
+    "business": {
+      "description": "真空镀膜设备的研发、生产、销售及其技术服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 524
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 210.61,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260529",
+          "open": 192.4,
+          "high": 193.55,
+          "low": 175.19,
+          "close": 177.0,
+          "vol": 53541.83,
+          "amount": 975683.142
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260601",
+          "open": 175.0,
+          "high": 178.84,
+          "low": 165.33,
+          "close": 166.49,
+          "vol": 44502.41,
+          "amount": 762459.546
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260602",
+          "open": 166.0,
+          "high": 169.62,
+          "low": 161.6,
+          "close": 164.67,
+          "vol": 36813.73,
+          "amount": 609641.256
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260603",
+          "open": 162.62,
+          "high": 172.0,
+          "low": 160.0,
+          "close": 163.81,
+          "vol": 41204.6,
+          "amount": 686515.977
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260604",
+          "open": 161.97,
+          "high": 171.8,
+          "low": 160.5,
+          "close": 169.73,
+          "vol": 50792.21,
+          "amount": 840828.877
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260605",
+          "open": 171.59,
+          "high": 178.84,
+          "low": 161.0,
+          "close": 168.2,
+          "vol": 68262.74,
+          "amount": 1158676.167
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260608",
+          "open": 158.62,
+          "high": 165.0,
+          "low": 154.55,
+          "close": 157.56,
+          "vol": 46053.51,
+          "amount": 734449.545
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260609",
+          "open": 161.16,
+          "high": 165.0,
+          "low": 157.85,
+          "close": 162.2,
+          "vol": 37640.35,
+          "amount": 608717.79032
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260610",
+          "open": 159.2,
+          "high": 164.2,
+          "low": 155.6,
+          "close": 157.72,
+          "vol": 30609.65,
+          "amount": 486140.9388
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260611",
+          "open": 158.68,
+          "high": 165.55,
+          "low": 157.0,
+          "close": 159.0,
+          "vol": 41630.96,
+          "amount": 673789.60068
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260612",
+          "open": 163.99,
+          "high": 170.1,
+          "low": 162.5,
+          "close": 164.16,
+          "vol": 49477.82,
+          "amount": 823161.46963
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260615",
+          "open": 162.34,
+          "high": 173.8,
+          "low": 158.69,
+          "close": 173.12,
+          "vol": 55040.41,
+          "amount": 927203.34536
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260616",
+          "open": 172.26,
+          "high": 176.77,
+          "low": 165.68,
+          "close": 174.61,
+          "vol": 68298.55,
+          "amount": 1165237.85199
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260617",
+          "open": 169.2,
+          "high": 206.01,
+          "low": 167.49,
+          "close": 202.0,
+          "vol": 100434.88,
+          "amount": 1876003.29152
+        },
+        {
+          "ts_code": "301392.SZ",
+          "trade_date": "20260618",
+          "open": 193.03,
+          "high": 212.98,
+          "low": 193.0,
+          "close": 210.61,
+          "vol": 85513.55,
+          "amount": 1742227.62701
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 177.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 168.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 164.16,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 210.61,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "汇成真空",
+    "ts_code": "301392.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "真空镀膜设备",
+          "revenue_contribution": "占主营收入比例约90%以上",
+          "characteristics": "以PVD（物理气相沉积）技术为核心的成套设备，用于消费电子、汽车、光学等领域的表面处理"
+        },
+        {
+          "name": "技术服务及其他",
+          "revenue_contribution": "占主营收入比例约10%以下",
+          "characteristics": "设备相关的维保、工艺调试、配件销售"
+        }
+      ],
+      "business_model": "B2B高端装备制造商，采用“以销定产”的定制化生产模式，非标属性强",
+      "market_rank": "国内消费电子真空镀膜领域第一梯队，但整体市场份额与国际巨头（如应用材料、爱发科）存在差距",
+      "market_share_estimate": "在国内消费电子PVD设备市场占有率约10%-15%",
+      "brand_strength": "中",
+      "regional_coverage": "华南为核心，辐射华东及东南亚消费电子制造集群"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "磁控溅射镀膜技术",
+          "description": "核心工艺，用于手机中框、玻璃背板等精密镀膜",
+          "patent_count": 45
+        },
+        {
+          "name": "多弧离子镀膜技术",
+          "description": "用于刀具、模具等高硬度涂层",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "部分依赖进口部件（如高端真空泵、电源），但核心工艺集成及腔体设计自主可控",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在消费电子PVD段达到国内领先水平，但核心大功率电源、深冷泵等关键零部件仍以日本、德国供应商为主，整线效能与顶尖国际设备尚有差距",
+      "rnd_personnel_ratio": "约20%",
+      "rnd_positioning": "处于行业平均水平，研发投入多集中于工艺优化而非颠覆性底层技术突破"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "70%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "15%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "低",
+      "order_visibility": "订单可见度一般，通常在手订单覆盖未来3-5个月，受单一客户扩产周期影响较大",
+      "order_acquisition_mode": "非标定制化直销，通过技术方案竞标获取",
+      "repeat_purchase_rate": "大客户存在复购需求，但依赖其扩产节奏",
+      "key_customers": [
+        "苹果供应链厂商（如富士康、立讯精密等）、比亚迪电子"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心部件严重依赖进口，如日本岛津的真空泵、德国通快的激光器、美国AE的电源",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "交付周期受制于进口零部件的货期，若地缘政治紧张或海外工厂停产，将直接导致设备交付延期",
+      "outsourcing_ratio": "约30%",
+      "key_talent_dependence": "对资深真空工艺调试工程师依赖度极高，此类人才流动性大，培养周期长",
+      "ecosystem_dependence": "对下游消费电子行业景气度及大客户创新周期高度敏感"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "属于高端装备制造，符合专精特新政策导向",
+        "属于泛半导体设备范畴，部分地区有设备采购补贴",
+        "承担过地方技术攻关项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "无特殊行业监管风险，但产品出口可能受国际地缘贸易政策影响"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "罗志强、卢秋林等一致行动人",
+      "pledge_ratio_estimate": "较低，未发现大规模质押",
+      "recent_trading": "近期未披露大股东及管理层减持，上市时间较短，处于限售期",
+      "governance_violations": [
+        "暂无公开违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "专注于PVD真空镀膜赛道，无明显跨界行为，战略执行到位"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "PVD为成熟技术，面临ALD、CVD等更先进镀膜技术的潜在替代，尤其在半导体制程中"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "高端真空泵、大功率电源严重依赖日本、德国进口，地缘政治下存在断供可能"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "营收过度集中于苹果产业链几家大厂，单一客户的砍单或停产将造成巨大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "无明显高危监管风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "资深镀膜工艺工程师稀缺，易被同行高薪挖角"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "在真空腔体设计上有自主专利，较少陷入诉讼纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大负面"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日股价先抑后扬，经历缩量回调后，近3天急剧放量拉升，突破前期横盘高点，收于210.61元，多头攻势猛烈",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日成交量急剧放大，量能大幅超过15日前均量，资金介入迹象明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "本周周线大阳线强力向上穿越7周均线，中期趋势由弱转强，呈上攻形态",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未披露相关增减持行为，筹码锁定性尚可",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价与技术指标形成共振突破，量增价涨，中期趋势进入多头排列；但因短期急涨过快，需注意防范技术性回调。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "苹果MR/AR新产品发布带来的镀膜设备采购需求",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "新能源汽车传感器及车灯镀膜订单落地",
+        "timeline": "未来12个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深度绑定苹果产业链，享有全球最顶尖消费电子客户的订单弹性",
+        "在真空镀膜系统集成端具备国产替代的稀缺性"
+      ],
+      "top_risks": [
+        "致命性客户集中风险：业绩完全受制于苹果系厂商的设备投资周期",
+        "核心零部件供应链脆弱，受制于海外供给"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "近期市场行为显示资金强烈看多，有炒作风口（如MR）迹象，且治理与ESG尚可；但基本面存在核心客户高度集中和供应链卡脖子的硬伤，一旦苹果产业需求放缓或地缘政治恶化，基本面将剧烈恶化。适合风险偏好较高的投资者跟随趋势，但中长期价值基础不稳。"
+    }
+  }
+}

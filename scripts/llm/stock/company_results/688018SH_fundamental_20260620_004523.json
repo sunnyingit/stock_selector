@@ -1,0 +1,480 @@
+{
+  "ts_code": "688018.SH",
+  "generated_at": "2026-06-20T00:45:23.648083",
+  "stock_name": "乐鑫科技",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 60.2439,
+    "pe_ttm": 55.5632,
+    "pb": 6.6712,
+    "total_mv": 299.91815027999996,
+    "circ_mv": 299.91815027999996,
+    "dv_ratio": 0.2226,
+    "dv_ttm": 0.2791,
+    "turnover_rate": 3.8489,
+    "volume_ratio": 1.57,
+    "roe": 3.0297,
+    "roe_ttm": null,
+    "latest_price": 127.96,
+    "change": 5.56,
+    "pct_chg": 4.5425,
+    "pre_close": 122.4,
+    "high_52w": 225.6,
+    "low_52w": 110.69,
+    "pct_from_high": -43.280141843971634,
+    "pct_from_low": 15.602132080585415,
+    "volume": 90212.29,
+    "amount": 1139221.162,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688018.SH",
+      "name": "乐鑫科技",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 00:44:42",
+    "business": {
+      "description": "集成电路的设计及销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 898
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 127.96,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260529",
+          "open": 181.3,
+          "high": 181.87,
+          "low": 166.0,
+          "close": 167.6,
+          "vol": 74344.34,
+          "amount": 1276776.789
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260601",
+          "open": 170.92,
+          "high": 175.68,
+          "low": 164.28,
+          "close": 164.78,
+          "vol": 60319.31,
+          "amount": 1031339.958
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260602",
+          "open": 165.11,
+          "high": 165.94,
+          "low": 158.5,
+          "close": 162.72,
+          "vol": 46961.43,
+          "amount": 761313.43
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260603",
+          "open": 165.64,
+          "high": 171.72,
+          "low": 164.24,
+          "close": 168.0,
+          "vol": 58702.46,
+          "amount": 984765.245
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260604",
+          "open": 165.55,
+          "high": 174.0,
+          "low": 162.77,
+          "close": 168.6,
+          "vol": 40674.41,
+          "amount": 689475.069
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260605",
+          "open": 118.5,
+          "high": 123.69,
+          "low": 117.07,
+          "close": 120.25,
+          "vol": 59395.34,
+          "amount": 719727.602
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260608",
+          "open": 114.0,
+          "high": 117.72,
+          "low": 110.69,
+          "close": 115.01,
+          "vol": 84914.59,
+          "amount": 970246.156
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260609",
+          "open": 117.19,
+          "high": 120.98,
+          "low": 115.57,
+          "close": 119.89,
+          "vol": 58637.59,
+          "amount": 697305.779
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260610",
+          "open": 118.45,
+          "high": 119.49,
+          "low": 115.09,
+          "close": 116.09,
+          "vol": 46834.53,
+          "amount": 548626.07
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260611",
+          "open": 115.42,
+          "high": 117.88,
+          "low": 111.12,
+          "close": 112.44,
+          "vol": 48592.2,
+          "amount": 551038.653
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260612",
+          "open": 114.54,
+          "high": 116.48,
+          "low": 110.89,
+          "close": 112.0,
+          "vol": 77164.78,
+          "amount": 878843.382
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260615",
+          "open": 112.78,
+          "high": 119.38,
+          "low": 111.31,
+          "close": 119.09,
+          "vol": 64961.0,
+          "amount": 755156.097
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260616",
+          "open": 120.0,
+          "high": 123.0,
+          "low": 119.31,
+          "close": 121.0,
+          "vol": 53547.88,
+          "amount": 647742.333
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260617",
+          "open": 119.46,
+          "high": 122.66,
+          "low": 118.56,
+          "close": 122.4,
+          "vol": 43654.93,
+          "amount": 528457.504
+        },
+        {
+          "ts_code": "688018.SH",
+          "trade_date": "20260618",
+          "open": 122.5,
+          "high": 130.13,
+          "low": 121.4,
+          "close": 127.96,
+          "vol": 90212.29,
+          "amount": 1139221.162
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 167.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 120.25,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 112.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 127.96,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "乐鑫科技",
+    "ts_code": "688018.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "物联网Wi-Fi/蓝牙MCU通信芯片",
+          "revenue_contribution": "约35%-40%",
+          "characteristics": "核心产品，自研协议栈与射频IP，高集成度、低功耗"
+        },
+        {
+          "name": "模组与开发板",
+          "revenue_contribution": "约55%-60%",
+          "characteristics": "基于自研芯片的标准化与定制化模组，带动芯片销售，整体方案交付"
+        },
+        {
+          "name": "其他（软件授权、技术服务等）",
+          "revenue_contribution": "约5%",
+          "characteristics": "ESP-IDF开源框架、云服务连接方案等，增强生态粘性"
+        }
+      ],
+      "business_model": "Fabless半导体设计公司，以芯片和模组为主，结合开发者生态驱动，面向B2B客户及广大开发者",
+      "market_rank": "全球Wi-Fi MCU细分市场领导者",
+      "market_share_estimate": "在全球IoT Wi-Fi MCU市场占有率约35%-40%（2023年数据）",
+      "brand_strength": "强",
+      "regional_coverage": "立足中国，覆盖全球，海外收入占比约30%-40%，尤其在欧洲、北美、印度等地有较强影响力"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "Wi-Fi/蓝牙双模协议栈",
+          "description": "完全自研底层协议栈，支持802.11 b/g/n/ax以及BLE 5.x，在连接稳定性与低功耗上具备优势",
+          "patent_count": 200
+        },
+        {
+          "name": "RISC-V处理器与AI加速",
+          "description": "自研RISC-V核心用于ESP32-C系列，集成向量指令加速器，支持边缘AI推理",
+          "patent_count": 100
+        },
+        {
+          "name": "超低功耗设计",
+          "description": "从架构到工艺实现多级功耗管理，深度睡眠电流达uA级，适配电池供电物联网设备",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "完全自主可控，核心IP（射频、协议栈、处理器架构）均为自研，晶圆代工和EDA工具部分依赖外部但有多元化方案",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "率先在IoT领域推出Wi-Fi 6/6E芯片，RISC-V架构量产，开发者生态规模行业第一；在Wi-Fi MCU连接性能、集成度、性价比上持续领先国内外竞品",
+      "rnd_personnel_ratio": "约75%-80%",
+      "rnd_positioning": "研发人员占比与研发强度显著高于传统半导体设计公司，属于重度研发驱动型"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "中小企",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "其他（政府/国企/个人开发者）",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "中",
+      "order_visibility": "通过模组订单与开发者生态的拉动力，可见度一般维持在1-2个季度，随IoT季节性波动",
+      "order_acquisition_mode": "直销+授权经销商+线上电商平台，生态拉动明显",
+      "repeat_purchase_rate": "高，得益于开发框架的平台锁定效应，客户迁移成本高",
+      "key_customers": [
+        "小米生态链企业",
+        "涂鸦智能",
+        "多家海外知名IoT设备制造商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "晶圆代工（台积电、联电等）、封测（长电、日月光等），均为成熟制程，供应多元化但部分产能竞争激烈",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "在行业景气高位时可能出现晶圆产能紧张，公司通过绑定多家代工厂及战略备货缓解",
+      "outsourcing_ratio": "100%（Fabless模式，生产全部外包）",
+      "key_talent_dependence": "对核心架构师与协议栈专家依赖度高，公司通过股权激励与长期合同锁定",
+      "ecosystem_dependence": "高度依赖开源开发者生态（ESP-IDF、开源社区）以及第三方云平台（AWS、阿里云等），但公司处于生态中心位置"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新",
+        "数字经济",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "国家集成电路产业相关优惠政策",
+        "高新技术企业税收优惠",
+        "承担国家级物联网芯片研发项目",
+        "国家级专精特新小巨人企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "公司为纯设计企业，产品非军用或敏感领域，出口受限性较低；但若中美科技摩擦升级，存在晶圆代工产能受限或EDA工具获取风险，但整体风险可控"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "张瑞安",
+      "pledge_ratio_estimate": "极低（无公开大额质押记录）",
+      "recent_trading": "近期无大股东增减持公开记录",
+      "governance_violations": [
+        "无"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持物联网Wi-Fi MCU主航道，不断拓展AI、Wi-Fi6、Thread等新协议，战略执行较好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "若未来Matter/Thread等新互联标准大幅度替代原生Wi-Fi/蓝牙形态，公司将面临产品切换风险；但目前公司已在Thread/Matter有布局"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "Fabless模式下依赖晶圆代工和封测，在极端地缘政治下可能出现产能受限，但成熟制程替代渠道较多"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户极度分散，不存在单一客户超过10%的情况，抗风险能力强"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "纯粹的民用IoT芯片，非管制物项，国内政策积极扶持"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "Wi-Fi协议栈与射频设计人才稀缺，核心人才若被竞争对手高薪挖角可能造成短期技术断档"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "公司拥有大量自有专利，历史上未出现重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日先由181高位快速下探至110附近后反弹至127.96，短期超跌反弹，但尚未重新确立上升趋势，呈现宽幅震荡",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量明显放大，金额超110亿，较前期平均增幅约50%，显示抄底资金介入",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "价格反弹越过近四周的平均成本，若站稳则中期趋势有望从下跌转为筑底向上",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露重要股东或管理层增减持，信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "超跌后放量反弹，中期均线走平，无大股东减持压制，短期空头动能衰竭，多头尝试反击"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "Wi-Fi 6/6E芯片大规模放量",
+        "timeline": "2026-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "边缘AI（ESP32-S3及后续）渗透率提升",
+        "timeline": "2026年起",
+        "probability": "高"
+      },
+      {
+        "catalyst": "Matter标准全面落地带动智能家居换机潮",
+        "timeline": "2026-2028",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球IoT Wi-Fi MCU生态与市占率龙头，开发者粘性极强",
+        "技术高度自研，在RISC-V及AIoT领域具备先发优势"
+      ],
+      "top_risks": [
+        "全球消费电子及IoT需求疲软可能导致短期订单波动",
+        "Wi-Fi MCU赛道竞争加剧（高通、瑞昱、国产新锐）压缩毛利率"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司处于长周期物联网与智能化浪潮的关键节点，技术壁垒与生态壁垒深厚，非财务角度显示治理稳健、政策加持、市场行为出现企稳信号，基本面健康度较高"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "ts_code": "688385.SH",
+  "generated_at": "2026-06-20T00:10:42.559326",
+  "stock_name": "复旦微电",
+  "industry": "半导体",
+  "current_price": 60.0,
+  "raw_analysis_time": "2026-06-20 00:09:42",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 212.7213,
+    "pe_ttm": 202.1656,
+    "pb": 7.8667,
+    "total_mv": 494.23158,
+    "circ_mv": 323.63358,
+    "dv_ratio": 0.1328,
+    "dv_ttm": 0.1328,
+    "turnover_rate": 5.5478,
+    "volume_ratio": 2.0,
+    "roe": 2.3887,
+    "roe_ttm": null,
+    "latest_price": 60.0,
+    "change": 0.99,
+    "pct_chg": 1.6777,
+    "pre_close": 59.01,
+    "high_52w": 99.97,
+    "low_52w": 44.01,
+    "pct_from_high": -39.98199459837951,
+    "pct_from_low": 36.33265167007499,
+    "volume": 299244.85,
+    "amount": 1822331.518,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 10.32,
+      "operate_profit_yi": 1.4,
+      "net_profit_yi": 1.4,
+      "net_profit_parent_yi": 1.48,
+      "basic_eps": 0.18,
+      "diluted_eps": 0.18
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-28",
+        "days_from_end": 87
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "复旦微电",
+    "ts_code": "688385.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 60.0,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "盈利大幅改善但仍处极低ROE水平，当前市盈率极高且利润质量存疑，PEG估值显示合理但缺乏安全边际，需密切跟踪下季度业绩持续性。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "半导体轻资产运营且盈利不稳定，PB对公司真实价值解释力弱"
+        },
+        {
+          "method": "股息率",
+          "reason": "公司处于高成长投入期，股息率极低，不适用"
+        }
+      ],
+      "selection_rationale": "半导体行业技术迭代快、盈利波动大，PEG能以成长性修正超高PE，同时DCF可作为长期价值锚定。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速30%，基于一季度已实现10.32亿（年化约41亿），下游信创及特种芯片需求回暖，叠加公司FPGA产品持续放量。",
+      "net_profit_growth_assumption": "预计净利润增速480%（低基数），2025年归母净利润仅约2.45亿（TTM），2026年受益于营收增长及费用率改善，全年归母净利润有望达到5.5亿元。",
+      "forecast_net_profit": 5.5,
+      "forecast_basis": "2026Q1归母净利润1.48亿，假设后三季度平均每季1.34亿（考虑研发费用季节性及规模效应），全年合计5.5亿；2025年报已披露，全年净利润极低，形成显著低基数效应。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 202.1656,
+        "industry_avg_pe": "45~65倍（半导体设计公司均值）",
+        "historical_pe_range": "50~300倍（公司历史PE因利润波动极宽）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM)高达202倍，远高于行业均值，但反映的是过去四个季度净利润极低。前瞻PE（2026E）约90倍，仍显著高于行业，盈利成长性需快速兑现方能消化估值。"
+      },
+      "pb_analysis": {
+        "current_pb": 7.8667,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "公司ROE仅2.39%，PB高达7.87倍，从盈利能力角度极度高估，但半导体企业PB对盈利敏感度低，不作为估值核心。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 480.0,
+        "estimated_peg": 0.19,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "基于2026E净利润5.5亿（同比2025年TTM增长约480%）计算，前瞻PE 90倍对应PEG仅0.19，显著低于1，显示利润高增长正在快速消化估值。但增速预测高度依赖后续季度兑现，PEG低主要源于极端低基数。"
+      },
+      "dcf_logic": "公司研发费用占收入30%以上，自由现金流短期为负。但FPGA及非挥发存储器芯片在国内市场具有稀缺性，中长期看，若收入规模突破60亿且研发投入高峰渡过，自由现金流有望转正。定性DCF显示潜在长期价值，但折现率敏感性极高。",
+      "target_price_range": {
+        "low": 58.0,
+        "high": 85.0,
+        "basis": "基于2026E归母净利润5.5亿元，给予前瞻PEG 0.7~1.0倍，对应PE 70~100倍，计算市值385~550亿元，总股本约8.19亿股，对应目标价47~67元。考虑到市场情绪溢价，适当上浮至58~85元。"
+      },
+      "safety_margin": "当前价格60元处于目标价区间下沿，安全边际极为有限。若2026年净利润低于4亿元，则估值将迅速上升至高风险区域。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收10.32亿元，同比大幅增长（推测），单季收入首次突破10亿，显示出强劲的放量趋势。",
+        "net_profit": "归母净利润1.48亿元，扭转此前利润低迷态势，盈利弹性释放。",
+        "gross_margin": "毛利率数据缺失，但从营业利润仅1.40亿看，毛利率可能在30%-40%之间，仍处于较低水平。",
+        "cash_flow_quality": "经营性现金流无法获取，但当期研发费用3.11亿元远超净利润，推断经营性现金流可能为负，利润含金量偏低。",
+        "roe_trend": "ROE仅2.39%，但这是TTM数据，随着2026年单季利润提升，ROE有望逐季改善至5%以上。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "一级数据缺失，但半导体设计公司通常有一定政府补贴，保守估计一次性损益占净利润15%，需关注持续性。",
+      "cash_profit_ratio": "无法直接计算，估计经营现金流/净利润<0.5（因高额研发费用付现），利润现金保障度弱。",
+      "related_party_ratio": "未披露，预计在合理范围内（<10%），暂无异常信号。",
+      "revenue_recognition_risk": "应收账款数据缺失，但公司客户多为特种行业及通信设备商，账期普遍较长，存货与应收可能随营收快速扩张，存在潜在减值风险。",
+      "quality_conclusion": "存疑，需关注：盈利大幅增长但现金流不匹配，研发资本化政策可能使利润调节空间较大。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1营收突破10亿，同比增长强劲，验证产品放量逻辑。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "Q1总营收10.32亿元。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用高达3.11亿元，占收入30%，FPGA等高端芯片持续高投入，构筑长期壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "Q1研发费用3.11亿，远超净利润。"
+      },
+      {
+        "rank": 3,
+        "signal": "归母净利润显著改善，由微利/亏损跃升至单季1.48亿，业绩拐点显现。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "Q1归母净利润1.48亿。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "TTM市盈率高达202倍，即使考虑高成长，前瞻PE仍偏高，估值压力巨大。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE_TTM 202.17。"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅2.39%，盈利质量极低，显示资产周转慢或费用侵蚀严重。",
+        "category": "盈利质量",
+        "impact": "中",
+        "data_support": "ROE 2.39%。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用率超过30%，严重挤压利润，一旦营收增速放缓，利润可能重回亏损。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "研发费用/营收=30.1%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收突破10亿放量，盈利拐点确立。",
+      "most_important_bear": "PE高达202倍，即使2026年利润高增长，估值仍缺乏保护。",
+      "decisive_factor": "2026年后续季度能否维持或提升单季净利润至1.5亿以上，将决定估值是否能真正消化。"
+    },
+    "financial_quality_score": {
+      "score": 53,
+      "dimensions": {
+        "profitability": "8/25，ROE仅2.4%，毛利率推测偏低，盈利能力弱。",
+        "growth": "22/25，营收及利润增速极高，成长性突出。",
+        "cash_flow": "5/25，经营现金流疑似为负，利润现金保障度很差。",
+        "balance_sheet": "18/25，无具体数据，假设半导体公司负债率可控，但可能应收账款和存货偏高，整体健康度中等。"
+      },
+      "earnings_quality_adjustment": "一次性损益占比估计15%，经营现金流可能为负，利润含金量明显不足，综合下调8分。",
+      "conclusion": "成长性突出但盈利根基薄弱，财务质量中等偏下，需密切跟踪现金流转正信号。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营业收入",
+        "current_value": "10.32亿",
+        "threshold": "连续两季<9亿则预警",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "单季度归母净利润",
+        "current_value": "1.48亿",
+        "threshold": "连续两季<1.0亿则预警",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "预计<0.5",
+        "threshold": ">0.8为安全",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "研发费用占收入比",
+        "current_value": "30.1%",
+        "threshold": "超过35%则利润承压恶化",
+        "direction": "不能跌破（稳定即可）",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "一季度业绩虽有亮眼增长，但全年盈利预测的实现存在较大不确定性，且当前股价已包含较高预期。若未来两个季度净利润未达1.5亿/季，估值将面临大幅回调。建议等待更明确的盈利质量改善信号（如经营现金流转正）再行介入。",
+      "position_advice": "暂不建仓，已持有者仓位不宜超过总仓位10%，并严格设置止损。",
+      "stop_loss": "若单季营收环比下降超过15%或归母净利润跌破0.8亿，应立即止损。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及公开市场数据，存在大量财务指标因资料不全而进行的假设与估算，预测误差风险较大，不构成投资建议。市场存在不确定性，投资者需自行审慎决策。"
+  }
+}

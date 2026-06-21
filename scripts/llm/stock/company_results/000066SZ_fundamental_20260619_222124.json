@@ -1,0 +1,490 @@
+{
+  "ts_code": "000066.SZ",
+  "generated_at": "2026-06-19T22:21:24.751286",
+  "stock_name": "中国长城",
+  "industry": "IT设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": 2852.6144,
+    "pb": 5.2642,
+    "total_mv": 575.4825594399999,
+    "circ_mv": 575.43808432,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 9.9176,
+    "volume_ratio": 2.08,
+    "roe": -0.7616,
+    "roe_ttm": null,
+    "latest_price": 17.84,
+    "change": 0.03,
+    "pct_chg": 0.1684,
+    "pre_close": 17.81,
+    "high_52w": 25.74,
+    "low_52w": 13.53,
+    "pct_from_high": -30.691530691530687,
+    "pct_from_low": 31.855136733185518,
+    "volume": 3198986.94,
+    "amount": 5739186.1312,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000066.SZ",
+      "name": "中国长城",
+      "industry": "IT设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:20:44",
+    "business": {
+      "description": "电子计算机硬件、软件系统及网络系统、电子产品、液晶电视、等离子电视、电话机的技术开发、生产销售及售后服务,并提供相关的技术和咨询服务等多类业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 12980
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 17.84,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260528",
+          "open": 18.42,
+          "high": 18.98,
+          "low": 18.1,
+          "close": 18.71,
+          "vol": 1743004.18,
+          "amount": 3225689.644
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260529",
+          "open": 19.25,
+          "high": 19.45,
+          "low": 17.6,
+          "close": 17.8,
+          "vol": 1941314.31,
+          "amount": 3544225.046
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260601",
+          "open": 18.52,
+          "high": 19.39,
+          "low": 18.34,
+          "close": 18.48,
+          "vol": 2826607.49,
+          "amount": 5314231.197
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260602",
+          "open": 18.48,
+          "high": 18.63,
+          "low": 17.63,
+          "close": 18.09,
+          "vol": 1802483.83,
+          "amount": 3254425.457
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260603",
+          "open": 18.22,
+          "high": 18.65,
+          "low": 17.83,
+          "close": 18.04,
+          "vol": 1874224.62,
+          "amount": 3421658.719
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260604",
+          "open": 17.81,
+          "high": 18.35,
+          "low": 17.71,
+          "close": 17.95,
+          "vol": 1252927.64,
+          "amount": 2258330.526
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260605",
+          "open": 17.74,
+          "high": 17.74,
+          "low": 16.98,
+          "close": 17.05,
+          "vol": 1707095.15,
+          "amount": 2950709.871
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260608",
+          "open": 16.13,
+          "high": 16.7,
+          "low": 15.68,
+          "close": 15.85,
+          "vol": 1503850.1,
+          "amount": 2432624.04
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260609",
+          "open": 16.3,
+          "high": 16.37,
+          "low": 15.86,
+          "close": 16.2,
+          "vol": 1030661.99,
+          "amount": 1657664.45256
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260610",
+          "open": 16.12,
+          "high": 17.09,
+          "low": 15.91,
+          "close": 16.14,
+          "vol": 1942874.6,
+          "amount": 3202387.78687
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260611",
+          "open": 15.96,
+          "high": 16.11,
+          "low": 15.52,
+          "close": 15.69,
+          "vol": 1188334.42,
+          "amount": 1870883.81683
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260612",
+          "open": 15.98,
+          "high": 16.15,
+          "low": 15.47,
+          "close": 15.51,
+          "vol": 1155757.89,
+          "amount": 1823503.13873
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260615",
+          "open": 15.75,
+          "high": 16.19,
+          "low": 15.75,
+          "close": 16.19,
+          "vol": 1184695.98,
+          "amount": 1893532.07933
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260616",
+          "open": 16.2,
+          "high": 16.7,
+          "low": 15.96,
+          "close": 16.6,
+          "vol": 1445241.74,
+          "amount": 2363936.23817
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260617",
+          "open": 16.4,
+          "high": 17.98,
+          "low": 16.28,
+          "close": 17.81,
+          "vol": 2711182.33,
+          "amount": 4622096.84872
+        },
+        {
+          "ts_code": "000066.SZ",
+          "trade_date": "20260618",
+          "open": 17.46,
+          "high": 18.38,
+          "low": 17.35,
+          "close": 17.84,
+          "vol": 3198986.94,
+          "amount": 5739186.1312
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 17.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 17.05,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 15.51,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 17.84,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中国长城",
+    "ts_code": "000066.SZ",
+    "industry": "IT设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "信息安全与信创整机",
+          "revenue_contribution": "约60%",
+          "characteristics": "基于飞腾CPU的台式机、笔记本、服务器等信创产品，面向党政军及重点行业"
+        },
+        {
+          "name": "高新电子",
+          "revenue_contribution": "约30%",
+          "characteristics": "军事通信、军工电子等特种业务，是公司传统优势领域"
+        },
+        {
+          "name": "电源及其他",
+          "revenue_contribution": "约10%",
+          "characteristics": "服务器电源、消费电子电源等产品"
+        }
+      ],
+      "business_model": "B2G/B2B信创整机与解决方案提供商",
+      "market_rank": "信创整机市场国内前三",
+      "market_share_estimate": "信创PC市场约15-20%，信创服务器市场约10-15%",
+      "brand_strength": "强",
+      "regional_coverage": "全国布局，在深圳、长沙、北京、天津等地设有研发生产基地"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "飞腾CPU整机系统设计",
+          "description": "基于ARM架构的国产飞腾处理器进行整机系统设计与优化，包括主板设计、散热、电源管理等",
+          "patent_count": 200
+        },
+        {
+          "name": "自主安全计算体系",
+          "description": "PKS（飞腾CPU+麒麟OS+安全防护）体系下的整机安全增强技术",
+          "patent_count": 150
+        },
+        {
+          "name": "智能制造工艺",
+          "description": "自主建设的智能制造产线，具备年产百万台信创整机能力",
+          "patent_count": 100
+        }
+      ],
+      "tech_independence": "核心芯片依赖关联方天津飞腾（ARM指令集授权），整机设计完全自主",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在信创整机领域与联想、浪潮、同方并列第一梯队，且是唯一拥有飞腾CPU+整机一体化优势的企业",
+      "rnd_personnel_ratio": "约35%",
+      "rnd_positioning": "研发投入强度在信创整机同行中处于较高水平，持续构建PKS生态壁垒"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "10%"
+        },
+        {
+          "type": "个人",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "信创订单可见度约3-6个月，受政策与党政机关采购周期影响明显",
+      "order_acquisition_mode": "招投标",
+      "repeat_purchase_rate": "政府客户复购率较高，但受预算审批节奏影响",
+      "key_customers": [
+        "各级党政机关",
+        "大型央企集团",
+        "军队系统"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心芯片（飞腾CPU）依赖关联公司天津飞腾，存储、主板PCB等有多个国产供应商可选",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "飞腾CPU若受ARM架构授权限制或先进制程流片受阻，将构成严重产能瓶颈",
+      "outsourcing_ratio": "约10%，主要将部分非核心板卡和结构件外包",
+      "key_talent_dependence": "对芯片级硬件设计人才、BIOS/固件开发人才高度依赖，行业竞争激烈",
+      "ecosystem_dependence": "深度依赖PKS生态系统（飞腾、麒麟、安全），与华为鲲鹏生态、中科曙光海光生态形成竞争"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "信创",
+        "新质生产力",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "作为信创国家队核心企业，持续获得国家信创工程订单支持",
+        "享受高新技术企业所得税优惠及研发费用加计扣除",
+        "承担多项国家级信创重大工程项目",
+        "旗下湖南长城、天津飞腾均为专精特新小巨人企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "作为央企中国电子旗下信创核心资产，政策监管风险极低，但需关注信创招投标规则变化"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国电子信息产业集团有限公司",
+      "pledge_ratio_estimate": "低于5%（央企属性，基本无质押）",
+      "recent_trading": "近半年无大股东增减持记录，股权结构稳定",
+      "governance_violations": [
+        "无明显重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦信创主航道，战略执行力强，收入规模保持增长"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "飞腾CPU基于ARM v8指令集，若ARM公司进一步限制授权或中美科技博弈升级，可能影响下一代产品开发"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "飞腾CPU先进制程流片依赖台积电，若台海局势升级或制裁升级，芯片供应将受阻"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "收入高度依赖党政信创招投标，一旦政策节奏放缓或预算缩减，业绩将明显承压"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "主营业务完全符合国家战略方向，政策风险极低"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "芯片及整机设计人才在市场上争夺激烈，存在向互联网大厂及创业芯片公司流失的可能性"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "PKS体系知识产权清晰，与ARM授权关系合规，暂无重大诉讼风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无可查证的重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日先跌后涨，5月29日见顶19.45元后快速回落至15.47元低点，近3日放量反弹至17.84元，呈现V型修复态势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后一日成交量319.9万手，较前期日均约150万手明显放大，市场活跃度显著提升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "经过连续3日放量上涨，当前价格17.84元已回升至近期7周均值上方，中期下跌趋势有扭转迹象",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无大股东增减持记录，央企属性下内部人交易不活跃，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "15.5元附近形成W底支撑，近3日放量反弹突破前期整理平台，量价配合较好，短期市场情绪由悲观转为积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新一轮党政信创招标启动",
+        "timeline": "2026年H2",
+        "probability": "高"
+      },
+      {
+        "catalyst": "飞腾新一代S5000C服务器芯片量产",
+        "timeline": "2026年Q4",
+        "probability": "中"
+      },
+      {
+        "catalyst": "央企信创全覆盖政策加速",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "信创国家队核心企业，PKS生态体系唯一整机平台，政策护城河极深",
+        "飞腾CPU+长城整机一体化协同优势明显，在党政信创市场中占据稳固份额"
+      ],
+      "top_risks": [
+        "飞腾CPU先进制程供应链受地缘政治影响存在断供风险，是当前最大不确定性",
+        "业绩高度依赖政策驱动的党政信创招投标，市场化竞争能力尚未充分验证"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司在信创赛道地位稳固且政策催化明确，但估值已部分反映预期，供应链地缘风险难以量化，需等待飞腾供应链取得确定性突破或信创招标超预期再行评估"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "ts_code": "002158.SZ",
+  "generated_at": "2026-06-20T11:04:10.773920",
+  "stock_name": "汉钟精机",
+  "industry": "工程机械",
+  "ai_analysis": {
+    "stock_code": "002158.SZ",
+    "stock_name": "汉钟精机",
+    "industry": "工程机械",
+    "sub_sector": "压缩机/真空泵",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "压缩机（制冷压缩机、空气压缩机）及真空泵制造",
+      "us_search_scope": "美股工业机械板块，聚焦压缩机、真空设备、暖通空调系统制造商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "IR",
+        "us_name": "Ingersoll Rand",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "英格索兰是全球压缩机、真空泵及流体机械龙头，产品线高度重叠，其业绩与股价直接反映全球压缩机行业景气度，对汉钟精机的估值与市场预期有标杆作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CARR",
+        "us_name": "Carrier Global Corporation",
+        "mapping_type": "核心下游",
+        "mapping_strength": 7,
+        "relationship_detail": "开利是全球暖通空调巨头，汉钟精机的制冷压缩机可应用于类似场景，开利的出货量与供应链策略间接影响汉钟精机的出口替代及国内需求预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "IR",
+        "us_name": "Ingersoll Rand",
+        "recent_3d_change_pct": 0.75,
+        "recent_3d_volatility": "窄幅震荡，成交量平稳，昨日小幅收涨",
+        "underlying_driver": "市场对工业资本开支温和复苏的预期，以及公司近期在高效压缩机领域的订单企稳",
+        "transmission_path": "全球压缩机景气度→国内压缩机出口及国产替代估值→汉钟精机市盈率对标",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "IR小幅走强，表明行业需求预期略有改善，将对汉钟精机构成温和正面情绪传导，但幅度有限。"
+      },
+      {
+        "us_code": "CARR",
+        "us_name": "Carrier Global Corporation",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "前两日反弹后昨日回落，振幅略高于IR",
+        "underlying_driver": "北美建筑支出数据不及预期，引发空调终端需求担忧",
+        "transmission_path": "北美暖通空调需求→制冷压缩机采购预期→汉钟精机出口及整体需求氛围",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "下游需求边际走弱，对汉钟精机的制冷压缩机业务形成轻微负压，但国内光伏真空泵需求可部分对冲。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "IR（英格索兰）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "一季度营收同比+6.89%，净利润+1.22%，增速平稳；国产光伏与半导体真空泵订单提供α，但整体盈利弹性一般，不足以完全脱离全球行业Beta。",
+      "offsetting_factor": "国内光伏资本开支维持高位，政策支持国产设备，内资定价权增强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "IR",
+        "event": "英格索兰Q2业绩指引更新",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若上调业绩指引，将带动全球压缩机板块估值提升，汉钟精机有望跟随修复",
+        "action_signal": "关注IR财报前股价突破前高的确认信号，作为汉钟精机加仓的参考"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若IR跌破125美元关键支撑，可能引发全球工业股回调，拖累汉钟精机估值",
+        "trigger_level": "IR收盘价 < 125",
+        "suggested_action": "减仓至半仓以下，等待企稳"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、钢等原材料价格上涨将侵蚀汉钟精机毛利率",
+        "trigger_level": "沪铜主力合约 > 90000元/吨",
+        "suggested_action": "降低仓位，关注公司成本传导能力"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股核心标的IR走势偏多但CARR偏空，综合影响温和正面；汉钟精机自身增速中等，独立上行动力不足，未见明确趋势性买点。建议等待更明确的行业催化和美股方向确认。",
+      "entry_signal": "IR放量突破近期高点且CARR止跌企稳；或汉钟精机自身股价回踩关键均线并配合光伏订单利好",
+      "exit_signal": "IR跌破125美元或国内光伏投资数据大幅下滑",
+      "key_watch_level": "汉钟精机股价在年线附近支撑，美股IR在130-135美元区间方向选择"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射净影响偏正但幅度有限，自身业绩增速一般，不宜追高，也不宜过度悲观。等待更确定的信号。",
+      "position_advice": "若已持仓可持有底仓，新仓位暂缓",
+      "stop_loss_signal": "若汉钟精机股价跌破近期横盘下沿或IR明显破位",
+      "take_profit_signal": "IR突破前高且国内政策加码可考虑适度加仓"
+    }
+  }
+}

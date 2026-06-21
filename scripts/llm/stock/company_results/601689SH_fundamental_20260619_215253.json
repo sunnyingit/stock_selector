@@ -1,0 +1,493 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-06-19T21:52:53.890666",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 38.958,
+    "pe_ttm": 39.1506,
+    "pb": 4.4032,
+    "total_mv": 1082.6715788000001,
+    "circ_mv": 1082.6715788000001,
+    "dv_ratio": 0.8331,
+    "dv_ttm": 0.7865,
+    "turnover_rate": 2.5261,
+    "volume_ratio": 1.25,
+    "roe": 2.2668,
+    "roe_ttm": null,
+    "latest_price": 62.3,
+    "change": 2.19,
+    "pct_chg": 3.6433,
+    "pre_close": 60.11,
+    "high_52w": 86.88,
+    "low_52w": 43.3,
+    "pct_from_high": -28.291896869244937,
+    "pct_from_low": 43.87990762124711,
+    "volume": 438987.05,
+    "amount": 2705768.016,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "601689.SH",
+      "name": "拓普集团",
+      "industry": "汽车配件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 21:52:14",
+    "business": {
+      "description": "汽车动力底盘系统、内饰隔音系统、智能驾驶控制系统等领域的研发与制造。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 26123
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 62.3,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260528",
+          "open": 67.98,
+          "high": 68.2,
+          "low": 64.44,
+          "close": 65.82,
+          "vol": 472125.24,
+          "amount": 3094617.189
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260529",
+          "open": 65.81,
+          "high": 66.48,
+          "low": 62.0,
+          "close": 62.4,
+          "vol": 447259.11,
+          "amount": 2848135.743
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260601",
+          "open": 62.4,
+          "high": 63.45,
+          "low": 61.1,
+          "close": 61.18,
+          "vol": 316736.33,
+          "amount": 1970852.229
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260602",
+          "open": 62.5,
+          "high": 64.19,
+          "low": 61.6,
+          "close": 62.96,
+          "vol": 407208.29,
+          "amount": 2561465.826
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260603",
+          "open": 62.96,
+          "high": 65.11,
+          "low": 62.0,
+          "close": 62.63,
+          "vol": 400749.97,
+          "amount": 2553207.894
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260604",
+          "open": 62.0,
+          "high": 68.74,
+          "low": 61.9,
+          "close": 67.6,
+          "vol": 694778.4,
+          "amount": 4636617.688
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260605",
+          "open": 67.02,
+          "high": 70.37,
+          "low": 64.41,
+          "close": 68.0,
+          "vol": 759516.83,
+          "amount": 5090190.508
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260608",
+          "open": 64.96,
+          "high": 70.0,
+          "low": 64.96,
+          "close": 68.1,
+          "vol": 667117.02,
+          "amount": 4556807.931
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260609",
+          "open": 68.7,
+          "high": 68.7,
+          "low": 65.8,
+          "close": 67.75,
+          "vol": 488047.04,
+          "amount": 3251505.463
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260610",
+          "open": 66.48,
+          "high": 67.38,
+          "low": 62.85,
+          "close": 63.21,
+          "vol": 459079.54,
+          "amount": 2970490.503
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260611",
+          "open": 62.11,
+          "high": 63.35,
+          "low": 60.95,
+          "close": 61.38,
+          "vol": 366751.49,
+          "amount": 2261793.097
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260612",
+          "open": 62.3,
+          "high": 63.29,
+          "low": 60.18,
+          "close": 60.62,
+          "vol": 402931.69,
+          "amount": 2480571.151
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260615",
+          "open": 60.88,
+          "high": 61.7,
+          "low": 60.26,
+          "close": 61.7,
+          "vol": 294869.67,
+          "amount": 1807024.231
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260616",
+          "open": 61.5,
+          "high": 61.87,
+          "low": 60.22,
+          "close": 60.73,
+          "vol": 356421.97,
+          "amount": 2170925.928
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260617",
+          "open": 60.77,
+          "high": 61.7,
+          "low": 59.9,
+          "close": 60.11,
+          "vol": 334720.19,
+          "amount": 2025055.928
+        },
+        {
+          "ts_code": "601689.SH",
+          "trade_date": "20260618",
+          "open": 59.84,
+          "high": 62.86,
+          "low": 59.84,
+          "close": 62.3,
+          "vol": 438987.05,
+          "amount": 2705768.016
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 62.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 68.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 60.62,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 62.3,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "拓普集团",
+    "ts_code": "601689.SH",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "减震器及功能件",
+          "revenue_contribution": "约30%",
+          "characteristics": "传统优势产品，NVH减震降噪，客户覆盖广泛"
+        },
+        {
+          "name": "内饰功能件",
+          "revenue_contribution": "约25%",
+          "characteristics": "汽车内饰系统，包括顶棚、地毯等"
+        },
+        {
+          "name": "底盘系统",
+          "revenue_contribution": "约25%",
+          "characteristics": "轻量化底盘、副车架、控制臂等，受益于新能源车身轻量化"
+        },
+        {
+          "name": "智能驾驶与热管理",
+          "revenue_contribution": "约20%",
+          "characteristics": "线控制动、电子真空泵、热管理系统等，面向智能化和电动化"
+        }
+      ],
+      "business_model": "平台化B2B零部件供应商，为车企提供同步研发与系统集成解决方案",
+      "market_rank": "国内NVH及底盘轻量化龙头，Tier1头部企业",
+      "market_share_estimate": "减震器国内份额约15%-20%",
+      "brand_strength": "强",
+      "regional_coverage": "国内华东、华中、西南等主要汽车产业集群，海外在墨西哥、波兰等地设厂，服务特斯拉等全球客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "轻量化底盘技术",
+          "description": "铝合金铸造、一体化压铸等底盘轻量化工艺",
+          "patent_count": 200
+        },
+        {
+          "name": "智能刹车系统",
+          "description": "线控制动、电子真空泵IBS等智能驾驶执行层技术",
+          "patent_count": 150
+        },
+        {
+          "name": "NVH减震技术",
+          "description": "动力总成悬置、底盘减震等噪声振动控制",
+          "patent_count": 300
+        }
+      ],
+      "tech_independence": "核心工艺与设计自研，部分高精度传感器芯片依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内少数能提供线控制动系统并批量装车的供应商，底盘一体化压铸技术紧跟特斯拉",
+      "rnd_personnel_ratio": "约25%",
+      "rnd_positioning": "研发投入强度处于行业前列，研发费用率显著高于传统零部件企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外新能源车企",
+          "proportion_estimate": "约40%"
+        },
+        {
+          "type": "国内自主品牌",
+          "proportion_estimate": "约35%"
+        },
+        {
+          "type": "合资/外资车企",
+          "proportion_estimate": "约25%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "跟随客户车型生命周期，通常为5-7年平台化定点，在手订单可覆盖未来数年",
+      "order_acquisition_mode": "参与主机厂同步研发/联合开发，获得定点项目",
+      "repeat_purchase_rate": "高，平台内车型迭代延续性强",
+      "key_customers": [
+        "特斯拉",
+        "吉利汽车",
+        "比亚迪",
+        "福特",
+        "通用"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料铝锭、钢材、橡胶等大宗商品，以及部分车规级芯片与传感器，其中高端传感器存在进口依赖",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "新产品线如空气悬架、线控转向的产能爬坡可能成为阶段性瓶颈",
+      "outsourcing_ratio": "约10%，核心制造环节自主完成",
+      "key_talent_dependence": "高度依赖汽车电子与软件工程师，尤其是智能驾驶控制算法人才",
+      "ecosystem_dependence": "对特斯拉等头部客户的技术路线有一定依赖，具备平台化同步开发能力"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新能源汽车",
+        "智能网联汽车",
+        "国产替代",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "获得新能源汽车零部件产业化政府补助",
+        "享受高新技术企业所得税优惠",
+        "承担或参与地方新能源智能底盘产业化项目",
+        "获得国家企业技术中心认定，部分产品符合专精特新方向"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主要涉及环保合规，作为规模以上企业设施完备，目前无重大监管收紧迹象"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "邬建树",
+      "pledge_ratio_estimate": "估计低于15%，控股股东质押比例低",
+      "recent_trading": "近半年无明显大股东增减持披露",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "稳步推进Tier0.5平台化战略，从NVH向底盘、智能驾驶、热管理扩展，执行力强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "智能驾驶制动系统面临电子机械制动等新技术替代，若布局落后可能被挑战"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分高端传感器与控制芯片依赖外资供应商，地缘政治影响下存在潜在中断可能"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "第一大客户特斯拉占收入比过高，若其销量波动或技术路线变更，对业绩冲击大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业强政策鼓励，暂无显著不三性监管压力"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "智能驾驶软件人才市场竞争激烈，存在关键研发人员流失风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利储备丰富，作为集成供应商不易陷入核心专利纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日从65.8高点回落至59.9后反弹至62.3，未有效突破前高，形成区间震荡格局",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "量比数据缺失，但从近几日成交量看，较前期下跌有所增加但未异常放量，市场参与度中性",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "近四周收盘均值约63.33，当前股价62.3低于7周均线，中期趋势偏弱，需站上均线才能改善",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "暂无近半年股东增减持记录，内部人态度不明确",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "股价高位回落后弱势反弹，量能不足，无内部人交易信号，方向不明确"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "特斯拉新款车型及机器人业务定点",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "空气悬架与线控转向产品获得国内头部车企批产",
+        "timeline": "未来12-18个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "凭借热管理系统切入储能等新领域",
+        "timeline": "中长期",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "平台化同步研发能力及丰富产品线构成护城河，与特斯拉深度绑定享受新能源增长红利",
+        "在智能刹车与轻量化底盘领域已建立先发优势和技术领先"
+      ],
+      "top_risks": [
+        "过度依赖单一客户特斯拉，集中度风险突出",
+        "部分核心芯片传感器存在进口依赖，供应链安全待提升"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司非财务基本面扎实，技术赛道领先，但客户集中度过高且股价中期趋势偏弱，需关注大客户动态及技术路线选择，当前位置观望为宜"
+    }
+  }
+}

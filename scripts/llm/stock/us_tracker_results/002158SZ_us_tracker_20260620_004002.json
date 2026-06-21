@@ -1,0 +1,94 @@
+{
+  "ts_code": "002158.SZ",
+  "generated_at": "2026-06-20T00:40:02.117739",
+  "stock_name": "汉钟精机",
+  "industry": "工程机械",
+  "ai_analysis": {
+    "stock_code": "002158.SZ",
+    "stock_name": "汉钟精机",
+    "industry": "工程机械",
+    "sub_sector": "压缩机/真空设备",
+    "analysis_date": "2026-05-12",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "制冷压缩机、空气压缩机、真空泵",
+      "us_search_scope": "美股工业机械、暖通空调（HVAC）及数据中心冷却设备制造商，如 Ingersoll Rand (IR)、Carrier Global (CARR)、Trane Technologies (TT)；以及数据中心基础设施供应商 Vertiv (VRT) 作为间接映射",
+      "mapping_gap": "最直接同行业美股标的 Ingersoll Rand (IR)、Carrier (CARR) 或 Trane (TT) 等未在本次数据集中给出走势数据；Atlas Copco (ATLKY) 等海外公司以 OTC 形式存在，流动性有限。以用户提供的 Vertiv (VRT) 作为数据中心冷却需求侧的间接映射标的，并排除无关热门股。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv 是数据中心基础设施（电源、热管理）龙头，其冷却方案使用压缩机，间接影响汉钟精机冷冻冷藏压缩机的下游需求预期。映射强度中等偏弱，非直接同业或供应链关系。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先稳步上涨后回落，5月9日冲高+2.51%，5月10日回吐部分涨幅-1.28%，整体呈震荡偏强特征",
+        "underlying_driver": "市场对AI/云计算驱动数据中心建设周期延续的预期，以及整体工业板块风险偏好波动",
+        "transmission_path": "数据中心资本开支 → 冷却设备需求 → 汉钟精机冷冻冷藏压缩机与真空泵存在间接订单拉动预期，主要通过行业订单景气度情绪传递",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "近期 Vertiv 走强对汉钟精机情绪有小幅正面带动，但国内订单落地存在时滞，且汉钟精机对数据中心收入的直接占比有限，因此实际影响温和。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "低",
+      "key_driver_us": "Vertiv (VRT) 走势所反映的数据中心冷却需求情绪",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "公司2026年一季报营收同比+6.89%、净利润同比+1.22%，主业经营稳健，且产品应用分散于制冷、工业真空、新能源等领域，不完全依赖单一题材。",
+      "offsetting_factor": "内资主导定价，国内冷链、光伏真空泵等高景气赛道可提供一定独立行情支撑，对冲美股情绪波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "下一季度数据中心资本开支指引或主要云厂商财报",
+        "expected_date": "2026-07",
+        "potential_impact": "若指引超预期，可能阶段性提振汉钟精机冷冻压缩机板块情绪，幅度约2%~5%",
+        "action_signal": "关注Vertiv财报前后走势，作为汉钟精机短期方向参考。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若VRT等工业/科技股出现系统性回调，可能通过情绪联动短暂压制汉钟精机，尤其在市场风险偏好下降时。",
+        "trigger_level": "VRT单日跌幅超过5%或跌破120美元",
+        "suggested_action": "若汉钟精机跟随下跌但基本面未恶化，可视为短期波动，持有观望；若叠加国内订单低于预期，则考虑减仓。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国际压缩机巨头如阿特拉斯·科普柯、英格索兰等在高端市场及海外份额的挤压。",
+        "trigger_level": "汉钟精机毛利率连续两个季度下滑超过2个百分点",
+        "suggested_action": "重新评估公司竞争地位，适当降低仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的（VRT）与汉钟精机关联度较低，仅提供微弱的情绪指引；公司自身增长温和，缺乏强力催化剂；短期内外围波动对股价的驱动力有限，更适合等待更明确的国内订单或政策信号。",
+      "entry_signal": "汉钟精机股价回调至合理估值区间且VRT保持上行趋势未破位，或国内冷冻冷藏/光伏真空泵订单出现超预期增长。",
+      "exit_signal": "VRT出现趋势性走弱并跌破关键技术位，叠加汉钟精机季报增速放缓或应收账款恶化。",
+      "key_watch_level": "国内基建与新能源投资数据、公司半年报新签订单情况。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股间接映射影响有限，公司基本面尚可但无强驱动，当前位置不宜激进操作，建议等待更明确的产业信号。",
+      "position_advice": "持仓者可维持现有仓位；空仓者暂不建议追高，可等待回调至年线附近再考虑配置。",
+      "stop_loss_signal": "若公司股价跌破近期震荡平台低点（如前低支撑）或VRT单周跌幅超8%，可考虑减仓。",
+      "take_profit_signal": "若短期内因题材炒作急涨超15%且无实质订单支撑，可逢高兑现部分利润。"
+    }
+  }
+}

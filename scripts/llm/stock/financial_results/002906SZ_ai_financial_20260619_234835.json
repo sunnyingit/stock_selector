@@ -1,0 +1,240 @@
+{
+  "ts_code": "002906.SZ",
+  "generated_at": "2026-06-19T23:48:35.016870",
+  "stock_name": "华阳集团",
+  "industry": "汽车配件",
+  "current_price": 29.19,
+  "raw_analysis_time": "2026-06-19 23:47:26",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 19.6037,
+    "pe_ttm": 19.3493,
+    "pb": 2.141,
+    "total_mv": 153.22388529,
+    "circ_mv": 153.13441794,
+    "dv_ratio": 1.6444,
+    "dv_ttm": 1.7129,
+    "turnover_rate": 4.8652,
+    "volume_ratio": 2.73,
+    "roe": 2.3423,
+    "roe_ttm": null,
+    "latest_price": 29.19,
+    "change": 0.29,
+    "pct_chg": 1.0035,
+    "pre_close": 28.9,
+    "high_52w": 36.0,
+    "low_52w": 24.29,
+    "pct_from_high": -18.91666666666666,
+    "pct_from_low": 20.17291066282422,
+    "volume": 255233.69,
+    "amount": 750098.60598,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 30.96,
+      "operate_profit_yi": 1.72,
+      "net_profit_yi": 1.67,
+      "net_profit_parent_yi": 1.66,
+      "basic_eps": 0.32,
+      "diluted_eps": 0.32
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-28",
+        "days_from_end": 87
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-20",
+        "days_from_end": 51
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "华阳集团",
+    "ts_code": "002906.SZ",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-19",
+    "current_price": 29.19,
+    "overall_rating": "推荐",
+    "confidence": 0.65,
+    "summary": "当前PE处于历史中枢下方，研发投入保持高强度，但利润率偏低且财报数据不全，盈利质量待验证，安全边际尚可，需跟踪后续季报确认增长质量。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "ROE中长期偏低，PB参考意义有限"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺乏完整现金流历史数据，自由现金流预测不确定性大"
+        }
+      ],
+      "selection_rationale": "公司处于汽车智能化赛道，成长性为主要驱动力，适合PEG为主；PE作为辅助验证当前估值水位。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约18%，基于汽车智能化渗透率提升及在手项目进入量产周期",
+      "net_profit_growth_assumption": "预计净利润增速20%，受益于产品结构升级和规模效应带来的费用率改善",
+      "forecast_net_profit": 9.5,
+      "forecast_basis": "TTM净利润约7.92亿元，一季度利润1.66亿元，后三季度利润预期逐步走高，全年增长20%达到9.5亿元，EPS约1.81元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 19.35,
+        "industry_avg_pe": "20~30倍",
+        "historical_pe_range": "15~50倍",
+        "pe_conclusion": "合理偏低",
+        "pe_interpretation": "当前19倍PE处于历史中低位，与成长性（20%预期增速）匹配，具备估值吸引力。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.14,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "ROE约11%，PB 2.14倍对应ROE略偏低，且资产结构偏轻，PB估值参考意义有限。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 20,
+        "estimated_peg": 0.97,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "基于2026年净利润增速20%计算，PEG=0.97<1，表明当前估值尚未充分反映成长性。"
+      },
+      "dcf_logic": "不适用（缺乏完整历史自由现金流数据，且成长期公司DCF假设敏感度过高）",
+      "target_price_range": {
+        "low": 32.6,
+        "high": 45.2,
+        "basis": "基于预测2026年净利润9.5亿、总股本5.25亿，给予主导方法PE 18~25倍（PEG合理区间），对应股价32.6~45.2元。"
+      },
+      "safety_margin": "当前价格29.19元处于目标价下限之下，安全边际约10.4%，若业绩兑现则潜在上涨空间明显。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收30.96亿元，营收规模稳健，但缺乏同比数据无法判断增速",
+        "net_profit": "归母净利润1.66亿元，净利率5.36%，处于行业中游偏低水平",
+        "gross_margin": "未披露毛利率（利润表缺少营业成本），从营业利润率5.55%推算，毛利率可能在20%左右，成本控制是关注点",
+        "cash_flow_quality": "现金流量表数据缺失，无法评估经营现金流与净利润匹配度",
+        "roe_trend": "年化ROE约11%（基于TTM利润与净资产估算），处于合理但非优秀水平，盈利能力有待提升"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未提供非经常性损益明细，无法计算占比，需关注年报详细披露",
+      "cash_profit_ratio": "无现金流数据，无法计算，利润含金量存疑",
+      "related_party_ratio": "关联交易数据缺失，无法评估",
+      "revenue_recognition_risk": "应收账款、预收款数据缺失，收入确认激进程度无法判断，须关注后续资产负债表",
+      "quality_conclusion": "中等质量，数据不全导致无法充分评估，存在信息风险"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用2.32亿元，占营收7.5%，高强度研发投入支撑智能座舱、精密压铸技术迭代",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用2.32亿，营收30.96亿，研发费用率7.5%"
+      },
+      {
+        "rank": 2,
+        "signal": "PE-TTM仅19.35倍，处于历史估值低位区间，若业绩增长兑现则存在估值扩张可能",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "当前PE 19.35，历史PE区间15~50倍"
+      },
+      {
+        "rank": 3,
+        "signal": "股息率1.71%，在成长型汽车电子标的中具备一定安全垫",
+        "category": "股东回报",
+        "impact": "低",
+        "data_support": "股息率1.71%，对应当前股价29.19元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "利润率偏低，营业利润率仅5.55%，净利率5.36%，成本端压力或价格竞争可能侵蚀利润",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "2026Q1营业利润1.72亿，营收30.96亿，营业利润率5.55%"
+      },
+      {
+        "rank": 2,
+        "signal": "利润质量数据缺失（无现金流、非经常损益），无法排除利润虚胖或一次性损益干扰",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "提供的财务数据仅含利润表摘要，缺少现金流量表及附注"
+      },
+      {
+        "rank": 3,
+        "signal": "ROE仅约11%，资产回报率不具备突出优势，若不能有效提升，长期估值天花板较低",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "按净资产71.6亿、TTM利润7.92亿测算，ROE约11%"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "高研发投入（研发费用率7.5%）为产品升级和新项目量产提供持续动力，是中长期核心增长驱动力",
+      "most_important_bear": "利润率偏低，若成本改善不及预期或行业价格竞争加剧，利润弹性将受限",
+      "decisive_factor": "2026年后续季度营收增长能否兑现、毛利率及经营现金流是否改善，将决定估值能否向目标价修复"
+    },
+    "financial_quality_score": {
+      "score": 52,
+      "dimensions": {
+        "profitability": "15分，净利率5.36%处于行业中低水平，盈利能力有待增强",
+        "growth": "18分，预计营收/利润保持双位数增长，但缺乏同比数据证实，基于行业趋势给分",
+        "cash_flow": "8分，现金流数据缺失，盈利质量无法验证，给较低分",
+        "balance_sheet": "11分，无资产负债表数据，无法评估杠杆率、应收及存货风险，保守给分"
+      },
+      "earnings_quality_adjustment": "数据不全导致利润质量评估受限，下调5分",
+      "conclusion": "财务质量中等偏下，主要受限于信息披露不足和利润率偏低，待完整中报披露后可重新评估"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收同比增速",
+        "current_value": "一季度营收30.96亿（同比无数据）",
+        "threshold": ">15%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": ">22%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营活动现金流净额/净利润",
+        "current_value": "无数据",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "当前PE 19.35倍对应20%净利润增速PEG<1，估值存在安全边际。研发投入维持高强度，智能座舱与精密压铸赛道成长确定性较高。但利润率偏低且现金流数据缺失，需控制仓位并密切关注下季度毛利率与经营现金流改善情况。",
+      "position_advice": "可配置不超过总仓位15%，分2~3批建仓，首笔试仓，待半年报确认盈利质量后加仓。",
+      "stop_loss": "若2026年半年报显示毛利率<20%或经营现金流/净利润<0.5，且营收增速低于10%，应减仓或止损；若股价跌破24.3元（52周低点）亦为技术止损信号。"
+    },
+    "risk_disclaimer": "本分析基于历史财报及公开数据，估值预测存在假设风险，公司实际业绩可能受汽车行业景气度、原材料价格等影响，不构成投资建议，投资者需自行决策。"
+  }
+}

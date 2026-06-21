@@ -1,0 +1,119 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-06-19T22:05:12.149331",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002050.SZ",
+    "stock_name": "三花智控",
+    "industry": "家用电器",
+    "sub_sector": "汽车热管理/制冷控制元器件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "汽车热管理及暖通空调制冷零部件",
+      "us_search_scope": "美股中的汽车热管理系统供应商、数据中心热管理公司及核心下游整车客户",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 8,
+        "relationship_detail": "三花智控是特斯拉热泵系统电子膨胀阀、水阀等关键零部件的核心供应商，直接受益于特斯拉车型放量; 特斯拉股价波动通过订单预期和供应链估值情绪传导至三花智控",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "技术对标",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv是全球数据中心热管理和电力解决方案龙头，三花智控正将制冷技术拓展至数据中心液冷/风冷零部件，两者在热管理赛道形成有限的技术对标，但三花的数据中心业务仍处于早期",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "宽幅震荡，5月8日跌-1.5%，9日反弹+3.03%，10日回落-2.11%",
+        "underlying_driver": "市场对特斯拉Q2交付预期摇摆，叠加FSD监管消息扰动，整体多空博弈激烈",
+        "transmission_path": "特斯拉作为三花智控最大新能源客户，其股价走弱可能引发市场对三花汽车业务订单增速的担忧，同时压制A股新能源汽车零部件板块的估值情绪",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "特斯拉是三花汽零业务的核心增长极，近期走势疲弱会压制做多情绪，但三花客户结构已多元化，单一客户的波动影响相对可控"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行后小幅回调，5月8日+0.5%，9日+2.51%，10日-1.28%",
+        "underlying_driver": "AI算力投资持续扩张带动数据中心温控需求，Vertiv订单强劲，股价表现相对坚挺",
+        "transmission_path": "Vertiv强势映射市场对热管理技术赛道的高景气认可，间接提振三花智控在储能及数据中心冷却业务上的成长预期，属于正面情绪传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "三花数据中心冷却业务规模尚小，正向拉动更多体现为长期赛道估值溢价，短期直接影响有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "特斯拉(TSLA)",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1营收同比增长77.74%，净利润增长9.28%，显示强劲的订单执行能力; 汽车热管理和家电制冷双轮驱动，客户多元化降低对单一客户的依赖; 内资机构话语权强，政策持续支持新能源车及储能发展",
+      "offsetting_factor": "特斯拉情绪偏负面，但三花自身高增长和多元客户结构可部分对冲，且VRT带动AI散热赛道情绪形成有限正面对冲"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉Q2交付量数据或FSD重大版本更新",
+        "expected_date": "2026-07-02",
+        "potential_impact": "若交付超预期，将显著提振三花汽零业务预期，正向影响幅度中到高",
+        "action_signal": "关注特斯拉6月底上海工厂产量及周度注册数据，若持续回升可考虑提前布局三花"
+      },
+      {
+        "us_code": "VRT",
+        "event": "Vertiv季报及AI资本开支指引",
+        "expected_date": "2026-07-23",
+        "potential_impact": "若指引强劲，可能推动国内散热材料/部件板块估值上修，对三花偏正向",
+        "action_signal": "观察海外数据中心资本开支动态，作为三花长线成长逻辑的验证信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若特斯拉股价跌破2026年5月低点（约390美元）加速下行，可能引发全球新能源汽车供应链估值收缩",
+        "trigger_level": "TSLA收盘价 < 385美元",
+        "suggested_action": "若TSLA破位，三花智控持仓可部分减仓至5成以下，等待情绪企稳"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "海外热管理供应商如BorgWarner、Modine加大中国布局，可能影响三花市场份额",
+        "trigger_level": "三花毛利率连续2个季度下降超2pct",
+        "suggested_action": "密切跟踪半年报毛利率，若恶化则降低配置"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "核心客户特斯拉近期走势偏弱形成压制，但三花自身营收高增提供基本面支撑，Vertiv映射的AI散热赛道情绪有正面贡献但力度有限; 多空交织下短期缺乏明确方向，等待特斯拉信号明朗或季报催化",
+      "entry_signal": "TSLA放量站稳420美元或三花放量站上60日均线",
+      "exit_signal": "TSLA连续3日低于390美元或三花跌破近期平台下沿",
+      "key_watch_level": "TSLA 400美元、三花智控前低附近支撑"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "三花基本面强劲但短期受美股核心客户情绪拖累，上行空间需等待催化剂，建议持有现有仓位，不宜激进加仓",
+      "position_advice": "维持总仓位4-5成，可做小幅波段操作",
+      "stop_loss_signal": "三花智控收盘价跌破前低或TSLA跌破385美元",
+      "take_profit_signal": "TSLA突破430美元或三花单季新增订单大幅超预期"
+    }
+  }
+}

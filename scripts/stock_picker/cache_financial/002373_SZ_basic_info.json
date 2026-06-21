@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 07:52:59",
+    "expires_at": "2026-06-27 07:52:59",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "002373.SZ",
+    "symbol": "002373",
+    "name": "千方科技",
+    "industry": "软件服务",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20100318"
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "ts_code": "600397.SH",
+  "generated_at": "2026-06-20T00:47:05.524232",
+  "stock_name": "江钨装备",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 103.5804,
+    "total_mv": 199.9718998,
+    "circ_mv": 199.9718998,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 15.531,
+    "volume_ratio": 1.68,
+    "roe": 0.6934,
+    "roe_ttm": null,
+    "latest_price": 20.2,
+    "change": 1.84,
+    "pct_chg": 10.0218,
+    "pre_close": 18.36,
+    "high_52w": 22.6,
+    "low_52w": 5.1,
+    "pct_from_high": -10.61946902654868,
+    "pct_from_low": 296.07843137254906,
+    "volume": 1537511.55,
+    "amount": 2956050.656,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600397.SH",
+      "name": "江钨装备",
+      "industry": "专用机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 00:46:27",
+    "business": {
+      "description": "煤炭采选及经营,煤炭及物资流通业务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 414
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 20.2,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260529",
+          "open": 13.83,
+          "high": 14.49,
+          "low": 13.35,
+          "close": 13.94,
+          "vol": 512793.0,
+          "amount": 717455.279
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260601",
+          "open": 13.93,
+          "high": 14.22,
+          "low": 13.35,
+          "close": 13.38,
+          "vol": 375031.6,
+          "amount": 513537.204
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260602",
+          "open": 13.26,
+          "high": 13.86,
+          "low": 12.81,
+          "close": 13.69,
+          "vol": 444889.0,
+          "amount": 593959.876
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260603",
+          "open": 13.54,
+          "high": 14.28,
+          "low": 13.45,
+          "close": 14.07,
+          "vol": 500373.8,
+          "amount": 702743.261
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260604",
+          "open": 14.04,
+          "high": 14.08,
+          "low": 13.6,
+          "close": 13.92,
+          "vol": 356686.8,
+          "amount": 494613.11
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260605",
+          "open": 13.93,
+          "high": 14.08,
+          "low": 13.46,
+          "close": 13.62,
+          "vol": 337026.0,
+          "amount": 463818.937
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260608",
+          "open": 13.02,
+          "high": 14.18,
+          "low": 13.02,
+          "close": 13.5,
+          "vol": 441104.0,
+          "amount": 601518.325
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260609",
+          "open": 13.58,
+          "high": 14.1,
+          "low": 13.35,
+          "close": 14.07,
+          "vol": 473189.0,
+          "amount": 650700.834
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260610",
+          "open": 14.02,
+          "high": 14.4,
+          "low": 13.6,
+          "close": 13.82,
+          "vol": 390327.0,
+          "amount": 544600.408
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260611",
+          "open": 13.9,
+          "high": 14.59,
+          "low": 13.72,
+          "close": 14.26,
+          "vol": 696238.93,
+          "amount": 988993.559
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260612",
+          "open": 14.2,
+          "high": 15.44,
+          "low": 14.05,
+          "close": 14.72,
+          "vol": 947864.28,
+          "amount": 1394078.192
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260615",
+          "open": 15.45,
+          "high": 15.59,
+          "low": 14.84,
+          "close": 15.17,
+          "vol": 796553.58,
+          "amount": 1213843.194
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260616",
+          "open": 15.01,
+          "high": 16.69,
+          "low": 14.94,
+          "close": 16.69,
+          "vol": 665710.67,
+          "amount": 1082842.606
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260617",
+          "open": 17.11,
+          "high": 18.36,
+          "low": 16.51,
+          "close": 18.36,
+          "vol": 1457804.91,
+          "amount": 2570234.408
+        },
+        {
+          "ts_code": "600397.SH",
+          "trade_date": "20260618",
+          "open": 18.36,
+          "high": 20.2,
+          "low": 17.98,
+          "close": 20.2,
+          "vol": 1537511.55,
+          "amount": 2956050.656
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 13.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 13.62,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 14.72,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 20.2,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "江钨装备",
+    "ts_code": "600397.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "煤炭采选及销售",
+          "revenue_contribution": "约70%",
+          "characteristics": "开采煤炭并销售给电力、钢铁等下游客户"
+        },
+        {
+          "name": "煤炭及物资流通业务",
+          "revenue_contribution": "约30%",
+          "characteristics": "煤炭贸易及工业物资流通服务"
+        }
+      ],
+      "business_model": "B2B资源型供应商，集煤炭采选与大宗商品贸易于一体",
+      "market_rank": "国内中小型煤炭企业，非行业龙头",
+      "market_share_estimate": "小于1%",
+      "brand_strength": "弱",
+      "regional_coverage": "主要集中于江西地区，辐射周边"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "煤炭开采工艺",
+          "description": "常规井工开采，无核心技术优势",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "设备依赖国产采购，无严重进口风险",
+      "import_risk": "低",
+      "tech_leadership": "落后",
+      "tech_leadership_rationale": "煤炭采选为传统产业，技术壁垒低，公司未披露研发投入，无专利",
+      "rnd_personnel_ratio": "未知",
+      "rnd_positioning": "无研发强度描述，预计低于行业平均"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国有电力/钢铁企业",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "大型民企及贸易商",
+          "proportion_estimate": "40%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "订单多为短期合同或长协，在手订单可见度约1-2个月",
+      "order_acquisition_mode": "长期协议与市场销售结合",
+      "repeat_purchase_rate": "未知",
+      "key_customers": [
+        "未披露"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "自有煤矿为主，辅以采购原煤，依赖采矿权资源",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "产能受政策限产影响，无明显生产瓶颈",
+      "outsourcing_ratio": "开采自营为主，物资流通部分外包运输",
+      "key_talent_dependence": "关键人才为采矿技术人员，依赖度中",
+      "ecosystem_dependence": "依赖政府核定的煤矿产能指标"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和收紧",
+      "aligned_policies": [],
+      "policy_support_signals": [
+        "暂无明确支持信号，煤炭行业面临碳减排压力"
+      ],
+      "regulatory_risk": "高",
+      "regulatory_risk_detail": "双碳政策下煤炭消费总量控制，环保、安全生产监管趋严，可能面临限产或成本上升"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "未知",
+      "pledge_ratio_estimate": "未知",
+      "recent_trading": "无披露增减持",
+      "governance_violations": [],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "未知"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "技术成熟，无替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "自有煤矿为主，关键物资供应充足"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "依赖少数大型电力客户，可能受客户需求波动影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "高",
+        "description": "碳中和背景下，煤炭行业长期承压，安全、环保监管收紧"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "矿区人才流失可能影响生产稳定"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无核心技术，诉讼风险小"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "高",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "暂无重大事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日从13.83元快速拉升至20.20元，涨幅约46%，连续放量突破",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比未知，但成交量由初期51万手增至153万手，明显放量，市场关注度激增",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "以近四周收盘估算7周均线约13.5元，当前价格20.2元远超均线，中期趋势强势向上",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无股东增减持记录，信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价快速上涨、成交量显著放大，短线资金介入明显，但缺乏内部人增持确认"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "无明确催化剂，短期投机炒作",
+        "timeline": "不明确",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "高风险趋势",
+      "top_advantages": [
+        "自有煤矿有一定的资源禀赋",
+        "短期股价强势可能吸引交易性机会"
+      ],
+      "top_risks": [
+        "煤炭行业长期受碳中和政策压制，业务增长乏力",
+        "股价短期涨幅过大，脱离基本面，追高风险极高"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司缺乏核心竞争力，政策风险高，近期股价异常拉升缺乏基本面支撑，投机色彩浓厚"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ts_code": "601126.SH",
+  "generated_at": "2026-06-19T22:21:42.891072",
+  "stock_name": "四方股份",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "601126.SH",
+    "stock_name": "四方股份",
+    "industry": "电气设备",
+    "sub_sector": "电力自动化 / 新能源逆变器与储能",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电力系统继保与自动化、光伏/储能逆变器",
+      "us_search_scope": "美股电力管理、智能电网及光伏储能逆变器龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ENPH",
+        "us_name": "Enphase Energy",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Enphase是全球微型逆变器龙头，与四方股份在光伏逆变器及户用储能领域形成直接产品竞争与技术对标，北美国际市场景气度通过出口预期间接影响国内逆变器估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SEDG",
+        "us_name": "SolarEdge Technologies",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "SolarEdge为组串式逆变器+优化器全球领导者，与四方股份分布式光储业务高度重叠，其出货量指引反映海外需求强度，影响国内逆变器厂商的出口景气预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ETN",
+        "us_name": "Eaton Corporation",
+        "mapping_type": "间接映射",
+        "mapping_strength": 5,
+        "relationship_detail": "伊顿为全球电力管理及中低压配电设备龙头，与四方股份在配电自动化、能源管理方案上存在产业链上下游映射，其业绩指引反映全球电网投资趋势。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ENPH",
+        "us_name": "Enphase Energy",
+        "recent_3d_change_pct": -0.15,
+        "recent_3d_volatility": "先跌后涨、冲高回落，振幅约4.6%",
+        "underlying_driver": "受美联储官员偏鹰讲话及美国住宅太阳能补贴政策变动预期影响，叠加季度出货指引更新前的获利盘兑现。",
+        "transmission_path": "北美户用光伏景气度 → 全球逆变器需求预期 → 国内逆变器出口订单信心 → 四方股份光伏储能业务营收展望",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "美股逆变器龙头近3日小幅收跌且波动较大，反映海外市场对光伏短期需求存在犹豫，会压制A股逆变器板块情绪，但四方股份传统电力自动化业务占比较高，部分对冲负面情绪。"
+      },
+      {
+        "us_code": "SEDG",
+        "us_name": "SolarEdge Technologies",
+        "recent_3d_change_pct": 0.65,
+        "recent_3d_volatility": "震荡上行后回落，振幅5.1%",
+        "underlying_driver": "受欧洲大储订单传闻及美国IRA法案执行细则进一步清晰推动，但股价未突破关键阻力位。",
+        "transmission_path": "欧美大储/工商业储能景气 → 全球储能变流器需求 → 四方储能变流器及系统集成业务估值对标",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "SEDG小幅收涨，但技术面压力明显，正面传导有限，仅为四方股份储能业务提供情绪支撑，不足以构成强催化。"
+      },
+      {
+        "us_code": "ETN",
+        "us_name": "Eaton Corporation",
+        "recent_3d_change_pct": -1.1,
+        "recent_3d_volatility": "单边下跌后低位窄幅震荡",
+        "underlying_driver": "公司下调2026年电气业务增长指引，因北美非住宅建筑支出放缓。",
+        "transmission_path": "全球电力设备资本开支 → 国内电网自动化设备出口与内需替代 → 四方股份电网继保业务需求",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "伊顿指引下调主要针对北美建筑业，间接影响有限，且四方股份主营依靠国内电网投资、智能化改造，内需逻辑独立，低度负向情绪。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "ENPH 的走势对光伏储能相关映射最敏感",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "四方股份以电力系统继保、配网自动化为核心支柱，受益于国内特高压、新型电力系统及新能源并网投资加速；光伏逆变器与储能作为第二增长曲线，业绩一季度高增，基本面独立性较强。",
+      "offsetting_factor": "内资主导的电网投资政策独立于海外利率；公司国内订单与国网/南网采购周期挂钩，美股情绪不改变国内建设节奏。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ENPH",
+        "event": "Enphase 季度出货指引更新",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若指引大幅上调将提振国内逆变器出口预期，带动四方股份股价弹性；若指引疲软则会短期压制。",
+        "action_signal": "关注ENPH盘后指引数据，在A股开盘前调整仓位。"
+      },
+      {
+        "us_code": "SEDG",
+        "event": "SolarEdge 投资者日",
+        "expected_date": "2026-06-05",
+        "potential_impact": "可能披露大储产品订单及新技术路线，若超预期将利好国内储能逆变器板块。",
+        "action_signal": "提前观察四方股份储能概念发酵，若会议前异动可试探性加仓。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若ENPH或SEDG放量跌破近期低点（ENPH $110, SEDG $230），可能引发A股逆变器板块技术性抛售。",
+        "trigger_level": "ENPH < $110, SEDG < $230",
+        "suggested_action": "减仓四方股份光伏相关仓位，待企稳后回补"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "北美逆变器龙头推出针对工商业的新产品降价策略，可能压缩国内企业出口毛利空间。",
+        "trigger_level": "ENPH/SEDG毛利率指引下调",
+        "suggested_action": "降低四方股份盈利预期，设置更严格的止盈点"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股逆变器映射标的短期震荡无明显方向，但四方股份国内电网自动化主业强劲且一季度营收利润高增，具备较强独立行情基础；当前美股情绪不足以构成明确加仓信号，建议等待美股催化明朗或A股自身技术买点。",
+      "entry_signal": "四方股份回踩年线或成交量萎缩至40日均量一半以下，且ENPH未破前低时，可低吸。",
+      "exit_signal": "若ENPH连续两日跌幅超4%且伴随行业负面政策，或四方股份跌破近期平台支撑（16.2元），应止损/止盈。",
+      "key_watch_level": "四方股份 16.8 - 17.5 元震荡区间"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股逆变器映射方向分歧，自身基本面虽强但股价短期无明确催化，等待美股指引或技术面确认再行动。",
+      "position_advice": "已有仓位建议持有不超过30%，不加仓；空仓者暂不介入。",
+      "stop_loss_signal": "若四方股份收盘跌破16.2元并伴随放量，止损",
+      "take_profit_signal": "若短期内（5个交易日）爆量拉升至18.5元以上而美国逆变器未显著走强，可逢高减仓"
+    }
+  }
+}

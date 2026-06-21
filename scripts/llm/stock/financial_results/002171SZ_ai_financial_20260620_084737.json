@@ -1,0 +1,251 @@
+{
+  "ts_code": "002171.SZ",
+  "generated_at": "2026-06-20T08:47:37.367758",
+  "stock_name": "楚江新材",
+  "industry": "铜",
+  "current_price": 15.38,
+  "raw_analysis_time": "2026-06-20 08:46:43",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 65.1377,
+    "pe_ttm": 63.738,
+    "pb": 2.8025,
+    "total_mv": 249.60784901999997,
+    "circ_mv": 248.19344270000002,
+    "dv_ratio": null,
+    "dv_ttm": 0.5202,
+    "turnover_rate": 13.1428,
+    "volume_ratio": 1.22,
+    "roe": 1.5916,
+    "roe_ttm": null,
+    "latest_price": 15.38,
+    "change": 0.38,
+    "pct_chg": 2.5333,
+    "pre_close": 15.0,
+    "high_52w": 15.96,
+    "low_52w": 8.21,
+    "pct_from_high": -3.634085213032582,
+    "pct_from_low": 87.33252131546892,
+    "volume": 2120910.13,
+    "amount": 3239108.90104,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 178.87,
+      "operate_profit_yi": 1.73,
+      "net_profit_yi": 1.42,
+      "net_profit_parent_yi": 1.4,
+      "basic_eps": 0.088,
+      "diluted_eps": 0.088
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 115
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "楚江新材",
+    "ts_code": "002171.SZ",
+    "industry": "铜",
+    "analysis_date": "2026-06-20",
+    "current_price": 15.38,
+    "overall_rating": "回避",
+    "confidence": 0.6,
+    "summary": "周期铜加工企业，PE(TTM)63.7倍，ROE仅1.59%，PB 2.8倍，估值严重脱离基本面；一季度净利率不足1%，利润质量及现金流数据缺失，安全边际为负，需警惕泡沫破裂风险。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "EV/EBITDA",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "周期股盈利低谷时PE失真，当前63倍无参考意义"
+        },
+        {
+          "method": "PEG",
+          "reason": "缺少可靠盈利增速预测，且周期股不适用PEG"
+        },
+        {
+          "method": "DCF",
+          "reason": "周期股现金流波动大且缺乏完整现金流数据"
+        }
+      ],
+      "selection_rationale": "铜加工属典型重资产周期行业，资产重估和价值回归以PB为主导，EV/EBITDA可辅助衡量经营资产回报，PE在行业低谷期失效。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收持平700亿左右，基于一季度178.87亿年化715亿，考虑铜价波动与加工费压力，假设与2025年持平。",
+      "net_profit_growth_assumption": "预计2026年归母净利润同比增长（低基数），增速约27.6%（从TTM 3.92亿增至5.0亿），但绝对盈利仍微薄，净利率极低。",
+      "forecast_net_profit": 5.0,
+      "forecast_basis": "基于2026Q1归母净利润1.40亿，保守假设后三季度平均1.20亿，合计5.0亿；TTM净利润约3.92亿，一季度占比35%，若后续季度不恶化可实现小幅增长。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 63.738,
+        "industry_avg_pe": "10-20倍（铜加工行业常态）",
+        "historical_pe_range": "10-80倍（历史波动大）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 63.7倍远超行业中枢，主因盈利能力处于低谷，即使按2026年预测净利润5亿元，对应PE仍约50倍，不具备安全边际；周期股在利润低谷时PE失效，不宜作为估值锚。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.8025,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前ROE仅1.59%，远低于铜加工行业合理回报（8-12%），PB却高达2.8倍，隐含过度乐观的盈利预期，存在均值回归风险；每股净资产约5.49元，给予1.2-1.8倍PB（参考可比公司低ROE阶段估值）对应目标价6.6-9.9元。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 27.6,
+        "estimated_peg": 2.31,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "即使采用预测增速27.6%，PEG仍大于2，显示估值过高；但PEG对周期股适用性有限，仅作为参考。"
+      },
+      "dcf_logic": "不适用（周期股现金流不稳定且缺乏自由现金流数据）。",
+      "target_price_range": {
+        "low": 6.59,
+        "high": 9.88,
+        "basis": "基于每股净资产5.49元，给予PB 1.2-1.8倍（铜加工行业在低ROE阶段的合理估值中枢），得出目标价区间；若ROE改善至6%以上，PB可适度上浮，但当前盈利能力不支持更高溢价。"
+      },
+      "safety_margin": "当前价格15.38元远高于目标价上限9.88元，溢价55.6%，安全边际严重不足，投资风险较高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入178.87亿元，规模庞大，但缺乏可比同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润1.40亿元，净利率仅0.78%，盈利微薄，资产周转效率低。",
+        "gross_margin": "毛利率数据缺失，无法点评产品定价能力及成本控制。",
+        "cash_flow_quality": "现金流量表数据缺失，无法评估经营性现金流与净利润匹配度，利润含金量存疑。",
+        "roe_trend": "ROE仅1.59%（年化约6.3%但仍然很低），显示股东回报率极差，盈利能力不可持续。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": null,
+      "cash_profit_ratio": null,
+      "related_party_ratio": null,
+      "revenue_recognition_risk": "数据缺失",
+      "quality_conclusion": "数据缺失，无法评估利润质量，需关注后续完整财报披露，当前存在较大信息风险。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度研发费用2.69亿元，占营收1.5%，持续高研发投入可能推动新材料业务突破，或培育新增长点。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用26923万元"
+      },
+      {
+        "rank": 2,
+        "signal": "股价处于52周高位附近，距离历史高点仅-3.6%，市场情绪偏向乐观，短期存在趋势性支撑。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "52周高点15.96元，当前15.38元"
+      },
+      {
+        "rank": 3,
+        "signal": "一季度营收维持百亿规模，行业地位稳固，具备规模优势和客户基础。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026Q1营收178.87亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "盈利能力极差，净利率仅0.78%，ROE仅1.59%，远低于融资成本，企业价值创造能力薄弱。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "ROE 1.59%，净利率0.78%"
+      },
+      {
+        "rank": 2,
+        "signal": "估值严重虚高，PE(TTM)63.7倍，PB 2.8倍，显著高于行业合理水平，缺乏业绩支撑。",
+        "category": "估值修复风险",
+        "impact": "高",
+        "data_support": "PE 63.7，PB 2.8"
+      },
+      {
+        "rank": 3,
+        "signal": "财务数据披露不完整，缺少现金流量表和资产负债表，利润质量和债务风险成谜，存在潜在黑箱风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "资产负债表和现金流量表缺失"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "高研发投入可能孕育新材料突破，但短期难以兑现业绩。",
+      "most_important_bear": "极低ROE与高估值并存，资产回报率堪忧，估值泡沫显著。",
+      "decisive_factor": "后续季报能否出现盈利拐点、ROE实质性提升，否则高估值将面临回归压力。"
+    },
+    "financial_quality_score": {
+      "score": 25,
+      "dimensions": {
+        "profitability": "盈利能力极弱，净利率低于1%，ROE不足2%，得分5/25。",
+        "growth": "增长趋势无法评估，过往数据缺失，得分10/25。",
+        "cash_flow": "无现金流数据，利润含金量未知，得分5/25。",
+        "balance_sheet": "无资产负债表，负债率、资产质量不明，得分5/25。"
+      },
+      "earnings_quality_adjustment": "因数据缺失无法做具体一次性损益及现金流调整，得分已计入不确定性折让。",
+      "conclusion": "财务质量极不透明，盈利脆弱且数据不完整，存在显著基本面风险。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE",
+        "current_value": "1.59%",
+        "threshold": "5%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "净利率",
+        "current_value": "0.78%",
+        "threshold": "2%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "市净率（PB）",
+        "current_value": "2.80",
+        "threshold": "2.0倍",
+        "direction": "不能跌破",
+        "verify_timing": "月度数据"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "数据缺失",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报/年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前PE 63倍、PB 2.8倍与不足2%的ROE严重不匹配，安全边际为负；盈利预测即使偏乐观（5亿元），估值仍显昂贵。建议投资者回避，等待ROE回升至5%以上、估值回归至合理PB（1.5倍附近）再重新评估。",
+      "position_advice": "不建议新建仓位，已持有者应利用反弹降低仓位，控制风险敞口。",
+      "stop_loss": "若仍持有，可设定跌破10元止损（对应PB约1.8倍）或ROE连续两季低于1%作为止盈/止损信号。"
+    },
+    "risk_disclaimer": "本分析基于当前提供的有限财务数据和市场估值，历史报表及完整的资产负债表、现金流量表缺失，分析结论存在较大不确定性。市场变化和公司经营风险可能导致实际结果与本分析显著不同，不构成投资建议。"
+  }
+}

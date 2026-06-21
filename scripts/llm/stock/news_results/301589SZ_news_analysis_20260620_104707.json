@@ -1,0 +1,54 @@
+{
+  "ts_code": "301589.SZ",
+  "stock_name": "诺瓦星云",
+  "generated_at": "2026-06-20T10:47:07.278635",
+  "raw_news_count": 25,
+  "ai_analysis": {
+    "stock_name": "诺瓦星云",
+    "ts_code": "301589.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "10:45:00",
+    "total_news_count": 25,
+    "analyzed_news_count": 20,
+    "valid_news_count": 18,
+    "expired_news_count": 2,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于时效内有效独立新闻（T1~T3，剔除重复报道和强制过期高冲击事件），当前存在3项温和利好，无实质利空，大部分新闻因时效衰减或已过期，市场未形成强烈一致预期，整体情绪偏暖但动能有限。",
+    "confidence": 0.5,
+    "bullish_count": 3,
+    "bearish_count": 0,
+    "neutral_count": 11,
+    "sentiment_score": {
+      "bullish_weighted_score": 4.7,
+      "bearish_weighted_score": 0.0,
+      "net_score": 4.7,
+      "bull_bear_ratio": "3:0"
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 10:45:07",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 28 Fe"
+    }
+  }
+}

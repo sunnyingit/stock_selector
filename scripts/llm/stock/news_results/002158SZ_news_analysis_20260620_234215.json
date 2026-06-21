@@ -1,0 +1,101 @@
+{
+  "ts_code": "002158.SZ",
+  "stock_name": "汉钟精机",
+  "generated_at": "2026-06-20T23:42:15.447442",
+  "raw_news_count": 24,
+  "ai_analysis": {
+    "stock_name": "汉钟精机",
+    "ts_code": "002158.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "23:40:00",
+    "total_news_count": 24,
+    "analyzed_news_count": 20,
+    "valid_news_count": 19,
+    "expired_news_count": 1,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1~T3时效内新闻，扣除重复报道和已过期因素后，有效驱动为：T1涨停分析（已反映，不贡献新增信号）；T2领涨及异动（中性偏弱）；T3阶段机构调研热度（衰减）、真空泵向芯片制造商批量供货（衰减但中线逻辑存）、主力资金大幅净流出（衰减）。多空力量经时效与重复降权后，净偏多，但强度中等偏低。已排除T4过期新闻（5月20日涨停）。",
+    "confidence": 0.55,
+    "bullish_count": 10,
+    "bearish_count": 4,
+    "neutral_count": 5,
+    "sentiment_score": {
+      "bullish_weighted_score": 1.2,
+      "bearish_weighted_score": 0.4,
+      "net_score": 0.8,
+      "bull_bear_ratio": "3:1",
+      "score_note": "新闻1（T1，涨停已反映，未计入加权分）；新闻2、3（T2，中性或已归零）；重复新闻6、7、8、10不计分；新闻9（T3，调研，★×0.4=0.4）；新闻15（T3，批量供货，★★×0.4=0.8）；新闻18（T3，主力卖出，★×0.4=0.4）；其余T3新闻经降级后冲击力归零未计分。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，主要支撑来自真空泵批量供货的中线逻辑和机构调研热度，但两大驱动均已过时效高峰，短线动能衰减。近两日涨停已释放短期情绪，若无新催化，上行空间有限。",
+      "upside_condition": "半导体国产替代或AIDC液冷概念再度发酵，叠加新订单公告或机构调研后资金实际买入，推动股价突破前高。",
+      "downside_condition": "市场整体调整，或此前主力资金流出延续，导致股价回补涨停缺口。",
+      "time_window": "T+5~T+20中线",
+      "limit_up_signal": "弱，除非出现新的重磅利好（如大额订单或业绩预告），否则难以连续涨停。",
+      "limit_down_signal": "无，当前无明显重大利空，跌停概率极低。",
+      "key_uncertainty_factors": [
+        "大盘环境及市场风险偏好",
+        "半导体设备板块情绪持续性",
+        "主力资金后续动向（近月有大幅净卖出记录）",
+        "批量供货消息是否有进一步营收贡献佐证",
+        "机构调研后的实际仓位变化"
+      ]
+    },
+    "summary": "偏多（中等信号）：6月18日涨停驱动为AIDC液冷与国产替代，但已充分反映；真空泵向芯片商批量供货中线逻辑存，但时效已过18天，信号衰减；机构调研热度提供支撑。需警惕主力资金流出风险与大盘拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "6月18日汉钟精机（002158）涨停分析：AIDC液冷、半导体国产替代驱动 - Sohu",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 07:40:45",
+        "fetched_at": "2026-06-20 23:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距今约2.7天，在48小时内，但涨停事件已在当日股价中兑现，市场已充分反应。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★（已反映）",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但涨停已消化，对后续交易无新增催化，仅作为概念逻辑参考。",
+        "impact_time_window": "T+0~T+3短线（已过）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "新闻解读涨停原因，主因AIDC液冷与半导体国产替代概念驱动，显示市场认可公司在该领域的受益逻辑。但涨停发生在6月18日，股价已充分反应乐观情绪。时效虽在T1，但already_priced_in，对短线走势指引有限，仅作为题材延续性的背景参考。"
+      }
+    ],
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 23:40:03",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 27 Ma"
+    }
+  }
+}

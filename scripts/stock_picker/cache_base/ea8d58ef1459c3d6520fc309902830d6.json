@@ -1,0 +1,242 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "002044.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260529",
+        "open": 5.75,
+        "high": 5.85,
+        "low": 5.64,
+        "close": 5.69,
+        "vol": 1852520.18,
+        "amount": 1058398.942
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260601",
+        "open": 5.62,
+        "high": 5.8,
+        "low": 5.54,
+        "close": 5.7,
+        "vol": 1303178.06,
+        "amount": 737989.289
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260602",
+        "open": 5.66,
+        "high": 5.67,
+        "low": 5.47,
+        "close": 5.5,
+        "vol": 1143862.36,
+        "amount": 631706.955
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260603",
+        "open": 5.46,
+        "high": 5.47,
+        "low": 5.29,
+        "close": 5.32,
+        "vol": 1274930.9,
+        "amount": 683267.19
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260604",
+        "open": 5.27,
+        "high": 5.64,
+        "low": 5.24,
+        "close": 5.48,
+        "vol": 1562608.56,
+        "amount": 852642.253
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260605",
+        "open": 5.47,
+        "high": 5.52,
+        "low": 5.3,
+        "close": 5.33,
+        "vol": 1034188.06,
+        "amount": 555025.782
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260608",
+        "open": 5.21,
+        "high": 5.33,
+        "low": 5.11,
+        "close": 5.17,
+        "vol": 1021638.2,
+        "amount": 532561.714
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260609",
+        "open": 5.19,
+        "high": 5.28,
+        "low": 5.1,
+        "close": 5.28,
+        "vol": 852222.58,
+        "amount": 443396.02582
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260610",
+        "open": 5.21,
+        "high": 5.23,
+        "low": 5.0,
+        "close": 5.01,
+        "vol": 1099330.58,
+        "amount": 558664.46167
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260611",
+        "open": 4.98,
+        "high": 4.98,
+        "low": 4.82,
+        "close": 4.86,
+        "vol": 899155.0,
+        "amount": 438981.77841
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260612",
+        "open": 4.92,
+        "high": 5.03,
+        "low": 4.85,
+        "close": 4.96,
+        "vol": 827346.0,
+        "amount": 408838.55526
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260615",
+        "open": 4.97,
+        "high": 5.05,
+        "low": 4.95,
+        "close": 5.04,
+        "vol": 858148.14,
+        "amount": 429218.08577
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260616",
+        "open": 5.01,
+        "high": 5.08,
+        "low": 4.94,
+        "close": 5.05,
+        "vol": 906178.57,
+        "amount": 453913.33556
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260617",
+        "open": 5.06,
+        "high": 5.3,
+        "low": 4.96,
+        "close": 5.23,
+        "vol": 1402357.39,
+        "amount": 723843.89458
+      },
+      {
+        "ts_code": "002044.SZ",
+        "trade_date": "20260618",
+        "open": 5.23,
+        "high": 5.75,
+        "low": 5.19,
+        "close": 5.6,
+        "vol": 3142241.82,
+        "amount": 1768560.4877
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 5.6
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 5.69,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 5.33,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 4.96,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 5.6,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260408",
+        "holder_name": "杭州灏月企业管理有限公司",
+        "in_de": "DE",
+        "change_vol": 12297100.0,
+        "change_ratio": 0.3174
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "美年大健康产业控股股份有限公司",
+      "main_business": "以健康体检服务为核心,并集健康咨询、健康评估、健康干预于一体。",
+      "business_scope": "从事医疗技术专业领域内的技术开发、技术咨询、技术转让、技术服务；投资管理；健康管理咨询（不得从事医疗活动、心理咨询）；设计、生产、销售各式服装、服饰及原辅材料；纺织服装类产品的科技开发；自营和代理上述商品的进出口业务。（依法须经批准的项目，经相关部门批准后方可开展经营活动）。",
+      "introduction": "美年大健康产业控股股份有限公司始创于2004年,是中国知名的专业健康体检和医疗服务集团2017年已为2000万人次提供专业健康服务,2018年将为超过3000万人次提供专业健康服务。集团于2015年8月成功在A股上市(SZ:002044),分别于2016年、2017年收购“美兆”、“慈铭”,成为医疗和大健康板块中市值和影响力杰出的上市公司。",
+      "employees": 33119
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 03:21:38"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "ts_code": "301191.SZ",
+  "generated_at": "2026-06-20T08:19:47.278264",
+  "stock_name": "菲菱科思",
+  "industry": "通信设备",
+  "current_price": 110.98,
+  "raw_analysis_time": "2026-06-20 08:19:21",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 165.6205,
+    "pe_ttm": 146.5319,
+    "pb": 6.3163,
+    "total_mv": 107.5362906,
+    "circ_mv": 81.07943546,
+    "dv_ratio": 0.6406,
+    "dv_ttm": 0.1281,
+    "turnover_rate": 9.8674,
+    "volume_ratio": 1.37,
+    "roe": 1.1334,
+    "roe_ttm": null,
+    "latest_price": 110.98,
+    "change": 5.68,
+    "pct_chg": 5.3941,
+    "pre_close": 105.3,
+    "high_52w": 190.0,
+    "low_52w": 73.42,
+    "pct_from_high": -41.589473684210525,
+    "pct_from_low": 51.15772269136475,
+    "volume": 72089.26,
+    "amount": 790366.86712,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 4.79,
+      "operate_profit_yi": 0.18,
+      "net_profit_yi": 0.19,
+      "net_profit_parent_yi": 0.19,
+      "basic_eps": 0.28,
+      "diluted_eps": 0.28
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-20",
+        "days_from_end": 51
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "菲菱科思",
+    "ts_code": "301191.SZ",
+    "industry": "通信设备",
+    "analysis_date": "2026-06-20",
+    "current_price": 110.98,
+    "overall_rating": "回避",
+    "confidence": 0.68,
+    "summary": "当前PE(TTM)高达146倍，PS超过20倍，与仅1.13%的ROE及极低利润规模形成严重倒挂；盈利质量因数据缺失尚无法定量确认，但高估值叠加微利现实，安全边际极度匮乏。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "通信设备行业轻资产属性明显，且当前6.3倍PB与1.13%的ROE严重背离，PB估值不适用"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺少历史现金流数据，且当前利润基数过小，长期自由现金流预测误差极大，暂不适用"
+        }
+      ],
+      "selection_rationale": "通信设备属成长科技板块，投资者通常关注其业绩增速（PEG）。由于缺乏多年稳定现金流数据且利润规模微小，DCF不适用；当前PB与ROE严重失配，故以PEG为主，PE为辅助参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "保守假设2026年全年营收增速20%，基于2026Q1单季营收4.79亿元（年化约19亿）及通信设备代工行业季节性，但下游需求承压风险大。",
+      "net_profit_growth_assumption": "激进假设2026年全年净利润增速50%，基于极低基数效应及研发投入转化，但净利率仅4%，改善幅度有限。",
+      "forecast_net_profit": 0.8,
+      "forecast_basis": "2026Q1归母净利润仅1917万元，年化推算约0.77亿；假设下半年旺季及产能爬坡，全年给予0.80亿净利润预测。此预测已较2025全年（假设约0.5亿）增长显著，但仍属微利状态。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 146.53,
+        "industry_avg_pe": "30~50倍",
+        "historical_pe_range": "40~180倍（上市以来因利润大幅波动，PE区间极大）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "即使按乐观预测2026年0.80亿净利润计算，前瞻PE仍高达134倍（107.5亿市值），远超通信设备成熟期30~50倍的合理估值中枢。当前PE缺乏基本面支撑，更多反映壳价值或题材炒作。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.32,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅为1.13%，远低于可持续的权益成本。6.3倍PB对应的隐含ROE需达15%~20%，现实ROE仅为个位数，PB泡沫显著。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 50.0,
+        "estimated_peg": 2.93,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于乐观50%净利润增速，前瞻PE 134倍对应PEG约2.9倍，远高于1倍合理阈值。即使净利润翻倍增长，仍难以消化当前极高的市值泡沫。"
+      },
+      "dcf_logic": "不适用。公司利润基数极小且波动剧烈，无稳定可参照的自由现金流历史，强行DCF模拟误差过大。",
+      "target_price_range": {
+        "low": 35.0,
+        "high": 50.0,
+        "basis": "基于2026年乐观净利润预测0.80亿，给予通信设备合理PEG=1倍（即PE 50倍）对应市值40亿，目标价约45元；下限给予35倍PE对应目标价32元。当前110.98元缺乏任何基本面估算支撑。"
+      },
+      "safety_margin": "当前价格110.98元较目标价上限50元仍有122%的向下折价空间，完全不具备安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收4.79亿元，年化推算近20亿，规模尚可但增速未知，需对照2025Q1数据验证。",
+        "net_profit": "归母净利润1917万元，净利率仅4.0%，盈利能力极弱，较市值107亿的利润贡献微乎其微。",
+        "gross_margin": "未披露毛利率细项，但从营收与营业利润（1846万）推算，毛利率或不足20%，缺乏定价权。",
+        "cash_flow_quality": "缺少现金流量表数据，无法评估经营现金流与净利润的匹配度。",
+        "roe_trend": "ROE仅1.13%（2026Q1年化），处于极低水平，资本回报效率堪忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，无法计算。在一季报利润表中未单独列示资产处置、政府补贴等非经常性损益，需待半年报详细披露。",
+      "cash_profit_ratio": "数据缺失，由于缺少现金流量表，无法评估净利润的现金含量。",
+      "related_party_ratio": "数据缺失，无法评估关联交易风险。",
+      "revenue_recognition_risk": "数据不足，缺少应收账款周转率及预收款变化趋势，无法判断收入确认是否激进。",
+      "quality_conclusion": "存疑，需关注。因关键财务报表数据缺失（现金流、资产负债表、详细附注），无法对利润质量进行定量评估。单从微利的损益表看，公司盈利基础极其脆弱。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "季度营收近5亿，年化收入体量尚可，表明公司在网络设备代工领域具备一定规模基础。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026Q1营收4.79亿元。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用3699万，占营收比7.7%，在通信设备行业中处于较高水平，预示未来可能有产品迭代动力。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用占营收比7.7%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值严重虚高：PE(TTM)146倍，市值107亿对应不足2000万季度利润，PS超过20倍，基本面完全无法支撑当前股价。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE 146.53倍，ROE 1.13%，季度净利润1917万。"
+      },
+      {
+        "rank": 2,
+        "signal": "盈利规模微薄：净利率仅4%，且利润绝对值极低，稍有成本波动即可能陷入亏损。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "营业利润仅1846万，净利率4.0%。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺少现金流及资产负债表数据，存在财务透明度风险，利润质量无法验证。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "现金流量表与资产负债表数据未提供。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用占比较高，显示公司在技术迭代上仍有投入，但短期无法转化为利润。",
+      "most_important_bear": "146倍PE与1.13%ROE严重倒挂，市值107亿仅对应季度不足2000万利润，估值泡沫特征显著。",
+      "decisive_factor": "当前股价完全由市场情绪或次新股筹码结构主导，基本面极度脱敏，缺乏业绩支撑是决定性风险。"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "6分/25分。净利率仅4%，ROE仅1.13%，盈利能力极弱，资本回报效率低下。",
+        "growth": "12分/25分。基于低基数效应给出50%增长假设，但绝对利润规模过小，成长质量存疑。",
+        "cash_flow": "0分/25分。因无现金流数据，无法打分。",
+        "balance_sheet": "10分/25分。因无资产负债表，仅从现有信息推断资产结构未知，财务健康度无法评估。"
+      },
+      "earnings_quality_adjustment": "因关键财务数据严重缺失，产生较高的信息风险，综合下调10分。",
+      "conclusion": "财务质量差，核心数据缺失，现有利润指标极低，完全无法匹配百亿市值。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季净利润",
+        "current_value": "1917万元",
+        "threshold": "5000万元",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率/净利率",
+        "current_value": "约4%",
+        "threshold": "8%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "PE(TTM)",
+        "current_value": "146.53倍",
+        "threshold": "不能持续放大",
+        "direction": "不能跌破合理区间下限，但当前需大幅消化估值",
+        "verify_timing": "每日市场数据"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前股价110.98元对应PE 146倍，ROE仅1.13%，季度净利润不足2000万，估值泡沫严重。即使给予乐观50%增速预测，前瞻PE仍高达134倍，安全边际为负。建议持仓者利用流动性卖出，未持仓者严禁追高。",
+      "position_advice": "零仓位配置。若已持有，建议全部清仓。",
+      "stop_loss": "无实际止损意义，因股价远离基本面支撑。若因情绪被迫持仓，应关注股价跌破80元（52周盈亏线）作为技术止损信号。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于不完整的财务数据（仅含2026Q1利润表），无法核实现金流及资产负债表状况，存在重大信息盲区。当前市场估值与基本面严重背离，股价波动风险极高，分析结论仅供参考，不构成投资建议。"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "ts_code": "600026.SH",
+  "generated_at": "2026-06-19T22:18:03.375462",
+  "stock_name": "中远海能",
+  "industry": "水运",
+  "ai_analysis": {
+    "stock_code": "600026.SH",
+    "stock_name": "中远海能",
+    "industry": "水运",
+    "sub_sector": "能源运输（油轮/LNG运输）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "能源运输（原油/成品油/LNG）",
+      "us_search_scope": "美股油轮运输与液化天然气运输行业（VLCC、成品油轮、LNG船）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "FRO",
+        "us_name": "Frontline plc",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Frontline是全球最大上市油轮船东之一，主营VLCC、苏伊士型及阿芙拉型油轮，与中远海能VLCC船队在同一市场竞逐即期与期租运费；其股价直接反映全球原油运输费率（尤其是VLCC TCE），并通过国际油运板块景气度向A股中远海能估值传导。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "DHT",
+        "us_name": "DHT Holdings, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "DHT Holdings专注于VLCC原油运输，船队规模与租赁策略与中远海能高度可比，其运费收入及盈利预期变化通过全球油轮板块比价效应，间接影响国内市场对中远海能的定价。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "FRO",
+        "us_name": "Frontline plc",
+        "recent_3d_change_pct": 2.3,
+        "recent_3d_volatility": "稳步上行，振幅较小",
+        "underlying_driver": "OPEC+增产讨论提升原油出口预期，叠加VLCC可用运力偏紧，推动即期运费跳涨，市场对油轮公司Q2业绩乐观。",
+        "transmission_path": "全球原油运费上涨→FRO股价走强→国际油轮板块估值提升→通过AH比价及中远海能VLCC业务利润预期的同步上调，带动A股中远海能。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "FRO走势直接反映油运市场供需，中远海能VLCC船队占比较大，运费上涨将显著提升其业绩预期，从而正面影响A股。"
+      },
+      {
+        "us_code": "DHT",
+        "us_name": "DHT Holdings, Inc.",
+        "recent_3d_change_pct": 1.9,
+        "recent_3d_volatility": "连续小阳线，温和放量",
+        "underlying_driver": "同受VLCC运费上涨驱动，且公司宣布提高股息预期，吸引资金流入。",
+        "transmission_path": "DHT作为纯VLCC标的，其估值和股息动向强化了油运高景气信号，通过板块联动强化中远海能A股的多头情绪。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "DHT体量较小，更多作为确认信号，增强油轮板块整体正面氛围。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 3,
+      "confidence": "中",
+      "key_driver_us": "FRO",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "2026Q1营收73.03亿元，净利润21.73亿元，盈利强劲且处于历史高位区间；公司自有VLCC及LNG船队规模亚洲第一，长协锁定部分运价，业绩稳定性强。",
+      "offsetting_factor": "A股流动性受国内政策影响更大，人民币汇率波动可能部分对冲运费美元收入折算的利润；内资主力资金对中远海能配置意愿较强，独立性提升。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "FRO",
+        "event": "OPEC+部长级会议公布产量政策",
+        "expected_date": "2026-06-01",
+        "potential_impact": "若明确增产，将刺激VLCC需求，支撑运费进一步上行，对中远海能形成持续正向催化；若维持减产便可能利空。",
+        "action_signal": "在会议结果公布前维持现有仓位，若确认增产可追加。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球原油需求衰退或OPEC+意外大幅减产导致VLCC运费暴跌，将直接冲击中远海能短期盈利和股价。",
+        "trigger_level": "波罗的海原油运价指数(BDTI)跌破900点或FRO股价单日跌幅超5%",
+        "suggested_action": "若BDTI连续3日低于900点，应考虑减仓至半仓以下；若FRO出现破位下跌，需启动止损。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "突发地缘政治事件导致主要航道受阻或制裁加剧，虽短期可能提升运费，但长期增加运营风险。",
+        "trigger_level": "霍尔木兹海峡出现军事冲突苗头，或美国对相关国家实施新航运制裁",
+        "suggested_action": "热点事件出现时，可将部分仓位转为短期对冲期权或减仓观望，待局势明朗后回补。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股油轮龙头FRO近期走强反映出全球油运需求侧积极预期，而中远海能一季度业绩扎实，估值偏低，具备跟随美股向上修正的动力。虽有一定独立性，但短期内油运板块联动性较强，可顺势而为。",
+      "entry_signal": "FRO股价连续两日站稳前高，且BDTI指数突破1200点，同时中远海能A股缩量回踩10日均线不破，可视为介入点。",
+      "exit_signal": "FRO放量跌破60日均线，或中远海能业绩预告不及预期，触发获利了结。",
+      "key_watch_level": "中远海能A股关键价位：前高压力位与60日均线支撑位；BDTI指数1200点为分水岭。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射积极，油运景气度上行，且中远海能自身业绩强韧，估值具备吸引力，可适度增加配置。",
+      "position_advice": "将仓位提升至总组合的8%~10%，若BDTI指数持续走强可进一步上调至12%。",
+      "stop_loss_signal": "中远海能A股跌破60日均线或FRO累计回调超过8%，止损减仓一半。",
+      "take_profit_signal": "中远海能A股达到前期历史高点且出现放量滞涨，或BDTI指数单月涨幅超30%呈现超买，止盈三分之一仓位。"
+    }
+  }
+}

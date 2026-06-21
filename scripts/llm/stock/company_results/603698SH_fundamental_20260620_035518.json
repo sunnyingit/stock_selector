@@ -1,0 +1,453 @@
+{
+  "ts_code": "603698.SH",
+  "generated_at": "2026-06-20T03:55:18.932698",
+  "stock_name": "航天工程",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 81.7705,
+    "pe_ttm": 79.173,
+    "pb": 5.0298,
+    "total_mv": 177.037497,
+    "circ_mv": 177.037497,
+    "dv_ratio": 0.4935,
+    "dv_ttm": 0.3936,
+    "turnover_rate": 4.7585,
+    "volume_ratio": 1.6,
+    "roe": 1.1716,
+    "roe_ttm": null,
+    "latest_price": 33.03,
+    "change": 1.31,
+    "pct_chg": 4.1299,
+    "pre_close": 31.72,
+    "high_52w": 48.4,
+    "low_52w": 16.15,
+    "pct_from_high": -31.756198347107436,
+    "pct_from_low": 104.5201238390093,
+    "volume": 255049.08,
+    "amount": 837092.711,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603698.SH",
+      "name": "航天工程",
+      "industry": "专用机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 03:54:30",
+    "business": {
+      "description": "以航天粉煤加压气化技术为核心,专业从事煤气化技术及关键设备的研发、工程设计、技术服务、设备成套供应及工程总承包",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 958
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 33.03,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260529",
+          "open": 35.0,
+          "high": 35.2,
+          "low": 32.48,
+          "close": 32.6,
+          "vol": 178994.21,
+          "amount": 593870.965
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260601",
+          "open": 32.53,
+          "high": 33.0,
+          "low": 32.24,
+          "close": 32.33,
+          "vol": 124457.57,
+          "amount": 405491.305
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260602",
+          "open": 32.6,
+          "high": 32.8,
+          "low": 31.27,
+          "close": 32.03,
+          "vol": 123254.54,
+          "amount": 393040.732
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260603",
+          "open": 31.8,
+          "high": 33.44,
+          "low": 31.74,
+          "close": 32.52,
+          "vol": 142233.48,
+          "amount": 462179.716
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260604",
+          "open": 32.18,
+          "high": 33.91,
+          "low": 32.05,
+          "close": 33.07,
+          "vol": 186545.18,
+          "amount": 619344.091
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260605",
+          "open": 33.47,
+          "high": 34.08,
+          "low": 32.2,
+          "close": 33.17,
+          "vol": 211730.84,
+          "amount": 704350.336
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260608",
+          "open": 32.0,
+          "high": 33.45,
+          "low": 31.35,
+          "close": 31.51,
+          "vol": 160169.56,
+          "amount": 518412.742
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260609",
+          "open": 31.64,
+          "high": 31.8,
+          "low": 30.65,
+          "close": 31.12,
+          "vol": 145587.4,
+          "amount": 450927.848
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260610",
+          "open": 31.03,
+          "high": 31.48,
+          "low": 29.95,
+          "close": 30.69,
+          "vol": 135561.13,
+          "amount": 415100.737
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260611",
+          "open": 30.37,
+          "high": 30.79,
+          "low": 29.75,
+          "close": 30.24,
+          "vol": 110513.26,
+          "amount": 333047.55
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260612",
+          "open": 30.6,
+          "high": 32.0,
+          "low": 29.99,
+          "close": 30.93,
+          "vol": 151609.68,
+          "amount": 472846.178
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260615",
+          "open": 30.49,
+          "high": 30.99,
+          "low": 30.13,
+          "close": 30.56,
+          "vol": 112151.62,
+          "amount": 342908.947
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260616",
+          "open": 32.0,
+          "high": 32.24,
+          "low": 30.5,
+          "close": 31.14,
+          "vol": 210210.49,
+          "amount": 660549.847
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260617",
+          "open": 31.4,
+          "high": 32.6,
+          "low": 31.14,
+          "close": 31.72,
+          "vol": 210091.25,
+          "amount": 669520.563
+        },
+        {
+          "ts_code": "603698.SH",
+          "trade_date": "20260618",
+          "open": 31.48,
+          "high": 33.73,
+          "low": 31.21,
+          "close": 33.03,
+          "vol": 255049.08,
+          "amount": 837092.711
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 32.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 33.17,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 30.93,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 33.03,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "航天工程",
+    "ts_code": "603698.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "工程总承包(EPC)",
+          "revenue_contribution": "约80%",
+          "characteristics": "以煤气化项目为核心的工程设计、设备采购、施工全流程服务"
+        },
+        {
+          "name": "技术服务及关键设备销售",
+          "revenue_contribution": "约20%",
+          "characteristics": "航天粉煤加压气化技术专利许可、工艺包、气化炉等核心装备销售"
+        }
+      ],
+      "business_model": "B2B工业解决方案与EPC总包商",
+      "market_rank": "国内航天粉煤加压气化技术龙头",
+      "market_share_estimate": "~20-25%（在气流床煤气化技术市场份额）",
+      "brand_strength": "强",
+      "regional_coverage": "全国，重点在煤炭资源富集区（内蒙古、陕西、山西、新疆等）"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "航天粉煤加压气化技术",
+          "description": "干煤粉气流床气化工艺，高效、煤种适应性广，拥有自主知识产权的气化炉及全流程工艺包",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "全部自研，核心设备国产化，无进口依赖",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "航天炉是国内主流气流床气化技术之一，与GE、壳牌等国际技术同台竞争，在煤种适应性和能效方面具有优势",
+      "rnd_personnel_ratio": "~20%",
+      "rnd_positioning": "研发强度较高，持续进行技术迭代和氢能等新应用拓展"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约30%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常覆盖未来12-18个月建设周期，受下游煤化工投资周期影响",
+      "order_acquisition_mode": "主要依靠招投标，辅以与大型煤化工集团的战略合作框架",
+      "repeat_purchase_rate": "单一项目主体复购率低，但同一集团多条产线可带来后续订单",
+      "key_customers": [
+        "中煤集团",
+        "陕煤集团",
+        "阳煤集团",
+        "河南能源化工等大型煤化工企业"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游原材料主要为钢材、耐材、阀门及仪表等，均为通用工业品，供应充足",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "大型气化炉等长周期设备的制造能力及现场施工资源可能成为交付瓶颈",
+      "outsourcing_ratio": "约40%（部分非核心制造及现场施工外包）",
+      "key_talent_dependence": "对航天体系内气化工艺专家和大型工程项目经理依赖度高，核心人才流失风险中等",
+      "ecosystem_dependence": "无明显外部平台或生态依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "煤炭清洁高效利用",
+        "能源安全",
+        "双碳（煤化工需满足能效标杆水平）",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "国家高新技术企业，享受15%企业所得税优惠",
+        "多次承担国家级煤化工技术研发及示范项目",
+        "航天粉煤加压气化技术入选国家相关先进技术推广目录"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "煤化工新项目审批受环保能耗指标硬约束，行业投资景气度波动可直接影响公司订单获取"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国航天科技集团有限公司",
+      "pledge_ratio_estimate": "预计很低（央企控股，鲜见高比例质押）",
+      "recent_trading": "近半年无公开披露的重大增减持",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续深耕煤气化技术，并向氢能等领域拓展，战略执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "航天炉为气流床主流技术之一，短期内被颠覆性技术替代的风险较小"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游材料通用性强，供应商可替代，无卡脖子环节"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户集中度较高，大型集团客户采购周期波动将直接影响营收，但有央企体系内部协同作为缓冲"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "煤化工行业受碳减排和能源消费总量控制政策影响大，新项目审批节奏不确定性高"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "核心气化工艺专家和项目管理人员在行业中稀缺，竞争加剧可能带来人才流失压力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有大量自主专利，未发现重大技术侵权诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡反弹",
+      "price_trend_detail": "近15日价格先跌后涨，从32.6元最低探至29.75元后快速回升至33.03元，形成V型反转雏形",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两个交易日成交量放大至21万手以上，较前期均值明显增加，显示市场关注度和参与度提升",
+      "weekly_ma7_position": "上方",
+      "weekly_ma7_detail": "最新收盘价33.03元已站上7周均线，中期趋势由弱转强，若持续站稳则有望继续修复",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "报告期内无公开披露的控股股东或高管增减持行为",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格探底回升且伴随温和放量，突破短期平台和7周均线，技术面发出偏多信号，但需后续量能配合确认突破有效性"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "煤化工投资周期回暖，新签订单显著增长",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "利用气化技术拓展氢能及绿色甲醇等新兴业务，形成第二增长极",
+        "timeline": "2027年以后",
+        "probability": "中"
+      },
+      {
+        "catalyst": "海外“一带一路”煤气化项目取得突破",
+        "timeline": "2026年起",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "航天央企背景，技术完全自研且国内领先，品牌信任度高",
+        "深度绑定国家煤炭清洁高效利用战略，长期需求基础稳固"
+      ],
+      "top_risks": [
+        "煤化工行业强政策周期，新项目审批节奏不可控导致订单波动",
+        "客户集中度偏高，个别大型项目延期或变更将对经营造成扰动"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "非财务维度看，公司技术壁垒扎实、治理稳定、市场行为短期偏多，但行业周期性和政策不确定性制约估值空间，整体呈中风险中性特征"
+    }
+  }
+}

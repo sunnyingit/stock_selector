@@ -1,0 +1,467 @@
+{
+  "ts_code": "001267.SZ",
+  "generated_at": "2026-06-19T22:24:09.090361",
+  "stock_name": "汇绿生态",
+  "industry": "通信设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 517.9017,
+    "pe_ttm": 548.8386,
+    "pb": 27.788,
+    "total_mv": 456.18069069999996,
+    "circ_mv": 353.5713846,
+    "dv_ratio": 0.0859,
+    "dv_ttm": 0.1084,
+    "turnover_rate": 8.9237,
+    "volume_ratio": 1.33,
+    "roe": 0.9094,
+    "roe_ttm": null,
+    "latest_price": 58.1,
+    "change": 3.14,
+    "pct_chg": 5.7132,
+    "pre_close": 54.96,
+    "high_52w": 69.78,
+    "low_52w": 7.91,
+    "pct_from_high": -16.738320435654916,
+    "pct_from_low": 634.5132743362831,
+    "volume": 543059.94,
+    "amount": 3082682.64082,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "001267.SZ",
+      "name": "汇绿生态",
+      "industry": "通信设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:23:28",
+    "business": {
+      "description": "城市园林行业,计算机服务业",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 870
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 58.1,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260528",
+          "open": 58.0,
+          "high": 62.33,
+          "low": 56.03,
+          "close": 60.55,
+          "vol": 523571.17,
+          "amount": 3117072.776
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260529",
+          "open": 61.5,
+          "high": 61.98,
+          "low": 57.38,
+          "close": 57.94,
+          "vol": 387973.5,
+          "amount": 2301041.494
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260601",
+          "open": 57.1,
+          "high": 58.59,
+          "low": 53.45,
+          "close": 53.53,
+          "vol": 370884.43,
+          "amount": 2038486.13
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260602",
+          "open": 54.59,
+          "high": 56.4,
+          "low": 53.28,
+          "close": 55.5,
+          "vol": 288750.37,
+          "amount": 1590130.636
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260603",
+          "open": 57.66,
+          "high": 59.97,
+          "low": 56.81,
+          "close": 58.53,
+          "vol": 424605.3,
+          "amount": 2475899.457
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260604",
+          "open": 56.9,
+          "high": 59.99,
+          "low": 56.55,
+          "close": 57.13,
+          "vol": 318247.92,
+          "amount": 1840102.068
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260605",
+          "open": 57.0,
+          "high": 58.33,
+          "low": 54.0,
+          "close": 54.49,
+          "vol": 332498.15,
+          "amount": 1867407.51
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260608",
+          "open": 50.09,
+          "high": 51.89,
+          "low": 49.04,
+          "close": 49.04,
+          "vol": 406648.91,
+          "amount": 2044005.114
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260609",
+          "open": 49.97,
+          "high": 51.18,
+          "low": 48.9,
+          "close": 50.78,
+          "vol": 436015.0,
+          "amount": 2180073.48341
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260610",
+          "open": 49.6,
+          "high": 51.76,
+          "low": 48.2,
+          "close": 50.6,
+          "vol": 334708.06,
+          "amount": 1669093.3085
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260611",
+          "open": 50.15,
+          "high": 51.6,
+          "low": 48.13,
+          "close": 49.05,
+          "vol": 253031.44,
+          "amount": 1258331.1264
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260612",
+          "open": 50.25,
+          "high": 50.48,
+          "low": 48.58,
+          "close": 49.5,
+          "vol": 294997.69,
+          "amount": 1459336.95095
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260615",
+          "open": 49.51,
+          "high": 52.87,
+          "low": 49.06,
+          "close": 52.68,
+          "vol": 395440.24,
+          "amount": 2029814.64647
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260616",
+          "open": 52.5,
+          "high": 54.35,
+          "low": 49.3,
+          "close": 53.0,
+          "vol": 589150.03,
+          "amount": 3063856.03309
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260617",
+          "open": 52.0,
+          "high": 56.4,
+          "low": 51.26,
+          "close": 54.96,
+          "vol": 505222.34,
+          "amount": 2745345.16166
+        },
+        {
+          "ts_code": "001267.SZ",
+          "trade_date": "20260618",
+          "open": 54.63,
+          "high": 59.14,
+          "low": 54.6,
+          "close": 58.1,
+          "vol": 543059.94,
+          "amount": 3082682.64082
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 57.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 54.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 49.5,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 58.1,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "汇绿生态",
+    "ts_code": "001267.SZ",
+    "industry": "通信设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "城市园林绿化工程",
+          "revenue_contribution": "约70%",
+          "characteristics": "以市政园林、生态修复项目为主，项目制交付，回款周期较长"
+        },
+        {
+          "name": "计算机与信息技术服务",
+          "revenue_contribution": "约30%",
+          "characteristics": "为园林项目配套的智能化系统集成、智慧城市解决方案，技术含量中等"
+        }
+      ],
+      "business_model": "B2G/B2B 工程承包商与解决方案提供商",
+      "market_rank": "区域领先，全国中游",
+      "market_share_estimate": "约0.5%-1%（园林行业高度分散）",
+      "brand_strength": "中",
+      "regional_coverage": "主要覆盖华中、华东地区，逐步向全国扩展"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "园林生态修复技术",
+          "description": "包括湿地修复、边坡绿化、耐盐碱植物培育等",
+          "patent_count": 25
+        },
+        {
+          "name": "智慧园林管理系统",
+          "description": "基于物联网的园林养护监测平台",
+          "patent_count": 10
+        }
+      ],
+      "tech_independence": "核心技术基本自主，苗木品种部分引进但非卡脖子环节",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "园林行业技术门槛较低，公司具备常规施工与设计能力，未形成显著差异化壁垒",
+      "rnd_personnel_ratio": "约8%",
+      "rnd_positioning": "研发投入强度略低于头部同业，但符合中小型园林工程企业特征"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单可覆盖未来4-8个月业务量，季节性波动明显",
+      "order_acquisition_mode": "招投标为主，少量战略合作框架协议",
+      "repeat_purchase_rate": "取决于政府投资计划，复购率不可靠",
+      "key_customers": [
+        "某省会城市园林局",
+        "某新区管委会",
+        "某大型国企基建部"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购苗木、石材、水泥等建材，市场供应充足，无单一依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "施工旺季可能存在劳动力不足和苗木调配瓶颈",
+      "outsourcing_ratio": "劳务分包比例约40%，部分设备租赁",
+      "key_talent_dependence": "项目经理和景观设计师为核心，整体人员流动性较高，风险中等",
+      "ecosystem_dependence": "无重大外部平台依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "生态修复",
+        "美丽中国",
+        "新型城镇化"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业优惠税率（计算机服务业务）",
+        "部分生态修复项目获政府专项补贴",
+        "尚未入选国家级专精特新小巨人"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "园林行业受环保政策趋严支撑，无紧缩型监管；但地方债务控制可能影响市政项目发包节奏"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "（未披露实际控制人变更信息）",
+      "pledge_ratio_estimate": "约15%",
+      "recent_trading": "近半年无大股东增减持公开记录",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "主业未发生重大变更，战略执行平稳，但跨界整合效果待观察"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "园林技术成熟，无颠覆性替代风险；智能化升级属渐进式，突变概率低"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游充分竞争，无稀缺资源依赖"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户集中度约40%，地方政府投资政策变动可能造成收入波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "业务属于鼓励类，无直接被调控风险，但地方财政压力间接影响项目进度"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "持有执业资格证书的项目经理为关键资源，行业流动率较高"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局有限，但未面临重大侵权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日在创下49元附近低点后连续反弹，最新收盘58.1元，形成短期上升趋势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近5日均量约40.8万手，最近交易日54.3万手，量比约1.33，温和放量表明市场关注度回升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近四周收盘价均线估算约55元，当前价格58.1元明显高于该均线，中期趋势转暖",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无公开增减持记录，内部人信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格从低点放量反弹，站上短期及中期均线，无内部人减持干扰，市场情绪偏积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "第四批生态修复示范项目招标",
+        "timeline": "2026年Q3",
+        "probability": "中"
+      },
+      {
+        "catalyst": "智慧园林业务获得地级市整体运营订单",
+        "timeline": "2026年H2",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "市政园林与智能化双业务结合，具备一定差异化服务能力",
+        "历史经营稳定，无明显治理与政策风险"
+      ],
+      "top_risks": [
+        "客户以地方政府为主，受地方财政支出节奏影响大，订单不确定性较高",
+        "行业分散度高，竞争激烈，盈利能力受挤压"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面平稳，近期市场行为显示技术性反弹，但缺乏明确的高壁垒和爆发性增长点，估值受园林行业低成长性制约，处于观察期。"
+    }
+  }
+}

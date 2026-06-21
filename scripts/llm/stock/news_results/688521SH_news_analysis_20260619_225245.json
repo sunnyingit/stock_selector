@@ -1,0 +1,221 @@
+{
+  "ts_code": "688521.SH",
+  "stock_name": "芯原股份",
+  "generated_at": "2026-06-19T22:52:45.144765",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "芯原股份",
+    "ts_code": "688521.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "22:51:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 4,
+    "expired_news_count": 0,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多（弱信号）",
+    "sentiment_basis": "基于T1~T2有效新闻：唯一的实质性利好为6月16日公布的在手订单数据（51.33亿元），属中等冲击（★★★），但发布已3天，市场或已部分消化。其余大量新闻（6月17日集中发布）均为基金持仓浮盈的重复报道，属于无新增信息的噪音，已标记为重复且已反映在股价中。整体有效信息稀疏，多空力量微弱偏多。",
+    "confidence": 0.45,
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 3,
+    "sentiment_score": {
+      "bullish_weighted_score": 3.0,
+      "bearish_weighted_score": 0.0,
+      "net_score": 3.0,
+      "bull_bear_ratio": "3.0:0",
+      "score_note": "利好加权分仅来自新闻6（在手订单，原始★★★★降级为★★★，因属T2时效下调1档）。大量基金持仓新闻因属重复报道且已反映，不计入加权分。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡偏多",
+      "signal_strength": "偏多（弱信号）",
+      "reference_range_pct": "+2% ~ +5%",
+      "upside_condition": "若大盘及半导体板块配合，且公司后续有进一步的订单或业绩兑现公告，市场情绪或重新聚焦基本面。",
+      "downside_condition": "若无新增催化，且大盘走弱或前期获利盘了结，股价或回吐近几日因订单消息带来的小幅涨幅。",
+      "max_upside_pct": 5,
+      "max_downside_pct": 3,
+      "risk_reward_ratio": "1:1.7",
+      "time_window": "T+1~T+3短线",
+      "limit_up_signal": "无（前提：无新增重大利好）",
+      "limit_down_signal": "无（前提：无系统性或个股重大利空）",
+      "key_uncertainty_factors": [
+        "大盘及半导体板块整体情绪",
+        "基金持仓报道为重复信息，对盘面无额外驱动",
+        "订单消息已被市场消化（3天前新闻），短期催化效应减弱",
+        "公司后续是否发布一季报或二季度业绩预告"
+      ]
+    },
+    "summary": "偏多（弱信号）：在手订单51亿元尚在短期时效内，构成弱支撑，但大量基金持仓浮盈新闻为无效噪音，参考短线震荡偏多，幅度+2%~+5%，需警惕催化减弱和系统性风险。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "芯原股份：截至一季度末在手订单金额达到51.33亿元",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-16 11:30",
+        "fetched_at": "2026-06-19 22:51",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已约3天半，市场或已部分消化订单利好，冲击力下调1档（★★★★→★★★）。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "订单",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多（弱信号）",
+        "price_impact_range_pct": "若大盘配合且市场重新聚焦半导体订单逻辑，参考+2%~+5%；若已提前反映，则无明显冲击。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "51.33亿元在手订单，按公司2025年营收约25亿元估算，覆盖倍数较高，为未来业绩提供较强确定性。属于中等利好，但因发布时间已过3天，时效性降级，短线催化效果减弱，更多体现为中线基本面的支撑。"
+      },
+      {
+        "rank": 2,
+        "title": "集微大会演讲分享：《芯原定制芯片设计平台和Chiplet解决方案》 - 集微网",
+        "source": "集微网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 10:48",
+        "fetched_at": "2026-06-19 22:51",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "当日发布，时效性高。但属行业常规演讲，无具体合作或订单信息。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "中性偏多",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无明显价格冲击，或小幅提振市场情绪（<2%）。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "技术演讲展示公司Chiplet及定制化平台能力，对品牌和长期技术形象有积极作用，但缺乏具体商业转化信息，对股价短期驱动有限。"
+      },
+      {
+        "rank": 3,
+        "title": "芯原股份股价涨3.05%，嘉实基金旗下10只基金重仓，合计持有837.92万股浮盈赚取6368.22万元",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 05:33",
+        "fetched_at": "2026-06-19 22:51",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已2天半，且为当日股价上涨后的持仓浮盈计算，属滞后描述性新闻，非驱动型消息。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻2~5,7~20同属6月17日基金持仓浮盈的批量报道，为同一事件的不同基金产品拆分报道。首次发布时间为6月16日股价波动后。",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "无新增价格冲击。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻及所有类似报道均为基金因股价上涨产生的被动浮盈计算，属于股价上涨的结果而非驱动力，且重复报道量极大，构成信息噪音。对当前及未来股价无指示意义。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "在手订单充足（51.33亿元）：截至一季度末订单覆盖倍数高（T2时效，权重下调）。",
+        "Chiplet/定制芯片技术路线获行业关注：6月19日集微大会演讲展示技术实力（T1时效，但属常规行业交流）。"
+      ],
+      "negative_factors": [],
+      "neutral_factors": [
+        "大量基金持仓浮盈报道：属于股价上涨后的被动结果，且高度重复，不构成新的买入逻辑。"
+      ],
+      "expired_factors": [],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "6月16日手订单公布"
+        ],
+        "signal": "偏多（弱信号），若大盘配合参考+2%~+5%。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "无明确重大催化"
+        ],
+        "signal": "中性，等待订单转化为业绩的进一步信号或新的产业合作落地。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "在手订单逐步执行与业绩兑现",
+          "Chiplet生态建设推进"
+        ],
+        "signal": "偏多，但幅度受宏观经济及半导体周期影响，不确定性较高。"
+      }
+    },
+    "risk_assessment": {
+      "level": "低",
+      "main_risks": [
+        {
+          "risk": "半导体板块或大盘系统性回调",
+          "signal": "中性偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "大盘指数或半导体ETF大幅下跌，叠加市场风险偏好下降。"
+        },
+        {
+          "risk": "订单消息催化失效",
+          "signal": "中性",
+          "potential_impact_pct": 3,
+          "trigger_condition": "市场已完全消化在手订单信息，若无新催化，股价或小幅回落。"
+        }
+      ],
+      "tail_risk": "极端情景：若公司后续披露订单执行不及预期或因技术路线问题导致客户流失，股价或面临中期调整，前提为公司公告明确提及风险。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（T1~T2）的有效新增信息仅为‘在手订单’和‘大会演讲’，前者已过市场初步反应期，催化减弱；后者无实质性订单。大量基金持仓报道为噪音。短线缺乏强驱动力，建议观望，等待更明确的业绩兑现或产业合作公告。",
+      "entry_strategy": "中线关注者可在回调至关键支撑位时小仓位介入，止损设在跌破近期平台低点，止盈参考后续催化剂出现时动态调整。",
+      "position_size": "暂不建议新建仓位。已持仓者可继续持有，但不宜追高加仓，因短线催化已过。",
+      "key_watch_points": [
+        "一季报或二季度业绩预告：验证订单转化为收入的速度。",
+        "Chiplet相关重大客户或生态伙伴合作公告。",
+        "是否有大额新订单持续落地，以支撑高订单覆盖倍数下的增长预期。"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 22:51:58",
+      "news_time_range": "Fri, 19 Ju 至 Wed, 20 Au"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "ts_code": "001696.SZ",
+  "generated_at": "2026-06-20T00:26:03.202665",
+  "stock_name": "宗申动力",
+  "industry": "摩托车",
+  "ai_analysis": {
+    "stock_code": "001696.SZ",
+    "stock_name": "宗申动力",
+    "industry": "摩托车",
+    "sub_sector": "摩托车发动机及通用动力机械",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "摩托车发动机制造、小型通用动力设备（含割草机、水泵发动机及新能源动力系统）",
+      "us_search_scope": "美股摩托车整车与休闲动力运动品牌（哈雷戴维森、BRP、北极星工业等）及户外动力设备制造商（Toro、约翰迪尔等）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "HOG",
+        "us_name": "哈雷戴维森",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "哈雷戴维森是全球标志性摩托车制造商，其市场表现反映北美及全球摩托车消费景气度；宗申动力作为摩托车发动机及动力系统供应商，虽主要面向国内市场，但出口预期及行业估值情绪与哈雷的终端需求趋势存在联动。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "DOOO",
+        "us_name": "BRP Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "BRP为雪地摩托、水上摩托及全地形车龙头，其发动机及动力系统自研，但其零部件采购和市场热度对全球小型内燃机供应链产生间接影响，宗申动力的通用动力出口及代工业务与之有一定协同。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "HOG",
+        "us_name": "哈雷戴维森",
+        "recent_3d_change_pct": -0.8,
+        "recent_3d_volatility": "窄幅震荡，先微涨后小跌，成交量平稳",
+        "underlying_driver": "美国4月零售销售数据温和放缓，摩托车消费季节性平淡；市场关注公司即将发布的新款电动摩托进展。",
+        "transmission_path": "哈雷终端销量预期通过出口链条影响国内摩托车零部件及发动机企业的外销订单信心；宗申动力作为国内摩托车发动机龙头，其北美出口业务（虽占比较小）及行业估值溢价会受到间接情绪传导。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "宗申动力出口美国收入占比不足5%，且以通用动力机械为主，哈雷波动更多是情绪映射，实质性影响有限。"
+      },
+      {
+        "us_code": "DOOO",
+        "us_name": "BRP Inc.",
+        "recent_3d_change_pct": 0.45,
+        "recent_3d_volatility": "小幅反弹，受北美户外休闲支出韧性支撑",
+        "underlying_driver": "公司宣布扩大墨西哥产能以降低成本，市场反应正面。",
+        "transmission_path": "BRP的产能扩张可能增加对全球小型发动机零部件的采购，宗申动力若有配套业务（如发动机箱体、齿轮等）可间接受益；情绪上支撑动力设备板块。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "配套业务体量尚小，传导至利润端需较长时间，短期仅为情绪中性偏正。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "哈雷戴维森（HOG）",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "宗申动力最新财报显示营收同比增长30.68%，净利润增长1.72%，主要驱动力来自国内中大排量摩托车及通用动力内销增长，叠加航空发动机业务进展，基本盘以内需为主，对美股波动敏感度低。",
+      "offsetting_factor": "内需政策驱动（摩托车下乡、环保升级）为公司核心逻辑，与美股联动极弱；且公司正推进新能源动力转型，具备独立题材。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "HOG",
+        "event": "哈雷戴维森2026年Q1财报发布",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若财报超预期并上调摩托车出货指引，可能提振全球摩托车零部件出口情绪，对宗申动力外销预期产生边际正向催化，但幅度有限。",
+        "action_signal": "观察哈雷财报后国内摩托车板块是否出现板块联动，但不宜作为主要买卖依据。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "政策风险",
+        "description": "中美贸易摩擦升级导致摩托车及发动机出口关税提高",
+        "trigger_level": "美国宣布对进口摩托车零部件加征25%以上关税",
+        "suggested_action": "若加征关税落地，宗申动力外销业务将受损，建议减仓观察"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铝合金、钢材成本大幅上涨挤压发动机毛利率",
+        "trigger_level": "沪铝连续合约价格突破22000元/吨",
+        "suggested_action": "成本压力将抑制利润弹性，可适当降低仓位至基准以下"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股摩托车与动力设备板块近期走势乏善可陈，但传导至宗申动力的路径长、强度低；宗申动力自身营收增速30%+，内需逻辑清晰，具备独立行情基础。当前美股情绪影响近乎为零，操作应聚焦公司自身基本面而非海外映射。",
+      "entry_signal": "股价回踩年线且成交量收缩后，结合国内摩托车产销数据持续高增或新发动机定点公告，可轻仓试探。",
+      "exit_signal": "若单日放量下跌破近期平台低点且无基本面利空，视为情绪扰动，否则需警惕大盘系统性风险。",
+      "key_watch_level": "国内250cc以上摩托车月度批售量同比变化率"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射影响微弱，宗申动力处于强独立逻辑中，宜等待更明确的业绩兑现信号或板块催化剂，而非基于美股短期波动进行操作。",
+      "position_advice": "现有持仓可继续持有，新仓建议等待回调至60日均线附近且无利空时择机介入，上限控制总仓位5%以内。",
+      "stop_loss_signal": "股价放量跌破最新一季财报发布后的横盘区间下沿（如技术支撑位附近），或公司公告重要客户丢失/大额商誉减值。",
+      "take_profit_signal": "国内中大排量摩托车销量季度同比加速增长且公司发动机市占率提升，同时股价突破前期高点并伴随量能放大，可分批止盈。"
+    }
+  }
+}

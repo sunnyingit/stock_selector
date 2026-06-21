@@ -1,0 +1,335 @@
+{
+  "ts_code": "301638.SZ",
+  "stock_name": "南网数字",
+  "generated_at": "2026-06-20T13:34:50.092680",
+  "raw_news_count": 26,
+  "ai_analysis": {
+    "stock_name": "南网数字",
+    "ts_code": "301638.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:33:00",
+    "total_news_count": 26,
+    "analyzed_news_count": 20,
+    "valid_news_count": 7,
+    "expired_news_count": 13,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于7条有效新闻（T1~T3）的综合判断：T1层2条新闻（为同一子公司增资及换帅事件）带来中等偏多信号；T3层5条新闻多为利好或中性（节能产品、另一子公司增资、技术攻关等），但经时效衰减后冲击力已大幅降低；仅1条T3层主力资金净卖出构成轻微利空，但影响微弱。已排除13条T4过期新闻，过往的上市、资本周、算电协同等重大利好均已市场消化，不构成当前驱动。整体有效新闻偏多，但动能不足。",
+    "confidence": 0.5,
+    "bullish_count": 5,
+    "bearish_count": 1,
+    "neutral_count": 1,
+    "sentiment_score": {
+      "bullish_weighted_score": 3.6,
+      "bearish_weighted_score": 0.4,
+      "net_score": 3.2,
+      "bull_bear_ratio": "9:1",
+      "score_note": "T1新闻（子公司增资换帅）原始★★，权重1.0，贡献2.0分；T3新闻中节能产品原始★★降级为★，权重0.4，贡献0.4；另一子公司增资原始★★降级为★，贡献0.4；技术攻关声明原始★降级为★，贡献0.4；系统升级原始★降级为★，贡献0.4；利空主力资金净卖出原始★降级为★，贡献0.4。T4过期新闻13条已全部排除，不计分。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，但动能较弱。近48小时内子公司增资换帅为当前唯一有效驱动，T3层有利因素但时效衰减严重，整体无法形成强烈做多共识，预计以震荡偏强为主。",
+      "upside_condition": "若子公司增资换帅后续伴有具体业务突破或订单落地，且大盘配合，可强化偏多情绪。",
+      "downside_condition": "若大盘整体走弱或出现新的重大利空，市场易忽视当前弱利多，重回震荡下行。",
+      "time_window": "T+1~T+3短线",
+      "limit_up_signal": "涨停信号强度：无。当前无足够重磅事件触发涨停，即便T1子公司增资事件体量有限，难以激发涨停。",
+      "limit_down_signal": "跌停信号强度：无。无明显利空叠加，主力资金净卖出为历史数据且冲击力微弱，跌停概率极低。",
+      "key_uncertainty_factors": [
+        "大盘整体情绪及资金面",
+        "子公司增资换帅后续是否有一系列资本运作",
+        "T3层新闻已被市场消化程度（存在超卖/超买错觉）",
+        "消息面真实性（子公司增资来源为一般财经平台，非公司官方公告）"
+      ]
+    },
+    "summary": "偏多（弱信号）：48小时内子公司增资换帅为当前唯一新鲜驱动，但事件本身冲击力中等且缺少官方公告确认；其余T3层利好已大幅衰减，无法提供持续上行动能；建议关注后续公司正式披露，警惕大盘拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "南网数字旗下广东电算科技工程公司换帅并增资 注册资本升至15.17亿",
+        "source": "天脉网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 11:09:19",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布距分析时间约2天，市场尚未充分消化，维持原始冲击力。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但事件体量有限（子公司增资约17%），属常规资本运作，非重大资产注入，短期提振情绪。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "子公司增资并换帅，反映公司优化治理与资源整合意图，但增资比例有限，未涉及上市公司直接注资。来源为一般财经平台，可信度中等，需等待公司正式公告确认。作为T1层唯一新鲜事件，对短线情绪有温和提振。"
+      },
+      {
+        "rank": 2,
+        "title": "南网数字旗下广东电算科技工程公司增资至15.17亿 增幅约17%",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 11:58:14",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "与上一条为同一事件的重复报道，以较早发布时间（11:09）为准，不叠加冲击力。",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "该事件首次报道为《南网数字旗下广东电算科技工程公司换帅并增资》（2026-06-18 11:09），本报道为后续重复。",
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但作为重复报道，不新增驱动，仅加强原有信息关注度。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "重复信息，内容与首次报道一致，未提供增量细节，不对股价产生额外冲击。"
+      },
+      {
+        "rank": 3,
+        "title": "单台年省500度电！南网“妙算”服务器为数据中心出妙招",
+        "source": "国际能源网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-11 08:54:35",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布距今9天，属于T3衰减期，下调2档冲击力。该事件发生后已过7个交易日，市场已有足够时间反应，短线参考价值有限。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_signal": "微弱偏多信号，已基本被市场消化，难以为当前股价提供有效支撑。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "发布节能服务器产品信息，体现技术研发能力，但无具体订单或财务贡献，初始冲击力一般。由于已过9天且无后续发酵，市场或已完全消化，当前仅存微弱的品牌加分。"
+      },
+      {
+        "rank": 4,
+        "title": "南网数字旗下广东运营软件科技公司增资至17.65亿",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-10 07:00:00",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布距今10天，T3衰减，下调2档。事件已充分消化。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性",
+        "price_impact_signal": "微弱偏多，市场或已反应完毕，当前无新增价值。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "另一子公司增资，与前面的增资事件性质类似，均为常规资本调整，规模中等。因时效衰减严重，仅作为长期业务布局的佐证，不再具备短线交易参考意义。"
+      },
+      {
+        "rank": 5,
+        "title": "股票行情快报：南网数字（301638）6月10日主力资金净卖出4667.82万元",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-10 12:25:44",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布距今10天，T3衰减，下调2档。该资金数据已反映在K线中，参考价值极低。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "中性",
+        "price_impact_signal": "微弱偏空，主力资金单日净卖出属日常波动，且时效过期，不构成当前操作依据。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "历史资金数据，净卖出金额并不巨大，且发生在10天前，市场已通过价格调整充分反映。作为T3利空，降级后已无实战意义。"
+      },
+      {
+        "rank": 6,
+        "title": "南网数字(301638.SZ)：正加快推进电碳算协同关键技术的攻关",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-04 07:00:00",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布距今16天，T3衰减，下调2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性，仅为技术进展表态，无实质成果，时效衰减后无交易价值。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司透露技术攻关方向，属常规信息披露，初始冲击力低。现过时已久，对股价无任何指向性。"
+      },
+      {
+        "rank": 7,
+        "title": "南网数字：目前电碳算协同运营系统已完成新版本的升级",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-05-28 07:00:00",
+        "fetched_at": "2026-06-20 13:33",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布距今23天，T3衰减，下调2档。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性，系统升级为日常运营动作，早已被市场忽略。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "运营系统版本升级，无重大商业化突破，初始评级即轻微，时过三周完全失去参考意义。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "【T1·即时】子公司广东电算科技工程公司增资约17%并换帅，显示集团资源整合与优化治理意图（来自天脉网，待官方确认）",
+        "【T3·衰减】子公司广东运营软件科技公司增资至17.65亿，常规资本运作",
+        "【T3·衰减】“妙算”节能服务器发布，年省500度电，品牌加分但无订单支撑"
+      ],
+      "negative_factors": [
+        "【T3·衰减】6月10日主力资金净卖出4667万元，已过时，无持续指引"
+      ],
+      "neutral_factors": [
+        "【T3·衰减】电碳算协同关键技术攻关表态（2026-06-04）",
+        "【T3·衰减】电碳算协同运营系统版本升级（2026-05-28）"
+      ],
+      "expired_factors": [
+        "【已过期】2026年5月及更早的新闻：主力资金大额卖出（5月8日净卖1.01亿）、腾讯云涨价题材联动、“大瓦特”模型信息、未涉及数字人民币跨境电力业务澄清、南方电网资本周、算电协同引爆股价、券商密集调研、数字电网技术大会、电鸿生态、AI动画片发布、央企品牌出海、全球首家数字电网研究院上市、第四个IPO诞生等。以上事件均已超过30天，市场充分反映，不作为当前操作依据。"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "子公司广东电算科技工程公司增资并换帅（T1，中等信号）"
+        ],
+        "signal": "偏多信号，但强度中等，若无更多催化剂，大概率维持震荡偏强。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "节能服务器发布及子公司增资的后续细节（若有）"
+        ],
+        "signal": "若无超预期落地，影响逐步衰减，震荡为主。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "【已过期】2025年底至2026年初的上市效应、资本周、算电协同战略等，已被市场充分消化，仅作背景参考；",
+          "公司持续的技术研发与子公司资本运作或构成长期成长逻辑，但需新的催化剂验证。"
+        ],
+        "signal": "方向中性偏多，不确定性高，依赖后续业绩兑现。"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "子公司增资事件未获公司正式公告确认，存在消息不实或夸大风险",
+          "signal": "偏空",
+          "potential_impact_signal": "若消息落空，可能回吐短线涨幅，信号偏空但不至于恐慌抛售。",
+          "trigger_condition": "若公司澄清或后续无进展，且大盘情绪转弱。"
+        },
+        {
+          "risk": "大盘系统性下跌拖累",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，在缺乏重磅利好下，股价可能跟随大盘下探。",
+          "trigger_condition": "宏观利空或流动性收紧预期。"
+        },
+        {
+          "risk": "主力资金持续流出态势未改变",
+          "signal": "偏空",
+          "potential_impact_signal": "若每日主力持续净卖出，形成负反馈，可能压制股价。",
+          "trigger_condition": "后续龙虎榜或资金监控显示连续大额卖出。"
+        }
+      ],
+      "tail_risk": "若公司出现未预见的重大利空（如业绩大幅下修、核心客户流失），叠加当前弱利多环境，股价或出现加速下跌，短线支撑可能失效。触发条件为业绩预告变脸或监管处罚。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前T1有效催化仅为子公司层面常规增资换帅，冲击力中等且来源非官方公告，确定性不足；其余T3新闻均已衰减，无法提供增量驱动。缺少明确做多或做空信号，建议等待更可靠的事件催化（如公司正式公告、重大订单、业绩预告等）再决策。",
+      "entry_strategy": "若后续出现公司官方确认的增资事项或重大业务突破，且股价放量突破近期平台，可考虑轻仓跟进；否则保持观望。止损参考近期波段低点，止盈参考事件驱动强度。",
+      "position_size": "当前不建议新建仓位。若决定博弈短线事件，仓位应控制在较低水平，并设置严格止损。",
+      "key_watch_points": [
+        "公司是否就子公司增资换帅发布正式公告",
+        "近期成交量及主力资金流向是否转向积极",
+        "半年报或业绩预告是否超预期",
+        "电碳算协同或算电协同战略是否有实质订单落地"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:33:35",
+      "news_time_range": "Fri, 08 Ma 至 Wed, 29 Ap"
+    }
+  }
+}

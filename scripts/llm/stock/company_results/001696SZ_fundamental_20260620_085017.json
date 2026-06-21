@@ -1,0 +1,456 @@
+{
+  "ts_code": "001696.SZ",
+  "generated_at": "2026-06-20T08:50:17.991302",
+  "stock_name": "宗申动力",
+  "industry": "摩托车",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 41.8257,
+    "pe_ttm": 45.5703,
+    "pb": 5.0083,
+    "total_mv": 278.35603939,
+    "circ_mv": 216.69571781000002,
+    "dv_ratio": 0.8227,
+    "dv_ttm": 0.8227,
+    "turnover_rate": 13.938,
+    "volume_ratio": 0.83,
+    "roe": 3.1351,
+    "roe_ttm": null,
+    "latest_price": 24.31,
+    "change": 0.09,
+    "pct_chg": 0.3716,
+    "pre_close": 24.22,
+    "high_52w": 28.0,
+    "low_52w": 13.98,
+    "pct_from_high": -13.178571428571434,
+    "pct_from_low": 73.89127324749641,
+    "volume": 1242408.25,
+    "amount": 2997555.33469,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "001696.SZ",
+      "name": "宗申动力",
+      "industry": "摩托车",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:49:54",
+    "business": {
+      "description": "开发、生产和销售各类摩托车发动机、通用动力机械及零配件。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 9412
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 24.31,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260529",
+          "open": 15.27,
+          "high": 15.48,
+          "low": 14.72,
+          "close": 14.74,
+          "vol": 191343.28,
+          "amount": 287111.629
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260601",
+          "open": 14.7,
+          "high": 15.0,
+          "low": 14.65,
+          "close": 14.86,
+          "vol": 163458.7,
+          "amount": 243032.366
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260602",
+          "open": 14.9,
+          "high": 14.9,
+          "low": 14.41,
+          "close": 14.6,
+          "vol": 167002.71,
+          "amount": 243336.809
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260603",
+          "open": 14.6,
+          "high": 14.77,
+          "low": 14.41,
+          "close": 14.56,
+          "vol": 153168.01,
+          "amount": 223505.728
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260604",
+          "open": 14.45,
+          "high": 14.62,
+          "low": 14.15,
+          "close": 14.26,
+          "vol": 150497.6,
+          "amount": 216021.024
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260605",
+          "open": 14.3,
+          "high": 14.83,
+          "low": 13.98,
+          "close": 14.5,
+          "vol": 290510.58,
+          "amount": 419201.735
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260608",
+          "open": 14.3,
+          "high": 15.95,
+          "low": 14.29,
+          "close": 15.95,
+          "vol": 401346.74,
+          "amount": 628554.649
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260609",
+          "open": 16.21,
+          "high": 17.55,
+          "low": 16.0,
+          "close": 17.55,
+          "vol": 693425.02,
+          "amount": 1189517.7229
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260610",
+          "open": 18.01,
+          "high": 19.31,
+          "low": 17.8,
+          "close": 19.05,
+          "vol": 1808351.33,
+          "amount": 3456557.07609
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260611",
+          "open": 19.0,
+          "high": 20.96,
+          "low": 18.87,
+          "close": 20.96,
+          "vol": 1468197.03,
+          "amount": 2964574.9244
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260612",
+          "open": 21.31,
+          "high": 22.84,
+          "low": 21.24,
+          "close": 22.84,
+          "vol": 936725.4,
+          "amount": 2105919.05576
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260615",
+          "open": 22.05,
+          "high": 23.05,
+          "low": 21.06,
+          "close": 22.85,
+          "vol": 1708512.17,
+          "amount": 3829095.10586
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260616",
+          "open": 22.6,
+          "high": 23.9,
+          "low": 21.74,
+          "close": 23.7,
+          "vol": 1839053.04,
+          "amount": 4222920.04751
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260617",
+          "open": 23.0,
+          "high": 24.37,
+          "low": 22.7,
+          "close": 24.22,
+          "vol": 1534072.56,
+          "amount": 3633911.71311
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260618",
+          "open": 24.22,
+          "high": 25.16,
+          "low": 23.34,
+          "close": 24.31,
+          "vol": 1242408.25,
+          "amount": 2997555.33469
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 14.74,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 14.5,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 22.84,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 24.31,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宗申动力",
+    "ts_code": "001696.SZ",
+    "industry": "摩托车",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "摩托车发动机",
+          "revenue_contribution": "占主营收入约60-70%（推测）",
+          "characteristics": "中大排量摩托车发动机，国内配套及售后市场，技术门槛中等"
+        },
+        {
+          "name": "通用动力机械",
+          "revenue_contribution": "占主营收入约30-40%（推测）",
+          "characteristics": "小型通用汽油机、发电机组、水泵等，出口导向与国内农林应用"
+        }
+      ],
+      "business_model": "B2B工业品供应商，部分B2B2C售后市场",
+      "market_rank": "国内摩托车发动机前三",
+      "market_share_estimate": "~15-20%（国内中小排量发动机）",
+      "brand_strength": "强",
+      "regional_coverage": "国内覆盖主要摩托车产业集群，海外出口东南亚、非洲、中东等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "中大排量水冷发动机制造工艺",
+          "description": "400cc-800cc水冷双缸/三缸发动机批量生产技术",
+          "patent_count": 0
+        },
+        {
+          "name": "电喷系统匹配标定能力",
+          "description": "与博世等合作开发适配国产摩托车的电喷系统",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心制造工艺自研，部分电喷核心芯片/传感器依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与隆鑫、力帆等处于同一技术梯队，距日本本田/雅马哈仍有代差",
+      "rnd_personnel_ratio": "推测10-15%",
+      "rnd_positioning": "国内摩托车发动机行业研发强度中等偏上"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "中小企",
+          "proportion_estimate": "~60%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "~30%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "~10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "摩托车发动机订单通常可覆盖1-3个月，通用机械按出口订单滚动",
+      "order_acquisition_mode": "战略合作、框架协议、渠道分销",
+      "repeat_purchase_rate": "B端配套稳定性较高，售后市场复购受品牌忠诚度影响",
+      "key_customers": [
+        "国内二三线摩托车品牌",
+        "海外通用机械经销商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "铝合金、钢材、活塞环、曲轴、轴承、ECU等，部分高精度轴承/芯片进口",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端精加工产线产能有限，旺季可能造成交付紧张",
+      "outsourcing_ratio": "约30-40%非核心零部件外协",
+      "key_talent_dependence": "发动机标定工程师、压铸工艺工程师为核心人才，存在行业挖角风险",
+      "ecosystem_dependence": "依赖整车厂产品开发周期，与下游车型迭代强相关"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "设备更新",
+        "出口导向支持"
+      ],
+      "policy_support_signals": [
+        "部分地区对摩托车出口退税支持",
+        "无明显的国家项目承担或资质认定"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "国内部分城市禁限摩政策可能压制下游需求；排放标准升级增加研发成本"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "宗申产业集团有限公司（推测实控人为左宗申）",
+      "pledge_ratio_estimate": "无公开显著高质押信息",
+      "recent_trading": "近期无披露的股东增减持动作",
+      "governance_violations": [
+        "无明显重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦动力总成业务，未出现频繁跨界或主业变更"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "电动化趋势下，中小排量燃油发动机存在长期被替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分电喷芯片及高精度轴承依赖进口，极端情况下可能影响生产"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "依赖少数大客户，若主要整车厂客户切换供应商，对业绩冲击较大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "国内禁限摩政策趋势及排放标准提升可能压制市场空间"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "发动机标定及工艺工程师稀缺，被新能源车企或竞争对手挖角"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "主要从事传统成熟技术产品，重大专利纠纷风险较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "未发现重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从14.74快速上涨至24.31，连续放量突破，涨幅达64.9%",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期日均成交量较前期放大数倍，尤其6月10日-12日出现倍量攻击，资金介入明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "价格大幅高于7周均线，中期趋势进入极强区域，短期乖离偏大",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "无披露增减持信息，内部人未在市场剧烈波动中操作",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "快速上涨伴随巨幅放量，筹码换手积极，但短期累计涨幅过大后存在获利回吐压力"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "摩托车出口订单持续高景气，通用机械海外补库需求",
+        "timeline": "2026Q3",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国内中大排量摩托车消费升级带动配套发动机放量",
+        "timeline": "2026H2",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内摩托车发动机市场品牌积淀深，客户粘性高",
+        "中大排量发动机技术成熟，受益消费升级与出口增长"
+      ],
+      "top_risks": [
+        "国内禁限摩政策与电动化替代中长期压制行业空间",
+        "短期股价累计涨幅过大，量价背离后存在技术性回调风险"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "业务基本面稳健但行业天花板偏低，近期股价大幅拉升已充分反映短期利好，后续需关注订单持续性及电动化转型进展"
+    }
+  }
+}

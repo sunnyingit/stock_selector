@@ -1,0 +1,115 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-19T22:39:32.729324",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688795.SH",
+    "stock_name": "摩尔线程",
+    "industry": "半导体",
+    "sub_sector": "GPU/AI芯片设计",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "GPU/AI芯片设计",
+      "us_search_scope": "美股GPU/AI芯片、数据中心加速卡、AI算力基础设施领域",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达(NVIDIA)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "英伟达是全球GPU和AI芯片的绝对龙头，与摩尔线程同处于GPU/AI芯片设计赛道。英伟达数据中心业务的营收增速和毛利率变化是全球AI算力需求的晴雨表，其股价走势直接映射市场对GPU赛道景气度的预期，并通过估值对标和供应链优先级影响摩尔线程的估值逻辑。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMD",
+        "us_name": "超威半导体(AMD)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "AMD是GPU市场的第二巨头，与摩尔线程在AI推理和图形计算市场构成更直接的竞争对标。AMD的Instinct系列AI加速器与摩尔线程的全栈AI芯片方案面向相似的企业级客户，其股价变化反映二线GPU厂商的市场情绪，对摩尔线程的估值区间有参考意义。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "英伟达",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "冲高回落，振幅2.5%",
+        "underlying_driver": "市场对AI芯片需求增速放缓的担忧与强劲业绩预期之间的博弈，5月9日因大客户资本开支传闻反弹，5月10日因宏观通胀数据超预期回落",
+        "transmission_path": "英伟达作为GPU行业估值锚，其股价波动直接传导至摩尔线程的估值倍数。英伟达数据中心业务指引若下调，预示全球AI芯片市场将从爆发期进入稳态，直接压缩摩尔线程这类追赶者的成长溢价。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "近3日NVDA冲高回落，尤其5月10日跌幅扩大，显示市场对AI芯片估值开始趋于谨慎。作为行业估值天花板，NVDA的回调将直接压制摩尔线程的短期风险偏好和估值空间。"
+      },
+      {
+        "us_code": "AMD",
+        "us_name": "超威半导体",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "recent_3d_change_pct": null,
+        "recent_3d_volatility": "无数据",
+        "underlying_driver": "无数据",
+        "transmission_path": "AMD作为GPU/Chiplet技术创新路线代表，其动向影响市场对异构计算的认可度。与摩尔线程自研MUSA架构的全栈AI方案存在技术路线竞争。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "无法获取AMD近3日精确行情，但根据行业传导规律，若AMD走强则反映市场对非英伟达路线的接纳度提升，间接利好摩尔线程这类国产替代方案。当前因数据缺失，评估为中性。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.6,
+      "confidence": "高",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "摩尔线程2026Q1营收同比增长7.38倍，净利润达29.36亿，基本面强劲。但作为科创板次新GPU公司，其估值体系仍高度依赖美股AI赛道情绪，自身业绩的独立性尚未完全建立市场信任。",
+      "offsetting_factor": "国产替代政策红利、信创采购独立周期、内资定价主导权增强"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "英伟达2026Q1财报发布",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若数据中心营收增速放缓或毛利率环比下降，将引发全球AI芯片估值重估，摩尔线程可能跟随回调5-8%；若超预期则可能带动板块反弹3-5%。",
+        "action_signal": "密切跟踪财报前NVDA股价位置及大行预期，若财报前已充分调整，可考虑在摩尔线程回调时分批布局。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "NVDA若跌破近期支撑位370美元，可能引发技术性抛售，通过情绪映射导致摩尔线程跟随调整。",
+        "trigger_level": "NVDA收盘价低于370美元",
+        "suggested_action": "减仓至半仓以下观望，等待美股企稳信号。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "若AMD或英特尔发布更具竞争力的AI推理芯片，可能削弱摩尔线程在中国推理市场的份额扩张预期。",
+        "trigger_level": "AMD Instinct MI400系列发布且性能实测超预期",
+        "suggested_action": "重新评估摩尔线程的国产替代时间窗口和份额上限，降低持仓比重。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股AI龙头NVDA短期走势转弱，估值回调压力显现，对摩尔线程形成负面映射；但摩尔线程自身Q1业绩暴增，基本面强劲，存在内资主导的独立行情潜力。两者相抵，短期方向不明，需等待美股企稳或自身催化确认方向。",
+      "entry_signal": "NVDA放量站上400美元且摩尔线程日线MACD金叉时，可视为短期介入信号。",
+      "exit_signal": "NVDA跌破370美元或摩尔线程自身放量跌穿20日均线，应离场观望。",
+      "key_watch_level": "NVDA 370-400美元区间；摩尔线程自身关键支撑位参考上市以来中枢价位。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏空，AI赛道短期承压，尽管公司基本面强劲，但联动风险不容忽视。当前并非最佳买点，等待NVDA企稳或自身释放更强国产替代催化信号后再行决策。",
+      "position_advice": "轻仓持有，不超过三成仓位",
+      "stop_loss_signal": "NVDA连续3日收于370美元之下或摩尔线程放量跌破近期平台",
+      "take_profit_signal": "若已持有，可在NVDA反弹至420美元以上或自身乖离率过高时分批止盈"
+    }
+  }
+}

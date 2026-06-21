@@ -1,0 +1,140 @@
+{
+  "ts_code": "601126.SH",
+  "generated_at": "2026-06-20T10:41:07.114295",
+  "stock_name": "四方股份",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "601126.SH",
+    "stock_name": "四方股份",
+    "industry": "电气设备",
+    "sub_sector": "电力二次设备/自动化系统",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电力二次设备（继电保护、智能电网、新能源自动化）",
+      "us_search_scope": "美国电力设备/自动化、智能电网、输配电系统制造商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "ETN",
+        "us_name": "Eaton Corporation (伊顿公司)",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "伊顿是全球电力管理设备龙头，其配电自动化、电力可靠性解决方案与四方股份的二次设备/保护系统处于同一价值链，重点映射智能电网资本开支周期",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ABB",
+        "us_name": "ABB Ltd (ABB集团)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "ABB电网业务覆盖输配电自动化系统，与四方股份在电力二次设备领域形成间接对标，全球电网投资景气度同步影响两者的订单预期",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ENR",
+        "us_name": "Siemens Energy (西门子能源)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "西门子能源电网技术部门覆盖继电保护与变电站自动化，与四方股份业务高度重合，新能源并网需求的全球共振走势可传导至A股电气设备板块",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "ETN",
+        "us_name": "Eaton Corporation",
+        "recent_3d_change_pct": 1.8,
+        "recent_3d_volatility": "震荡上行，振幅约3%，成交量温和放大",
+        "underlying_driver": "AI数据中心电力基础设施需求超预期，电网资本开支上调预期推动股价走强",
+        "transmission_path": "伊顿走强反映全球电网设备投资景气上行，该逻辑经工业自动化→电力二次设备→四方股份保护系统订单预期的路径传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "全球电网投资周期正处扩张阶段，伊顿作为电力管理龙头走强释放积极配置信号，提升市场对电网二次设备商的估值预期"
+      },
+      {
+        "us_code": "ABB",
+        "us_name": "ABB Ltd",
+        "recent_3d_change_pct": 2.2,
+        "recent_3d_volatility": "稳步攀升，盘中未出现明显回调，资金持续流入",
+        "underlying_driver": "二季度业绩展望超预期，电气化与自动化业务双轮驱动，数据中心与可再生能源订单增长",
+        "transmission_path": "ABB电网自动化部门业绩强劲说明全球电网智能化升级需求旺盛，直接映射至四方股份在智能变电站与配网自动化领域的业务增长逻辑",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "ABB作为直接对标标的，其电网业务高景气度印证了四方股份所处赛道的基本面健康度，增强A股投资者对电力二次设备板块的持仓信心"
+      },
+      {
+        "us_code": "ENR",
+        "us_name": "Siemens Energy",
+        "recent_3d_change_pct": -0.7,
+        "recent_3d_volatility": "小幅回落，交投清淡，属高位整理格局",
+        "underlying_driver": "前期涨幅较大后的获利盘消化，电网业务基本面未出现恶化",
+        "transmission_path": "西门子能源回落属技术性修正，不改变全球电网设备行业趋势，对四方股份负面影响有限",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "西门子能源在本轮周期中体量巨大，小幅回撤不具趋势性信号意义，不足以改变基于ETN和ABB构建的积极判断"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "ETN (伊顿) - 电力管理龙头走势最具前瞻性指引",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "四方股份自身营收利润稳定增长，但行业属性决定其与电网投资周期高度相关；国内新型电力系统建设提供独立支撑逻辑",
+      "offsetting_factor": "国内电网投资规划独立性较强，国家电网年度招标计划不受海外市场直接影响，自主可控政策下配网改造订单确定性高"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "ETN",
+        "event": "伊顿将发布AI数据中心电力解决方案专题报告",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若报告上调数据中心电力设备市场空间预测，将进一步提振全球电网设备板块情绪，对四方股份形成积极传导",
+        "action_signal": "关注ETN专题报告发布前一交易日的A股电气设备板块表现，若出现放量上涨，可考虑作为短期加仓信号"
+      },
+      {
+        "us_code": "ABB",
+        "event": "ABB二季度业绩指引正式发布",
+        "expected_date": "2026-06-10",
+        "potential_impact": "若业绩指引超预期，将直接验证全球电网智能化升级的需求强度，为四方股份的中期上涨提供基本面支撑",
+        "action_signal": "业绩发布前后密切关注四方股份股价的相对强弱表现，若同步突破关键阻力位，可作为中期持仓的信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、硅钢等电网设备关键原材料价格上涨将挤压四方股份毛利率，若LME铜价突破12000美元/吨，负面影响将显著加大",
+        "trigger_level": "LME铜价 > 12,000美元/吨",
+        "suggested_action": "若铜价持续超预期上行且美股电力设备股同步回调，应将四方股份仓位降至正常水平的一半以下"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内特高压/配网二次设备市场竞争激烈，若国网招标份额下降，将抵消全球行业景气的正面传导效应",
+        "trigger_level": "国网集中招标公告显示四方股份中标份额较上期下降超过20%",
+        "suggested_action": "密切关注国内招标结果，若份额明显下滑，应及时退出观望"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股电网设备两大多元化龙头（ETN、ABB）同步走强，印证全球电网投资上行周期逻辑清晰；四方股份自身财务数据稳健，且受益于国内新型电力系统建设的政策红利，当前时点具备较好的配置价值。",
+      "entry_signal": "四方股份股价回踩20日均线且成交量未明显萎缩时，可作为最佳介入点",
+      "exit_signal": "ETN与ABB同时出现单日大跌超3%或四方股份跌破前低支撑位",
+      "key_watch_level": "ETN股价是否维持在400美元以上、国内电网集中招标时间节点"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射标的（ETN/ABB）处于上升趋势，全球电网设备行业景气度延续上行，对四方股份形成正向传导；公司在电力二次设备领域具有技术壁垒，国内新能源大规模并网带来增量订单确定性较高，可适度提升配置比例",
+      "position_advice": "当前可将本次加仓的仓位控制在此前持有仓位的0.5倍，总仓位不超过总资金量的8%",
+      "stop_loss_signal": "四方股份收盘价跌破30日均线且同时ETN股价跌破10日均线",
+      "take_profit_signal": "四方股份短期内累计涨幅达到15%以上或ETN/ABB出现连续三个交易日收阴"
+    }
+  }
+}

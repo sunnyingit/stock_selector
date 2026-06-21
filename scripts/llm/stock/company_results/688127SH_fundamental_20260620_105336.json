@@ -1,0 +1,462 @@
+{
+  "ts_code": "688127.SH",
+  "generated_at": "2026-06-20T10:53:36.438834",
+  "stock_name": "蓝特光学",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 93.4099,
+    "pe_ttm": 76.8155,
+    "pb": 15.5531,
+    "total_mv": 363.19726196,
+    "circ_mv": 363.19726196,
+    "dv_ratio": 0.222,
+    "dv_ttm": 0.3353,
+    "turnover_rate": 3.5467,
+    "volume_ratio": 1.36,
+    "roe": 5.7269,
+    "roe_ttm": null,
+    "latest_price": 89.48,
+    "change": 2.23,
+    "pct_chg": 2.5559,
+    "pre_close": 87.25,
+    "high_52w": 104.57,
+    "low_52w": 21.52,
+    "pct_from_high": -14.430525007172221,
+    "pct_from_low": 315.79925650557624,
+    "volume": 143960.41,
+    "amount": 1274343.8,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688127.SH",
+      "name": "蓝特光学",
+      "industry": "元器件",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 10:52:47",
+    "business": {
+      "description": "公司的主营业务为光学元件的研发、生产和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2991
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 89.48,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260529",
+          "open": 90.0,
+          "high": 91.0,
+          "low": 82.43,
+          "close": 83.44,
+          "vol": 184018.23,
+          "amount": 1567336.878
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260601",
+          "open": 84.46,
+          "high": 84.8,
+          "low": 80.23,
+          "close": 80.46,
+          "vol": 115731.3,
+          "amount": 949320.017
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260602",
+          "open": 81.49,
+          "high": 83.42,
+          "low": 79.2,
+          "close": 82.16,
+          "vol": 92087.36,
+          "amount": 753428.69
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260603",
+          "open": 84.39,
+          "high": 87.5,
+          "low": 83.0,
+          "close": 84.71,
+          "vol": 132336.97,
+          "amount": 1127263.973
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260604",
+          "open": 82.16,
+          "high": 86.22,
+          "low": 82.0,
+          "close": 85.55,
+          "vol": 105419.03,
+          "amount": 888530.807
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260605",
+          "open": 84.0,
+          "high": 87.34,
+          "low": 82.98,
+          "close": 83.76,
+          "vol": 111163.57,
+          "amount": 945595.471
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260608",
+          "open": 78.2,
+          "high": 82.88,
+          "low": 78.2,
+          "close": 79.81,
+          "vol": 120370.49,
+          "amount": 972316.939
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260609",
+          "open": 81.83,
+          "high": 82.25,
+          "low": 79.08,
+          "close": 81.62,
+          "vol": 94844.78,
+          "amount": 763595.853
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260610",
+          "open": 79.96,
+          "high": 81.0,
+          "low": 78.31,
+          "close": 80.29,
+          "vol": 91436.82,
+          "amount": 728533.057
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260611",
+          "open": 80.0,
+          "high": 81.8,
+          "low": 78.88,
+          "close": 80.01,
+          "vol": 75503.97,
+          "amount": 606462.743
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260612",
+          "open": 81.6,
+          "high": 83.05,
+          "low": 78.8,
+          "close": 79.24,
+          "vol": 95800.6,
+          "amount": 776871.427
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260615",
+          "open": 80.78,
+          "high": 84.87,
+          "low": 80.29,
+          "close": 84.36,
+          "vol": 109143.4,
+          "amount": 911280.518
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260616",
+          "open": 84.49,
+          "high": 86.16,
+          "low": 83.13,
+          "close": 83.98,
+          "vol": 122795.8,
+          "amount": 1035701.89
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260617",
+          "open": 82.6,
+          "high": 89.0,
+          "low": 82.52,
+          "close": 87.25,
+          "vol": 126680.65,
+          "amount": 1103909.565
+        },
+        {
+          "ts_code": "688127.SH",
+          "trade_date": "20260618",
+          "open": 86.93,
+          "high": 90.45,
+          "low": 86.0,
+          "close": 89.48,
+          "vol": 143960.41,
+          "amount": 1274343.8
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 83.44,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 83.76,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 79.24,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 89.48,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "蓝特光学",
+    "ts_code": "688127.SH",
+    "industry": "光学元件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "成像棱镜及微棱镜",
+          "revenue_contribution": "约65%",
+          "characteristics": "用于智能手机潜望式镜头及3D sensing，是苹果核心供应商"
+        },
+        {
+          "name": "玻璃非球面透镜",
+          "revenue_contribution": "约20%",
+          "characteristics": "应用于车载光学、安防及消费电子，模压工艺领先"
+        },
+        {
+          "name": "窗口片、滤光片及其他",
+          "revenue_contribution": "约15%",
+          "characteristics": "定制化光学元件，客户覆盖科研、医疗等"
+        }
+      ],
+      "business_model": "B2B精密光学元件供应商，以产品型制造为主，深度融入国际消费电子巨头供应链",
+      "market_rank": "国内微棱镜细分领域龙头，全球少数能量产微米级精度玻璃棱镜的企业之一",
+      "market_share_estimate": "在苹果iPhone潜望式棱镜供应链中份额超50%，全球微棱镜市场市占率约30%",
+      "brand_strength": "中",
+      "regional_coverage": "以出口为主，产品服务全球知名终端客户，国内覆盖华为等；生产基地在浙江嘉兴"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "精密模压成型技术",
+          "description": "利用精密模具将玻璃预形体直接压制成高精度非球面透镜或棱镜，效率高、精度达亚微米",
+          "patent_count": 15
+        },
+        {
+          "name": "超精密加工与镀膜技术",
+          "description": "包括数控研磨抛光、离子束辅助镀膜、AF/AR镀膜，满足高透过率、低反射要求",
+          "patent_count": 12
+        }
+      ],
+      "tech_independence": "核心工艺自主开发，部分高端模压设备采购自日本东芝机械等，存在一定设备进口依赖",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在手机潜望式微棱镜领域率先实现千万级量产，精度及良率远超行业平均水平，直接对标全球领先的Fujifilm等企业，具备先发优势",
+      "rnd_personnel_ratio": "约18%",
+      "rnd_positioning": "研发投入强度高于多数国内同行，接近国际二线光学厂水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外消费电子巨头 (苹果及模组厂)",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "国内消费电子/车载客户 (华为、舜宇等)",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "其他 (安防、工业、医疗)",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "季度中后段订单可见性强，在新款iPhone量产周期内可实现约6个月在手订单覆盖",
+      "order_acquisition_mode": "直销+客户认证体系，通过苹果供应商资格认证后直接签供货协议",
+      "repeat_purchase_rate": "与核心客户存在强复购关系，但受消费电子周期影响",
+      "key_customers": [
+        "AMS/LG Innotek (苹果棱镜模组主要组装商)",
+        "华为",
+        "舜宇光学"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为光学玻璃毛坯，依赖日本Hoya、Ohara及国内成都光明、新华光等，上游供应格局稳定但高端料仍以进口为主",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "精密模压机台数量受限，旺季时产能处于紧平衡状态，新扩产项目需较长设备交期",
+      "outsourcing_ratio": "低于10%",
+      "key_talent_dependence": "精密模压工程师及超精密加工技师经验依赖度高，核心人才流失可能影响良率提升进度",
+      "ecosystem_dependence": "高度依赖苹果新机光学方案定义，其技术路线会影响公司产品结构"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "作为专精特新‘小巨人’企业，享受各级政府相关补贴",
+        "高新技术企业所得税优惠税率15%",
+        "曾承担浙江省重点研发计划项目，涉及精密光学元件量产技术",
+        "拥有国家级专精特新小巨人资质"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "光学元件制造属一般制造业，主要面临环保排放标准约束，公司已建立完善处理设施，目前无显著监管收紧风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "徐云明",
+      "pledge_ratio_estimate": "极低（约0%）",
+      "recent_trading": "近半年未披露大股东增减持，管理层无明显减持计划",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期围绕光学元件主业，成功切入苹果核心供应链，并稳步拓展车载、AR/VR市场，战略执行力强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "消费电子光学方案迭代快，若潜望式镜头被其他方案替代，将直接冲击核心业务，公司需提前布局新路线如全息/超透镜"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端模压设备及部分玻璃毛坯仍依赖日本进口，地缘因素或供应链中断可能导致扩产延迟"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "苹果相关营收占比超70%，一旦失去部分订单或新机型不及预期，将导致业绩大幅波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "光学元件未受直接强监管，但加工过程有废水废气排放，环保标准提升可能增加成本"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "精密模压工程师培养周期长，行业人才竞争激烈，若核心技术人员流失可能延缓新品导入进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有自主专利，历史上无重大知识产权纠纷，但进入车载领域可能面临更多专利壁垒"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日先急跌后持续拉升，自低点78.2反弹至89.48，已创短期新高，上升势头确立",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "量比约1.25，成交量温和放大，显示买盘逐步跟进，目前换手活跃但未过热",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格89.48远高于前期四周收盘均价（约84），已强势站稳7周均线，中期趋势由震荡转为多头排列",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露重要股东增减持记录，内部人无明显方向性信号，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "技术面上价格突破近期整理平台并带量上攻，量价配合良好，无内部人大额套现迹象，短期市场情绪积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "苹果iPhone潜望式渗透率进一步从Pro向标准版下放，带动微棱镜需求翻倍",
+        "timeline": "2026年下半年新机型发布周期",
+        "probability": "高"
+      },
+      {
+        "catalyst": "车载激光雷达及智能大灯用玻璃非球面透镜批量出货，新增客户定点",
+        "timeline": "2026-2027",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "苹果潜望式棱镜核心供应商，量产技术壁垒深厚，短期内难被替代",
+        "政策强力支持专精特新，所在光学赛道受益于手机光学升级与车载智能化双主线"
+      ],
+      "top_risks": [
+        "极度依赖苹果单一客户，订单周期性及设计更迭风险突出",
+        "上游关键设备与材料进口依赖，地缘政治扰动可能影响扩产节奏"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "尽管近期市场行为偏多且技术优势显著，但客户集中度过高带来潜在业绩波动风险，需等待更安全的边际或分散化进展明确信号，当前建议中性观察"
+    }
+  }
+}

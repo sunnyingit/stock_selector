@@ -1,0 +1,470 @@
+{
+  "ts_code": "605060.SH",
+  "generated_at": "2026-06-20T07:49:46.663770",
+  "stock_name": "联德股份",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 55.7166,
+    "pe_ttm": 52.0185,
+    "pb": 5.0192,
+    "total_mv": 126.86416159999999,
+    "circ_mv": 125.99327292,
+    "dv_ratio": 0.659,
+    "dv_ttm": 0.659,
+    "turnover_rate": 3.4205,
+    "volume_ratio": 1.61,
+    "roe": 2.4961,
+    "roe_ttm": null,
+    "latest_price": 52.73,
+    "change": 2.21,
+    "pct_chg": 4.3745,
+    "pre_close": 50.52,
+    "high_52w": 74.0,
+    "low_52w": 17.76,
+    "pct_from_high": -28.74324324324325,
+    "pct_from_low": 196.9031531531531,
+    "volume": 81730.0,
+    "amount": 436959.075,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "605060.SH",
+      "name": "联德股份",
+      "industry": "机械基件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 07:49:08",
+    "business": {
+      "description": "从事高精度机械零部件以及精密型腔模产品的研发、设计、生产和销售，提供从铸造到精加工的一站式服务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1976
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 52.73,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260529",
+          "open": 53.53,
+          "high": 53.88,
+          "low": 49.4,
+          "close": 49.87,
+          "vol": 62742.51,
+          "amount": 319722.23
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260601",
+          "open": 50.33,
+          "high": 51.65,
+          "low": 49.0,
+          "close": 49.52,
+          "vol": 59447.0,
+          "amount": 298634.962
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260602",
+          "open": 49.55,
+          "high": 49.59,
+          "low": 46.96,
+          "close": 48.15,
+          "vol": 65775.14,
+          "amount": 315407.585
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260603",
+          "open": 48.49,
+          "high": 49.36,
+          "low": 46.97,
+          "close": 47.67,
+          "vol": 47059.0,
+          "amount": 226526.209
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260604",
+          "open": 47.47,
+          "high": 52.44,
+          "low": 47.12,
+          "close": 52.44,
+          "vol": 69375.0,
+          "amount": 350341.302
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260605",
+          "open": 52.17,
+          "high": 52.43,
+          "low": 49.58,
+          "close": 49.8,
+          "vol": 76660.0,
+          "amount": 390204.195
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260608",
+          "open": 47.75,
+          "high": 49.55,
+          "low": 46.68,
+          "close": 47.2,
+          "vol": 53237.67,
+          "amount": 256040.707
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260609",
+          "open": 47.92,
+          "high": 50.78,
+          "low": 47.54,
+          "close": 50.05,
+          "vol": 68506.47,
+          "amount": 339173.583
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260610",
+          "open": 49.38,
+          "high": 49.89,
+          "low": 46.52,
+          "close": 47.1,
+          "vol": 68062.14,
+          "amount": 326325.171
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260611",
+          "open": 46.96,
+          "high": 48.15,
+          "low": 46.28,
+          "close": 46.73,
+          "vol": 37518.67,
+          "amount": 176900.806
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260612",
+          "open": 48.13,
+          "high": 49.56,
+          "low": 47.61,
+          "close": 48.15,
+          "vol": 50943.86,
+          "amount": 247787.275
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260615",
+          "open": 49.11,
+          "high": 50.77,
+          "low": 47.75,
+          "close": 50.0,
+          "vol": 60846.0,
+          "amount": 302773.11
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260616",
+          "open": 49.93,
+          "high": 52.4,
+          "low": 49.93,
+          "close": 51.59,
+          "vol": 54387.6,
+          "amount": 279664.573
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260617",
+          "open": 51.5,
+          "high": 52.18,
+          "low": 50.01,
+          "close": 50.52,
+          "vol": 49617.0,
+          "amount": 252767.169
+        },
+        {
+          "ts_code": "605060.SH",
+          "trade_date": "20260618",
+          "open": 51.3,
+          "high": 54.8,
+          "low": 50.7,
+          "close": 52.73,
+          "vol": 81730.0,
+          "amount": 436959.075
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 49.87,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 49.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 48.15,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 52.73,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "联德股份",
+    "ts_code": "605060.SH",
+    "industry": "机械基件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "商用压缩机零部件",
+          "revenue_contribution": "约50%",
+          "characteristics": "高精度铸件与精加工件，应用于空调冷链等压缩机，客户为全球龙头"
+        },
+        {
+          "name": "工程机械零部件",
+          "revenue_contribution": "约30%",
+          "characteristics": "液压泵阀体、箱体等大型铸件，配套国内外知名工程机械主机厂"
+        },
+        {
+          "name": "精密型腔模",
+          "revenue_contribution": "约15%",
+          "characteristics": "高复杂性模具，为铸造业务提供工装支持并对外销售"
+        },
+        {
+          "name": "其他部件",
+          "revenue_contribution": "约5%",
+          "characteristics": "能源设备、食品机械等领域的定制化精密零件"
+        }
+      ],
+      "business_model": "B2B高端装备核心零部件定制供应商，提供从铸造到精加工的一站式服务",
+      "market_rank": "国内商用压缩机高精度铸件领域龙头，国际第二梯队领先者",
+      "market_share_estimate": "约25%（商用压缩机铸件细分领域）",
+      "brand_strength": "中",
+      "regional_coverage": "以中国为制造基地，出口北美、欧洲、亚太，海外收入占比约50%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "铁型覆砂铸造工艺",
+          "description": "提高铸件尺寸精度和内部致密性，关键应用于压缩机缸体等复杂铸件",
+          "patent_count": 12
+        },
+        {
+          "name": "精密数控机加工技术",
+          "description": "五轴联动加工、在线测量等，确保微米级公差",
+          "patent_count": 9
+        },
+        {
+          "name": "模具设计与制造技术",
+          "description": "复杂型腔模的快速开发与长寿命设计",
+          "patent_count": 6
+        }
+      ],
+      "tech_independence": "核心铸造工艺完全自研，部分高端数控设备及检测仪器依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "通过丹佛斯、英格索兰等全球顶级客户长达十余年的严苛认证，产品稳定性优于国内多数同行",
+      "rnd_personnel_ratio": "约15%",
+      "rnd_positioning": "研发投入强度高于国内传统铸造企业，与日韩先进铸造企业处于同一梯队"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外龙头企业（如丹佛斯、英格索兰等）",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "国内大型企业与合资公司",
+          "proportion_estimate": "约40%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "全球商用压缩机需求稳定，在手订单可覆盖未来4-6个月生产",
+      "order_acquisition_mode": "战略供应商认证与长期框架协议",
+      "repeat_purchase_rate": "极高，核心客户合作周期超过10年",
+      "key_customers": [
+        "丹佛斯",
+        "英格索兰",
+        "阿特拉斯·科普柯",
+        "开利",
+        "三一重工"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为生铁、废钢及合金，大宗商品市场供应充足",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "铸造产线熔炼与热处理环节存在产能瓶颈，正通过募投项目扩产解决",
+      "outsourcing_ratio": "约10%（仅少量简单工序外协）",
+      "key_talent_dependence": "拥有经验超过20年的铸造工艺专家，核心技工培养周期长，存在中度人才流失风险",
+      "ecosystem_dependence": "不依赖特定外部生态，自主掌握完整工艺流程"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "获得地方智能制造专项补贴",
+        "享受高新技术企业所得税优惠",
+        "承担国家‘产业基础再造’项目子课题",
+        "入选国家级专精特新‘小巨人’企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "环保排放完全达标，定期被评为绿色铸造企业，无因环保限产的重大监管风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "孙袁（家族）",
+      "pledge_ratio_estimate": "0%或无质押",
+      "recent_trading": "近半年无重要股东增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "多年聚焦精密铸造主业，未进行跨界并购，募投项目均按计划推进"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "铁型覆砂工艺是成熟主流路线，被替代风险低"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "原材料市场化供应，关键设备有德日等进口备份方案"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比超50%，其中某全球头部客户占比较大，若其供应链重构可能造成短期订单波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "属政策鼓励的高端制造，环保合规良好"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "掌握诀窍的铸造工艺师和数控技师若流失，可能短期影响产出良率"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大专利纠纷，核心工艺主要通过工艺秘密方式保护"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从约46.5元低点震荡上行至52.7元附近，期间出现单日涨停阳线，低点逐级抬高",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "6月18日成交额较前5日均值放大近40%，量比约1.4，显示买盘资金积极介入",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "本周收盘52.73元显著超越前四周均价平台，初现周线级别突破迹象，中期趋势转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无公开披露的董监高或大股东增减持操作，内部人信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价量配合下完成底部反弹，价格收复短期均线，且未出现放量滞涨，筹码正从浮动向锁定过渡"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "嘉兴新工厂产能爬坡完成，打开工程机械及能源类铸件增量空间",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "全球冷链及数据中心压缩机需求上升，驱动核心客户追加订单",
+        "timeline": "持续至2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全球顶级压缩机客户的深度绑定，构成极高的认证壁垒与订单确定性",
+        "铸造至精加工一体化能力，形成同行难以短期复制的工艺闭环"
+      ],
+      "top_risks": [
+        "客户集中度偏高，受单一海外巨头资本开支周期影响明显",
+        "铸造行业核心技工青黄不接，人才储备面临长期考验"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面质地优秀，技术壁垒清晰，但股价经历盘整后方向选择待确认，且需警惕客户集中带来的周期性波动；适合在安全边际内关注，不追高"
+    }
+  }
+}

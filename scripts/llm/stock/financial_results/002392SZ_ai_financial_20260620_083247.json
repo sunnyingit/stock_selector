@@ -1,0 +1,251 @@
+{
+  "ts_code": "002392.SZ",
+  "generated_at": "2026-06-20T08:32:47.879733",
+  "stock_name": "北京利尔",
+  "industry": "其他建材",
+  "current_price": 8.81,
+  "raw_analysis_time": "2026-06-20 08:31:57",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 26.1569,
+    "pe_ttm": 25.9028,
+    "pb": 1.7611,
+    "total_mv": 104.88224828999999,
+    "circ_mv": 101.97985546000001,
+    "dv_ratio": 0.3666,
+    "dv_ttm": 0.3666,
+    "turnover_rate": 3.1119,
+    "volume_ratio": 1.55,
+    "roe": 2.2137,
+    "roe_ttm": null,
+    "latest_price": 8.81,
+    "change": 0.8,
+    "pct_chg": 9.9875,
+    "pre_close": 8.01,
+    "high_52w": 11.33,
+    "low_52w": 5.98,
+    "pct_from_high": -22.24183583406884,
+    "pct_from_low": 47.32441471571906,
+    "volume": 360221.02,
+    "amount": 310591.65348,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 18.75,
+      "operate_profit_yi": 1.44,
+      "net_profit_yi": 1.29,
+      "net_profit_parent_yi": 1.3,
+      "basic_eps": 0.11,
+      "diluted_eps": 0.11
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-10",
+        "days_from_end": 100
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-16",
+        "days_from_end": 16
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "北京利尔",
+    "ts_code": "002392.SZ",
+    "industry": "其他建材",
+    "analysis_date": "2026-06-20",
+    "current_price": 8.81,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "估值处于合理区间，高股息提供安全边际，但ROE偏低且利润含金量因数据缺失存疑，需跟踪现金流与负债水平确认盈利质量。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺乏完整现金流量表，周期性行业自由现金流波动大，预测可靠性不足"
+        },
+        {
+          "method": "PEG",
+          "reason": "无法获取历史净利润增速及未来可靠增速，不适用"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "未提供EBITDA及净债务数据，无法计算"
+        }
+      ],
+      "selection_rationale": "耐火材料行业属于重资产周期性行业，盈利随下游（钢铁等）资本开支波动，净资产更能反映企业清算价值，故以PB为主；PE作为盈利稳定时的参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收与2025年基本持平或微增5%，基于下游钢铁行业产量稳定及公司市占率优势",
+      "net_profit_growth_assumption": "预计净利润增速约4%，毛利率与费用率保持稳定，研发投入维持高位",
+      "forecast_net_profit": 5.2,
+      "forecast_basis": "2026年Q1营收18.75亿元，归母净利润1.30亿元（EPS 0.11元），按照历年季节性规律（一季度约占全年20%左右），年化后给予保守调整，预计全年净利润5.2亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 25.9,
+        "industry_avg_pe": "20~25倍",
+        "historical_pe_range": "15~35倍（参考同行业可比公司）",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "基于预测净利润5.2亿元，对应PE约20.2倍，处于行业合理区间下限，但ROE偏低（全年化约8.7%）制约PE扩张，估值合理。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.76,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "当前ROE约8.7%，对应PB 1.76倍处于较合理水平（PB-ROE匹配），若净资产收益率能回升至10%以上，则有向上修复空间。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "缺乏可靠的未来三年净利润增速，无法计算PEG。"
+      },
+      "dcf_logic": "不适用，原因同上。",
+      "target_price_range": {
+        "low": 8.0,
+        "high": 10.5,
+        "basis": "基于预测2026年净利润5.2亿，净资产约62亿元（Q1净资产59.6亿+留存利润）。主导PB法给予1.5~1.8倍，对应市值93~111.6亿元，股价7.82~9.38元；辅助PE法给予20~25倍，对应市值104~130亿元，股价8.74~10.92元。综合确定目标价区间8.0~10.5元。"
+      },
+      "safety_margin": "当前价格8.81元位于目标价区间中等偏低位置，距下限约9.2%的空间，具备一定安全边际。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营业收入18.75亿元，规模保持行业前列，但同比数据缺失，无法判断增长趋势。",
+        "net_profit": "Q1归母净利润1.30亿元，EPS 0.11元，单季盈利稳健，净利率约6.9%，处于历史中等水平。",
+        "gross_margin": "一季报未直接披露毛利率，无法点评；研发费用0.78亿元，占营收4.2%，显示公司持续投入产品升级，可能支撑长期毛利率。",
+        "cash_flow_quality": "无现金流量表数据，无法评价经营现金流质量，需后续跟踪。",
+        "roe_trend": "全年化ROE约8.7%（基于净资产59.6亿元），绝对值偏低，反映资产周转效率或负债结构需优化。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露一次性损益明细，无法计算比例。",
+      "cash_profit_ratio": "无现金流量表，无法计算。",
+      "related_party_ratio": "未披露关联交易金额，无法评估。",
+      "revenue_recognition_risk": "无应收账款及预收款数据，无法评估收入确认是否激进。",
+      "quality_conclusion": "存疑，需关注（因季报披露不完整，核心现金流与资产负债数据缺失，难以判断实际利润含金量）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "股息率高，TTM股息率3.67%，在低利率环境下具备类债吸引力，提供下行保护。",
+        "category": "股东回报",
+        "impact": "中",
+        "data_support": "股息率3.67%（基于每股0.3666元，价格8.81元）"
+      },
+      {
+        "rank": 2,
+        "signal": "研发投入强度大，Q1研发费用0.78亿元，占营收4.2%，有利于长期技术壁垒和产品毛利提升。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "Q1研发费用78,334,199元，营收18.75亿，研发费用率4.18%"
+      },
+      {
+        "rank": 3,
+        "signal": "单季盈利1.30亿元，年化净利润5.2亿，对应PE 20倍，估值处于行业合理区间的下限。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "Q1 EPS 0.11元，年化EPS 0.44元，PE 20倍"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "ROE仅2.21%（TTM）或全年化8.7%，远低于建材行业平均10%以上水平，资本回报水平偏低。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "market_valuation ROE 2.2137，预测ROE 8.7%"
+      },
+      {
+        "rank": 2,
+        "signal": "缺乏现金流与资产负债数据，利润含金量不明，若经营现金流持续不佳，利润存在虚增风险。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "季报未提供现金流量表，无应收账款、存货等核心指标"
+      },
+      {
+        "rank": 3,
+        "signal": "营收与净利润同比数据空白，无法验证成长性，可能面临下游需求放缓的周期性风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "缺乏历史对比，仅披露单季数据"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "高股息率3.67%提供明确的安全边际和类债配置价值。",
+      "most_important_bear": "ROE水平显著偏低，且缺少现金流验证，盈利质量存在较大不确定性。",
+      "decisive_factor": "下半年下游钢铁行业景气度及公司自身经营现金流改善情况是影响估值修复的核心变量。"
+    },
+    "financial_quality_score": {
+      "score": 38,
+      "dimensions": {
+        "profitability": "盈利能力一般（净利率7%左右，但ROE低，资产周转效率存疑），评分12/25。",
+        "growth": "成长性无法可靠评估，缺少历史增速，评分8/25。",
+        "cash_flow": "现金流量数据缺失，无法评分，暂给8/25。",
+        "balance_sheet": "资产负债表数据缺失，无法评分，暂给10/25。"
+      },
+      "earnings_quality_adjustment": "因关键盈利质量指标（经营现金流/净利润、一次性损益）全不可得，信息风险高，总分下调3分。",
+      "conclusion": "财务质量不确定，关键财报信息不全，投资者需等待半年报进一步验证真实盈利能力与资产质量。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营活动产生的现金流量净额",
+        "current_value": "等待披露",
+        "threshold": "必须为正，且现金流/净利润比值>0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": ">25%（参考行业均值）",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款/营业收入",
+        "current_value": "未披露",
+        "threshold": "同比不应大幅增长",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "资产负债率",
+        "current_value": "未披露",
+        "threshold": "<60%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "当前8.81元价格处于目标价区间中枢，高股息提供安全垫，但盈利质量与成长性待半年报验证。已有仓位可继续持有，暂不建议新开仓。若半年报显示经营现金流/净利润>1且毛利率企稳回升，可加仓；若现金流疲弱或应收激增，则退出。",
+      "position_advice": "总仓位不超过10%，若持仓成本较低可维持；新资金建议等待半年报数据明朗后再决定。",
+      "stop_loss": "若股价跌破7.5元（对应PB<1.3倍）或2026年半年报显示经营现金流为负、毛利率同比下滑超3个百分点，应减仓或止损。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报有限数据及公开市场估值，未提供完整三表，部分判断依赖假设，实际情况可能因行业周期、成本波动等因素而偏离预测。分析不构成投资建议，投资须谨慎。"
+  }
+}

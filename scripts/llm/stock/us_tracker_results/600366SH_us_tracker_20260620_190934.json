@@ -1,0 +1,120 @@
+{
+  "ts_code": "600366.SH",
+  "generated_at": "2026-06-20T19:09:34.657968",
+  "stock_name": "宁波韵升",
+  "industry": "矿物制品",
+  "ai_analysis": {
+    "stock_code": "600366.SH",
+    "stock_name": "宁波韵升",
+    "industry": "矿物制品",
+    "sub_sector": "稀土永磁/磁性材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土永磁（钕铁硼磁材）",
+      "us_search_scope": "美股中稀土矿商、新能源汽车下游客户及稀土行业ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "mapping_type": "供应商",
+        "mapping_strength": 7,
+        "relationship_detail": "MP Materials是美国最大的稀土矿商，供应稀土氧化物，其产量和价格直接影响中国钕铁硼企业的原材料成本（镨钕系原料）。宁波韵升是钕铁硼成品制造商，稀土涨价将推动其产品售价提升（成本传导），但也可能压缩中下游利润。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla",
+        "mapping_type": "核心客户",
+        "mapping_strength": 6,
+        "relationship_detail": "特斯拉是新能源汽车驱动电机使用钕铁硼磁材的主要终端之一，宁波韵升作为特斯拉的供应商，特斯拉的销量预期、车型扩产计划直接影响对磁材的采购量，从而传导至宁波韵升的营收和订单预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "recent_3d_change_pct": 2.0,
+        "recent_3d_volatility": "稳步上行后小幅回调，振幅约3%",
+        "underlying_driver": "缅甸稀土矿供应扰动叠加全球新能源车补库预期，稀土氧化物价格反弹，推动MP股价走强。",
+        "transmission_path": "稀土价格上涨→国内镨钕氧化物价格跟涨→宁波韵升原材料成本上升，但若需求同步增加，可通过提价转嫁，叠加自身库存升值，短期偏正向刺激",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "上游涨价初期利好存货增值和产品售价上调预期，但若成本持续上升而需求未同步放大，则会反噬毛利；目前市场解读偏正面。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅约3%，整体偏弱",
+        "underlying_driver": "市场对特斯拉二季度交付预期下修，同时美国加息预期反复，成长股承压",
+        "transmission_path": "特斯拉终端销量预期下修→对磁材采购节奏可能放缓→宁波韵升新能车订单能见度下降，影响下半年营收预期",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "作为核心客户，特斯拉的表现直接影响板块情绪和实际订单，但宁波韵升客户结构分散，单一客户影响有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "MP",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收14.98亿，净利润1.17亿，同比增长明显，显示公司经营改善；但稀土永磁价格仍受宏观需求波动影响，独立行情能力中等。",
+      "offsetting_factor": "国内稀土行业受政策指导性强，且公司正拓展工业电机、风电等非新能车领域，可部分对冲特斯拉影响；内资参与度高，美股情绪传导有滞后性。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP发布季度生产指引或稀土出货量数据",
+        "expected_date": "2026-06",
+        "potential_impact": "若产量超预期且稀土价格持稳，将强化国内稀土永磁板块成本端改善逻辑，对宁波韵升正向影响幅度约2-5%",
+        "action_signal": "关注MP财报前后国内稀土永磁板块异动，可作为加仓参考"
+      },
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年Q2交付数据",
+        "expected_date": "2026-07",
+        "potential_impact": "若交付超预期，将直接提升供应商订单预期，宁波韵升有望受益；若低于预期，可能引发板块调整。",
+        "action_signal": "数据公布前控制仓位，等待确定性信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "稀土氧化物价格若因海外供应恢复或需求崩塌而快速下跌，将导致库存减值并压低产品售价，侵蚀利润",
+        "trigger_level": "氧化镨钕价格跌破40万元/吨",
+        "suggested_action": "跌破后减仓至半仓以下，等待价格企稳"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "美联储加息预期升温导致美成长股全线回调，特斯拉等核心客户股价大跌，带动A股新能源板块情绪恶化",
+        "trigger_level": "特斯拉股价跌破380美元",
+        "suggested_action": "若宁波韵升同步跌破关键技术位（如60日均线），应止损减持"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "上游稀土价格偏正面，但下游核心客户特斯拉走弱，两者形成对冲，整体净影响中性。宁波韵升自身业绩改善提供安全垫，但独立行情不强，需等待更明确的产业信号或业绩兑现。",
+      "entry_signal": "特斯拉股价企稳回升或MP材料突破前高，同时宁波韵升放量站上20日均线",
+      "exit_signal": "特斯拉跌破380美元或氧化镨钕价格单周跌幅超5%，且宁波韵升跌破近期平台低点",
+      "key_watch_level": "宁波韵升股价10元整数关口及60日均线支撑"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射呈现多空交织，短期方向不明；公司基本面有改善但未达到强独立行情级别，等待更优风险回报比时机。",
+      "position_advice": "已有仓位持有不加仓，总仓位不超过3成；空仓者宜等待回调企稳信号。",
+      "stop_loss_signal": "股价跌破9.5元或特斯拉跌破380美元",
+      "take_profit_signal": "短期快速冲高至12元以上且量能背离，可分批止盈"
+    }
+  }
+}

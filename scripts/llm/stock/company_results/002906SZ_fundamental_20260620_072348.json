@@ -1,0 +1,484 @@
+{
+  "ts_code": "002906.SZ",
+  "generated_at": "2026-06-20T07:23:48.846661",
+  "stock_name": "华阳集团",
+  "industry": "汽车配件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 19.6037,
+    "pe_ttm": 19.3493,
+    "pb": 2.141,
+    "total_mv": 153.22388529,
+    "circ_mv": 153.13441794,
+    "dv_ratio": 1.6444,
+    "dv_ttm": 1.7129,
+    "turnover_rate": 4.8652,
+    "volume_ratio": 2.73,
+    "roe": 2.3423,
+    "roe_ttm": null,
+    "latest_price": 29.19,
+    "change": 0.29,
+    "pct_chg": 1.0035,
+    "pre_close": 28.9,
+    "high_52w": 36.0,
+    "low_52w": 24.29,
+    "pct_from_high": -18.91666666666666,
+    "pct_from_low": 20.17291066282422,
+    "volume": 255233.69,
+    "amount": 750098.60598,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002906.SZ",
+      "name": "华阳集团",
+      "industry": "汽车配件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 07:23:16",
+    "business": {
+      "description": "本公司主要通过控股子公司从事汽车电子、精密电子部件、精密压铸以及LED照明等业务,主要产品分为汽车电子产品、精密电子部件产品、精密压铸产品以及LED照明产品等",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 9481
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 29.19,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260529",
+          "open": 30.67,
+          "high": 31.13,
+          "low": 28.8,
+          "close": 28.95,
+          "vol": 125160.3,
+          "amount": 368855.271
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260601",
+          "open": 28.84,
+          "high": 30.05,
+          "low": 28.43,
+          "close": 29.25,
+          "vol": 91183.65,
+          "amount": 267303.022
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260602",
+          "open": 29.35,
+          "high": 29.92,
+          "low": 28.73,
+          "close": 29.47,
+          "vol": 82099.27,
+          "amount": 241447.958
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260603",
+          "open": 29.43,
+          "high": 30.28,
+          "low": 28.91,
+          "close": 29.13,
+          "vol": 85628.94,
+          "amount": 253501.907
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260604",
+          "open": 28.92,
+          "high": 29.31,
+          "low": 28.5,
+          "close": 28.87,
+          "vol": 71056.71,
+          "amount": 205202.239
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260605",
+          "open": 28.89,
+          "high": 29.08,
+          "low": 27.75,
+          "close": 28.34,
+          "vol": 91310.0,
+          "amount": 259081.547
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260608",
+          "open": 27.91,
+          "high": 28.2,
+          "low": 26.94,
+          "close": 27.42,
+          "vol": 109367.64,
+          "amount": 301013.043
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260609",
+          "open": 27.5,
+          "high": 27.6,
+          "low": 26.8,
+          "close": 27.34,
+          "vol": 81030.46,
+          "amount": 219719.15154
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260610",
+          "open": 27.06,
+          "high": 27.1,
+          "low": 25.66,
+          "close": 25.8,
+          "vol": 111494.26,
+          "amount": 291812.60174
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260611",
+          "open": 25.56,
+          "high": 25.65,
+          "low": 24.29,
+          "close": 25.03,
+          "vol": 119993.38,
+          "amount": 297958.60816
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260612",
+          "open": 25.27,
+          "high": 25.73,
+          "low": 25.14,
+          "close": 25.48,
+          "vol": 75857.89,
+          "amount": 192979.72522
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260615",
+          "open": 25.77,
+          "high": 26.2,
+          "low": 25.36,
+          "close": 26.12,
+          "vol": 64235.24,
+          "amount": 167008.38773
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260616",
+          "open": 26.12,
+          "high": 26.9,
+          "low": 25.65,
+          "close": 26.27,
+          "vol": 94178.35,
+          "amount": 245634.2061
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260617",
+          "open": 26.17,
+          "high": 28.9,
+          "low": 26.1,
+          "close": 28.9,
+          "vol": 113482.24,
+          "amount": 318343.1548
+        },
+        {
+          "ts_code": "002906.SZ",
+          "trade_date": "20260618",
+          "open": 29.71,
+          "high": 30.7,
+          "low": 28.45,
+          "close": 29.19,
+          "vol": 255233.69,
+          "amount": 750098.60598
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 28.95,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 28.34,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 25.48,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 29.19,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "华阳集团",
+    "ts_code": "002906.SZ",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "汽车电子",
+          "revenue_contribution": "约55-60%",
+          "characteristics": "智能座舱、HUD、车载信息娱乐系统等，深度绑定自主品牌整车厂"
+        },
+        {
+          "name": "精密压铸",
+          "revenue_contribution": "约25-30%",
+          "characteristics": "铝合金、锌合金精密压铸件，应用于汽车及通信领域"
+        },
+        {
+          "name": "精密电子部件",
+          "revenue_contribution": "约10%",
+          "characteristics": "光盘驱动器、电子控制单元等，逐步收缩"
+        },
+        {
+          "name": "LED照明",
+          "revenue_contribution": "不足5%",
+          "characteristics": "汽车照明和一般照明，非核心业务"
+        }
+      ],
+      "business_model": "B2B汽车零部件供应商，OEM配套模式",
+      "market_rank": "国内汽车HUD细分市场前三，精密压铸国内前列",
+      "market_share_estimate": "HUD市占率约15-18%",
+      "brand_strength": "强",
+      "regional_coverage": "以国内自主品牌为主，逐步拓展合资及海外客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "AR-HUD和W-HUD技术",
+          "description": "增强现实抬头显示，具备双焦面、光波导等专利",
+          "patent_count": 60
+        },
+        {
+          "name": "智能座舱域控制器",
+          "description": "集成数字仪表、中控与副驾娱乐的多屏交互系统",
+          "patent_count": 40
+        },
+        {
+          "name": "车载无线充电与数字钥匙",
+          "description": "符合Qi标准及CCC数字钥匙规范",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "大部分核心算法和结构设计自研，部分芯片、光机部件依赖海外供应商",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "AR-HUD已在多款车型量产，技术指标国内领先，与华为等合作保持迭代",
+      "rnd_personnel_ratio": "约32%",
+      "rnd_positioning": "研发投入强度处于汽车电子行业第一梯队，高于多数传统零件商"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（自主品牌车企）",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企汽车集团",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "海外车企/合资品牌",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "其他（后市场等）",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手定点项目可覆盖未来1.5~2年，车型生命周期锁定",
+      "order_acquisition_mode": "整车方案招投标及长期战略合作协议",
+      "repeat_purchase_rate": "N/A，按车型定点切换",
+      "key_customers": [
+        "长城汽车",
+        "长安汽车",
+        "比亚迪",
+        "吉利汽车",
+        "奇瑞汽车"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "汽车芯片（SoC、MCU）、光学元件、铝锭等，芯片目前部分依赖高通、TI等",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端AR-HUD光机和芯片供应可能存在阶段性紧张，产能扩张需匹配订单",
+      "outsourcing_ratio": "约20-25%，主要为部分结构件与基础电子加工",
+      "key_talent_dependence": "光学设计、算法工程师及汽车电子系统架构师为核心竞争力，行业抢夺激烈",
+      "ecosystem_dependence": "依赖上游芯片原厂平台支持及主机厂定点节奏"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业税收优惠及研发加计扣除",
+        "承担地方政府汽车电子产业升级专项课题",
+        "获评为国家级专精特新小巨人企业",
+        "在智能座舱领域参与多项行业标准制定"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "汽车电子出厂符合车规级认证，无数据安全等敏感属性，法规风险较小"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "惠州市国资委（实际控制人）",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无大规模增减持记录，管理层持股保持稳定",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦汽车电子与精密压铸，新项目定点及产能建设均按计划推进"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "HUD存在从W-HUD向AR-HUD升级需求，若AR-HUD普及慢于预期或竞争方案出现，可能影响增长"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端芯片及光学模组仍有一部分依赖海外，地缘政治或导致供应紧张"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比超50%，且紧密绑定自主品牌，受行业景气度影响较大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "业务符合产业政策支持方向，无明显监管打压因素"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "智能座舱与HUD技术人才竞争加剧，存在被新势力或科技公司挖角可能"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有较完整自主专利体系，尚未见重大诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日呈V型反转，由24.29低点回升至29.19，强势反弹",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量显著放大至前期数倍，显示增量资金入场",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新周收盘上穿前几周均价，中期趋势由弱转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未披露近期大股东增减持信息，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破下行通道，重回7周均线上方，短期情绪转为乐观"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AR-HUD新定点车型密集量产交付",
+        "timeline": "未来6-12个月",
+        "probability": "高"
+      },
+      {
+        "catalyst": "获得合资或海外车企突破性订单",
+        "timeline": "未来6个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "数字钥匙与座舱域控产品线放量",
+        "timeline": "未来12-24个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内HUD细分领域龙头，技术迭代与定点项目储备丰富",
+        "政策强力支持智能座舱国产替代，订单能见度高行业需求明确"
+      ],
+      "top_risks": [
+        "核心芯片与光机部件海外依赖带来断供风险",
+        "智能驾驶新方案可能颠覆当前HUD技术路线"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司是智能座舱产业链优质标的，非财务维度竞争优势明显，但需关注技术迭代与供应链安全风险；近期市场行为转强提供交易性窗口，但中长期仍需业绩验证"
+    }
+  }
+}

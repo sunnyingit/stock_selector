@@ -1,0 +1,464 @@
+{
+  "ts_code": "000032.SZ",
+  "generated_at": "2026-06-20T08:42:57.107310",
+  "stock_name": "深桑达A",
+  "industry": "建筑工程",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 4.047,
+    "total_mv": 298.93411051,
+    "circ_mv": 279.93797156000005,
+    "dv_ratio": 0.4568,
+    "dv_ttm": 0.1016,
+    "turnover_rate": 12.9526,
+    "volume_ratio": 1.46,
+    "roe": -1.1099,
+    "roe_ttm": null,
+    "latest_price": 24.6,
+    "change": 1.38,
+    "pct_chg": 5.9432,
+    "pre_close": 23.22,
+    "high_52w": 28.6,
+    "low_52w": 14.96,
+    "pct_from_high": -13.986013986013985,
+    "pct_from_low": 64.43850267379679,
+    "volume": 1473954.82,
+    "amount": 3666822.51186,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000032.SZ",
+      "name": "深桑达A",
+      "industry": "建筑工程",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:42:32",
+    "business": {
+      "description": "电子设备、电子元器件、电子消费通信产品的生产、销售及房地产开发。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 18360
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 24.6,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260529",
+          "open": 17.63,
+          "high": 17.75,
+          "low": 16.33,
+          "close": 16.47,
+          "vol": 337105.57,
+          "amount": 566454.443
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260601",
+          "open": 16.47,
+          "high": 16.9,
+          "low": 16.34,
+          "close": 16.49,
+          "vol": 195611.22,
+          "amount": 325160.436
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260602",
+          "open": 16.49,
+          "high": 16.6,
+          "low": 15.77,
+          "close": 16.04,
+          "vol": 205421.9,
+          "amount": 329208.433
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260603",
+          "open": 15.97,
+          "high": 16.28,
+          "low": 15.81,
+          "close": 15.94,
+          "vol": 165299.5,
+          "amount": 264919.784
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260604",
+          "open": 15.89,
+          "high": 17.34,
+          "low": 15.66,
+          "close": 16.36,
+          "vol": 309953.95,
+          "amount": 505337.498
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260605",
+          "open": 16.46,
+          "high": 16.48,
+          "low": 15.9,
+          "close": 15.9,
+          "vol": 229121.6,
+          "amount": 368680.854
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260608",
+          "open": 15.49,
+          "high": 15.73,
+          "low": 14.96,
+          "close": 15.1,
+          "vol": 200907.09,
+          "amount": 307471.997
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260609",
+          "open": 15.33,
+          "high": 15.65,
+          "low": 15.15,
+          "close": 15.54,
+          "vol": 145869.98,
+          "amount": 225764.37521
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260610",
+          "open": 15.43,
+          "high": 16.54,
+          "low": 15.35,
+          "close": 15.64,
+          "vol": 225517.96,
+          "amount": 359509.50988
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260611",
+          "open": 15.8,
+          "high": 17.2,
+          "low": 15.46,
+          "close": 17.2,
+          "vol": 364210.92,
+          "amount": 611785.98364
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260612",
+          "open": 17.4,
+          "high": 18.92,
+          "low": 16.6,
+          "close": 18.92,
+          "vol": 1055555.92,
+          "amount": 1922674.71884
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260615",
+          "open": 19.2,
+          "high": 20.81,
+          "low": 18.75,
+          "close": 20.81,
+          "vol": 1004808.61,
+          "amount": 2028997.07785
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260616",
+          "open": 21.47,
+          "high": 22.89,
+          "low": 20.99,
+          "close": 22.89,
+          "vol": 1010396.98,
+          "amount": 2257243.00443
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260617",
+          "open": 23.21,
+          "high": 23.72,
+          "low": 21.8,
+          "close": 23.22,
+          "vol": 1604794.76,
+          "amount": 3648586.84668
+        },
+        {
+          "ts_code": "000032.SZ",
+          "trade_date": "20260618",
+          "open": 23.35,
+          "high": 25.54,
+          "low": 23.23,
+          "close": 24.6,
+          "vol": 1473954.82,
+          "amount": 3666822.51186
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 16.47,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 15.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 18.92,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 24.6,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "深桑达A",
+    "ts_code": "000032.SZ",
+    "industry": "IT服务/智慧城市",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智慧城市与云计算",
+          "revenue_contribution": "约60%",
+          "characteristics": "提供数字政府、智慧城市解决方案，核心产品为'中国电子云'，背靠中国电子集团"
+        },
+        {
+          "name": "电子元器件贸易",
+          "revenue_contribution": "约25%",
+          "characteristics": "传统电子设备、通信产品代理与销售，现金流稳定但毛利率低"
+        },
+        {
+          "name": "房地产开发",
+          "revenue_contribution": "约15%",
+          "characteristics": "存量地产业务，央企背景，但行业承压；主要位于大湾区"
+        }
+      ],
+      "business_model": "B2B/B2G解决方案型+贸易流通+地产开发混合模式",
+      "market_rank": "政务云及信创领域国内前十",
+      "market_share_estimate": "政务云细分领域约3-5%",
+      "brand_strength": "新兴",
+      "regional_coverage": "全国化布局，重点在大湾区、长三角、京津冀"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "中国电子云",
+          "description": "基于PKS体系（飞腾CPU+麒麟OS+安全）的全栈云，主打安全可信",
+          "patent_count": 120
+        },
+        {
+          "name": "数字政府解决方案",
+          "description": "一网通办、一网统管平台，数据中台",
+          "patent_count": 85
+        }
+      ],
+      "tech_independence": "信创体系，核心芯片和操作系统依赖飞腾/麒麟，非美系自主可控",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在PKS体系内生态位牢固，但相比阿里云/华为云在公有云和产品成熟度上尚在追赶",
+      "rnd_personnel_ratio": "约35%",
+      "rnd_positioning": "研发强度在央企IT中处于高位，主要用于云平台迭代和信创适配"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "65%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单覆盖未来8-12个月，政务IT订单周期长",
+      "order_acquisition_mode": "招投标、战略合作",
+      "repeat_purchase_rate": "高，基于信创渗透的逻辑，后续运维和扩容持续",
+      "key_customers": [
+        "广东省政府",
+        "中国电子集团体系内公司",
+        "深圳市直机关"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "云基础设施依赖中国电子体系内的芯片/操作系统/整机供应",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "飞腾芯片产能及迭代速度构成潜在交付瓶颈",
+      "outsourcing_ratio": "约30%实施外包",
+      "key_talent_dependence": "核心云计算架构师和政务行业专家高度依赖，行业人才竞争激烈",
+      "ecosystem_dependence": "高度依赖中国电子PKS生态，外部生态协同能力待加强"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "国家信创工程核心参与方",
+        "央企数字化转型主要服务商",
+        "承担多个国家级数字政府试点项目",
+        "享受国家高新企业及软件企业税收优惠"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主业属于国家重点扶持方向，地产业务面临行业去杠杆监管但体量可控"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国电子信息产业集团有限公司（CEC）",
+      "pledge_ratio_estimate": "接近0%",
+      "recent_trading": "近半年无大股东减持，央企背景下无套现冲动",
+      "governance_violations": [
+        "历史曾因地产宣传违规受地方罚单，金额极小"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略由传统电子贸易转向云计算和智慧城市，执行力在央企中属于较强者"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "严重绑定PKS体系，若未来信创技术路线发生变化，转型成本高"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "依托CEC内部供应，受国际制裁影响极小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "高度依赖政府端，回款周期长，地方政府财政压力可能传导"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "地产业务有政策收紧预期，但占比持续降低"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "云业务面临互联网大厂争抢人才，央企薪酬机制灵活度不足"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "软件产品为主，未见重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日由16.47元放量连阳上攻至24.6元，涨幅近50%，突破所有短期均线，处于极端强势多头状态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近5日连续放出巨量，日均换手率超20%，资金深度介入，博弈情绪浓厚",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "股价大幅高于7周均线约30%，中期趋势逆转向上，但短期乖离率过大，存在技术性回调风险",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无股东增减持记录，结合央企属性，大股东行为稳定，不干扰市场",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "巨量连续涨停式拉升，属于信创/国资云主题情绪集中爆发，筹码快速上移，主力资金净流入显著，趋势极强但波动加大"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新一轮信创云集采招标落地",
+        "timeline": "2026Q3-Q4",
+        "probability": "高"
+      },
+      {
+        "catalyst": "中国电子云独立上市或引入战投",
+        "timeline": "2026H2-2027H1",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "央企信创龙头，在安全可信云领域具有稀缺的生态位",
+        "订单能见度高，深度绑定国产替代政策红利"
+      ],
+      "top_risks": [
+        "PKS技术路线依赖过重，长期技术演进存在不确定性",
+        "短期股价急涨透支业绩预期，市场情绪波动风险极高"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面质地优秀，长期受益于政策红利，但近期市场行为表现为情绪驱动的超买状态，追高性价比不高，宜等待深度回调后关注"
+    }
+  }
+}

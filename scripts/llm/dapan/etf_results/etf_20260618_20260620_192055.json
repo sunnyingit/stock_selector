@@ -1,0 +1,2207 @@
+{
+  "trade_date": "20260618",
+  "generated_at": "2026-06-20T19:20:55.480985",
+  "analysis": "【A股ETF监测日报】20260618\n\n━━ 核心结论 ━━\n国家队今日 **轻度进场**，基于沪深300聚合的2只基金确认放量护盘信号。\n当前市场最强板块主线是 **半导体/芯片** 驱动的科技自主可控线。\n\n━━ 国家队监测（沪深300系列）━━\n聚合结论：**轻度进场**（置信度：中）\n关键数据：9只沪深300中，2只触发进场信号（量比>2且上涨）、3只处于观察区（量比1.5-2.0），0只撤退信号。\n平均量比 1.475，平均涨跌 **+0.461%**。\n判断依据：华夏沪深300（量比2.44）和国泰沪深300（量比2.21）出现显著放量且价格收红，符合“放量不跌”的主动护盘特征；易方达与华泰柏瑞也进入放量观察区。虽然平均量比由于头部基金的温和表现未全面飙升，但全部9只基金今日均未下跌，这种“普涨+局部放量”的形态确认了资金有组织的托底行为。\n跨基金一致性：一致性“中高”。头部华泰柏瑞、易方达温和放量，但华夏和国泰异动明显。尾部基金缩量，表明资金并非雨露均沾，而是集中在流动性好的主流ETF上进行试探性打卡护盘。\n\n━━ 板块热度排行 ━━\n（量比>1.5 的非沪深300板块，按热度排序）\n\n| 板块 | 量比 | 今日涨跌 | 5日超额 | 趋势 |\n|------|------|---------|---------|------|\n| 电力设备 | 3.522 | -1.98% | -6.39% | 空头排列 |\n| 保险 | 2.367 | -4.56% | -5.85% | 震荡整理 |\n| 电力 | 1.627 | -3.45% | -5.88% | 空头排列 |\n| 红利 | 1.529 | -1.82% | -6.59% | 空头排列 |\n| 银行 | 1.662 | -2.42% | -7.09% | 震荡整理 |\n| 稀土 | 1.442 | +3.38% | +8.39% | 站上MA5 |\n| 创新药 | 1.407 | +3.22% | +0.05% | 站上MA5 |\n| 有色 | 1.358 | +0.24% | +6.44% | 多头排列 |\n\n━━ 主线板块详析 ━━\n- **半导体/芯片/通信（科技三剑客）**：半导体（+3.94%，量比0.88）、芯片（+4.68%，量比1.33）、通信（+3.75%）、人工智能（+4.74%）。尽管电信相关板块今日绝对量比未冲顶（属高位换手而非初次放量），但其**5日超额收益高达14%**，且均处于标准多头排列。这是绝对的市场主线，资金深度介入，呈现逼空态势。\n- **稀土/有色（资源进攻线）**：稀土（+3.38%，量比1.44）向上突破，有色（+0.24%）多头排列。在煤炭暴跌的背景下，新能源上游材料和新质生产力相关金属获得资金切换，成为科技之外的第二大抗跌进攻力量。\n- **高股息/红利（防御线放量杀跌）**：银行（量比1.66/-2.42%）、电力（量比1.63/-3.45%）、保险（量比2.37/-4.56%）。必须注意，这些板块出现了典型的**放量下跌**。这是场内机构主动降仓高股息抱团股，回补科技成长的迹象。\n\n━━ 资金轮动判断 ━━\n- **启动/接力方向**：科技成长股（半导体、芯片、通信、科创50）全面加速，且创业板指（+2.06%）放量跟进，说明资金正从少数大票向泛科技中小票扩散。稀土/有色作为顺周期弹性品种开始异动。\n- **退潮方向**：前期极度拥挤的高股息防御板块（煤炭跌超11%，红利、电力回调）筹码明显松动，遭遇资金流出。另外，算力/AI板块今日缩量回调-1.54%，说明科技内部也在轮动，资金从软件算力短期撤出，涌入硬件半导体端。\n\n━━ 操作参考 ━━\n国家队跟随：沪深300“轻度进场”，平均涨幅0.46%，国家队托底意愿明确但并未全力进攻。当前环境适合持有宽基底仓，**暂不宜激进追涨沪深300**，因其超额收益弱于科技板块。\n板块配置：建议先紧盯 **芯片（159995）** 或 **通信（515050）** ，它们既有硬逻辑支撑，又伴随放量多头信号。**稀土（516780）** 可作为周期进攻线的补充观察标的。\n关键跟踪：明天重点看 **华夏沪深300（510330）是否继续放量守住5日线**。若银行、红利板块继续放量破位下行，则需警惕高股息崩盘对指数的权重拖累，但在那之前，科技主升行情仍是最值得把握的机会。",
+  "raw_context": {
+    "meta": {
+      "export_date": "20260618",
+      "etf_count": 44,
+      "data_source": "Tushare Pro / ETF净值"
+    },
+    "benchmark": {
+      "name": "上证指数",
+      "ret_5d": 2.6,
+      "latest": {
+        "trade_date": "20260618",
+        "open": 4094.23,
+        "high": 4117.451,
+        "low": 4080.294,
+        "close": 4090.481,
+        "vol": 658116068.0,
+        "amount": 1560473972.7,
+        "pct_chg": -0.428
+      }
+    },
+    "hs300_aggregate": {
+      "verdict": "轻度进场",
+      "confidence": "中",
+      "member_count": 9,
+      "valid_count": 9,
+      "entry_count": 2,
+      "exit_count": 0,
+      "watch_count": 3,
+      "avg_vol_ratio": 1.475,
+      "avg_today_pct": 0.461,
+      "members": [
+        {
+          "name": "沪深300(华夏)",
+          "etf_code": "510330.SH",
+          "vol_ratio": 2.435,
+          "today_pct": 0.5
+        },
+        {
+          "name": "沪深300(国泰)",
+          "etf_code": "561300.SH",
+          "vol_ratio": 2.211,
+          "today_pct": 0.47
+        },
+        {
+          "name": "沪深300(嘉实)",
+          "etf_code": "159919.SZ",
+          "vol_ratio": 1.969,
+          "today_pct": 0.45
+        },
+        {
+          "name": "沪深300(易方达)",
+          "etf_code": "510310.SH",
+          "vol_ratio": 1.603,
+          "today_pct": 0.46
+        },
+        {
+          "name": "沪深300(华泰柏瑞)",
+          "etf_code": "510300.SH",
+          "vol_ratio": 1.53,
+          "today_pct": 0.52
+        },
+        {
+          "name": "沪深300(南方)",
+          "etf_code": "159925.SZ",
+          "vol_ratio": 1.256,
+          "today_pct": 0.72
+        },
+        {
+          "name": "沪深300(广发)",
+          "etf_code": "159673.SZ",
+          "vol_ratio": 0.822,
+          "today_pct": 0.44
+        },
+        {
+          "name": "沪深300(泰康)",
+          "etf_code": "515380.SH",
+          "vol_ratio": 0.768,
+          "today_pct": 0.49
+        },
+        {
+          "name": "沪深300(国联安)",
+          "etf_code": "515660.SH",
+          "vol_ratio": 0.679,
+          "today_pct": 0.1
+        }
+      ]
+    },
+    "etf_signals": {
+      "半导体": {
+        "etf_code": "512480.SH",
+        "latest_date": "20260618",
+        "latest_close": 2.481,
+        "latest_pct_chg": 3.94,
+        "volume_factor": {
+          "vol_ratio": 0.881,
+          "mean_20d_vol": 8887793.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 16.48,
+          "ma5": 2.292,
+          "ma20": 2.196,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 13.88,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 2.106,
+            "pct_chg": -1.13
+          },
+          {
+            "date": "20260615",
+            "close": 2.231,
+            "pct_chg": 5.94
+          },
+          {
+            "date": "20260616",
+            "close": 2.254,
+            "pct_chg": 1.03
+          },
+          {
+            "date": "20260617",
+            "close": 2.387,
+            "pct_chg": 5.9
+          },
+          {
+            "date": "20260618",
+            "close": 2.481,
+            "pct_chg": 3.94
+          }
+        ]
+      },
+      "芯片": {
+        "etf_code": "159995.SZ",
+        "latest_date": "20260618",
+        "latest_close": 2.816,
+        "latest_pct_chg": 4.68,
+        "volume_factor": {
+          "vol_ratio": 1.328,
+          "mean_20d_vol": 5848659.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 17.38,
+          "ma5": 2.588,
+          "ma20": 2.516,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 14.78,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 2.383,
+            "pct_chg": -0.67
+          },
+          {
+            "date": "20260615",
+            "close": 2.514,
+            "pct_chg": 5.5
+          },
+          {
+            "date": "20260616",
+            "close": 2.536,
+            "pct_chg": 0.88
+          },
+          {
+            "date": "20260617",
+            "close": 2.69,
+            "pct_chg": 6.07
+          },
+          {
+            "date": "20260618",
+            "close": 2.816,
+            "pct_chg": 4.68
+          }
+        ]
+      },
+      "科创50": {
+        "etf_code": "588000.SH",
+        "latest_date": "20260618",
+        "latest_close": 2.017,
+        "latest_pct_chg": 4.02,
+        "volume_factor": {
+          "vol_ratio": 1.164,
+          "mean_20d_vol": 35078306.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 14.86,
+          "ma5": 1.882,
+          "ma20": 1.843,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 12.26,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.756,
+            "pct_chg": 0.0
+          },
+          {
+            "date": "20260615",
+            "close": 1.844,
+            "pct_chg": 5.01
+          },
+          {
+            "date": "20260616",
+            "close": 1.855,
+            "pct_chg": 0.6
+          },
+          {
+            "date": "20260617",
+            "close": 1.939,
+            "pct_chg": 4.53
+          },
+          {
+            "date": "20260618",
+            "close": 2.017,
+            "pct_chg": 4.02
+          }
+        ]
+      },
+      "新能源": {
+        "etf_code": "515030.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.925,
+        "latest_pct_chg": -0.93,
+        "volume_factor": {
+          "vol_ratio": 0.66,
+          "mean_20d_vol": 1476954.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.9,
+          "ma5": 1.92,
+          "ma20": 1.927,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.3,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.868,
+            "pct_chg": 1.8
+          },
+          {
+            "date": "20260615",
+            "close": 1.911,
+            "pct_chg": 2.3
+          },
+          {
+            "date": "20260616",
+            "close": 1.952,
+            "pct_chg": 2.15
+          },
+          {
+            "date": "20260617",
+            "close": 1.943,
+            "pct_chg": -0.46
+          },
+          {
+            "date": "20260618",
+            "close": 1.925,
+            "pct_chg": -0.93
+          }
+        ]
+      },
+      "光伏": {
+        "etf_code": "515790.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.017,
+        "latest_pct_chg": -0.97,
+        "volume_factor": {
+          "vol_ratio": 0.636,
+          "mean_20d_vol": 4096720.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 1.9,
+          "ma5": 1.018,
+          "ma20": 1.053,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -0.7,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.996,
+            "pct_chg": -0.2
+          },
+          {
+            "date": "20260615",
+            "close": 1.018,
+            "pct_chg": 2.21
+          },
+          {
+            "date": "20260616",
+            "close": 1.034,
+            "pct_chg": 1.57
+          },
+          {
+            "date": "20260617",
+            "close": 1.027,
+            "pct_chg": -0.68
+          },
+          {
+            "date": "20260618",
+            "close": 1.017,
+            "pct_chg": -0.97
+          }
+        ]
+      },
+      "算力/AI": {
+        "etf_code": "159851.SZ",
+        "latest_date": "20260618",
+        "latest_close": 0.638,
+        "latest_pct_chg": -1.54,
+        "volume_factor": {
+          "vol_ratio": 0.673,
+          "mean_20d_vol": 4859368.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 6.16,
+          "ma5": 0.641,
+          "ma20": 0.663,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 3.56,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.623,
+            "pct_chg": 3.66
+          },
+          {
+            "date": "20260615",
+            "close": 0.646,
+            "pct_chg": 3.69
+          },
+          {
+            "date": "20260616",
+            "close": 0.65,
+            "pct_chg": 0.62
+          },
+          {
+            "date": "20260617",
+            "close": 0.648,
+            "pct_chg": -0.31
+          },
+          {
+            "date": "20260618",
+            "close": 0.638,
+            "pct_chg": -1.54
+          }
+        ]
+      },
+      "通信": {
+        "etf_code": "515050.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.383,
+        "latest_pct_chg": 3.75,
+        "volume_factor": {
+          "vol_ratio": 0.992,
+          "mean_20d_vol": 11634732.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 16.41,
+          "ma5": 1.292,
+          "ma20": 1.233,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 13.81,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.182,
+            "pct_chg": -0.51
+          },
+          {
+            "date": "20260615",
+            "close": 1.265,
+            "pct_chg": 7.02
+          },
+          {
+            "date": "20260616",
+            "close": 1.295,
+            "pct_chg": 2.37
+          },
+          {
+            "date": "20260617",
+            "close": 1.333,
+            "pct_chg": 2.93
+          },
+          {
+            "date": "20260618",
+            "close": 1.383,
+            "pct_chg": 3.75
+          }
+        ]
+      },
+      "人工智能": {
+        "etf_code": "515070.SH",
+        "latest_date": "20260618",
+        "latest_close": 2.664,
+        "latest_pct_chg": 4.738,
+        "volume_factor": {
+          "vol_ratio": null,
+          "mean_20d_vol": 0.0,
+          "signal": "无成交量数据"
+        },
+        "trend_factor": {
+          "ret_5d": 13.41,
+          "ma5": 2.5,
+          "ma20": 2.498,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 10.81,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 2.34,
+            "pct_chg": -0.362
+          },
+          {
+            "date": "20260615",
+            "close": 2.474,
+            "pct_chg": 5.717
+          },
+          {
+            "date": "20260616",
+            "close": 2.479,
+            "pct_chg": 0.206
+          },
+          {
+            "date": "20260617",
+            "close": 2.543,
+            "pct_chg": 2.581
+          },
+          {
+            "date": "20260618",
+            "close": 2.664,
+            "pct_chg": 4.738
+          }
+        ]
+      },
+      "软件": {
+        "etf_code": "515230.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.724,
+        "latest_pct_chg": 0.98,
+        "volume_factor": {
+          "vol_ratio": 0.753,
+          "mean_20d_vol": 3018443.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 5.08,
+          "ma5": 0.716,
+          "ma20": 0.755,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.48,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.701,
+            "pct_chg": 1.74
+          },
+          {
+            "date": "20260615",
+            "close": 0.72,
+            "pct_chg": 2.71
+          },
+          {
+            "date": "20260616",
+            "close": 0.719,
+            "pct_chg": -0.14
+          },
+          {
+            "date": "20260617",
+            "close": 0.717,
+            "pct_chg": -0.28
+          },
+          {
+            "date": "20260618",
+            "close": 0.724,
+            "pct_chg": 0.98
+          }
+        ]
+      },
+      "军工": {
+        "etf_code": "512660.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.29,
+        "latest_pct_chg": 0.08,
+        "volume_factor": {
+          "vol_ratio": 0.932,
+          "mean_20d_vol": 2814052.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 5.82,
+          "ma5": 1.272,
+          "ma20": 1.282,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 3.22,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.246,
+            "pct_chg": 2.22
+          },
+          {
+            "date": "20260615",
+            "close": 1.266,
+            "pct_chg": 1.61
+          },
+          {
+            "date": "20260616",
+            "close": 1.267,
+            "pct_chg": 0.08
+          },
+          {
+            "date": "20260617",
+            "close": 1.289,
+            "pct_chg": 1.74
+          },
+          {
+            "date": "20260618",
+            "close": 1.29,
+            "pct_chg": 0.08
+          }
+        ]
+      },
+      "航天航空": {
+        "etf_code": "512670.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.873,
+        "latest_pct_chg": 0.93,
+        "volume_factor": {
+          "vol_ratio": 0.66,
+          "mean_20d_vol": 1399551.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 6.59,
+          "ma5": 0.856,
+          "ma20": 0.861,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 3.99,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.835,
+            "pct_chg": 1.95
+          },
+          {
+            "date": "20260615",
+            "close": 0.85,
+            "pct_chg": 1.8
+          },
+          {
+            "date": "20260616",
+            "close": 0.855,
+            "pct_chg": 0.59
+          },
+          {
+            "date": "20260617",
+            "close": 0.865,
+            "pct_chg": 1.17
+          },
+          {
+            "date": "20260618",
+            "close": 0.873,
+            "pct_chg": 0.93
+          }
+        ]
+      },
+      "国防军工": {
+        "etf_code": "512710.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.681,
+        "latest_pct_chg": 0.59,
+        "volume_factor": {
+          "vol_ratio": 0.967,
+          "mean_20d_vol": 5439008.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 4.29,
+          "ma5": 0.677,
+          "ma20": 0.69,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 1.69,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.675,
+            "pct_chg": 3.37
+          },
+          {
+            "date": "20260615",
+            "close": 0.675,
+            "pct_chg": 0.0
+          },
+          {
+            "date": "20260616",
+            "close": 0.676,
+            "pct_chg": 0.15
+          },
+          {
+            "date": "20260617",
+            "close": 0.677,
+            "pct_chg": 0.15
+          },
+          {
+            "date": "20260618",
+            "close": 0.681,
+            "pct_chg": 0.59
+          }
+        ]
+      },
+      "机器人": {
+        "etf_code": "159770.SZ",
+        "latest_date": "20260618",
+        "latest_close": 1.212,
+        "latest_pct_chg": 2.71,
+        "volume_factor": {
+          "vol_ratio": 0.783,
+          "mean_20d_vol": 2785844.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 7.16,
+          "ma5": 1.171,
+          "ma20": 1.188,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 4.56,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.12,
+            "pct_chg": -0.97
+          },
+          {
+            "date": "20260615",
+            "close": 1.158,
+            "pct_chg": 3.39
+          },
+          {
+            "date": "20260616",
+            "close": 1.183,
+            "pct_chg": 2.16
+          },
+          {
+            "date": "20260617",
+            "close": 1.18,
+            "pct_chg": -0.25
+          },
+          {
+            "date": "20260618",
+            "close": 1.212,
+            "pct_chg": 2.71
+          }
+        ]
+      },
+      "证券": {
+        "etf_code": "512880.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.05,
+        "latest_pct_chg": -2.87,
+        "volume_factor": {
+          "vol_ratio": 1.108,
+          "mean_20d_vol": 22799346.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 4.17,
+          "ma5": 1.066,
+          "ma20": 1.037,
+          "ma_signal": "震荡整理"
+        },
+        "alpha_factor": {
+          "alpha_5d": 1.57,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.045,
+            "pct_chg": 3.67
+          },
+          {
+            "date": "20260615",
+            "close": 1.072,
+            "pct_chg": 2.58
+          },
+          {
+            "date": "20260616",
+            "close": 1.082,
+            "pct_chg": 0.93
+          },
+          {
+            "date": "20260617",
+            "close": 1.081,
+            "pct_chg": -0.09
+          },
+          {
+            "date": "20260618",
+            "close": 1.05,
+            "pct_chg": -2.87
+          }
+        ]
+      },
+      "保险": {
+        "etf_code": "167301.SZ",
+        "latest_date": "20260618",
+        "latest_close": 0.983,
+        "latest_pct_chg": -4.56,
+        "volume_factor": {
+          "vol_ratio": 2.367,
+          "mean_20d_vol": 117361.0,
+          "signal": "显著放量"
+        },
+        "trend_factor": {
+          "ret_5d": -3.25,
+          "ma5": 1.027,
+          "ma20": 1.011,
+          "ma_signal": "震荡整理"
+        },
+        "alpha_factor": {
+          "alpha_5d": -5.85,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.041,
+            "pct_chg": 2.46
+          },
+          {
+            "date": "20260615",
+            "close": 1.05,
+            "pct_chg": 0.87
+          },
+          {
+            "date": "20260616",
+            "close": 1.032,
+            "pct_chg": -1.71
+          },
+          {
+            "date": "20260617",
+            "close": 1.03,
+            "pct_chg": -0.19
+          },
+          {
+            "date": "20260618",
+            "close": 0.983,
+            "pct_chg": -4.56
+          }
+        ]
+      },
+      "银行": {
+        "etf_code": "512800.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.766,
+        "latest_pct_chg": -2.42,
+        "volume_factor": {
+          "vol_ratio": 1.662,
+          "mean_20d_vol": 10913705.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": -4.49,
+          "ma5": 0.792,
+          "ma20": 0.784,
+          "ma_signal": "震荡整理"
+        },
+        "alpha_factor": {
+          "alpha_5d": -7.09,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.814,
+            "pct_chg": 1.5
+          },
+          {
+            "date": "20260615",
+            "close": 0.802,
+            "pct_chg": -1.47
+          },
+          {
+            "date": "20260616",
+            "close": 0.792,
+            "pct_chg": -1.25
+          },
+          {
+            "date": "20260617",
+            "close": 0.785,
+            "pct_chg": -0.88
+          },
+          {
+            "date": "20260618",
+            "close": 0.766,
+            "pct_chg": -2.42
+          }
+        ]
+      },
+      "消费": {
+        "etf_code": "159928.SZ",
+        "latest_date": "20260618",
+        "latest_close": 0.623,
+        "latest_pct_chg": -1.89,
+        "volume_factor": {
+          "vol_ratio": 0.995,
+          "mean_20d_vol": 5142820.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": -4.15,
+          "ma5": 0.642,
+          "ma20": 0.662,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -6.75,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.657,
+            "pct_chg": 1.08
+          },
+          {
+            "date": "20260615",
+            "close": 0.654,
+            "pct_chg": -0.46
+          },
+          {
+            "date": "20260616",
+            "close": 0.641,
+            "pct_chg": -1.99
+          },
+          {
+            "date": "20260617",
+            "close": 0.635,
+            "pct_chg": -0.94
+          },
+          {
+            "date": "20260618",
+            "close": 0.623,
+            "pct_chg": -1.89
+          }
+        ]
+      },
+      "医药": {
+        "etf_code": "512010.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.326,
+        "latest_pct_chg": 0.93,
+        "volume_factor": {
+          "vol_ratio": 0.967,
+          "mean_20d_vol": 15941634.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 0.31,
+          "ma5": 0.327,
+          "ma20": 0.332,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -2.29,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.332,
+            "pct_chg": 2.15
+          },
+          {
+            "date": "20260615",
+            "close": 0.329,
+            "pct_chg": -0.9
+          },
+          {
+            "date": "20260616",
+            "close": 0.323,
+            "pct_chg": -1.82
+          },
+          {
+            "date": "20260617",
+            "close": 0.323,
+            "pct_chg": 0.0
+          },
+          {
+            "date": "20260618",
+            "close": 0.326,
+            "pct_chg": 0.93
+          }
+        ]
+      },
+      "创新药": {
+        "etf_code": "159992.SZ",
+        "latest_date": "20260618",
+        "latest_close": 0.737,
+        "latest_pct_chg": 3.22,
+        "volume_factor": {
+          "vol_ratio": 1.407,
+          "mean_20d_vol": 7884587.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 2.65,
+          "ma5": 0.728,
+          "ma20": 0.739,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 0.05,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.736,
+            "pct_chg": 2.51
+          },
+          {
+            "date": "20260615",
+            "close": 0.732,
+            "pct_chg": -0.54
+          },
+          {
+            "date": "20260616",
+            "close": 0.719,
+            "pct_chg": -1.78
+          },
+          {
+            "date": "20260617",
+            "close": 0.714,
+            "pct_chg": -0.7
+          },
+          {
+            "date": "20260618",
+            "close": 0.737,
+            "pct_chg": 3.22
+          }
+        ]
+      },
+      "医疗": {
+        "etf_code": "512170.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.296,
+        "latest_pct_chg": 0.68,
+        "volume_factor": {
+          "vol_ratio": 0.943,
+          "mean_20d_vol": 18584203.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 1.02,
+          "ma5": 0.296,
+          "ma20": 0.304,
+          "ma_signal": "震荡整理"
+        },
+        "alpha_factor": {
+          "alpha_5d": -1.58,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.298,
+            "pct_chg": 1.71
+          },
+          {
+            "date": "20260615",
+            "close": 0.297,
+            "pct_chg": -0.34
+          },
+          {
+            "date": "20260616",
+            "close": 0.293,
+            "pct_chg": -1.35
+          },
+          {
+            "date": "20260617",
+            "close": 0.294,
+            "pct_chg": 0.34
+          },
+          {
+            "date": "20260618",
+            "close": 0.296,
+            "pct_chg": 0.68
+          }
+        ]
+      },
+      "红利": {
+        "etf_code": "515180.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.346,
+        "latest_pct_chg": -1.82,
+        "volume_factor": {
+          "vol_ratio": 1.529,
+          "mean_20d_vol": 2961137.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": -3.99,
+          "ma5": 1.387,
+          "ma20": 1.405,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -6.59,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.422,
+            "pct_chg": 1.43
+          },
+          {
+            "date": "20260615",
+            "close": 1.41,
+            "pct_chg": -0.84
+          },
+          {
+            "date": "20260616",
+            "close": 1.386,
+            "pct_chg": -1.7
+          },
+          {
+            "date": "20260617",
+            "close": 1.371,
+            "pct_chg": -1.08
+          },
+          {
+            "date": "20260618",
+            "close": 1.346,
+            "pct_chg": -1.82
+          }
+        ]
+      },
+      "电力": {
+        "etf_code": "159611.SZ",
+        "latest_date": "20260618",
+        "latest_close": 1.091,
+        "latest_pct_chg": -3.45,
+        "volume_factor": {
+          "vol_ratio": 1.627,
+          "mean_20d_vol": 7691852.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": -3.28,
+          "ma5": 1.131,
+          "ma20": 1.174,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -5.88,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.14,
+            "pct_chg": 1.06
+          },
+          {
+            "date": "20260615",
+            "close": 1.15,
+            "pct_chg": 0.88
+          },
+          {
+            "date": "20260616",
+            "close": 1.142,
+            "pct_chg": -0.7
+          },
+          {
+            "date": "20260617",
+            "close": 1.13,
+            "pct_chg": -1.05
+          },
+          {
+            "date": "20260618",
+            "close": 1.091,
+            "pct_chg": -3.45
+          }
+        ]
+      },
+      "电力设备": {
+        "etf_code": "561680.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.94,
+        "latest_pct_chg": -1.98,
+        "volume_factor": {
+          "vol_ratio": 3.522,
+          "mean_20d_vol": 9337.0,
+          "signal": "异常放量（国家队可能介入）"
+        },
+        "trend_factor": {
+          "ret_5d": -3.79,
+          "ma5": 0.964,
+          "ma20": 0.974,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -6.39,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.983,
+            "pct_chg": 0.61
+          },
+          {
+            "date": "20260615",
+            "close": 0.976,
+            "pct_chg": -0.71
+          },
+          {
+            "date": "20260616",
+            "close": 0.964,
+            "pct_chg": -1.23
+          },
+          {
+            "date": "20260617",
+            "close": 0.959,
+            "pct_chg": -0.52
+          },
+          {
+            "date": "20260618",
+            "close": 0.94,
+            "pct_chg": -1.98
+          }
+        ]
+      },
+      "煤炭": {
+        "etf_code": "515220.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.156,
+        "latest_pct_chg": -3.26,
+        "volume_factor": {
+          "vol_ratio": 0.813,
+          "mean_20d_vol": 9480020.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": -11.76,
+          "ma5": 1.23,
+          "ma20": 1.291,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -14.36,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.318,
+            "pct_chg": 0.61
+          },
+          {
+            "date": "20260615",
+            "close": 1.258,
+            "pct_chg": -4.55
+          },
+          {
+            "date": "20260616",
+            "close": 1.225,
+            "pct_chg": -2.62
+          },
+          {
+            "date": "20260617",
+            "close": 1.195,
+            "pct_chg": -2.45
+          },
+          {
+            "date": "20260618",
+            "close": 1.156,
+            "pct_chg": -3.26
+          }
+        ]
+      },
+      "有色": {
+        "etf_code": "512400.SH",
+        "latest_date": "20260618",
+        "latest_close": 2.05,
+        "latest_pct_chg": 0.24,
+        "volume_factor": {
+          "vol_ratio": 1.358,
+          "mean_20d_vol": 6541634.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 9.04,
+          "ma5": 2.037,
+          "ma20": 1.98,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 6.44,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.976,
+            "pct_chg": 5.11
+          },
+          {
+            "date": "20260615",
+            "close": 2.063,
+            "pct_chg": 4.4
+          },
+          {
+            "date": "20260616",
+            "close": 2.049,
+            "pct_chg": -0.68
+          },
+          {
+            "date": "20260617",
+            "close": 2.045,
+            "pct_chg": -0.2
+          },
+          {
+            "date": "20260618",
+            "close": 2.05,
+            "pct_chg": 0.24
+          }
+        ]
+      },
+      "化工": {
+        "etf_code": "516020.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.899,
+        "latest_pct_chg": -1.64,
+        "volume_factor": {
+          "vol_ratio": 0.695,
+          "mean_20d_vol": 2571630.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 3.33,
+          "ma5": 0.911,
+          "ma20": 0.888,
+          "ma_signal": "震荡整理"
+        },
+        "alpha_factor": {
+          "alpha_5d": 0.73,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.9,
+            "pct_chg": 3.45
+          },
+          {
+            "date": "20260615",
+            "close": 0.925,
+            "pct_chg": 2.78
+          },
+          {
+            "date": "20260616",
+            "close": 0.916,
+            "pct_chg": -0.97
+          },
+          {
+            "date": "20260617",
+            "close": 0.914,
+            "pct_chg": -0.22
+          },
+          {
+            "date": "20260618",
+            "close": 0.899,
+            "pct_chg": -1.64
+          }
+        ]
+      },
+      "钢铁": {
+        "etf_code": "515210.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.219,
+        "latest_pct_chg": 0.0,
+        "volume_factor": {
+          "vol_ratio": 1.163,
+          "mean_20d_vol": 769762.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": -0.33,
+          "ma5": 1.24,
+          "ma20": 1.265,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -2.93,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.256,
+            "pct_chg": 2.7
+          },
+          {
+            "date": "20260615",
+            "close": 1.264,
+            "pct_chg": 0.64
+          },
+          {
+            "date": "20260616",
+            "close": 1.243,
+            "pct_chg": -1.66
+          },
+          {
+            "date": "20260617",
+            "close": 1.219,
+            "pct_chg": -1.93
+          },
+          {
+            "date": "20260618",
+            "close": 1.219,
+            "pct_chg": 0.0
+          }
+        ]
+      },
+      "稀土": {
+        "etf_code": "516780.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.04,
+        "latest_pct_chg": 3.38,
+        "volume_factor": {
+          "vol_ratio": 1.442,
+          "mean_20d_vol": 1535902.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 10.99,
+          "ma5": 1.003,
+          "ma20": 1.009,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": 8.39,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.959,
+            "pct_chg": 2.35
+          },
+          {
+            "date": "20260615",
+            "close": 0.988,
+            "pct_chg": 3.02
+          },
+          {
+            "date": "20260616",
+            "close": 1.02,
+            "pct_chg": 3.24
+          },
+          {
+            "date": "20260617",
+            "close": 1.006,
+            "pct_chg": -1.37
+          },
+          {
+            "date": "20260618",
+            "close": 1.04,
+            "pct_chg": 3.38
+          }
+        ]
+      },
+      "恒生科技": {
+        "etf_code": "513180.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.58,
+        "latest_pct_chg": -1.86,
+        "volume_factor": {
+          "vol_ratio": 0.881,
+          "mean_20d_vol": 56464367.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": -1.53,
+          "ma5": 0.592,
+          "ma20": 0.613,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -4.13,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.595,
+            "pct_chg": 1.02
+          },
+          {
+            "date": "20260615",
+            "close": 0.602,
+            "pct_chg": 1.18
+          },
+          {
+            "date": "20260616",
+            "close": 0.59,
+            "pct_chg": -1.99
+          },
+          {
+            "date": "20260617",
+            "close": 0.591,
+            "pct_chg": 0.17
+          },
+          {
+            "date": "20260618",
+            "close": 0.58,
+            "pct_chg": -1.86
+          }
+        ]
+      },
+      "恒生互联": {
+        "etf_code": "513330.SH",
+        "latest_date": "20260618",
+        "latest_close": 0.368,
+        "latest_pct_chg": -2.39,
+        "volume_factor": {
+          "vol_ratio": 0.733,
+          "mean_20d_vol": 54272156.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": -3.41,
+          "ma5": 0.379,
+          "ma20": 0.396,
+          "ma_signal": "空头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": -6.01,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 0.385,
+            "pct_chg": 1.05
+          },
+          {
+            "date": "20260615",
+            "close": 0.387,
+            "pct_chg": 0.52
+          },
+          {
+            "date": "20260616",
+            "close": 0.378,
+            "pct_chg": -2.33
+          },
+          {
+            "date": "20260617",
+            "close": 0.377,
+            "pct_chg": -0.27
+          },
+          {
+            "date": "20260618",
+            "close": 0.368,
+            "pct_chg": -2.39
+          }
+        ]
+      },
+      "纳斯达克": {
+        "etf_code": "513100.SH",
+        "latest_date": "20260618",
+        "latest_close": 2.266,
+        "latest_pct_chg": -0.57,
+        "volume_factor": {
+          "vol_ratio": 0.685,
+          "mean_20d_vol": 5368364.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 6.38,
+          "ma5": 2.249,
+          "ma20": 2.228,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 3.78,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 2.162,
+            "pct_chg": 1.5
+          },
+          {
+            "date": "20260615",
+            "close": 2.258,
+            "pct_chg": 4.44
+          },
+          {
+            "date": "20260616",
+            "close": 2.28,
+            "pct_chg": 0.97
+          },
+          {
+            "date": "20260617",
+            "close": 2.279,
+            "pct_chg": -0.04
+          },
+          {
+            "date": "20260618",
+            "close": 2.266,
+            "pct_chg": -0.57
+          }
+        ]
+      },
+      "国债": {
+        "etf_code": "511010.SH",
+        "latest_date": "20260618",
+        "latest_close": 141.431,
+        "latest_pct_chg": 0.06,
+        "volume_factor": {
+          "vol_ratio": 1.5,
+          "mean_20d_vol": 29681.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 0.21,
+          "ma5": 141.288,
+          "ma20": 141.345,
+          "ma_signal": "价格站上MA5"
+        },
+        "alpha_factor": {
+          "alpha_5d": -2.39,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 141.163,
+            "pct_chg": 0.02
+          },
+          {
+            "date": "20260615",
+            "close": 141.19,
+            "pct_chg": 0.02
+          },
+          {
+            "date": "20260616",
+            "close": 141.309,
+            "pct_chg": 0.08
+          },
+          {
+            "date": "20260617",
+            "close": 141.348,
+            "pct_chg": 0.03
+          },
+          {
+            "date": "20260618",
+            "close": 141.431,
+            "pct_chg": 0.06
+          }
+        ]
+      },
+      "创业板指": {
+        "etf_code": "159915.SZ",
+        "latest_date": "20260618",
+        "latest_close": 4.269,
+        "latest_pct_chg": 2.06,
+        "volume_factor": {
+          "vol_ratio": 0.729,
+          "mean_20d_vol": 14519431.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 11.46,
+          "ma5": 4.091,
+          "ma20": 4.025,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 8.86,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 3.846,
+            "pct_chg": 0.42
+          },
+          {
+            "date": "20260615",
+            "close": 4.045,
+            "pct_chg": 5.17
+          },
+          {
+            "date": "20260616",
+            "close": 4.111,
+            "pct_chg": 1.63
+          },
+          {
+            "date": "20260617",
+            "close": 4.183,
+            "pct_chg": 1.75
+          },
+          {
+            "date": "20260618",
+            "close": 4.269,
+            "pct_chg": 2.06
+          }
+        ]
+      },
+      "上证50": {
+        "etf_code": "510050.SH",
+        "latest_date": "20260618",
+        "latest_close": 3.017,
+        "latest_pct_chg": 0.07,
+        "volume_factor": {
+          "vol_ratio": 0.947,
+          "mean_20d_vol": 8724009.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 3.04,
+          "ma5": 3.006,
+          "ma20": 2.982,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 0.44,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 2.982,
+            "pct_chg": 1.84
+          },
+          {
+            "date": "20260615",
+            "close": 3.024,
+            "pct_chg": 1.41
+          },
+          {
+            "date": "20260616",
+            "close": 2.993,
+            "pct_chg": -1.03
+          },
+          {
+            "date": "20260617",
+            "close": 3.015,
+            "pct_chg": 0.74
+          },
+          {
+            "date": "20260618",
+            "close": 3.017,
+            "pct_chg": 0.07
+          }
+        ]
+      },
+      "中证1000": {
+        "etf_code": "512100.SH",
+        "latest_date": "20260618",
+        "latest_close": 3.544,
+        "latest_pct_chg": 0.71,
+        "volume_factor": {
+          "vol_ratio": 0.451,
+          "mean_20d_vol": 9102146.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 7.85,
+          "ma5": 3.46,
+          "ma20": 3.409,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 5.25,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 3.309,
+            "pct_chg": 0.7
+          },
+          {
+            "date": "20260615",
+            "close": 3.439,
+            "pct_chg": 3.93
+          },
+          {
+            "date": "20260616",
+            "close": 3.491,
+            "pct_chg": 1.51
+          },
+          {
+            "date": "20260617",
+            "close": 3.519,
+            "pct_chg": 0.8
+          },
+          {
+            "date": "20260618",
+            "close": 3.544,
+            "pct_chg": 0.71
+          }
+        ]
+      },
+      "沪深300(华泰柏瑞)": {
+        "etf_code": "510300.SH",
+        "latest_date": "20260618",
+        "latest_close": 4.984,
+        "latest_pct_chg": 0.52,
+        "volume_factor": {
+          "vol_ratio": 1.53,
+          "mean_20d_vol": 8451154.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.9,
+          "ma5": 4.918,
+          "ma20": 4.889,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.3,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 4.818,
+            "pct_chg": 1.41
+          },
+          {
+            "date": "20260615",
+            "close": 4.919,
+            "pct_chg": 2.1
+          },
+          {
+            "date": "20260616",
+            "close": 4.91,
+            "pct_chg": -0.18
+          },
+          {
+            "date": "20260617",
+            "close": 4.958,
+            "pct_chg": 0.98
+          },
+          {
+            "date": "20260618",
+            "close": 4.984,
+            "pct_chg": 0.52
+          }
+        ]
+      },
+      "沪深300(嘉实)": {
+        "etf_code": "159919.SZ",
+        "latest_date": "20260618",
+        "latest_close": 5.192,
+        "latest_pct_chg": 0.45,
+        "volume_factor": {
+          "vol_ratio": 1.969,
+          "mean_20d_vol": 3327141.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.85,
+          "ma5": 5.122,
+          "ma20": 5.095,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.25,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 5.013,
+            "pct_chg": 1.23
+          },
+          {
+            "date": "20260615",
+            "close": 5.124,
+            "pct_chg": 2.21
+          },
+          {
+            "date": "20260616",
+            "close": 5.114,
+            "pct_chg": -0.2
+          },
+          {
+            "date": "20260617",
+            "close": 5.169,
+            "pct_chg": 1.08
+          },
+          {
+            "date": "20260618",
+            "close": 5.192,
+            "pct_chg": 0.45
+          }
+        ]
+      },
+      "沪深300(华夏)": {
+        "etf_code": "510330.SH",
+        "latest_date": "20260618",
+        "latest_close": 5.191,
+        "latest_pct_chg": 0.5,
+        "volume_factor": {
+          "vol_ratio": 2.435,
+          "mean_20d_vol": 2795035.0,
+          "signal": "显著放量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.91,
+          "ma5": 5.12,
+          "ma20": 5.091,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.31,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 5.012,
+            "pct_chg": 1.29
+          },
+          {
+            "date": "20260615",
+            "close": 5.118,
+            "pct_chg": 2.12
+          },
+          {
+            "date": "20260616",
+            "close": 5.113,
+            "pct_chg": -0.1
+          },
+          {
+            "date": "20260617",
+            "close": 5.165,
+            "pct_chg": 1.02
+          },
+          {
+            "date": "20260618",
+            "close": 5.191,
+            "pct_chg": 0.5
+          }
+        ]
+      },
+      "沪深300(南方)": {
+        "etf_code": "159925.SZ",
+        "latest_date": "20260618",
+        "latest_close": 5.03,
+        "latest_pct_chg": 0.72,
+        "volume_factor": {
+          "vol_ratio": 1.256,
+          "mean_20d_vol": 160525.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 5.01,
+          "ma5": 4.956,
+          "ma20": 4.927,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.41,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 4.853,
+            "pct_chg": 1.32
+          },
+          {
+            "date": "20260615",
+            "close": 4.96,
+            "pct_chg": 2.21
+          },
+          {
+            "date": "20260616",
+            "close": 4.943,
+            "pct_chg": -0.34
+          },
+          {
+            "date": "20260617",
+            "close": 4.994,
+            "pct_chg": 1.03
+          },
+          {
+            "date": "20260618",
+            "close": 5.03,
+            "pct_chg": 0.72
+          }
+        ]
+      },
+      "沪深300(泰康)": {
+        "etf_code": "515380.SH",
+        "latest_date": "20260618",
+        "latest_close": 5.759,
+        "latest_pct_chg": 0.49,
+        "volume_factor": {
+          "vol_ratio": 0.768,
+          "mean_20d_vol": 26670.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.94,
+          "ma5": 5.681,
+          "ma20": 5.647,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.34,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 5.567,
+            "pct_chg": 1.44
+          },
+          {
+            "date": "20260615",
+            "close": 5.679,
+            "pct_chg": 2.01
+          },
+          {
+            "date": "20260616",
+            "close": 5.67,
+            "pct_chg": -0.16
+          },
+          {
+            "date": "20260617",
+            "close": 5.731,
+            "pct_chg": 1.08
+          },
+          {
+            "date": "20260618",
+            "close": 5.759,
+            "pct_chg": 0.49
+          }
+        ]
+      },
+      "沪深300(易方达)": {
+        "etf_code": "510310.SH",
+        "latest_date": "20260618",
+        "latest_close": 4.828,
+        "latest_pct_chg": 0.46,
+        "volume_factor": {
+          "vol_ratio": 1.603,
+          "mean_20d_vol": 4722934.0,
+          "signal": "温和放量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.98,
+          "ma5": 4.764,
+          "ma20": 4.735,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.38,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 4.666,
+            "pct_chg": 1.46
+          },
+          {
+            "date": "20260615",
+            "close": 4.763,
+            "pct_chg": 2.08
+          },
+          {
+            "date": "20260616",
+            "close": 4.758,
+            "pct_chg": -0.11
+          },
+          {
+            "date": "20260617",
+            "close": 4.806,
+            "pct_chg": 1.01
+          },
+          {
+            "date": "20260618",
+            "close": 4.828,
+            "pct_chg": 0.46
+          }
+        ]
+      },
+      "沪深300(广发)": {
+        "etf_code": "159673.SZ",
+        "latest_date": "20260618",
+        "latest_close": 1.363,
+        "latest_pct_chg": 0.44,
+        "volume_factor": {
+          "vol_ratio": 0.822,
+          "mean_20d_vol": 296506.0,
+          "signal": "量能正常"
+        },
+        "trend_factor": {
+          "ret_5d": 4.69,
+          "ma5": 1.346,
+          "ma20": 1.339,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.09,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.319,
+            "pct_chg": 1.31
+          },
+          {
+            "date": "20260615",
+            "close": 1.347,
+            "pct_chg": 2.12
+          },
+          {
+            "date": "20260616",
+            "close": 1.343,
+            "pct_chg": -0.3
+          },
+          {
+            "date": "20260617",
+            "close": 1.357,
+            "pct_chg": 1.04
+          },
+          {
+            "date": "20260618",
+            "close": 1.363,
+            "pct_chg": 0.44
+          }
+        ]
+      },
+      "沪深300(国泰)": {
+        "etf_code": "561300.SH",
+        "latest_date": "20260618",
+        "latest_close": 1.077,
+        "latest_pct_chg": 0.47,
+        "volume_factor": {
+          "vol_ratio": 2.211,
+          "mean_20d_vol": 276437.0,
+          "signal": "显著放量"
+        },
+        "trend_factor": {
+          "ret_5d": 5.07,
+          "ma5": 1.067,
+          "ma20": 1.057,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.47,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 1.04,
+            "pct_chg": 1.46
+          },
+          {
+            "date": "20260615",
+            "close": 1.084,
+            "pct_chg": 4.23
+          },
+          {
+            "date": "20260616",
+            "close": 1.061,
+            "pct_chg": -2.12
+          },
+          {
+            "date": "20260617",
+            "close": 1.072,
+            "pct_chg": 1.04
+          },
+          {
+            "date": "20260618",
+            "close": 1.077,
+            "pct_chg": 0.47
+          }
+        ]
+      },
+      "沪深300(国联安)": {
+        "etf_code": "515660.SH",
+        "latest_date": "20260618",
+        "latest_close": 6.17,
+        "latest_pct_chg": 0.1,
+        "volume_factor": {
+          "vol_ratio": 0.679,
+          "mean_20d_vol": 6477.0,
+          "signal": "明显缩量"
+        },
+        "trend_factor": {
+          "ret_5d": 4.88,
+          "ma5": 6.095,
+          "ma20": 6.06,
+          "ma_signal": "多头排列"
+        },
+        "alpha_factor": {
+          "alpha_5d": 2.28,
+          "index_5d": 2.6
+        },
+        "recent_5d": [
+          {
+            "date": "20260612",
+            "close": 5.967,
+            "pct_chg": 1.43
+          },
+          {
+            "date": "20260615",
+            "close": 6.095,
+            "pct_chg": 2.15
+          },
+          {
+            "date": "20260616",
+            "close": 6.08,
+            "pct_chg": -0.25
+          },
+          {
+            "date": "20260617",
+            "close": 6.164,
+            "pct_chg": 1.38
+          },
+          {
+            "date": "20260618",
+            "close": 6.17,
+            "pct_chg": 0.1
+          }
+        ]
+      }
+    }
+  }
+}

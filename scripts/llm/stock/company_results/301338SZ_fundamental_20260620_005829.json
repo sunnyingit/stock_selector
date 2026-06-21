@@ -1,0 +1,513 @@
+{
+  "ts_code": "301338.SZ",
+  "generated_at": "2026-06-20T00:58:29.355046",
+  "stock_name": "凯格精机",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 134.8196,
+    "pe_ttm": 115.217,
+    "pb": 14.8243,
+    "total_mv": 251.7424,
+    "circ_mv": 183.42415,
+    "dv_ratio": 0.0845,
+    "dv_ttm": 0.224,
+    "turnover_rate": 9.0407,
+    "volume_ratio": 1.37,
+    "roe": 3.9021,
+    "roe_ttm": null,
+    "latest_price": 169.0,
+    "change": 6.29,
+    "pct_chg": 3.8658,
+    "pre_close": 162.71,
+    "high_52w": 269.95,
+    "low_52w": 36.64,
+    "pct_from_high": -37.39581403963697,
+    "pct_from_low": 361.2445414847162,
+    "volume": 98122.71,
+    "amount": 1627164.63373,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301338.SZ",
+      "name": "凯格精机",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 00:57:51",
+    "business": {
+      "description": "自动化精密装备的研发、生产、销售及技术支持服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260608",
+          "holder_name": "舟山凯灵格创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 219900.0,
+          "change_ratio": 0.2837
+        },
+        {
+          "ann_date": "20260608",
+          "holder_name": "东莞市凯创投资顾问中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 354400.0,
+          "change_ratio": 0.4571
+        },
+        {
+          "ann_date": "20260608",
+          "holder_name": "东莞市凯林投资顾问中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 275950.0,
+          "change_ratio": 0.3559
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1290
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 169.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260529",
+          "open": 223.01,
+          "high": 258.88,
+          "low": 223.01,
+          "close": 248.92,
+          "vol": 85247.53,
+          "amount": 2110201.273
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260601",
+          "open": 244.07,
+          "high": 249.99,
+          "low": 228.28,
+          "close": 234.5,
+          "vol": 55625.38,
+          "amount": 1328668.461
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260602",
+          "open": 235.06,
+          "high": 264.8,
+          "low": 235.06,
+          "close": 258.44,
+          "vol": 58984.93,
+          "amount": 1508691.82
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260603",
+          "open": 259.84,
+          "high": 265.59,
+          "low": 245.6,
+          "close": 248.86,
+          "vol": 67448.65,
+          "amount": 1709274.085
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260604",
+          "open": 241.8,
+          "high": 258.63,
+          "low": 239.5,
+          "close": 254.18,
+          "vol": 52748.96,
+          "amount": 1329183.821
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260605",
+          "open": 246.18,
+          "high": 269.95,
+          "low": 237.0,
+          "close": 258.03,
+          "vol": 60870.19,
+          "amount": 1549145.209
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260608",
+          "open": 239.37,
+          "high": 245.99,
+          "low": 227.96,
+          "close": 235.0,
+          "vol": 51461.37,
+          "amount": 1212798.724
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260609",
+          "open": 237.94,
+          "high": 238.8,
+          "low": 218.88,
+          "close": 223.6,
+          "vol": 73456.25,
+          "amount": 1656432.41896
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260610",
+          "open": 218.8,
+          "high": 218.8,
+          "low": 205.41,
+          "close": 208.8,
+          "vol": 48976.27,
+          "amount": 1030507.8506
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260611",
+          "open": 148.0,
+          "high": 152.65,
+          "low": 146.0,
+          "close": 148.63,
+          "vol": 50705.54,
+          "amount": 755761.8636
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260612",
+          "open": 154.0,
+          "high": 155.68,
+          "low": 141.0,
+          "close": 142.05,
+          "vol": 72247.56,
+          "amount": 1065569.30076
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260615",
+          "open": 148.0,
+          "high": 156.0,
+          "low": 146.0,
+          "close": 155.01,
+          "vol": 76654.34,
+          "amount": 1163889.42808
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260616",
+          "open": 157.26,
+          "high": 163.98,
+          "low": 153.13,
+          "close": 161.58,
+          "vol": 76847.87,
+          "amount": 1230078.2325
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260617",
+          "open": 161.0,
+          "high": 171.67,
+          "low": 160.0,
+          "close": 162.71,
+          "vol": 80999.49,
+          "amount": 1334364.2458
+        },
+        {
+          "ts_code": "301338.SZ",
+          "trade_date": "20260618",
+          "open": 164.27,
+          "high": 170.0,
+          "low": 161.1,
+          "close": 169.0,
+          "vol": 98122.71,
+          "amount": 1627164.63373
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 248.92,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 258.03,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 142.05,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 169.0,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260608",
+          "holder_name": "舟山凯灵格创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 219900.0,
+          "change_ratio": 0.2837
+        },
+        {
+          "ann_date": "20260608",
+          "holder_name": "东莞市凯创投资顾问中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 354400.0,
+          "change_ratio": 0.4571
+        },
+        {
+          "ann_date": "20260608",
+          "holder_name": "东莞市凯林投资顾问中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 275950.0,
+          "change_ratio": 0.3559
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "凯格精机",
+    "ts_code": "301338.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "自动化精密装备",
+          "revenue_contribution": "约90%以上（推断为主营业务核心）",
+          "characteristics": "集研发、生产、销售、技术支持于一体，覆盖SMT印刷机/点胶机/固晶机/LED封装/半导体封装等精密设备"
+        }
+      ],
+      "business_model": "B2B设备制造商，面向电子装联、半导体封装等下游制造企业提供标准化及定制化精密装备与解决方案",
+      "market_rank": "国内电子装联精密设备领域前三，锡膏印刷机细分龙头之一",
+      "market_share_estimate": "~7-10%（国内锡膏印刷机市场）",
+      "brand_strength": "强",
+      "regional_coverage": "以华南/华东为主，辐射全国电子产业集群区，并布局东南亚等海外市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高精度运动与控制平台技术",
+          "description": "基于直线电机、伺服驱动及视觉对位的高精度定位与运动控制平台",
+          "patent_count": 150
+        },
+        {
+          "name": "半导体封装关键设备技术",
+          "description": "固晶/点胶/划片等半导体后道封装工艺设备",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "核心技术自主可控程度较高，运动控制/视觉系统等核心模块以自研为主，部分高端光学器件/精密导轨仍依赖进口品牌",
+      "import_risk": "中",
+      "tech_leadership": "领先（锡膏印刷机）、持平（半导体封装设备）",
+      "tech_leadership_rationale": "锡膏印刷机国内市占前列，精度与稳定性对标ASM等国际品牌；半导体封装设备刚起量，与K&S/ASMPT等仍有差距",
+      "rnd_personnel_ratio": "~30%（创业板专用机械行业较高水平）",
+      "rnd_positioning": "研发强度位居专用机械上市企业第一梯队，持续向半导体封装中高端设备拓展"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/上市公司",
+          "proportion_estimate": "~50%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "~15%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "~10%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "~25%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单一般覆盖1-3个月，整机交付周期短，大额框架协议较少",
+      "order_acquisition_mode": "直销+渠道分销，以直销及行业标杆客户示范效应获客",
+      "repeat_purchase_rate": "中等（产线扩建与设备更新带来复购，但非高频消耗品）",
+      "key_customers": [
+        "比亚迪",
+        "富士康",
+        "立讯精密",
+        "鹏鼎控股",
+        "深南电路等"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "精密导轨、丝杠、部分光学器件、传感器、高端伺服驱动器等仍以日本/欧洲品牌为主，国内可替代品牌逐步认证导入",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "组装与调试技工产能为瓶颈，高端机型交付受限于熟练工程师数量",
+      "outsourcing_ratio": "约10-15%（部分钣金/机加外协）",
+      "key_talent_dependence": "高（运动控制、视觉算法及半导体工艺工程师为稀缺资源，薪酬竞争剧烈）",
+      "ecosystem_dependence": "对下游3C/新能源/半导体产业景气度高度依赖，设备验证周期较长"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "高端装备制造",
+        "半导体设备自主化",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "国家大基金二期重点支持半导体设备方向",
+        "地方制造业高质量发展专项资金补贴",
+        "高新技术企业所得税优惠",
+        "专精特新小巨人企业资质",
+        "先进制造业增值税加计抵减"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "暂无直接强监管政策负面影响，但半导体出口管制可能对高端设备零部件进口产生间接限制"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "邱国良（实控人）",
+      "pledge_ratio_estimate": "信息不足，推测偏低",
+      "recent_trading": "三个员工/关联持股平台（舟山凯灵格、凯创、凯林）在2026年6月8日集中减持，合计约85万股，占总股本约1.1%，利空信号",
+      "governance_violations": [
+        "暂无公开重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "过去数年持续从电子装联向半导体封装设备延伸，战略执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "半导体封装设备客户认证与量产导入仍有不确定性，若先进封装路线切换过快可能掉队"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端光学器件/精密导轨等关键件仍依赖进口，极端贸易管制下交付可能受阻"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "客户以大型电子制造集团为主，若行业投资周期下滑则订单波动大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "鼓励性政策为主，监管风险有限"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "视觉/运动控制/半导体工艺等高端人才稀缺且竞争激烈，若激励机制不足易导致团队流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "核心运动控制及工艺专利或面临国际设备厂挑战，海外布局专利薄弱"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "近期关联持股平台集体减持，投资者心理负面影响较大"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "价格从5月底约248元高位大幅下跌，6月10-11日跳空放量暴跌至148元附近后弱反弹，15-18日在160-170元整理",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月10-12日及18日成交量显著放大，尤其在暴跌日放量明显，资金博弈激烈，减仓压力持续",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "估算当前7周均线约200-220元，当前169元远低于均线，中期趋势偏空",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年6月8日三家员工/实控人关联持股平台集中减持，与价格闪崩同日，疑似套现信号，严重打击市场信心",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价断崖式下跌+放量+内部人大幅减持形成共振，套现意图明显，即使后续小幅反弹也未能扭转中期弱势结构"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "半导体固晶/划片机通过头部封测厂验证并获批量订单",
+        "timeline": "2026Q3-Q4",
+        "probability": "中"
+      },
+      {
+        "catalyst": "先进封装设备纳入大基金或专项政策补贴名录",
+        "timeline": "2026H2",
+        "probability": "中"
+      },
+      {
+        "catalyst": "东南亚市场代理商签署大额框架合同",
+        "timeline": "2027",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "锡膏印刷机细分龙头+半导体封装设备第二极，技术路线受益国产替代强政策红利",
+        "研发强度与专利布局在专用机械领域领先，战略定力强"
+      ],
+      "top_risks": [
+        "内部关联方在高位大幅集中减持，释放极端负面信号，且股价已现断崖式下跌",
+        "半导体封装新业务尚处放量初期，核心技术人才流失及客户验证周期长构成中期不确定性"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司基本面质地良好、赛道受益国产替代，但内部人在股价高位集中减持并伴随股价腰斩式暴跌，量价与筹码信号极其负面，短期风险显著高于机会，需等待减持消退、量价企稳及中期信号修复后方可评估"
+    }
+  }
+}

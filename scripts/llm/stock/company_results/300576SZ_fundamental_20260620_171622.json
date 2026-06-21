@@ -1,0 +1,465 @@
+{
+  "ts_code": "300576.SZ",
+  "generated_at": "2026-06-20T17:16:22.771746",
+  "stock_name": "容大感光",
+  "industry": "染料涂料",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 169.7888,
+    "pe_ttm": 181.7355,
+    "pb": 11.5225,
+    "total_mv": 200.57524010999998,
+    "circ_mv": 126.11553759000002,
+    "dv_ratio": 0.1367,
+    "dv_ttm": 0.1279,
+    "turnover_rate": 9.9957,
+    "volume_ratio": 0.58,
+    "roe": 1.5552,
+    "roe_ttm": null,
+    "latest_price": 49.77,
+    "change": -1.45,
+    "pct_chg": -2.8309,
+    "pre_close": 51.22,
+    "high_52w": 54.94,
+    "low_52w": 32.85,
+    "pct_from_high": -9.41026574444848,
+    "pct_from_low": 51.50684931506849,
+    "volume": 253288.07,
+    "amount": 1258129.03894,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300576.SZ",
+      "name": "容大感光",
+      "industry": "染料涂料",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 17:15:43",
+    "business": {
+      "description": "公司主营业务为 PCB 感光油墨、光刻胶及配套化学品、特种油墨等电子化学材料的研发、生产和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 794
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 49.77,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260529",
+          "open": 47.0,
+          "high": 48.24,
+          "low": 42.96,
+          "close": 43.53,
+          "vol": 371534.94,
+          "amount": 1674442.403
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260601",
+          "open": 43.36,
+          "high": 45.17,
+          "low": 42.5,
+          "close": 42.52,
+          "vol": 217806.71,
+          "amount": 953097.402
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260602",
+          "open": 42.52,
+          "high": 44.04,
+          "low": 41.94,
+          "close": 42.08,
+          "vol": 205494.61,
+          "amount": 875050.675
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260603",
+          "open": 41.2,
+          "high": 42.9,
+          "low": 40.5,
+          "close": 41.06,
+          "vol": 253998.98,
+          "amount": 1058955.484
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260604",
+          "open": 40.27,
+          "high": 42.08,
+          "low": 40.1,
+          "close": 41.4,
+          "vol": 171390.24,
+          "amount": 710873.406
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260605",
+          "open": 40.8,
+          "high": 44.26,
+          "low": 38.88,
+          "close": 41.77,
+          "vol": 350016.41,
+          "amount": 1468037.33
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260608",
+          "open": 39.31,
+          "high": 41.39,
+          "low": 39.31,
+          "close": 39.84,
+          "vol": 178101.86,
+          "amount": 719235.74
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260609",
+          "open": 40.64,
+          "high": 46.75,
+          "low": 39.51,
+          "close": 46.19,
+          "vol": 470980.63,
+          "amount": 2068539.23371
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260610",
+          "open": 42.4,
+          "high": 44.21,
+          "low": 41.78,
+          "close": 43.63,
+          "vol": 499672.26,
+          "amount": 2148647.16995
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260611",
+          "open": 43.0,
+          "high": 46.99,
+          "low": 42.85,
+          "close": 45.2,
+          "vol": 562431.77,
+          "amount": 2547221.70556
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260612",
+          "open": 47.45,
+          "high": 49.29,
+          "low": 45.03,
+          "close": 45.2,
+          "vol": 577086.02,
+          "amount": 2716343.97324
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260615",
+          "open": 48.24,
+          "high": 49.62,
+          "low": 45.77,
+          "close": 48.94,
+          "vol": 391454.93,
+          "amount": 1883416.30488
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260616",
+          "open": 49.0,
+          "high": 51.7,
+          "low": 48.8,
+          "close": 49.88,
+          "vol": 343593.74,
+          "amount": 1720366.23498
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260617",
+          "open": 48.8,
+          "high": 52.33,
+          "low": 48.18,
+          "close": 51.22,
+          "vol": 298891.56,
+          "amount": 1512103.00735
+        },
+        {
+          "ts_code": "300576.SZ",
+          "trade_date": "20260618",
+          "open": 50.64,
+          "high": 51.22,
+          "low": 48.98,
+          "close": 49.77,
+          "vol": 253288.07,
+          "amount": 1258129.03894
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 43.53,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 41.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 45.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 49.77,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "容大感光",
+    "ts_code": "300576.SZ",
+    "industry": "电子化学品/光刻胶",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "PCB感光油墨",
+          "revenue_contribution": "约60-70%",
+          "characteristics": "公司传统核心业务，用于印制电路板制造，成熟产品，竞争格局相对稳定"
+        },
+        {
+          "name": "光刻胶及配套化学品",
+          "revenue_contribution": "约20-30%",
+          "characteristics": "主要面向PCB、显示面板及半导体封装领域，是公司核心增长极和国产替代方向"
+        },
+        {
+          "name": "特种油墨",
+          "revenue_contribution": "约5-10%",
+          "characteristics": "包括3D玻璃油墨、IC封装油墨等，面向消费电子和先进封装，高附加值细分产品"
+        }
+      ],
+      "business_model": "B2B工业级电子化学品供应商，以配方型产品为核心，下游连接PCB/半导体/显示面板制造厂商",
+      "market_rank": "国内PCB光刻胶领域第一梯队，半导体光刻胶领域第二/三梯队",
+      "market_share_estimate": "~10%（在国产PCB光刻胶领域市占率），半导体光刻胶领域市占率极低（<2%）",
+      "brand_strength": "中",
+      "regional_coverage": "国内生产基地主要位于华南（惠州、珠海），客户覆盖全国主要PCB产业集聚区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "光刻胶树脂合成技术",
+          "description": "自主合成光刻胶用的酚醛树脂、丙烯酸树脂等核心材料",
+          "patent_count": 15
+        },
+        {
+          "name": "图形转移及显影配方技术",
+          "description": "针对不同基材和应用场景的光刻胶配方，实现高分辨率和感光速度",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "部分自研。PCB用光刻胶技术已实现国产替代；半导体用I/g-line到KrF光刻胶部分依赖与大学/院所合作研发；上游核心光引发剂、部分高端树脂仍需外购",
+      "import_risk": "中",
+      "tech_leadership": "国内领先（PCB光刻胶）",
+      "tech_leadership_rationale": "在国内PCB油墨领域，与广信材料、东方材料共为头部企业；在半导体光刻胶领域，显著落后于日本JSR、东京应化及国内的晶瑞电材（ArF攻关中）、北京科华。",
+      "rnd_personnel_ratio": "约20-25%",
+      "rnd_positioning": "在PCB化学品领域研发强度中等，在半导体光刻胶领域属于追赶者"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "一般，PCB行业订单可见度通常为1-3个月，原材料价格波动影响下单节奏",
+      "order_acquisition_mode": "直销为主+渠道分销",
+      "repeat_purchase_rate": "高，耗材属性强，客户认证通过后粘性强",
+      "key_customers": [
+        "鹏鼎控股",
+        "深南电路",
+        "景旺电子",
+        "崇达技术"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心依赖进口：高端光引发剂（如光产酸剂）、部分特种丙烯酸树脂、半导体级溶剂，主要从日本、欧洲进口。上游集中度高。",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "半导体级光刻胶的产能放大存在瓶颈，大规模量产稳定性有待行业大客户长周期验证",
+      "outsourcing_ratio": "约10%，主要为部分通用溶剂的委托加工",
+      "key_talent_dependence": "高度依赖核心配方师和光刻工艺验证工程师，此类人才在行业内极度稀缺，属于“灵魂”人物流失风险",
+      "ecosystem_dependence": "中，需与下游PCB/晶圆厂进行长时间联合验证和导入，对客户产线工艺有深度理解依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "被认定为国家专精特新小巨人企业",
+        "光刻胶项目多次获得地方政府产业基金和科技攻关项目资助",
+        "享受高新技术企业15%所得税优惠"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "光刻胶生产涉及危险化学品，环保和安全生产监管持续高压，重污染天气可能被限产"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "黄勇、林海望等一致行动人团队",
+      "pledge_ratio_estimate": "约15-25%",
+      "recent_trading": "近半年无公开记录的控股股东二级市场增减持，处于静默期",
+      "governance_violations": [
+        "暂无重大违规"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "专注于电子化学品赛道，PCB油墨稳健扩产，光刻胶业务向半导体领域延伸的节奏稳健，无大型跨界并购劣迹"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "公司主要聚焦PCB用光刻胶，在高端半导体（ArF/ArF浸没式）光刻胶攻关上进度慢于国内头部，若技术代差拉大可能影响长期估值逻辑"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "光刻胶核心树脂和高端光引发剂主要依赖日系供应链，在地缘政治环境下可能出现被限制供应的卡脖子情况"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "由于PCB产业集中度升高，公司对大客户的依赖程度逐步加深，大客户若更换供应商会造成较大业绩波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "强环保核查和安全生产监管增加了运营成本和合规压力，部分时段可能因环保管控限产"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "配方研发属于极度“人脑+经验”密集型，核心配方师一旦被挖角或流失，将直接导致核心技术流失和产品迭代停滞"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利多集中于应用配方，底层核心专利多被海外巨头封锁，但发生重大诉讼的概率较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "暂无公开重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从42元一带放量拉升至52元区间，近两日在49元附近高位震荡整理，未有效跌破5日均线",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "在6月9-12日呈现连续巨量拉抬（日成交额超20亿），近两日缩量整理（约12亿），换手率经历爆发后回落，显示浮筹正在沉淀",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前股价显著高于约41-42元的7周均线，中期上升趋势确立，乖离率略大需消化",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未有披露控股股东或董监高大宗/竞价增减持变动，内部资金保持稳定，未在高位套现",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "底部放量突破构筑双底形态，成功站上中周期均线，虽然进入前期密集成交区的整理，但缩量回调不破位，筹码锁定良好，属于强势突破后的技术性休整"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "半导体光刻胶（g/i线或KrF）通过国内头部晶圆厂验证并获批量订单",
+        "timeline": "2026Q3-2027Q2",
+        "probability": "中"
+      },
+      {
+        "catalyst": "珠海生产基地新产能释放，打破PCB油墨业务天花板",
+        "timeline": "2026Q4",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "在PCB感光油墨领域构筑了深厚的护城河，是稳定现金牛和耗材基本盘",
+        "公司稳健定位于光刻胶国产替代第二波，具备专精特新潜质和一定的半导体材料概念弹性"
+      ],
+      "top_risks": [
+        "高端光刻胶技术攻关存在滞后且严重依赖日系供应体系，面临供应链和人才双重短板",
+        "当前股价受AI算力和国产替代概念炒作，情绪溢价较高，一旦半导体业务进度不及预期面临估值双杀"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面扎实但无爆发式业绩支撑，光刻胶向半导体延伸处于中早期阶段，市场给予的估值已包含较多乐观预期。市场行为虽处于多头氛围但乖离已大，建议关注核心光刻胶业务是否出现实质性放量订单，否则以概念炒作对待，等待回调至合理筹码区再考虑。"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "ts_code": "603950.SH",
+  "generated_at": "2026-06-20T03:26:39.350107",
+  "stock_name": "长源东谷",
+  "industry": "汽车配件",
+  "current_price": 65.8,
+  "raw_analysis_time": "2026-06-20 03:25:51",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 54.8291,
+    "pe_ttm": 54.1105,
+    "pb": 6.8888,
+    "total_mv": 213.2780664,
+    "circ_mv": 213.10567039999998,
+    "dv_ratio": 0.3273,
+    "dv_ttm": 0.1973,
+    "turnover_rate": 4.6685,
+    "volume_ratio": 2.14,
+    "roe": 2.7126,
+    "roe_ttm": null,
+    "latest_price": 65.8,
+    "change": 3.19,
+    "pct_chg": 5.095,
+    "pre_close": 62.61,
+    "high_52w": 77.92,
+    "low_52w": 21.25,
+    "pct_from_high": -15.554414784394254,
+    "pct_from_low": 209.6470588235294,
+    "volume": 151196.88,
+    "amount": 1012172.741,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 5.01,
+      "operate_profit_yi": 0.93,
+      "net_profit_yi": 0.83,
+      "net_profit_parent_yi": 0.83,
+      "basic_eps": 0.26,
+      "diluted_eps": 0.26
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-21",
+        "days_from_end": 21
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "长源东谷",
+    "ts_code": "603950.SH",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-20",
+    "current_price": 65.8,
+    "overall_rating": "回避",
+    "confidence": 0.5,
+    "summary": "估值已充分反映高成长预期，当前54倍PE叠加ROE仅2.71%凸显效率不足，一季报利润质量缺乏现金流验证，52周涨幅逾200%后安全边际薄弱，建议回避等待业绩兑现。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "重资产属性存在，但当前ROE仅2.71%，PB近6.9倍，PB与ROE严重错配，不适用作为主要估值锚定"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺少资产负债表与现金流量表数据，无法可靠估算自由现金流，强行使用会导致误差远超可接受范围"
+        }
+      ],
+      "selection_rationale": "汽车配件行业通常兼具消费属性与周期特征，现阶段成长预期主导股价，PE与PEG更能捕捉盈利增长带来的估值弹性，因此以PE为主、PEG辅助，验证高估值是否具备增长支撑。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速30%达到约26亿元，基于52周涨幅209%隐含的订单高景气与一季度营收5.01亿元的季节性外推，但缺乏在手订单等硬性数据支撑，假设存在较大不确定性",
+      "net_profit_growth_assumption": "预计净利润增速30%，毛利率及费用率保持稳定，对应全年归母净利润约5.12亿元",
+      "forecast_net_profit": 5.12,
+      "forecast_basis": "2025年TTM净利润约3.94亿元（根据市值与PE_TTM反推），2026Q1实现0.828亿元，线性年化偏保守；假设下半年旺季延续，给予全年30%增速，此假设主观性强，需警惕业绩不达预期的风险"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 54.11,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "由于新股上市仅6年且近年利润波动剧烈，历史PE区间参考性有限，52周低点对应PE远高于当前，但彼时利润基数极低",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE显著高于行业均值，即使考虑公司作为新能源供应链新锐的成长溢价，54倍已提前交易了未来2-3年的乐观盈利预期，一旦增速放缓将面临戴维斯双杀。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.89,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅2.71%，PB高达6.89倍，对应隐含的可持续ROE需达到15%以上，与当前实际盈利能力严重不匹配，资产效率亟需提升。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 30.0,
+        "estimated_peg": 1.8,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于30%的预测增速，PEG为1.8>1，即使上调增速假设至50%才能勉强降至1.1，当前估值缺乏安全边际。"
+      },
+      "dcf_logic": "不适用（缺少完整三张表，无法构建可靠的自由现金流折现模型）",
+      "target_price_range": {
+        "low": 63.2,
+        "high": 86.9,
+        "basis": "基于预测2026年归母净利润5.12亿元、总股本3.241亿股（市值/股价反推），给予PE 40~55倍（假设高成长阶段可容忍上限55倍），对应每股收益1.58元，目标价区间63.2~86.9元。"
+      },
+      "safety_margin": "当前价格65.8元位于区间下沿附近，仅比下限高约4%，向上弹性有限，向下若业绩不及预期，估值收缩至30倍则对应股价47.4元，潜在跌幅约28%，安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入5.01亿元，季节性表现尚可，但缺乏同比数据，无法确认增长加速度",
+        "net_profit": "归母净利润0.828亿元，经营利润0.931亿元，非经常性损益占比较小，主业贡献清晰",
+        "gross_margin": "财报未披露毛利明细，无法计算毛利率水平，从经营利润/营收18.6%推断，毛利率大概率在25%以上，但需年报验证",
+        "cash_flow_quality": "一季报未披露现金流量表，无法评估经营现金流质量，这是最大盲点",
+        "roe_trend": "ROE仅2.71%（年化），系由总市值反推的净资产规模估算，实际净资产可能更低导致ROE更高，但无论如何盈利效率不足以支持当前PB水平"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "一季报未单独列示非经常性损益明细，从经营利润与净利润接近可推断一次性损益占比＜5%，但缺少完整报表附注佐证",
+      "cash_profit_ratio": "数据缺失，无法计算经营现金流/净利润比值，利润含金量存疑",
+      "related_party_ratio": "数据缺失，无法评估关联交易占比",
+      "revenue_recognition_risk": "数据缺失，无法分析预收款及应收账款周转趋势，存在收入确认激进风险，需年报披露后跟踪",
+      "quality_conclusion": "存疑，需关注：核心财务数据严重不全，无法确认利润是否有现金支撑，在缺乏验证的情况下维持高估值十分危险"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "52周涨幅209%且屡创新高，市场对其新能源汽配卡位给予极高预期，股价趋势强劲",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "52周低点21.25元至高点77.92元，当前65.8元涨幅仍超2倍，换手率4.67%维持高位活跃"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用2483万元占营收4.96%，研发强度较高，预示技术迭代与产品升级可能打开新增长空间",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用2482.7万元，营收5.01亿元，研发费率4.96%，接近高新企业认定标准"
+      },
+      {
+        "rank": 3,
+        "signal": "经营利润/营收比率18.6%，显示主营业务盈利能力稳定，若规模扩张后费用率下降，利润弹性可观",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "经营利润9306万元，主营收入5.01亿元，利润率较为健康"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE_TTM高达54倍，远超汽车零部件行业均值，估值泡沫化严重，未来业绩一旦不达预期，杀估值风险极大",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE_TTM 54.11倍，行业正常区间25-35倍，溢价幅度超50%"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅2.71%，资本使用效率极低，如此低的ROE无法支撑近7倍的PB，资产回报隐忧突出",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "ROE 2.71%，PB 6.89x，隐含ROE与估值错配"
+      },
+      {
+        "rank": 3,
+        "signal": "一季报净利润8284万元，TTM净利润3.94亿元，二季度起需持续大幅增长才能匹配高估值，业绩压力巨大",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1净利润仅完成TTM的21%，若后续季度无法放量，全年可能下滑"
+      },
+      {
+        "rank": 4,
+        "signal": "现金流量表缺失，无法确认利润是否带来真金白银，若经营现金流为负，则当前高估值完全建立在沙滩之上",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "未披露现金流数据，信息不透明风险"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "股价强劲上涨趋势及新能源赛道预期带来的情绪支撑",
+      "most_important_bear": "54倍PE叠加2.71%的ROE，估值与盈利能力严重背离",
+      "decisive_factor": "2026年半年报能否交出营收增速超40%、经营性现金流大幅转正的硬核成绩单，将是股价能否站稳高位的决定因素"
+    },
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "15/25分，主业利润率尚可但ROE极低，盈利能力弱",
+        "growth": "18/25分，历史涨幅预示高增长，但缺乏收入、利润同比数据，得分为预测性估计",
+        "cash_flow": "2/25分，现金流数据完全缺失，这是最致命的短板",
+        "balance_sheet": "10/25分，资产负债情况未知，但ROE低暗示资产周转或杠杆可能存在问题"
+      },
+      "earnings_quality_adjustment": "因现金流缺失，利润质量无法验证，下调10分；非经常性损益初步判断较低，加回2分；综合评分45分，反映信息严重不完整的高风险状态",
+      "conclusion": "财务数据披露不全，整体质量无法可靠评估，投资决策面临信息不对称风险"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026年半年报经营性现金流量净额",
+        "current_value": "缺失",
+        "threshold": "需达到净利润的0.8倍以上",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "营收同比增速",
+        "current_value": "未知",
+        "threshold": "＞40%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款/营收比值及周转天数",
+        "current_value": "缺失",
+        "threshold": "不能显著高于行业平均水平",
+        "direction": "不能跌破",
+        "verify_timing": "2025年报及2026半年报"
+      },
+      {
+        "metric": "毛利率变化",
+        "current_value": "未知",
+        "threshold": "不能出现单季环比下滑超过3pct",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前54倍PE已透支未来两年乐观增长，而3.94亿TTM净利润是否含现金尚不可知，ROE仅2.71%的资产效率无法支撑近7倍PB。建议静待2026年半年报披露现金流与营收增速数据，若经营现金流/净利润>1且营收增速>40%，再行评估是否重新入场。",
+      "position_advice": "不建议任何配置，已有持仓者应考虑设置止损位逐步退出",
+      "stop_loss": "若股价跌破60元整数关口或52周均线，应无条件离场；止盈信号为半年报不及预期但股价尚未反应时的任何反弹即减仓机会"
+    },
+    "risk_disclaimer": "本分析仅基于2026年一季报及市场估值数据，缺少资产负债表、现金流量表等核心报表，盈利预测假设主观性强，不构成投资建议，市场存在重大不确定性，请以完整报告和后续披露为准。"
+  }
+}

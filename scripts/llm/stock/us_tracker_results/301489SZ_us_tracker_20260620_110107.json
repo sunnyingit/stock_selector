@@ -1,0 +1,94 @@
+{
+  "ts_code": "301489.SZ",
+  "generated_at": "2026-06-20T11:01:07.561170",
+  "stock_name": "思泉新材",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "301489.SZ",
+    "stock_name": "思泉新材",
+    "industry": "元器件",
+    "sub_sector": "散热管理/导热材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "电子功能材料-散热材料",
+      "us_search_scope": "美股中数据中心热管理、工业散热解决方案、电子材料相关标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "Vertiv是全球数据中心热管理解决方案龙头，提供精密空调、冷却系统；思泉新材主营导热界面材料、散热组件，部分产品用于服务器与通信设备散热。两者同处散热产业链，VRT的业绩与资本开支指引可反映全球算力散热需求景气度，对思泉新材的估值有间接映射作用。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "窄幅震荡，先扬后抑，日内波动温和",
+        "underlying_driver": "市场对AI数据中心资本开支持续高增的预期，VRT作为基础设施受益标的维持强势震荡，但整体涨幅有限，投资者关注二季度订单数据。",
+        "transmission_path": "VRT强势反映全球数据中心散热需求旺盛，思泉新材作为上游热界面材料供应商，其产品进入服务器供应链的预期增强，估值维度存在正向映射；但传导链条较长，影响力度有限。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT近3日微涨，整体情绪中性偏积极，仅表明散热赛道景气未退潮，但无法立即改变思泉新材自身订单节奏，短期直接影响弱。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.5,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026年Q1营收同比增长2.6%，净利润2652万，显示业务稳步复苏；但绝对值偏小，市场容量有限，缺乏爆发性增长预期。",
+      "offsetting_factor": "创业板次新股流动性受内资情绪影响更大，美股隔夜映射权重较低；公司客户以国内消费电子品牌为主，海外映射传导弱化。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "数据中心资本开支指引更新",
+        "expected_date": "2026-Q2季报期",
+        "potential_impact": "若VRT上调全年营收指引，将强化散热赛道景气，可能带动思泉新材情绪脉冲+3%~5%",
+        "action_signal": "关注VRT季报前高低点突破方向，作为A股短线加减仓参考"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若AI硬件板块集体回调，VRT跌破关键支撑，可能引发对散热赛道估值下修的情绪传染",
+        "trigger_level": "VRT跌破120美元",
+        "suggested_action": "思泉新材同步减仓至半仓以下，规避系统性估值压缩"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内散热材料企业密集上市，价格竞争加剧",
+        "trigger_level": "毛利率连续两个季度下滑",
+        "suggested_action": "降低配置，等待毛利率企稳信号"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的VRT走势温和，未形成有力方向性指引；思泉新材自身基本面平稳但缺少催化剂；创业板小盘股受资金博弈影响更大，海外联动传导效率偏低。",
+      "entry_signal": "VRT放量突破140美元且思泉新材日线放量站上20日均线",
+      "exit_signal": "VRT跌破120美元或思泉新材单日跌幅超5%且量能萎缩",
+      "key_watch_level": "VRT 120美元支撑，思泉新材前低平台"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "映射指标未提供明确交易信号，基本面缺乏爆发点，跟随市场波动的概率较高，等待右侧确认信号更稳妥。",
+      "position_advice": "不超过总仓位5%，作为散热赛道观察仓",
+      "stop_loss_signal": "思泉新材跌破近期低点且VRT同步走弱",
+      "take_profit_signal": "VRT季报超预期带动思泉新材放量反弹，可分批减仓"
+    }
+  }
+}

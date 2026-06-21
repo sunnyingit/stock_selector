@@ -1,0 +1,441 @@
+{
+  "ts_code": "301015.SZ",
+  "generated_at": "2026-06-20T08:15:39.476641",
+  "stock_name": "百洋医药",
+  "industry": "医药商业",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 23.5636,
+    "pe_ttm": 21.7776,
+    "pb": 4.4937,
+    "total_mv": 111.85280848000001,
+    "circ_mv": 111.83844447999999,
+    "dv_ratio": 3.5808,
+    "dv_ttm": 2.6833,
+    "turnover_rate": 1.7324,
+    "volume_ratio": 2.55,
+    "roe": 4.9067,
+    "roe_ttm": null,
+    "latest_price": 21.28,
+    "change": 0.08,
+    "pct_chg": 0.3774,
+    "pre_close": 21.2,
+    "high_52w": 32.38,
+    "low_52w": 17.41,
+    "pct_from_high": -34.28042001235331,
+    "pct_from_low": 22.22860425043079,
+    "volume": 91048.08,
+    "amount": 190379.84102,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301015.SZ",
+      "name": "百洋医药",
+      "industry": "医药商业",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:15:10",
+    "business": {
+      "description": "为医药产品生产企业提供营销综合服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2493
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 21.28,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260529",
+          "open": 22.74,
+          "high": 22.9,
+          "low": 22.18,
+          "close": 22.38,
+          "vol": 51674.46,
+          "amount": 115843.996
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260601",
+          "open": 21.9,
+          "high": 22.26,
+          "low": 21.79,
+          "close": 21.82,
+          "vol": 34964.97,
+          "amount": 76745.872
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260602",
+          "open": 21.8,
+          "high": 21.89,
+          "low": 21.0,
+          "close": 21.01,
+          "vol": 40576.44,
+          "amount": 86109.589
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260603",
+          "open": 21.05,
+          "high": 21.06,
+          "low": 20.37,
+          "close": 20.61,
+          "vol": 44981.0,
+          "amount": 92797.747
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260604",
+          "open": 20.52,
+          "high": 20.92,
+          "low": 20.05,
+          "close": 20.73,
+          "vol": 39305.35,
+          "amount": 80921.427
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260605",
+          "open": 20.77,
+          "high": 21.39,
+          "low": 20.71,
+          "close": 21.08,
+          "vol": 45402.0,
+          "amount": 95777.21
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260608",
+          "open": 20.7,
+          "high": 21.13,
+          "low": 20.07,
+          "close": 20.35,
+          "vol": 39318.2,
+          "amount": 80420.491
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260609",
+          "open": 20.48,
+          "high": 20.48,
+          "low": 20.0,
+          "close": 20.2,
+          "vol": 28934.0,
+          "amount": 58320.34
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260610",
+          "open": 20.19,
+          "high": 20.48,
+          "low": 19.88,
+          "close": 20.43,
+          "vol": 34280.46,
+          "amount": 69230.2359
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260611",
+          "open": 20.23,
+          "high": 20.48,
+          "low": 19.7,
+          "close": 19.96,
+          "vol": 28632.43,
+          "amount": 57042.5924
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260612",
+          "open": 20.05,
+          "high": 20.65,
+          "low": 19.83,
+          "close": 20.37,
+          "vol": 34634.77,
+          "amount": 70290.99791
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260615",
+          "open": 20.38,
+          "high": 20.61,
+          "low": 20.17,
+          "close": 20.47,
+          "vol": 33784.0,
+          "amount": 68765.574
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260616",
+          "open": 20.37,
+          "high": 20.63,
+          "low": 20.05,
+          "close": 20.39,
+          "vol": 27183.88,
+          "amount": 54837.9871
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260617",
+          "open": 20.28,
+          "high": 21.5,
+          "low": 19.88,
+          "close": 21.2,
+          "vol": 54215.48,
+          "amount": 110524.99585
+        },
+        {
+          "ts_code": "301015.SZ",
+          "trade_date": "20260618",
+          "open": 20.76,
+          "high": 21.65,
+          "low": 20.11,
+          "close": 21.28,
+          "vol": 91048.08,
+          "amount": 190379.84102
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 22.38,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 21.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 20.37,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 21.28,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "百洋医药",
+    "ts_code": "301015.SZ",
+    "industry": "医药商业",
+    "analysis_date": "2025-03-29",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "医药产品营销综合服务",
+          "revenue_contribution": "占比极高（近乎全部主营）",
+          "characteristics": "作为连接上游医药生产企业和下游终端渠道的第三方商业化平台，提供品牌运营、渠道分销和终端推广服务，覆盖OTC、处方药、医疗器械等品类"
+        }
+      ],
+      "business_model": "平台型医药商业化服务商（B2B），通过承接国内外药企产品的中国区商业化运营权，利用自身渠道网络和品牌管理能力实现价值变现",
+      "market_rank": "国内领先的第三方医药商业化平台之一",
+      "market_share_estimate": "约5%-8%（医药合同销售组织及商业化平台赛道分散）",
+      "brand_strength": "中",
+      "regional_coverage": "全国性覆盖，线下覆盖主流医药连锁、医院及基层终端，线上布局电商平台"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "品牌品类数字化运营系统",
+          "description": "具备医药品牌全生命周期管理能力，涵盖选品、定价、渠道策略、医生教育、消费者教育等环节，核心体现为平台化的运营技术和经验积累而非硬科技",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "完全自建营销网络和数字化中台，不依赖外部核心技术授权",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在医药品牌商业化运营领域，百洋是国内少数具备多品类、多渠道成熟经验的专业化平台，其品牌运营方法论和全渠道管理能力较传统药品分销商有明显代差",
+      "rnd_personnel_ratio": "低于10%（作为服务型企业，核心人力聚焦在销售和品牌管理）",
+      "rnd_positioning": "研发属性弱，核心竞争力并非技术研发，而是营销网络和品牌运营能力"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "不直接面向政府，终端主要为医院和药店"
+        },
+        {
+          "type": "中小企业/药企上游",
+          "proportion_estimate": "核心客户为国内外医药生产企业（上游供应商），占比极高"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "有限，但基于长期独家商业化协议，可见度较一般分销商高，核心品种授权期通常3-5年",
+      "order_acquisition_mode": "战略合作及框架协议",
+      "repeat_purchase_rate": "依赖核心品种续约及新品牌引入，无传统复购率概念",
+      "key_customers": [
+        "无公开披露的具体上游品牌客户（推测为国内外知名OTC及处方药厂商）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "严重依赖上游医药生产企业的产品授权和稳定供货，一旦上游企业更换商业化伙伴或自建团队，存在断崖式下滑风险",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "无明显产能瓶颈，属服务业轻资产运营",
+      "outsourcing_ratio": "较低，核心品牌运营和渠道管理自营",
+      "key_talent_dependence": "对品牌总监、KA经理等核心渠道管理人才依赖度较高",
+      "ecosystem_dependence": "高度依赖医生处方习惯、医保报销政策、公立医院招标体系及互联网流量平台"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "医疗反腐（利好规范化平台）",
+        "处方外流",
+        "互联网+医疗健康"
+      ],
+      "policy_support_signals": [
+        "受惠于处方外流至院外市场趋势",
+        "医药分家政策长远利好零售渠道承接",
+        "可能享受地方性服务贸易或总部经济优惠"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "医药营销推广行为受严格合规审查（反商业贿赂），部分品种存在集采降价导致利润压缩的政策风险，两票制虽影响有限但监管常态化"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "付钢等一致行动人",
+      "pledge_ratio_estimate": "较低（估算低于10%）",
+      "recent_trading": "缺乏近半年增减持记录",
+      "governance_violations": [
+        "暂无显著监管处罚或违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦于第三方商业化平台，围绕OTC及保健品矩阵不断扩充品牌，执行力受市场认可"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "核心为运营技术，非硬科技，无被颠覆风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "核心竞争力完全来自上游品牌授权，若核心代理产品停止合作或上游自营，公司收入利润将大幅下降"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前几大品牌的营收占比可能极高，单一明星产品失速会显著影响整体业绩"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "药品集采直接压低保底利润，医疗反腐对带金销售模式形成长期合规压力"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "渠道谈判和商务人员流失可能短期内削弱终端动销能力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "作为服务商，无形资产主要是运营经验和网络，IP纠纷风险较小"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "从5月29日22.38元高点持续下行至6月11日19.96元，随后空头动能减弱，在6月17-18日放量反弹至21.28元，形成短期底部反转势头",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日（6月17日-18日）成交量急剧放大，18日成交量约为前期平均水平的2倍以上，表明有增量资金快速介入",
+      "weekly_ma7_position": "下方",
+      "weekly_ma7_detail": "当前收盘价21.28元距离5月底高点尚远，若7周周线均值为22元以上则仍处于均线下方，中期趋势处于空头区域但已有反弹修复迹象",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未提供记录，显示未经内部人大规模减持或增持，筹码未见内部人倾斜信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "持续缩量下跌后出温和放量中阳线，技术上有构筑阶段性底部特征，量价配合显示主力资金在低位有收集迹象"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "引入重磅新药或保健品独家代理权并放量",
+        "timeline": "6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "处方外流承接医院品种至零售端放量",
+        "timeline": "长期趋势",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "头部国内第三方医药商业化平台，具备全渠道品牌运营能力",
+        "轻资产运营，商业模式具备较强规模化复制潜力"
+      ],
+      "top_risks": [
+        "核心商业化产品被上游收回或终止合作导致的供应链断供风险",
+        "主力品种受药品集采政策影响，毛利率和销量存在双重压力"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "技术和政策面具备长期逻辑，但供应链和客户的极高依赖度带来了根本性的业绩脆弱性；市场面近期有短暂技术性企稳，但周线级别反转尚需时间确认"
+    }
+  }
+}

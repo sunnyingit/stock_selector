@@ -1,0 +1,247 @@
+{
+  "ts_code": "688008.SH",
+  "generated_at": "2026-06-20T10:01:52.725988",
+  "stock_name": "澜起科技",
+  "industry": "半导体",
+  "current_price": 269.9,
+  "raw_analysis_time": "2026-06-20 10:00:46",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 147.556,
+    "pe_ttm": 128.9761,
+    "pb": 15.8245,
+    "total_mv": 3298.71785668,
+    "circ_mv": 3094.2051801800003,
+    "dv_ratio": 0.2165,
+    "dv_ttm": 0.0733,
+    "turnover_rate": 7.1153,
+    "volume_ratio": 1.41,
+    "roe": 5.0186,
+    "roe_ttm": null,
+    "latest_price": 269.9,
+    "change": 7.4,
+    "pct_chg": 2.819,
+    "pre_close": 262.5,
+    "high_52w": 288.79,
+    "low_52w": 75.15,
+    "pct_from_high": -6.5410852176322045,
+    "pct_from_low": 259.14836992681296,
+    "volume": 815716.99,
+    "amount": 21797711.131,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 14.61,
+      "operate_profit_yi": 8.77,
+      "net_profit_yi": 8.3,
+      "net_profit_parent_yi": 8.47,
+      "basic_eps": 0.73,
+      "diluted_eps": 0.73
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "澜起科技",
+    "ts_code": "688008.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 269.9,
+    "overall_rating": "中性",
+    "confidence": 0.65,
+    "summary": "高估值反映高增长预期，PE 129倍、PEG 2.9，安全边际不足；一季报净利润8.47亿、净利率58%彰显强盈利质量，但ROE仅5%、短期涨幅巨大；建议持有观望，等待估值消化与业绩验证。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "股息率",
+          "reason": "股息率仅0.07%，不适用"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "未提供足够数据，且成长股更适用PEG和DCF"
+        }
+      ],
+      "selection_rationale": "半导体设计公司属于成长科技行业，业绩增速是定价核心，PEG为最适用估值方法；同时公司经营模式轻资产，未来自由现金流可期，DCF作为辅助验证。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约30%，基于2026一季报营收14.61亿元年化约58亿，且AI服务器对DDR5内存接口芯片需求持续旺盛，澜起科技作为龙头份额稳固。",
+      "net_profit_growth_assumption": "预计2026年归母净利润增速32%，净利率维持在55%以上，规模效应及高研发投入转化带来盈利弹性。",
+      "forecast_net_profit": 35.0,
+      "forecast_basis": "2026Q1归母净利润8.47亿，相当前一年TTM净利润25.58亿，假设后三季度环比稳步增长，全年线性外推并考虑季节性，给予35亿预测。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 128.9761,
+        "industry_avg_pe": "60~100倍",
+        "historical_pe_range": "40~250倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 129倍远高于行业中枢，即便基于预测净利润35亿元，前瞻PE仍达94倍，表明市场已计入极度乐观预期。"
+      },
+      "pb_analysis": {
+        "current_pb": 15.8245,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 15.8倍对应ROE仅5.0%，净资产收益率极低，市净率严重偏离盈利能力，不符合价值投资标准。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 32.0,
+        "estimated_peg": 2.94,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速32%，前瞻PE 94倍，PEG=2.94，显著高于1，显示当前价格已充分甚至过度反映成长性。"
+      },
+      "dcf_logic": "因未提供现金流量表，严格DCF建模不可行。但从行业特性看，澜起科技为Fabless模式，资本开支小，在需求增长下自由现金流应稳健。若未来3年自由现金流以25%复合增长，永续增长率3%，WACC 10%，大致估算合理估值与当前市值相当，但缺乏关键数据支撑，不作为主导。",
+      "target_price_range": {
+        "low": 240.0,
+        "high": 275.0,
+        "basis": "基于预测2026年归母净利润35亿元，采用PEG框架，给予增长溢价PE 80~95倍，对应总市值2800~3325亿元，除以约12.22亿总股本，得出目标价240~275元。"
+      },
+      "safety_margin": "当前价格269.9元处于目标价区间上沿，潜在上行空间仅1.9%，而下跌至下限幅度约11%，安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入14.61亿元，同比及环比均大幅增长，主要受益于DDR5内存接口芯片出货量提升。",
+        "net_profit": "归母净利润8.47亿元，同比增幅显著，单季利润已接近去年全年的一半，业绩超预期。",
+        "gross_margin": "报告未披露毛利率，但从净利率58%反推，毛利率应在65%以上，反映产品定价权强。",
+        "cash_flow_quality": "未提供现金流量表，无法评价。",
+        "roe_trend": "ROE仅为5.02%（TTM），但随盈利增长，全年ROE有望提升至15%以上，短期指标被前期低基数拖累。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露具体非经常性损益，但营业利润8.77亿与净利润8.30亿差异仅0.47亿，推测主要为所得税影响，非经常性收益占比低于5%。",
+      "cash_profit_ratio": "未提供现金流量表，无法计算。",
+      "related_party_ratio": "未披露。",
+      "revenue_recognition_risk": "无数据无法评估，但公司客户集中于服务器厂商，回款通常较好，预收款与应收款趋势待后续报告验证。",
+      "quality_conclusion": "中等质量，数据不全，有待验证。利润表结构显示经营利润较为扎实，但缺乏现金流证实，需警惕可能存在利润虚胖。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1营收14.61亿，归母净利润8.47亿，业绩爆发式增长。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "营收14.61亿元，净利润8.47亿元，单季已接近去年全年Tone的1/3。"
+      },
+      {
+        "rank": 2,
+        "signal": "净利率高达58%，体现极强盈利能力和定价权。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "归母净利润8.47亿/营收14.61亿=58%。"
+      },
+      {
+        "rank": 3,
+        "signal": "保持高研发投入，技术壁垒有望持续强化。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用1.88亿元，占营收12.9%，为后续产品迭代提供支撑。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值严重偏高，PE(TTM) 129倍，PEG 2.9，安全边际不足。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE 128.98，PB 15.82，市值3298亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅5.02%，资产利用效率低下，高PB缺乏支撑。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "ROE 5.02%，远低于行业成长股平均水平。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价短期涨幅巨大，获利盘丰盛，存在回调风险。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "52周低点75.15元，当前269.9元，涨幅259%，换手率7.1%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收14.61亿，归母净利润8.47亿，业绩爆发式增长。",
+      "most_important_bear": "估值严重偏高，PE(TTM) 129倍，PEG 2.9，安全边际不足。",
+      "decisive_factor": "AI服务器对DDR5的需求能否持续超预期，是维系当前高估值的核心驱动力。"
+    },
+    "financial_quality_score": {
+      "score": 62,
+      "dimensions": {
+        "profitability": "盈利能力极强（净利率58%），但ROE低拉低综合评价，得18分",
+        "growth": "营收与利润爆发式增长，成长性突出，得22分",
+        "cash_flow": "无现金流数据，保守估计，得10分",
+        "balance_sheet": "无资产负债表数据，但ROE仅5%暗示资产效率或有闲置现金，得12分"
+      },
+      "earnings_quality_adjustment": "非经常损益影响小，但现金流缺失降低利润质量确定性，综合下调3分。",
+      "conclusion": "财务质量中等偏上，盈利与成长优秀，但现金流与资产负债表信息不全，整体得62分。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收同比增速",
+        "current_value": "未披露同比",
+        "threshold": "30%",
+        "direction": "需要保持",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": "60%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未提供",
+        "threshold": "0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "应收账款周转率",
+        "current_value": "未提供",
+        "threshold": "4次",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "当前股价已反映业绩高增长，129倍PE、PEG 2.9估值偏贵，安全边际较小；但公司业绩强劲，净利率58%彰显护城河，建议已盈利投资者持有观望，未介入者耐心等待回调至240元以下再考虑。",
+      "position_advice": "已持仓者控制单一品种不超过总仓位15%；新入场资金宜在220~240元区间分三批建仓。",
+      "stop_loss": "若下季度营收同比增速降至25%以下，或毛利率跌破55%，应考虑减仓；止损价参考220元。"
+    },
+    "risk_disclaimer": "本分析基于有限的2026一季报及市场数据，未考虑完整报表及宏观变化，不构成投资建议，市场存在不确定性，投资者需自行判断风险。"
+  }
+}

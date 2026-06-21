@@ -1,0 +1,370 @@
+{
+  "ts_code": "601126.SH",
+  "stock_name": "四方股份",
+  "generated_at": "2026-06-19T22:24:52.979190",
+  "raw_news_count": 22,
+  "ai_analysis": {
+    "stock_name": "四方股份",
+    "ts_code": "601126.SH",
+    "analysis_date": "2026-06-19",
+    "analysis_time": "22:22:00",
+    "total_news_count": 22,
+    "analyzed_news_count": 20,
+    "valid_news_count": 13,
+    "expired_news_count": 7,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于有效新闻（T1~T3）的综合判断，过期及重复报道已排除。主要驱动力为H股上市递表及募资用途明确（涉及AIDC固态变压器等新布局），副总裁退休辞职等利空较弱且已被稀释。",
+    "confidence": 0.75,
+    "bullish_count": 4,
+    "bearish_count": 2,
+    "neutral_count": 7,
+    "sentiment_score": {
+      "bullish_weighted_score": 9,
+      "bearish_weighted_score": 2,
+      "net_score": 7,
+      "bull_bear_ratio": "4.5:1",
+      "score_note": "已排除过期新闻（T4）及重复递表报道的叠加冲击；仅计入有效新闻的时效降级后星级。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "中等偏多",
+      "reference_range_pct": "+5%~+12%",
+      "upside_condition": "消息属实（H股上市顺利推进）、大盘环境配合、市场认同AIDC固态变压器等新增长点",
+      "downside_condition": "H股上市预期已在前期部分消化、大盘系统性下跌、募资摊薄担忧放大",
+      "max_upside_pct": 12,
+      "max_downside_pct": 5,
+      "risk_reward_ratio": "1:2.4",
+      "time_window": "T+0~T+10（未来2周）",
+      "limit_up_signal": "中等：若大盘放量配合且主力资金回补，存在触及10%涨停可能",
+      "limit_down_signal": "弱：当前无极端利空触发连续跌停的条件",
+      "key_uncertainty_factors": [
+        "H股发行最终定价与募资规模",
+        "市场对固态变压器（AIDC）题材的持续炒作意愿",
+        "大盘整体情绪与资金面",
+        "消息真实性（递表公告为官方，但媒体解读存在渲染）"
+      ]
+    },
+    "summary": "偏多（中等信号）：H股上市递表与募资用途聚焦AIDC固态变压器构成近期主要催化，若消息配合参考涨幅+5%~+12%，但需警惕重复报道引发的预期透支及大盘拖累。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "四方股份：拟发行H股加码研发扩产及战略并购 深化新型电力系统与AIDC固态变压器布局 - 搜狐网",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 12:03",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间在48小时内，市场尚未充分消化",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若消息属实且市场情绪配合，参考+5%~+10%",
+        "impact_time_window": "T+1~T+5短线",
+        "limit_up_down_risk": "无明显直接涨跌停风险",
+        "reason": "该新闻详细披露公司H股募资用途，明确加码研发、产线扩建和战略并购，重点提到AIDC固态变压器（SST）布局，形成‘新能源+数据中心’的双重题材。时效为T1，尚未被市场充分反映，属于对前期递表信息的实质性延伸，能提供新增的估值想象空间。但需注意消息来源为一般财经媒体，关键细节需以公司正式招股书为准。"
+      },
+      {
+        "rank": 2,
+        "title": "四方股份冲刺港股：年营收82亿净利8亿 工程院院士杨奇逊是实控人 - 新浪网",
+        "source": "新浪网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 08:11",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布约40小时，处于即时有效窗口",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_range_pct": "若大盘配合，参考+3%~+8%",
+        "impact_time_window": "T+0~T+3",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该报道披露了公司核心财务数据（年营收82亿、净利8亿）及实控人背景（工程院院士），向市场传递了基本面稳健的信号，并强化了‘冲刺港股’的题材属性。时效T1，但因其仍属递表事件的衍生报道，部分信息已被此前递表消息消化，故冲击力略低于新闻10的增量信息。"
+      },
+      {
+        "rank": 3,
+        "title": "四方股份向港交所递交上市申请 - 新浪财经",
+        "source": "新浪财经",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published_at": "2026-06-16 08:01",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已超3天，市场已部分消化，冲击力下调1档",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": "多项后续递表报道均为此消息的重复",
+        "event_type": "重组",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多（弱）",
+        "price_impact_range_pct": "短线参考+1%~+4%，若无新增催化则动力有限",
+        "impact_time_window": "T+0~T+5",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "官方递表是本次H股事件的起点，原始冲击力中等。但距今已3天，股价已有一定反应，且后续重复报道频密，市场预期已部分透支。降级后★★，仍保持偏多方向，但独立驱动能力减弱。"
+      },
+      {
+        "rank": 4,
+        "title": "四方股份：副总裁胡晓东因退休辞职 - 东方财富",
+        "source": "东方财富",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published_at": "2026-06-14 11:47",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已5天，冲击力降1档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "高管变动",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空（弱）",
+        "price_impact_range_pct": "参考幅度-1%~-2%，已基本反映",
+        "impact_time_window": "短线已反映",
+        "limit_up_down_risk": "无",
+        "reason": "副总裁因退休辞职属正常人事更替，原始冲击力一般，但因辞职可能引发对管理层稳定性的短期担忧。距今已5天，市场有充足时间消化，且后续无发酵迹象，降级后已近中性，仅构成微弱利空。"
+      },
+      {
+        "rank": 5,
+        "title": "四方股份董秘钱进文兼任副总裁、年薪134万元，曾任职金风科技 - 搜狐网",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-19 01:00",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "今日发布的公司治理新闻，时效强",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "高管变动",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_range_pct": "±1%以内",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无",
+        "reason": "董秘兼任副总裁属常规人事安排，补偿信息中提及年薪及过往经历，既非重大利好亦非利空，对股价无方向性牵引，仅作一般信息参考。"
+      },
+      {
+        "rank": 6,
+        "title": "四方股份受邀参加IEEE第八届直流微电网国际会议(ICDCM)并作报告 - 新浪财经",
+        "source": "新浪财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 08:32",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已4天，降级1档",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "中性偏多（弱）",
+        "price_impact_range_pct": "无显著独立影响，参考+0.5%~+1%",
+        "impact_time_window": "短线已反映",
+        "limit_up_down_risk": "无",
+        "reason": "参加国际学术会议并作报告有助于提升技术形象，但属常规学术交流，对业绩无直接推动。时效已过最佳窗口，残余影响微弱。"
+      },
+      {
+        "rank": 7,
+        "title": "四方股份(601126.SH)6月5日主力资金净卖出3.36亿元 - 证券之星",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-06 00:28",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "市场或已消化，短线参考价值有限",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空（弱）",
+        "price_impact_range_pct": "无明显新增冲击，已反映",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无",
+        "reason": "6月5日主力净卖出属历史资金面数据，距今已近2周，市场充分消化，不能作为当前做空依据，仅显示了此前筹码松动的背景。"
+      },
+      {
+        "rank": 8,
+        "title": "四方股份正式发布SST1.0产品 并已实现量产 - zqrb.cn",
+        "source": "zqrb.cn",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-04-02 07:00",
+        "fetched_at": "2026-06-19 22:22",
+        "timeliness_level": "T4",
+        "timeliness_label": "已过期",
+        "timeliness_note": "该事件发生已超过充分消化期，市场已有足够时间反应，当前股价大概率已包含此信息，不应作为新增冲击源分析",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性（已过期）",
+        "price_impact_range_pct": "无新增冲击",
+        "impact_time_window": "参考价值有限（T4）",
+        "limit_up_down_risk": "无",
+        "reason": "SST1.0量产发布是重要产品突破，但发布时间距今逾80天，远超过期阈值，股价已充分包含其影响。当前因H股募资用途再度提及该产品，题材或有联动，但原始新闻本身时效已过，不产生新冲击。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "H股上市递表并明确募资投向（加码研发、扩产、战略并购），强化成长预期（新闻10/5/11）",
+        "AIDC固态变压器布局成为新题材，有望受益于数据中心与新能源双主线（新闻10）",
+        "披露去年营收82亿、净利8亿，基本面稳健（新闻5）",
+        "董秘兼任副总裁，团队稳定信号（新闻4，中性偏正面）"
+      ],
+      "negative_factors": [
+        "副总裁因退休辞职，微幅扰动管理层稳定性（新闻3/19，已消化）",
+        "6月初主力资金净卖出，反映前期存在筹码松动（新闻14，参考有限）"
+      ],
+      "neutral_factors": [
+        "董秘兼任副总裁属常规人事安排，无方向性",
+        "多次受邀参加国际学术/行业会议，提升技术形象但无实质业绩推动（新闻12/18）"
+      ],
+      "expired_factors": [
+        "SST1.0固态变压器4月初量产发布（新闻8/16），已过期，但因H股募资用途提及，短线题材有微弱联动，不作新增冲击",
+        "5月底的国际大电网论坛（新闻18）及6月上旬的市值管理交流活动（新闻15/20）均已过期"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "H股募资用途细化报道（新闻10），T1",
+          "H股冲刺港股营收披露（新闻5），T1",
+          "董秘兼任副总裁（新闻4），T1中性"
+        ],
+        "signal": "偏多信号，若无大盘拖累，参考+3%~+8%"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "H股上市申请进展（若港交所受理或反馈），可能释放催化剂",
+          "SST固态变压器订单或合作传闻（题材延续）"
+        ],
+        "signal": "偏多，若H股进程顺利，有望推动股价重心上移"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "H股发行落地（增厚资本，支持产能扩张与并购），长期利好基本面",
+          "副总裁辞职的长期管理变动影响有限"
+        ],
+        "signal": "方向偏多，但幅度需视发行估值及募投项目回报而定，不确定性较高"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "H股发行摊薄A股每股收益预期",
+          "signal": "偏空",
+          "potential_impact_pct": 5,
+          "trigger_condition": "若发行规模超预期且定价偏低，短期打压A股股价"
+        },
+        {
+          "risk": "H股题材预期透支后回落",
+          "signal": "偏空",
+          "potential_impact_pct": 8,
+          "trigger_condition": "市场对递表事件反应后出现获利了结，若无新催化跟进"
+        },
+        {
+          "risk": "大盘系统性调整",
+          "signal": "偏空",
+          "potential_impact_pct": 10,
+          "trigger_condition": "若上证/创业板指数出现破位下跌，个股难以独善其身"
+        }
+      ],
+      "tail_risk": "若H股上市申请被港交所拒绝或大幅延迟，短期情绪转向，配合前期获利盘离场，或引发-15%~-20%级别调整。此情景的前提是出现明确的官方否决公告，目前无此迹象。"
+    },
+    "investment_suggestion": {
+      "action": "持有",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内有效新闻整体偏多，H股上市预期及AIDC固态变压器题材提供短线支撑，但部分利好已反映，且存在摊薄担忧，不宜追高。建议已持仓者继续持有，未持仓者等待回调或H股进展实质性利好（如确定发行估值）再参与。",
+      "entry_strategy": "若股价回踩至5%以内合理区间（如前期平台支撑），且伴随量能萎缩，可轻仓分批介入，止损参考-7%；若H股发行获港交所受理等明确利好，可顺势加仓。",
+      "position_size": "现有持仓维持中性偏多仓位（约3~5成），未持仓者不宜一次性重仓，初始仓位控制在1~2成，确认趋势后可增至3~4成。",
+      "key_watch_points": [
+        "港交所对H股申请的处理进展（受理/问询）",
+        "公司是否就AIDC固态变压器披露具体订单或合作",
+        "下一份定期报告中对H股募集资金使用规划的细化",
+        "是否有大股东/北向资金在H股事件期间的增减持动态"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-19 22:22:51",
+      "news_time_range": "Fri, 03 Ap 至 Wed, 18 Ma"
+    }
+  }
+}

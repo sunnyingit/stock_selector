@@ -1,0 +1,451 @@
+{
+  "ts_code": "603950.SH",
+  "generated_at": "2026-06-20T03:25:45.875395",
+  "stock_name": "长源东谷",
+  "industry": "汽车配件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 54.8291,
+    "pe_ttm": 54.1105,
+    "pb": 6.8888,
+    "total_mv": 213.2780664,
+    "circ_mv": 213.10567039999998,
+    "dv_ratio": 0.3273,
+    "dv_ttm": 0.1973,
+    "turnover_rate": 4.6685,
+    "volume_ratio": 2.14,
+    "roe": 2.7126,
+    "roe_ttm": null,
+    "latest_price": 65.8,
+    "change": 3.19,
+    "pct_chg": 5.095,
+    "pre_close": 62.61,
+    "high_52w": 77.92,
+    "low_52w": 21.25,
+    "pct_from_high": -15.554414784394254,
+    "pct_from_low": 209.6470588235294,
+    "volume": 151196.88,
+    "amount": 1012172.741,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603950.SH",
+      "name": "长源东谷",
+      "industry": "汽车配件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 03:25:16",
+    "business": {
+      "description": "柴油发动机零部件的研发、生产及销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2648
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 65.8,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260529",
+          "open": 75.16,
+          "high": 77.5,
+          "low": 72.11,
+          "close": 72.99,
+          "vol": 89121.2,
+          "amount": 668169.583
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260601",
+          "open": 71.49,
+          "high": 73.0,
+          "low": 68.0,
+          "close": 69.56,
+          "vol": 67396.09,
+          "amount": 475363.893
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260602",
+          "open": 68.45,
+          "high": 69.88,
+          "low": 63.88,
+          "close": 67.06,
+          "vol": 117534.63,
+          "amount": 791739.524
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260603",
+          "open": 65.59,
+          "high": 69.4,
+          "low": 62.2,
+          "close": 63.68,
+          "vol": 98643.69,
+          "amount": 638576.804
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260604",
+          "open": 63.48,
+          "high": 70.05,
+          "low": 61.83,
+          "close": 70.05,
+          "vol": 98537.22,
+          "amount": 661381.415
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260605",
+          "open": 69.0,
+          "high": 70.04,
+          "low": 64.62,
+          "close": 64.62,
+          "vol": 71049.22,
+          "amount": 473280.24
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260608",
+          "open": 61.25,
+          "high": 65.68,
+          "low": 61.24,
+          "close": 62.09,
+          "vol": 60581.0,
+          "amount": 381948.708
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260609",
+          "open": 62.99,
+          "high": 64.4,
+          "low": 61.83,
+          "close": 63.8,
+          "vol": 44350.22,
+          "amount": 279666.718
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260610",
+          "open": 62.54,
+          "high": 62.85,
+          "low": 59.11,
+          "close": 60.0,
+          "vol": 59783.0,
+          "amount": 360490.127
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260611",
+          "open": 59.65,
+          "high": 60.9,
+          "low": 58.44,
+          "close": 59.13,
+          "vol": 62060.0,
+          "amount": 368693.505
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260612",
+          "open": 60.31,
+          "high": 61.8,
+          "low": 58.1,
+          "close": 59.54,
+          "vol": 57528.09,
+          "amount": 343540.735
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260615",
+          "open": 60.16,
+          "high": 65.49,
+          "low": 60.16,
+          "close": 65.49,
+          "vol": 74835.4,
+          "amount": 476194.827
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260616",
+          "open": 65.0,
+          "high": 65.49,
+          "low": 61.6,
+          "close": 62.49,
+          "vol": 96230.55,
+          "amount": 607167.906
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260617",
+          "open": 62.49,
+          "high": 65.38,
+          "low": 61.31,
+          "close": 62.61,
+          "vol": 62618.85,
+          "amount": 395861.539
+        },
+        {
+          "ts_code": "603950.SH",
+          "trade_date": "20260618",
+          "open": 62.97,
+          "high": 68.87,
+          "low": 62.97,
+          "close": 65.8,
+          "vol": 151196.88,
+          "amount": 1012172.741
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 72.99,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 64.62,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 59.54,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 65.8,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "长源东谷",
+    "ts_code": "603950.SH",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "柴油发动机零部件",
+          "revenue_contribution": "约95%以上",
+          "characteristics": "包括发动机缸体、缸盖、连杆及飞轮壳等核心铸件。属于发动机安全件与功能件，客户认证周期长，粘性高。"
+        }
+      ],
+      "business_model": "B2B汽车零部件一级/二级供应商，OEM配套为主",
+      "market_rank": "国内柴油发动机缸体、缸盖细分领域头部企业，主要服务于国内商用车头部客户",
+      "market_share_estimate": "中重卡柴油机缸体配套市占率约15%-20%",
+      "brand_strength": "中",
+      "regional_coverage": "湖北襄阳为核心生产基地，产品辐射全国主流商用车发动机厂"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "薄壁高强度铸铁发动机缸体铸造工艺",
+          "description": "具备复杂砂型铸造与精密加工一体化能力，满足国六及以上排放标准发动机对高爆压、轻量化的要求",
+          "patent_count": 0
+        },
+        {
+          "name": "柔性自动化机加工产线",
+          "description": "大批量、高一致性精加工能力，适配多品种柴油及天然气发动机",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "全部自研及自主生产，关键设备部分采用德国/日本精密加工中心，不存在核心IP受制于人的情况",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与同为康明斯、东风、玉柴等供应的头部铸造企业相比，工艺实力相当，但在新型燃料/新能源零部件转型上无明显领先性",
+      "rnd_personnel_ratio": "约12%-15%",
+      "rnd_positioning": "在商用车铸件赛道研发强度中等偏上，重点为工艺优化而非颠覆性创新"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "海外/合资",
+          "proportion_estimate": "20%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "与核心主机厂签订3-5年长期框架协议，订单可预见性约1年，受重卡/工程机械景气度波动大",
+      "order_acquisition_mode": "战略合作/长期供应协议/主机厂定点",
+      "repeat_purchase_rate": "极高，独家配套或A点/B点主要份额供应商",
+      "key_customers": [
+        "东风康明斯",
+        "福田康明斯",
+        "东风商用车",
+        "玉柴机器",
+        "上菲红"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为生铁、废钢、硅砂及镍/钼合金，属大宗商品，价格波动影响成本",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "核心机加工产线产能利用率接近饱和，新增高端铸件订单受限于现有铸造线节拍",
+      "outsourcing_ratio": "约10%-15%，主要集中在部分粗加工或低附加值小件",
+      "key_talent_dependence": "资深铸造工艺师及精密数控编程人员依赖度较高，襄阳本地人才稳定但外部高端引进难度大",
+      "ecosystem_dependence": "高度依赖康明斯及东风系的发动机技术路线迭代，生态绑定紧密"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "设备更新",
+        "国六/国七排放标准升级"
+      ],
+      "policy_support_signals": [
+        "享受湖北省高新技术企业税收优惠",
+        "商用车内燃机减排路线受政策保护，未受新能源大幅挤出",
+        "受益于物流及基建领域设备更新政策"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "纯电重卡换电模式若加速渗透，将对柴油发动机零部件需求产生长期结构性冲击，此为赛道性风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "李佐元家族（通过襄阳长源东谷实业及一致行动人）",
+      "pledge_ratio_estimate": "约25%",
+      "recent_trading": "无公开披露的增减持记录（不排除高管通过关联账户在近15日波动中未操作的静默期）",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "专注于商用车发动机铸件主业，未发生大幅跨界并购，历次扩产（如襄阳新工厂）均按计划达产"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "中短期国六/国七柴油机仍为主流，但长期面临纯电及氢燃料在重卡领域的替代压力，公司新能源零部件转型较慢"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "原材料大宗化且国产化率高，加工设备虽进口但无断供风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前五大客户占比极高，若康明斯或东风系份额被竞品蚕食，将直接影响公司营收"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "若商用车碳积分或城区限行政策极速收紧，将压制柴油车保有量"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "核心铸造技艺依赖经验丰富的老技师，年轻技术骨干培养周期长"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌中继的震荡探底",
+      "price_trend_detail": "近15日从75元区间快速杀跌至58元低点后，近3日反弹至65.8元。属于短期超跌后的技术性修复，尚未扭转下行趋势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "无精准全天量比数据，但从6月18日单日成交额达10.12亿（为前期平均成交额的2-3倍）来看，呈现底部放大量换手特征，有资金博弈反弹",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "近两周收盘价分别为59.54与65.8，估算7周均价在68-70元区间，当前价格65.8元处于均线下方，中期趋势偏空，属于反抽均线压力动作",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未出现大规模减持套现信号，股权结构坚冰期。市场下跌更多受行业景气度预期及整体情绪拖累",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "近期走出连续性下挫趋势，虽在58元附近产生抄底承接盘，但价格仍在7周均线下方运行，空头格局未变。底部放量表明分歧较大，存在主力资金自救或布局可能，但右侧上升信号尚未出现"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "大规模设备更新政策落地，带动重卡及工程机械内销超预期",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "天然气/氢气发动机缸体新品获得主机厂定点并量产",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "康明斯体系深度绑定，商用车发动机核心部件铸件粘性极高",
+        "重资产高壁垒赛道，新进入者极难获得主机厂安全件定点资质"
+      ],
+      "top_risks": [
+        "前五大客户高度集中，存在单一客户车型切换导致的份额丢失风险",
+        "新能源重卡渗透加速带来柴油机赛道估值及需求双重压制"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "短期因设备更新和国六升级仍有业绩韧性，但市场对柴油机零部件赛道长期前景持谨慎态度。技术面处于弱势区域，主要交易价值为博弈政策驱动的反弹，而非趋势反转。关注下游重卡排产量及公司新能源铸件转型进度"
+    }
+  }
+}

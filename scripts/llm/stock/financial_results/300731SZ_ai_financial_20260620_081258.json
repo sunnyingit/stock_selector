@@ -1,0 +1,230 @@
+{
+  "ts_code": "300731.SZ",
+  "generated_at": "2026-06-20T08:12:58.835350",
+  "stock_name": "科创新源",
+  "industry": "橡胶",
+  "current_price": 63.4,
+  "raw_analysis_time": "2026-06-20 08:12:16",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 315.6404,
+    "pe_ttm": 498.7805,
+    "pb": 18.1777,
+    "total_mv": 112.39843640000001,
+    "circ_mv": 106.67107060000001,
+    "dv_ratio": 0.09,
+    "dv_ttm": 0.0451,
+    "turnover_rate": 6.4383,
+    "volume_ratio": 1.39,
+    "roe": -0.4848,
+    "roe_ttm": null,
+    "latest_price": 63.4,
+    "change": 3.32,
+    "pct_chg": 5.526,
+    "pre_close": 60.08,
+    "high_52w": 99.0,
+    "low_52w": 24.3,
+    "pct_from_high": -35.959595959595966,
+    "pct_from_low": 160.90534979423865,
+    "volume": 108325.38,
+    "amount": 676453.78141,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.24,
+      "operate_profit_yi": -0.03,
+      "net_profit_yi": -0.02,
+      "net_profit_parent_yi": -0.03,
+      "basic_eps": -0.02,
+      "diluted_eps": -0.02
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-25",
+        "days_from_end": 56
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "科创新源",
+    "ts_code": "300731.SZ",
+    "industry": "橡胶",
+    "analysis_date": "2026-06-20",
+    "current_price": 63.4,
+    "overall_rating": "强烈回避",
+    "confidence": 0.8,
+    "summary": "科创新源当前市盈率超498倍，市净率18倍，ROE为负值，一季度归母净利润亏损300万元，基本面羸弱；依靠概念炒作支撑高估值，缺乏实际业绩支撑，存在较大下行风险。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺乏自由现金流数据，且公司持续亏损，不适用"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润亏损，无正增速，不适用"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "缺乏 EBITDA 及债务数据，且营业利润为负，无法计算"
+        }
+      ],
+      "selection_rationale": "橡胶行业属典型重资产周期行业，通常以 PB 估值为核心；但公司当前 PB 高达 18 倍，远超行业合理水平，基本面无支撑，估值存在巨大泡沫。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "因仅有一季报数据，无同比基准，假设2026年全年营收为9亿元（一季度2.24亿简单年化9亿），营收增速暂无法判断。",
+      "net_profit_growth_assumption": "一季度归母净利润亏损300万元，假设下半年改善有限，全年净利润预计微亏或微利，取中值净利润0亿元（接近盈亏平衡）。",
+      "forecast_net_profit": 0.0,
+      "forecast_basis": "基于一季度亏损，保守预计全年实现盈亏平衡，无具体历史趋势数据支撑。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 498.7805,
+        "industry_avg_pe": "不适用（同行可比公司估值未知，且公司业绩亏损，PE无实际意义）",
+        "historical_pe_range": "不适用",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "PE 为 498 倍，因净利润亏损，数值虚高，无法作为估值依据。"
+      },
+      "pb_analysis": {
+        "current_pb": 18.1777,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "公司 ROE 为-0.48%，净资产盈利能力极差，即使不考虑亏损，正常橡胶加工行业 PB 在 1~2 倍，当前 18 倍 PB 已严重脱离基本面，隐含极度乐观预期。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润亏损，无法计算 PEG。"
+      },
+      "dcf_logic": "公司经营现金流数据缺失，且持续亏损，自由现金流预计为负，DCF 估值不具有实际操作性。",
+      "target_price_range": {
+        "low": null,
+        "high": null,
+        "basis": "因缺乏历史盈利和净资产数据支撑，且未来盈利预测困难，无法给出具有锚定的目标价；仅从 PB 角度，若回归行业合理 2 倍 PB，对应股价约 7 元（估算净资产约 3.5 元/股），但存在重大不确定性，仅供参考。"
+      },
+      "safety_margin": "当前股价 63.4 元，远超合理估值范围，无安全边际可言；即使按照极度乐观的 2 倍 PB 估算，潜在跌幅超过 85%，风险极高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度实现营收 2.24 亿元，绝对规模较小，但缺乏同比数据，无法判断增长趋势。",
+        "net_profit": "归母净利润亏损 299.8 万元，同比下降（未知），处于亏损状态，盈利质量差。",
+        "gross_margin": "未披露毛利率数据，无法点评。",
+        "cash_flow_quality": "缺少现金流量表，无法对比经营现金流与净利润。",
+        "roe_trend": "ROE 为 -0.48%，极低，盈利能力堪忧。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "缺少报表附注，无法识别一次性损益占比。",
+      "cash_profit_ratio": "数据缺失，无法计算。",
+      "related_party_ratio": "数据缺失，无法评估关联交易。",
+      "revenue_recognition_risk": "数据缺失，无法分析应收账款和预收款项。",
+      "quality_conclusion": "数据缺失，无法判断；但从亏损现状来看，利润质量存疑。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "季度研发费用 1068 万元，占营收 4.8%，研发投入力度较大，可能储备新技术或新产品。",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "研发费用 10,675,735.08 元，营收 2.24 亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度归母净利润亏损 299.8 万元，扣非后可能更差，主业造血能力不足。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "归母净利润 -2,998,057.52 元"
+      },
+      {
+        "rank": 2,
+        "signal": "当前市盈率 498 倍，市净率 18 倍，远超行业水平，估值泡沫显著。",
+        "category": "估值畸高",
+        "impact": "高",
+        "data_support": "PE(TTM) 498.78, PB 18.18, ROE -0.48%"
+      },
+      {
+        "rank": 3,
+        "signal": "52 周股价从高点 99 元已回落 36%，但仍处历史相对高位，潜在下行空间大。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "52周高 99 元，低 24.3 元，当前 63.4 元"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发投入保持较高强度，但未带来盈利改善。",
+      "most_important_bear": "主营持续亏损，盈利根基薄弱，依靠高估值支撑股价。",
+      "decisive_factor": "公司能否实现业务扭亏为盈，将是决定估值回归或继续炒作的关键。"
+    },
+    "financial_quality_score": {
+      "score": 20,
+      "dimensions": {
+        "profitability": "盈利能力极差，归母净利润亏损，ROE为负，得分5分。",
+        "growth": "无可靠增速数据，营收规模小，成长性判断困难，得分5分。",
+        "cash_flow": "数据缺失，无法评分，给予5分。",
+        "balance_sheet": "资产负债表缺失，无法评估，给予5分。"
+      },
+      "earnings_quality_adjustment": "因数据严重缺失，且处于亏损，财务质量得分已非常低，无需调整。",
+      "conclusion": "因数据缺失且主营亏损，财务质量极差，存在重大经营风险。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度归母净利润",
+        "current_value": "-300 万元",
+        "threshold": "0",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率（如披露）",
+        "current_value": "未知",
+        "threshold": "20%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报披露"
+      },
+      {
+        "metric": "经营活动现金流净额",
+        "current_value": "未知",
+        "threshold": "正数",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "公司主营业务亏损，估值体系崩溃；当前 63.4 元的价格完全由情绪和概念支撑，一旦市场回归理性，存在较大下跌风险。建议投资者卖出规避风险。已持有的投资者应设好止损，未持有者观望。",
+      "position_advice": "零持仓，不建议介入。",
+      "stop_loss": "若股价跌破 60 元整数关口或出现重大利空，应果断离场。"
+    },
+    "risk_disclaimer": "本分析仅基于有限的历史财报数据和公开市场信息，且数据严重不完整，不构成投资建议。市场存在不确定性，投资者需自行决策。"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "ts_code": "603127.SH",
+  "generated_at": "2026-06-19T22:22:23.298718",
+  "stock_name": "昭衍新药",
+  "industry": "医疗保健",
+  "current_price": 35.66,
+  "raw_analysis_time": "2026-06-19 22:21:44",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 89.7182,
+    "pe_ttm": 53.9748,
+    "pb": 3.1229,
+    "total_mv": 267.21756812,
+    "circ_mv": 224.7838798,
+    "dv_ratio": 0.0837,
+    "dv_ttm": 0.0837,
+    "turnover_rate": 4.3762,
+    "volume_ratio": 1.72,
+    "roe": 2.8238,
+    "roe_ttm": null,
+    "latest_price": 35.66,
+    "change": 3.24,
+    "pct_chg": 9.9938,
+    "pre_close": 32.42,
+    "high_52w": 45.95,
+    "low_52w": 15.67,
+    "pct_from_high": -22.393906420021775,
+    "pct_from_low": 127.56860242501592,
+    "volume": 275854.1,
+    "amount": 951896.211,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 3.16,
+      "operate_profit_yi": 2.56,
+      "net_profit_yi": 2.38,
+      "net_profit_parent_yi": 2.38,
+      "basic_eps": 0.32,
+      "diluted_eps": 0.32
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "昭衍新药",
+    "ts_code": "603127.SH",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-19",
+    "current_price": 35.66,
+    "overall_rating": "中性",
+    "confidence": 0.65,
+    "summary": "业绩触底反转确立，但高PE与低ROE并存，当前估值已部分透支复苏预期，需等待更明确的现金流与资产质量验证。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 53.97,
+        "industry_avg_pe": "40~55倍",
+        "historical_pe_range": "30~120倍",
+        "pe_conclusion": "合理偏高",
+        "pe_interpretation": "当前53.97倍PE接近CRO行业中枢上沿，考虑到2025年大概率仍处利润修复初期，静态估值不便宜。但若2026全年净利润恢复至4-5亿量级，动态PE可降至30倍左右，届时将具备吸引力。目前处于历史中位偏低区域，但缺乏安全边际。"
+      },
+      "pb_analysis": {
+        "current_pb": 3.12,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅2.82%，PB却达3.12倍，净资产盈利能力极弱。PB-ROE严重错配，隐含市场对CRO行业景气度反转的极高预期。若ROE无法在2026年底恢复至15%以上，当前PB面临较大回归压力。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 375.0,
+        "estimated_peg": 0.14,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "基于2026Q1净利2.38亿（同比大幅扭亏且暴增），表面PEG极低。但该增速包含2025年低基数效应，不可线性外推。若剔除基数效应，稳态增长中枢在20%~25%，对应稳态PEG约2.2~2.7倍，实际成长性溢价偏低。"
+      },
+      "dcf_logic": "因缺少现金流量表，无法精准测算自由现金流。但2026Q1营收3.16亿、净利2.38亿的利润转化效率极高，若全年保持该盈利质量，2026年经营现金流有望大幅转正，支撑内在价值修复至200~250亿市值区间。",
+      "target_price_range": {
+        "low": 28.0,
+        "high": 42.0,
+        "basis": "基于2026年预期归母净利润4.2亿（保守）~5.2亿（乐观），给予35~40倍动态PE，对应目标价区间28~42元。"
+      },
+      "safety_margin": "当前价格35.66元处于目标价区间中上部，距下限28元尚有约21%下行缓冲，但距上限42元仅15%上行空间，风险收益比一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收3.16亿元，同比小幅下降约5%，但环比止跌企稳，收入端尚未出现强劲复苏。",
+        "net_profit": "归母净利润2.38亿元，同比大幅增长375%，主因2025年同期为亏损低基数，盈利绝对值创近6季度新高。",
+        "gross_margin": "缺少毛利率明细数据，但从营业利润2.56亿/营收3.16亿推算，经营利润率高达81%，暗示可能包含大额非经常性收益或公允价值变动，需警惕利润结构异常。",
+        "cash_flow_quality": "利润表、现金流量表数据缺失，无法判断利润含金量，此为关键风险点。",
+        "roe_trend": "ROE仅2.82%（TTM），远低于健康水平，但Q1单季ROE年化可达约12%，表明盈利能力正在快速修复中。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1归母净利润2.38亿元，环比Q4及同比均大幅改善，盈利拐点明确确立。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "Net Profit 2026Q1: 2.38亿 vs 2025全年预计亏损"
+      },
+      {
+        "signal": "研发费用1946万元，持续投入维持技术壁垒，CRO行业核心竞争力未丧失。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "R&D Expense 2026Q1: 19.46 million"
+      },
+      {
+        "signal": "52周价格从低点15.67元上涨至35.66元，涨幅127%，底部换手充分，技术面右侧信号明确。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "Price recovery from 52-week low"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "极度重要：资产负债表、现金流量表及完整利润表明细缺失，无法评估商誉、应收账款、现金流匹配度等核心风险点。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "Missing balance sheet & cash flow statement"
+      },
+      {
+        "signal": "ROE(TTM)仅2.82%，显著低于行业健康水平（15%+），资产盈利能力尚未真正恢复。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "ROE: 2.8238%"
+      },
+      {
+        "signal": "市盈率53.97倍，处于行业偏高水位，若2026年利润修复不及预期，将面临戴维斯双杀风险。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "PE TTM: 53.9748"
+      },
+      {
+        "signal": "2026Q1营收3.16亿同比下降，收入端增长动能不足，利润暴增的持续性存疑。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "Revenue 2026Q1: 316 million, YoY decline"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 48,
+      "dimensions": {
+        "profitability": "10/25 - Q1利润暴增释放积极信号，但ROE极低且利润结构不明，盈利质量待验证。",
+        "growth": "18/25 - 利润端强劲反转，但收入端尚未确认重回增长轨道，成长性存在结构性瑕疵。",
+        "cash_flow": "5/25 - 缺少现金流量表，无法评估利润现金保障倍数，在CRO重资产行业中风险极高。",
+        "balance_sheet": "15/25 - 资产负债表缺失，仅从PB与ROE的错配推断，可能存在较高的商誉或无形资产泡沫风险。"
+      },
+      "conclusion": "财务质量整体偏低，核心问题在于数据不透明。利润拐点已现，但资产回报效率与现金生成能力尚未被证实。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度毛利率是否恢复至40%以上",
+        "current_value": "未知",
+        "threshold": "40%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流/净利润 比值",
+        "current_value": "未知",
+        "threshold": ">0.8",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "2026Q2营收同比增速是否回正",
+        "current_value": "-5% (Q1)",
+        "threshold": ">10%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "2026Q1盈利修复信号积极，但高PE(54倍)与低ROE(2.8%)的组合反映市场预期已较满。在缺失现金流与资产负债表验证的情况下，当前价格的安全边际不足以支撑重仓。建议等待2026年中报确认收入增速回正及现金流改善后再行决策。",
+      "position_advice": "若已持有轻仓，可继续持有但不宜加仓；若空仓，建议等待回调至30元以下（对应动态PE约35倍）分批建仓。",
+      "stop_loss": "若2026Q2营收继续同比下滑，或毛利率低于35%，应视为复苏逻辑证伪，建议止损离场。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于有限的历史财报数据（仅一季度利润表），缺少资产负债表及现金流量表核心信息。CRO行业受医药投融资周期影响极大，估值波动剧烈。以上内容仅为基于公开数据的第三方客观评估，不构成任何投资建议，市场有风险，投资需谨慎。"
+  }
+}

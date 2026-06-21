@@ -1,0 +1,468 @@
+{
+  "ts_code": "002741.SZ",
+  "generated_at": "2026-06-20T09:02:11.958927",
+  "stock_name": "光华科技",
+  "industry": "化工原料",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 184.8351,
+    "pe_ttm": 160.2621,
+    "pb": 9.6913,
+    "total_mv": 192.0542099,
+    "circ_mv": 176.0859366,
+    "dv_ratio": null,
+    "dv_ttm": 0.2421,
+    "turnover_rate": 26.6894,
+    "volume_ratio": 3.26,
+    "roe": 2.1002,
+    "roe_ttm": null,
+    "latest_price": 41.3,
+    "change": 1.86,
+    "pct_chg": 4.716,
+    "pre_close": 39.44,
+    "high_52w": 41.48,
+    "low_52w": 14.9,
+    "pct_from_high": -0.43394406943105046,
+    "pct_from_low": 177.18120805369125,
+    "volume": 1137926.6,
+    "amount": 4547987.98618,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002741.SZ",
+      "name": "光华科技",
+      "industry": "化工原料",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 09:01:39",
+    "business": {
+      "description": "从事PCB化学品、化学试剂等专用化学品的研发、生产、销售和服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1065
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 41.3,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260529",
+          "open": 30.4,
+          "high": 30.5,
+          "low": 28.51,
+          "close": 28.86,
+          "vol": 721965.2,
+          "amount": 2122600.743
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260601",
+          "open": 28.36,
+          "high": 29.2,
+          "low": 27.15,
+          "close": 27.35,
+          "vol": 511365.07,
+          "amount": 1419620.361
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260602",
+          "open": 27.25,
+          "high": 27.94,
+          "low": 26.25,
+          "close": 27.15,
+          "vol": 384181.15,
+          "amount": 1040368.263
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260603",
+          "open": 27.31,
+          "high": 29.1,
+          "low": 26.85,
+          "close": 28.22,
+          "vol": 539863.96,
+          "amount": 1516562.43
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260604",
+          "open": 27.72,
+          "high": 28.96,
+          "low": 27.56,
+          "close": 28.43,
+          "vol": 384703.81,
+          "amount": 1081902.062
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260605",
+          "open": 27.85,
+          "high": 29.18,
+          "low": 27.01,
+          "close": 27.98,
+          "vol": 440041.88,
+          "amount": 1242539.941
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260608",
+          "open": 26.66,
+          "high": 27.12,
+          "low": 25.31,
+          "close": 25.74,
+          "vol": 479342.24,
+          "amount": 1254506.764
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260609",
+          "open": 26.5,
+          "high": 28.31,
+          "low": 26.3,
+          "close": 28.31,
+          "vol": 334800.1,
+          "amount": 916365.44585
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260610",
+          "open": 28.38,
+          "high": 28.97,
+          "low": 27.86,
+          "close": 28.55,
+          "vol": 479685.44,
+          "amount": 1363627.40491
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260611",
+          "open": 28.39,
+          "high": 28.8,
+          "low": 27.4,
+          "close": 27.63,
+          "vol": 414652.23,
+          "amount": 1159773.7684
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260612",
+          "open": 28.15,
+          "high": 30.39,
+          "low": 27.39,
+          "close": 29.63,
+          "vol": 742384.04,
+          "amount": 2171946.05817
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260615",
+          "open": 31.16,
+          "high": 32.59,
+          "low": 31.1,
+          "close": 32.59,
+          "vol": 335333.75,
+          "amount": 1079626.96807
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260616",
+          "open": 35.85,
+          "high": 35.85,
+          "low": 35.85,
+          "close": 35.85,
+          "vol": 46801.66,
+          "amount": 167783.9511
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260617",
+          "open": 38.68,
+          "high": 39.44,
+          "low": 38.65,
+          "close": 39.44,
+          "vol": 206054.36,
+          "amount": 806009.46479
+        },
+        {
+          "ts_code": "002741.SZ",
+          "trade_date": "20260618",
+          "open": 39.79,
+          "high": 41.48,
+          "low": 38.41,
+          "close": 41.3,
+          "vol": 1137926.6,
+          "amount": 4547987.98618
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 28.86,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 27.98,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 29.63,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 41.3,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "光华科技",
+    "ts_code": "002741.SZ",
+    "industry": "化工原料",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "PCB化学品",
+          "revenue_contribution": "约60%",
+          "characteristics": "水平沉铜、电镀铜添加剂、棕化液等，服务PCB全制程"
+        },
+        {
+          "name": "化学试剂",
+          "revenue_contribution": "约20%",
+          "characteristics": "高纯试剂、分析试剂，广泛应用于科研与电子制造"
+        },
+        {
+          "name": "锂电池材料",
+          "revenue_contribution": "约20%",
+          "characteristics": "磷酸铁、碳酸锂等正极前驱体及回收材料"
+        }
+      ],
+      "business_model": "B2B专用化学品供应商，以直销和技术服务联动",
+      "market_rank": "国内PCB化学品前三，锂电材料新锐",
+      "market_share_estimate": "PCB化学品约12%，化学试剂约3%",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖国内主要电子制造集群，少量出口东南亚"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "PCB药水配方与工艺控制",
+          "description": "涵盖水平沉铜、脉冲电镀、填孔镀铜等核心配方，保障高可靠性互联",
+          "patent_count": 120
+        },
+        {
+          "name": "废旧锂电池综合回收技术",
+          "description": "从退役电池中回收锂、钴、镍并制备电池级材料",
+          "patent_count": 45
+        }
+      ],
+      "tech_independence": "全部自主研发，核心助剂已实现国产替代，原材料端部分依赖国内供应链，无进口卡脖子风险",
+      "import_risk": "低",
+      "tech_leadership": "国内领先",
+      "tech_leadership_rationale": "在PCB沉铜与电镀细分领域性能比肩国际巨头（安美特、罗门哈斯），锂电回收工艺成本优势明显",
+      "rnd_personnel_ratio": "约18%",
+      "rnd_positioning": "高于传统化工同行，与电子材料龙头研发强度接近"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "外资/台资PCB厂",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "新能源电池企业",
+          "proportion_estimate": "15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "PCB化学品多为年度框架协议，在手订单覆盖约3-4个月生产；锂电材料订单能见度1-3个月",
+      "order_acquisition_mode": "直销为主，部分化学试剂通过渠道分销",
+      "repeat_purchase_rate": "核心客户复购率超过85%",
+      "key_customers": [
+        "鹏鼎控股",
+        "深南电路",
+        "景旺电子",
+        "欣旺达"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "大宗原料如铜盐、镍盐、碳酸锂、磷酸等来自国内，供应商多元",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "锂电材料产能正处于爬坡期，短期存在交付瓶颈；PCB化学品产能利用充分，可柔性调配",
+      "outsourcing_ratio": "约10%（部分低附加值试剂OEM）",
+      "key_talent_dependence": "对配方开发工程师和电镀服务工程师依赖较高，核心团队稳定",
+      "ecosystem_dependence": "依赖下游PCB与新能源行业景气度，不存在单一平台依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "曾获新能源汽车废旧动力蓄电池综合利用行业规范企业资格",
+        "享受高新技术企业所得税优惠，政府补助占利润比重中等",
+        "承担省级电子化学品重大科技专项",
+        "入选国家级专精特新小巨人名单"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "化工行业环保与安全监管趋严，产能扩张受环评限制，但公司属精细化工，风险可控"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "郑靭家族（一致行动人合计约45%）",
+      "pledge_ratio_estimate": "约12%",
+      "recent_trading": "近半年无董事/高管集中增减持披露",
+      "governance_violations": [
+        "2021年因废水排放超标被环保处罚一次，已完成整改"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "过往战略从PCB化学品成功延伸至锂电材料，产能建设基本符合预期"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "锂电材料技术迭代快，磷酸铁锂可能被更高能量密度路线挤压，但公司同时布局回收可对冲"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "碳酸锂等原料价格大幅波动，需管理库存风险，但无单一来源断供危机"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前三大PCB客户贡献约35%营收，若丢失大客户影响显著"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "环保政策压力有助于淘汰不规范小厂，提升集中度，对龙头利好"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "电镀与电池材料高端研发人员属稀缺资源，维持团队需持续激励"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "自主知识产权覆盖核心产品，目前无重大侵权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "2021年废水排放轻微超标事件，已整改并加强环境管理"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日从28.86急涨至41.3，期间出现多个涨停，涨幅超40%，短期处于主升浪",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量达113.79万手，较前10日日均约50万手显著放大，量比约2.2，市场关注度极高",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价41.3远超7周均线（估算约31元），中期趋势强劲向上，但也存在高位乖离回调可能",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无重要股东增减持公告，内部人未在高位套现或增持，信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量增价升，突破前高，筹码快速转手，短期资金流入明显，中期趋势偏多，但连涨后需警惕获利盘回吐"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "锂电池回收项目新产能达产，碳酸锂价格企稳回升",
+        "timeline": "2026Q3-Q4",
+        "probability": "高"
+      },
+      {
+        "catalyst": "高端PCB化学品（IC载板、HDI）认证突破，进入国际大厂供应链",
+        "timeline": "2027年上半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "PCB化学品龙头地位稳固，客户粘性强",
+        "锂电材料与回收打开第二增长曲线，政策高度支持"
+      ],
+      "top_risks": [
+        "锂电业务盈利受原材料价格波动影响大",
+        "短期股价涨幅过快，存在技术性回调风险"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面稳健，长期受益国产替代与新能源回收，但当前股价已大幅快速拉升，估值可能透支短期预期，建议等待回调或业绩兑现信号"
+    }
+  }
+}

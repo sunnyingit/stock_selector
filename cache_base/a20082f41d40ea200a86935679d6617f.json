@@ -1,0 +1,287 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "002050.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260528",
+        "open": 50.7,
+        "high": 50.8,
+        "low": 47.28,
+        "close": 48.61,
+        "vol": 2168338.75,
+        "amount": 10518986.921
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260529",
+        "open": 48.47,
+        "high": 49.29,
+        "low": 45.73,
+        "close": 46.34,
+        "vol": 1636325.65,
+        "amount": 7716653.561
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260601",
+        "open": 46.34,
+        "high": 47.0,
+        "low": 44.54,
+        "close": 44.57,
+        "vol": 1411432.37,
+        "amount": 6433059.087
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260602",
+        "open": 45.22,
+        "high": 45.88,
+        "low": 44.5,
+        "close": 45.17,
+        "vol": 1138316.81,
+        "amount": 5147205.754
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260603",
+        "open": 44.54,
+        "high": 46.5,
+        "low": 44.24,
+        "close": 45.08,
+        "vol": 1202121.97,
+        "amount": 5491193.589
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260604",
+        "open": 44.6,
+        "high": 48.0,
+        "low": 44.48,
+        "close": 47.01,
+        "vol": 1670492.65,
+        "amount": 7837805.836
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260605",
+        "open": 46.61,
+        "high": 49.36,
+        "low": 45.17,
+        "close": 47.51,
+        "vol": 2016417.61,
+        "amount": 9503739.218
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260608",
+        "open": 45.5,
+        "high": 48.63,
+        "low": 45.5,
+        "close": 47.38,
+        "vol": 1599773.94,
+        "amount": 7617251.45
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260609",
+        "open": 47.37,
+        "high": 47.85,
+        "low": 45.7,
+        "close": 47.49,
+        "vol": 1351384.25,
+        "amount": 6277778.65883
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260610",
+        "open": 46.98,
+        "high": 47.31,
+        "low": 45.18,
+        "close": 45.36,
+        "vol": 1113482.91,
+        "amount": 5117904.88342
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260611",
+        "open": 44.5,
+        "high": 46.17,
+        "low": 43.5,
+        "close": 45.69,
+        "vol": 1047378.14,
+        "amount": 4725497.66673
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260612",
+        "open": 46.15,
+        "high": 47.3,
+        "low": 44.81,
+        "close": 44.81,
+        "vol": 1237364.33,
+        "amount": 5721472.44725
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260615",
+        "open": 45.31,
+        "high": 45.81,
+        "low": 44.73,
+        "close": 45.75,
+        "vol": 772222.84,
+        "amount": 3511047.25281
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260616",
+        "open": 45.76,
+        "high": 45.94,
+        "low": 44.9,
+        "close": 45.12,
+        "vol": 960810.96,
+        "amount": 4350049.7804
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260617",
+        "open": 44.7,
+        "high": 45.15,
+        "low": 44.11,
+        "close": 44.6,
+        "vol": 930614.57,
+        "amount": 4142558.0796
+      },
+      {
+        "ts_code": "002050.SZ",
+        "trade_date": "20260618",
+        "open": 44.3,
+        "high": 46.23,
+        "low": 44.18,
+        "close": 45.74,
+        "vol": 1248589.34,
+        "amount": 5678369.60955
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 45.74
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 46.34,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 47.51,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 44.81,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 45.74,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260331",
+        "holder_name": "张亚波",
+        "in_de": "DE",
+        "change_vol": 9756000.0,
+        "change_ratio": 0.2648
+      },
+      {
+        "ann_date": "20260331",
+        "holder_name": "王大勇",
+        "in_de": "DE",
+        "change_vol": 88100.0,
+        "change_ratio": 0.0024
+      },
+      {
+        "ann_date": "20260331",
+        "holder_name": "倪晓明",
+        "in_de": "DE",
+        "change_vol": 81200.0,
+        "change_ratio": 0.0022
+      },
+      {
+        "ann_date": "20260331",
+        "holder_name": "胡凯程",
+        "in_de": "DE",
+        "change_vol": 83100.0,
+        "change_ratio": 0.0023
+      },
+      {
+        "ann_date": "20260331",
+        "holder_name": "俞蓥奎",
+        "in_de": "DE",
+        "change_vol": 90927.0,
+        "change_ratio": 0.0025
+      },
+      {
+        "ann_date": "20260331",
+        "holder_name": "张亚波",
+        "in_de": "DE",
+        "change_vol": 9756000.0,
+        "change_ratio": 0.2648
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "浙江三花智能控制股份有限公司",
+      "main_business": "制冷空调电器零部件和汽车零部件业务。",
+      "business_scope": "家用电器研发；制冷、空调设备制造；家用电器制造；普通阀门和旋塞制造（不含特种设备制造）；通用零部件制造；特种设备制造；泵及真空设备制造；电机制造；风机、风扇制造；检验检测服务；货物进出口；技术进出口；发电业务、输电业务、供（配）电业务。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+      "introduction": "浙江三花智能控制股份有限公司是一家主要从事制冷空调电器零部件业务和汽车零部件业务的中国公司。制冷空调电器零部件业务从事建筑暖通（HVAC）、电器设备专业化经营，主要产品包括四通换向阀、电子膨胀阀、电磁阀、微信道换热器、Omega泵等。汽车零部件业务专注于汽车热管理领域的深入研究，主要产品包括热力膨胀阀、电子膨胀阀、电子水泵、新能源车热管理集成组件等。该公司主要在中国国内和海外市场开展业务。",
+      "employees": 19090
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-19 22:04:14"
+  }
+}

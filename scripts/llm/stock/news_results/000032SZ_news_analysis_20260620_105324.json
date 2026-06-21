@@ -1,0 +1,335 @@
+{
+  "ts_code": "000032.SZ",
+  "stock_name": "深桑达A",
+  "generated_at": "2026-06-20T10:53:24.956272",
+  "raw_news_count": 25,
+  "ai_analysis": {
+    "stock_name": "深桑达A",
+    "ts_code": "000032.SZ",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "10:52:00",
+    "total_news_count": 25,
+    "analyzed_news_count": 20,
+    "valid_news_count": 13,
+    "expired_news_count": 1,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "基于T1~T3时效内有效新闻的综合判断。T1新闻（48小时内）多为市场大涨背景下的涨停复盘及资金流向分析，但无新增实质性利好，且已有连续涨停后的技术回调风险信号；T2新闻（3~7天）中公司已发布异常波动公告澄清无未披露事项，此为偏空信号；T3新闻为早期涨停触发，已充分消化。整体多空力量对比偏向空方，因上涨缺乏基本面支撑且风险提示明确。",
+    "confidence": 0.75,
+    "bullish_count": 2,
+    "bearish_count": 3,
+    "neutral_count": 8,
+    "sentiment_score": {
+      "bullish_weighted_score": 2.6,
+      "bearish_weighted_score": 3.8,
+      "net_score": -1.2,
+      "bull_bear_ratio": "0.68:1",
+      "score_note": "利好新闻（T1等级★☆☆☆☆，T2未计入）多为主力资金流入的滞后描述，经时效衰减后信号微弱；利空主要来自公司T2时效内的异常波动澄清公告（★★☆☆☆），已降级处理；多数报道为中性市场复盘，对股价直接驱动有限。"
+    },
+    "price_impact_forecast": {
+      "direction": "下跌",
+      "signal_strength": "偏空",
+      "signal_description": "偏空信号。近48小时内无新增实质性利好驱动，而3~7天前公司明确澄清无应披露未披露事项，已削弱前期连板逻辑。股价已积累较大涨幅，技术性回调压力明显，整体动能偏空。",
+      "upside_condition": "若后续出现超预期订单公告或重大政策利好，且大盘维持强势，可能扭转偏空格局。",
+      "downside_condition": "若无新增利好，市场情绪回落或获利盘涌出，回调压力将即刻显现。",
+      "time_window": "T+1~T+3短线",
+      "limit_up_signal": "弱，触发条件苛刻：需有重大突发利好，且大盘极度强势配合，概率较低。",
+      "limit_down_signal": "中等，触发条件：市场情绪逆转或公司发布澄清公告进一步提示风险，可能导致获利盘集中兑现。",
+      "key_uncertainty_factors": [
+        "大盘整体情绪与资金面动向",
+        "公司是否会发布新的重大经营信息",
+        "前期连板获利盘的兑现压力",
+        "监管层对异常交易的问询风险"
+      ]
+    },
+    "summary": "偏空（中等信号）：近48小时无新增实质利好，公司T2时效内已澄清无未披露事项，前期连板驱动逻辑减弱，短线面临回调压力，需警惕获利盘兑现与大盘波动。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "深桑达Ａ6月16日上涨10%，主力宝解析未来趋势",
+        "source": "九方智投",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 00:01:25",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间距今约3天，处于48小时临界点附近，视为T1末尾，权重1.0。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。该报道为事后复盘分析，无新增信息含量，对股价影响中性。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "第三方投顾的事后趋势解析，属于信息加工而非信息创造。在股价已连板后，此类分析不具备领先性，市场已通过价格完全反映。"
+      },
+      {
+        "rank": 2,
+        "title": "6月16日沪深两市涨停分析：深桑达A、盛龙股份4连板",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-16 16:36:02",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间距今约4天，处于T1末端，权重1.0。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻3、4内容类似，为6月16日涨停的重复报道，不叠加冲击力。",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。市场复盘数据，仅为历史行情描述。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "盘后涨停分析报道，描述已发生的4连板现象，无增量信息。投资者无法据此获得交易优势。"
+      },
+      {
+        "rank": 3,
+        "title": "深桑达A连收4个涨停板",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-16 10:11:39",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间距今约4天，权重1.0。",
+        "already_priced_in": "已反映",
+        "is_duplicate": true,
+        "duplicate_note": "为已有消息的重复报道，首次出现在6月16日盘中。",
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。现象描述，非驱动因素。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "仅陈述连板事实，是股价上涨的结果，不是原因。在市场高度关注时，此类新闻无额外冲击力。"
+      },
+      {
+        "rank": 4,
+        "title": "深桑达Ａ（000032）6月15日主力资金净买入3.09亿元",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-16 01:15:16",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间距今约4天，权重1.0。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但为历史数据，信号微弱。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "主力资金净买入是推动当日涨停的直接力量，但该数据为6月15日情况，已在后续连板中体现。当前看属于滞后确认，对预测未来走势帮助有限。"
+      },
+      {
+        "rank": 5,
+        "title": "[异常波动]深桑达Ａ(000032):股票交易异常波动公告",
+        "source": "中财网",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published_at": "2026-06-14 08:50:43",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间距今约6天，位于T2区间（3-7天），权重0.7，冲击力下调1档。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "与新闻16、17、18、19为同一公告的不同来源报道。",
+        "event_type": "监管",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★★☆",
+        "impact_stars_adjusted": "★★★☆☆",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号。公司明确澄清无应披露未披露事项，动摇连板核心逻辑，已降级为中等冲击。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司官方公告具有最高可信度。在股价连续涨停后发布异常波动公告并澄清无重大事项，是强烈的风险提示信号，表明上涨缺乏基本面支撑。因时效衰减为T2，冲击力降级，但对中期走势构成压力。"
+      },
+      {
+        "rank": 6,
+        "title": "深桑达A：目前生产经营活动正常",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-14 10:28:35",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间距今约6天，权重0.7。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "为异常波动公告核心内容的媒体转述，与官方公告本质相同。",
+        "event_type": "监管",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★☆☆",
+        "impact_stars_adjusted": "★★☆☆☆",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号。经营正常表述侧面印证无突发利好，利空连板投机情绪。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "作为异常波动公告的补充，进一步确认公司基本面未发生重大变化。对基于消息面炒作的连板股而言，此类确认是负面信号。T2时效下已被市场部分消化。"
+      },
+      {
+        "rank": 7,
+        "title": "异动快报：深桑达Ａ（000032）6月12日13点24分触及涨停板",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-12 05:25:26",
+        "fetched_at": "2026-06-20 10:52",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "发布时间距今超过7天，权重0.4，冲击力下调2档。此为早期涨停触发新闻，市场已有充分时间消化。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★☆☆☆",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。该事件发生已超过充分消化期（5个交易日以上），市场已有足够时间反应，不应作为新增冲击源分析。",
+        "impact_time_window": "参考价值有限（T3）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻记录了本轮连板行情的启动点。但距今已超过8个交易日，且股价已完整经历连板与高位震荡，信息价值完全耗尽，仅作背景参考。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "[T1] 6月15日主力资金净买入3.09亿元，为连板提供短期流动性支撑（信号微弱，已滞后）"
+      ],
+      "negative_factors": [
+        "[T2] 公司于6月14日发布股票交易异常波动公告，明确无应披露未披露重大信息，削弱短期投机逻辑",
+        "[T2] 公司声明生产经营活动正常，侧面印证无突发性重大利好，为偏空信号"
+      ],
+      "neutral_factors": [
+        "[T1] 多个财经媒体对6月16日涨停行情的复盘报道，属于历史数据描述",
+        "[T3] 6月12日首次涨停快报，已被市场充分消化",
+        "[T2] 6月15日三连板相关报道，市场情绪描述"
+      ],
+      "expired_factors": [
+        "[T3] 6月12日深桑达A首次触及涨停板，已过期，仅供本轮行情起点参考"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "无新增T1重大催化事件。"
+        ],
+        "signal": "偏空信号。核心驱动为前期获利盘兑现压力及技术性回调需求。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "T2时效内的公司异常波动澄清公告对股价形成压制",
+          "市场对公司基本面重估"
+        ],
+        "signal": "偏空信号。若无新增利好，股价大概率向基本面回归，消化前期涨幅。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "公司经营稳健，无重大风险事件，亦无爆发性增长点"
+        ],
+        "signal": "中性偏空。股价走势将回归公司长期价值中枢，连板带来的泡沫成分可能被时间消化。"
+      }
+    },
+    "risk_assessment": {
+      "level": "高",
+      "main_risks": [
+        {
+          "risk": "连板后的技术性回调风险",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，可能引发短线急跌，若叠加市场情绪转弱，跌势或加剧。",
+          "trigger_condition": "市场整体情绪降温或板块轮动，获利盘集中兑现。"
+        },
+        {
+          "risk": "基本面与股价背离风险",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，股价向价值中枢回归的潜在压力较大。",
+          "trigger_condition": "公司后续公告或财报显示经营无显著改善，或行业景气度未提升。"
+        },
+        {
+          "risk": "监管加强风险",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空信号，可能因异常交易被重点监控，进一步打压投机情绪。",
+          "trigger_condition": "连续涨停引发监管层关注并发函问询或采取监管措施。"
+        }
+      ],
+      "tail_risk": "极端情景：若大盘出现系统性风险且公司基本面恶化，股价可能快速腰斩回吐全部涨幅，但需大盘暴跌与公司利空叠加的前提。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前时效内（48小时~7天）无足够新增利好信息支撑股价继续上行，而T2时效内的公司澄清公告已构成明确利空。前期涨幅巨大，短线回调风险显著，不建议追高。建议观望并等待更明确的方向性信号。",
+      "entry_strategy": "暂无介入策略。需等待股价充分回调并企稳，或出现实质性重大利好（如超预期订单、业绩预增公告）后再行评估。若已持仓，应设定回撤止盈线。",
+      "position_size": "不建议新建仓位。已持仓者应考虑减仓，控制风险敞口。",
+      "key_watch_points": [
+        "公司是否发布新的重大经营合同或业绩预增公告",
+        "深交所是否对该股异常交易采取监管措施",
+        "后续交易日成交量及资金流向变化，判断主力是否离场",
+        "大盘及所属板块的整体表现"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 10:52:35",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 17 Ju"
+    }
+  }
+}

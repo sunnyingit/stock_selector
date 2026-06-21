@@ -1,0 +1,133 @@
+{
+  "ts_code": "600397.SH",
+  "generated_at": "2026-06-20T00:47:07.773780",
+  "stock_name": "江钨装备",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "600397.SH",
+    "stock_name": "江钨装备",
+    "industry": "专用机械",
+    "sub_sector": "采掘机械/矿山装备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "采掘机械装备制造，聚焦硬质合金及矿山凿岩工具",
+      "us_search_scope": "美股矿山机械与工业零部件细分领域，如卡特彼勒、小松、安百拓及硬质合金刀具巨头",
+      "mapping_gap": "美股无完全对标的纯钨矿开采装备商，以矿山机械巨头及硬质合金刀具龙头作为替代映射",
+      "excluded_stocks": [
+        "TSLA（特斯拉）",
+        "NVDA（英伟达）",
+        "VRT（维谛技术，虽为工业电源，但与钨矿采掘无直接产业关联）"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "CAT",
+        "us_name": "卡特彼勒",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "卡特彼勒是全球最大的矿山机械制造商，其矿山设备业务景气度直接反映全球采矿行业资本开支。江钨装备作为国内矿山硬质合金凿岩工具供应商，其终端客户资本开支意愿与CAT业绩高度同向。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "KMTUY",
+        "us_name": "小松集团 (ADR)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "小松是全球第二大矿山机械巨头，尤其在亚洲及新兴市场影响力巨大。其矿山机械出货量及订单指引，是判断江钨装备下游矿山开工率及耗材需求的核心先行指标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SAND.ST (OTC: SDTHY)",
+        "us_name": "山特维克",
+        "mapping_type": "行业龙头/产品对标",
+        "mapping_strength": 7,
+        "relationship_detail": "山特维克是全球硬质合金及矿山凿岩钻具的绝对龙头，不仅与江钨装备产品线高度重合（如顶锤式钻具、牙轮钻头），且其矿山与岩石技术部门的盈利指引直接映射全球硬质合金工具的需求景气度。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "CAT",
+        "us_name": "卡特彼勒",
+        "recent_3d_change_pct": 1.45,
+        "recent_3d_volatility": "温和上行，交投平稳",
+        "underlying_driver": "全球大宗商品价格维持高位，矿山设备替换周期启动，叠加基建刺激预期。",
+        "transmission_path": "CAT业绩预期向好 -> 全球矿山客户资本开支增加 -> 采掘活动频繁导致硬质合金工具消耗上升 -> 江钨装备订单量与议价能力提升。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "CAT是矿业景气度的标志性风向标，其强势表现支撑江钨装备所处赛道的整体估值中枢，但因江钨装备为上游耗材，反应相对滞后且弹性更大。"
+      },
+      {
+        "us_code": "KMTUY",
+        "us_name": "小松集团",
+        "recent_3d_change_pct": 2.1,
+        "recent_3d_volatility": "震荡上行，成交量温和放大",
+        "underlying_driver": "亚洲矿业需求强劲，印尼、澳大利亚矿山设备订单持续增长，日元贬值利好出口。",
+        "transmission_path": "小松在亚太区的矿山机械出货量增加 -> 国内矿企及海外出海矿山项目开工率提升 -> 对江钨装备的高品质凿岩工具（如球形齿、刀片）采购需求直接增加。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "小松在亚太区域的矿山深度绑定，更能直接体现江钨装备核心客户群体的需求冷暖，影响更为直接。"
+      },
+      {
+        "us_code": "SDTHY",
+        "us_name": "山特维克",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "窄幅震荡，重心微幅上移",
+        "underlying_driver": "硬质合金原材料（钨、钴）成本趋于稳定，深部开采及自动化钻探趋势推升高端钻具需求。",
+        "transmission_path": "山特维克钻具出货量与市场占有率变化 -> 反映全球硬质合金凿岩工具的竞争格局与技术迭代方向 -> 若山特维克高端产品提价，将为江钨装备的中高端产品腾出国产替代的涨价空间。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "技术标杆的稳健表现为细分赛道提供估值背书，但由于江钨装备在高端领域与山特维克仍是追赶关系，传导更多体现在行业天花板提升而非直接订单流入。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 8,
+      "confidence": "高",
+      "key_driver_us": "小松集团 (KMTUY) - 亚洲矿业开工率的直接体现",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收6455.99万元，净利润133.31万元，基本面体量较小，业绩弹性大但抗风险能力弱。自身缺乏能够完全对冲外部情绪的强劲内生增长点。",
+      "offsetting_factor": "存在一定对冲因素：一是国内钨矿资源自给率高，成本端受国际波动影响小；二是作为国内特定细分龙头，受益于供应链安全与设备国产化政策，内资主导特性强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "CAT",
+        "event": "2026年北美矿业展览会（或类似大型展会）及月度设备订单数据发布",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若订单超预期，将在情绪面大幅提振A股矿业装备板块，江钨装备有望次日高开或获资金快速流入。",
+        "action_signal": "提前布局窗口，关注展会前后CAT股价能否有效突破前高。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球工业金属（铁矿石、铜）价格若因全球衰退预期而暴跌，将导致矿山大面积亏损减产，直接砍掉耗材采购订单。",
+        "trigger_level": "铁矿石期货连续合约价格跌破95美元/吨",
+        "suggested_action": "若跌破该价位且CAT单日跌幅超3%，应无条件减仓或清仓江钨装备。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "若国际地缘冲突加剧，导致硬质合金出口受限或海外矿山项目停摆，将影响其海外营收预期。",
+        "trigger_level": "新增针对中国工程机械或矿用硬质合金的特别关税。",
+        "suggested_action": "密切留意贸易政策新闻，一旦落地传闻四起，应立刻转为观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "弱跟风",
+      "overall_rating": "进攻",
+      "rating_basis": "1. 核心映射标的卡特彼勒、小松、山特维克集体温和走强，发出了全球矿业景气度扩张的信号；2. 江钨装备自身虽业绩基数小，但与海外矿业资本开支周期的强正相关关系使其具备较大业绩弹性；3. 当前美股映射映射出清晰的上行逻辑，且尚未出现宏观转折风险。",
+      "entry_signal": "美股小松或山特维克股价创近一周新高，且江钨装备同步出现放量阳线时介入。",
+      "exit_signal": "若CAT或KMTUY出现放量破位下跌（如跌穿30日均线），或铁矿石等大宗商品价格突发跳水，立即离场。",
+      "key_watch_level": "美股小松ADR (KMTUY) 股价维持在 32 美元上方，对应A股观察位为江钨装备能否站稳近期震荡平台。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "在美股产业链映射逻辑通畅，且全球矿业资本开支预期上修的背景下，江钨装备作为上游弹性耗材标的，具备较高的进攻赔率。",
+      "position_advice": "可建立底仓并适度提高配置至组合的5%-8%，以博弈周期景气度传导。",
+      "stop_loss_signal": "若美股映射标的（以CAT为首）出现连续两日累计跌幅超4%的回调走势，应视为行业逻辑破坏，需止损。",
+      "take_profit_signal": "短期快速拉涨15%-20%以上，或美股小松、山特维克在同一天出现高位放量长上影线时，止盈锁定利润。"
+    }
+  }
+}

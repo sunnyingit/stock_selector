@@ -1,0 +1,458 @@
+{
+  "ts_code": "301150.SZ",
+  "generated_at": "2026-06-20T03:33:14.663292",
+  "stock_name": "中一科技",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 317.245,
+    "pe_ttm": 148.6745,
+    "pb": 5.6487,
+    "total_mv": 207.23371522,
+    "circ_mv": 194.3961922,
+    "dv_ratio": null,
+    "dv_ttm": 0.3063,
+    "turnover_rate": 12.3287,
+    "volume_ratio": 1.27,
+    "roe": 1.9513,
+    "roe_ttm": null,
+    "latest_price": 63.98,
+    "change": 2.97,
+    "pct_chg": 4.8681,
+    "pre_close": 61.01,
+    "high_52w": 83.94,
+    "low_52w": 16.0,
+    "pct_from_high": -23.778889683106982,
+    "pct_from_low": 299.875,
+    "volume": 374594.74,
+    "amount": 2325968.99833,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301150.SZ",
+      "name": "中一科技",
+      "industry": "电气设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 03:32:41",
+    "business": {
+      "description": "各类单、双面光高性能电解铜箔系列产品的研发、生产与销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1585
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 63.98,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260529",
+          "open": 65.33,
+          "high": 69.06,
+          "low": 64.66,
+          "close": 65.8,
+          "vol": 140715.1,
+          "amount": 944507.925
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260601",
+          "open": 64.8,
+          "high": 66.8,
+          "low": 63.03,
+          "close": 63.31,
+          "vol": 87774.4,
+          "amount": 568136.398
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260602",
+          "open": 63.3,
+          "high": 64.27,
+          "low": 60.6,
+          "close": 62.44,
+          "vol": 79656.89,
+          "amount": 497162.599
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260603",
+          "open": 62.6,
+          "high": 63.7,
+          "low": 60.85,
+          "close": 61.81,
+          "vol": 87773.77,
+          "amount": 547732.473
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260604",
+          "open": 60.65,
+          "high": 61.29,
+          "low": 58.35,
+          "close": 58.81,
+          "vol": 131666.52,
+          "amount": 780127.784
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260605",
+          "open": 58.69,
+          "high": 59.66,
+          "low": 56.71,
+          "close": 57.65,
+          "vol": 89288.89,
+          "amount": 519762.128
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260608",
+          "open": 55.8,
+          "high": 56.51,
+          "low": 53.33,
+          "close": 54.38,
+          "vol": 97554.14,
+          "amount": 537625.586
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260609",
+          "open": 55.86,
+          "high": 59.36,
+          "low": 55.0,
+          "close": 59.25,
+          "vol": 115875.44,
+          "amount": 668757.58898
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260610",
+          "open": 58.5,
+          "high": 60.4,
+          "low": 58.05,
+          "close": 59.68,
+          "vol": 98529.45,
+          "amount": 584939.16339
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260611",
+          "open": 59.08,
+          "high": 60.7,
+          "low": 57.95,
+          "close": 59.31,
+          "vol": 100565.14,
+          "amount": 598370.85394
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260612",
+          "open": 60.32,
+          "high": 66.0,
+          "low": 59.59,
+          "close": 64.3,
+          "vol": 179315.1,
+          "amount": 1137639.95141
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260615",
+          "open": 48.0,
+          "high": 52.52,
+          "low": 47.2,
+          "close": 51.82,
+          "vol": 309856.0,
+          "amount": 1567539.5966
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260616",
+          "open": 52.3,
+          "high": 55.89,
+          "low": 51.1,
+          "close": 54.51,
+          "vol": 404917.65,
+          "amount": 2164239.07651
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260617",
+          "open": 53.0,
+          "high": 65.41,
+          "low": 53.0,
+          "close": 61.01,
+          "vol": 478136.62,
+          "amount": 2923240.43452
+        },
+        {
+          "ts_code": "301150.SZ",
+          "trade_date": "20260618",
+          "open": 59.28,
+          "high": 65.7,
+          "low": 59.21,
+          "close": 63.98,
+          "vol": 374594.74,
+          "amount": 2325968.99833
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 65.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 57.65,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 64.3,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 63.98,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中一科技",
+    "ts_code": "301150.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "锂电铜箔",
+          "revenue_contribution": "约85%",
+          "characteristics": "用于动力及储能锂电池，厚度集中在4.5-6μm极薄铜箔，直接供应头部电池企业"
+        },
+        {
+          "name": "标准铜箔",
+          "revenue_contribution": "约15%",
+          "characteristics": "用于PCB等领域，客户分散，盈利弹性相对小"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以定制化量产为主，通过产能绑定大客户形成深度配套关系",
+      "market_rank": "国内锂电铜箔领域前10，市场份额处于第二梯队",
+      "market_share_estimate": "约5%-6%（极薄铜箔细分）",
+      "brand_strength": "中",
+      "regional_coverage": "以国内为主，下游客户集中在华东、华南，少量出口"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "极薄锂电铜箔制备技术",
+          "description": "掌握4.5μm铜箔连续化稳定生产，具备抗拉强度与延伸率优化能力",
+          "patent_count": 0
+        },
+        {
+          "name": "生箔-后处理一体化工艺",
+          "description": "覆盖溶铜、生箔、防氧化等关键工序，单吨能耗优于部分同行",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心工艺自主开发，关键设备如阴极辊曾依赖进口，近年国产替代比例提升",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "4.5μm产品已批量供货，与领先企业技术差距小，但在超薄及复合集流体布局上尚处追赶期",
+      "rnd_personnel_ratio": "约12%-15%",
+      "rnd_positioning": "研发强度处于行业中游，小于头部两家企业，高于多数小产能企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约20%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中高",
+      "order_visibility": "在手订单通常覆盖未来2-3个月产量，长协占比约40%-50%",
+      "order_acquisition_mode": "长期框架协议+年度谈判",
+      "repeat_purchase_rate": "高，一旦通过验证即形成稳定供应关系",
+      "key_customers": [
+        "宁德时代",
+        "比亚迪",
+        "国轩高科",
+        "赣锋锂电"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为电解铜、硫酸等，国内供应充足，但铜价高波动直接影响成本",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高端极薄铜箔产能利用率已处高位，新产能爬坡期可能对交付节奏形成阶段性影响",
+      "outsourcing_ratio": "小于10%，核心工序全部自制",
+      "key_talent_dependence": "对经验丰富的工艺工程师和研发人员依赖度高，团队稳定但扩张期面临人才争夺",
+      "ecosystem_dependence": "较依赖下游电池客户技术路线，若客户转向复合集流体及减铜工艺，可能影响需求量"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业所得税优惠",
+        "获得地方新能源材料专项补贴",
+        "入选国家级专精特新“小巨人”企业",
+        "承担地方新型铜箔技改项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "作为新能源关键材料，环保要求提升是长期趋势，但公司已具备成熟废水处理能力，短期冲击有限"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "汪立等创始团队",
+      "pledge_ratio_estimate": "低于15%",
+      "recent_trading": "近半年未见显著股东减持，偶有小幅增持",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "深耕铜箔主业，产能按规划推进，未出现重大战略漂移"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "锂电池多元技术发展，复合集流体等新技术若大规模商用，会减少对传统铜箔的需求"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "铜、硫酸等原材料国内供给充裕，关键设备已逐步国产化，断供可能性较小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户收入占比极高，单一客户订单波动或账期变化将显著影响经营"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业受明确政策鼓励，现阶段无限制性政策信号，环保监管可预期且已适应"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "极薄铜箔工艺人才稀缺，若核心技术人员被同行挖角，可能延缓新品开发"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大专利纠纷，自主知识产权较清晰"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡转上涨",
+      "price_trend_detail": "近15日经历快速下跌后从54元区域强势反弹至64元附近，形成V型反转，短期动能较强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后交易日成交量约37.5万手，明显高于近5日均量，显示增量资金入场",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "估算7周均线约62.9元，最新收盘63.98元站上均线，中期趋势由弱转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无重要股东及管理层大幅增减持公告，内部人行为中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格形态呈V型反转并放量收复7周均线，短期市场看多情绪占优，但需确认能否持续站稳"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "4.5μm极薄铜箔渗透率进一步提升，动力及储能需求共振",
+        "timeline": "2026H2-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "公司新产能投放带动市占率跃升",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "极薄铜箔技术成熟，深度绑定国内头部电池企业",
+        "受益于新能源及锂电材料政策强力支持，成长赛道明确"
+      ],
+      "top_risks": [
+        "大客户集中度极高，若丢失主要订单将造成业绩巨震",
+        "铜价波动及行业扩产过剩竞争加剧压缩加工费空间"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司主业竞争力清晰且量价短期偏多，但下游风险集中且行业处于激烈扩产周期，需跟踪订单稳定性和加工费趋势再做方向性判断"
+    }
+  }
+}

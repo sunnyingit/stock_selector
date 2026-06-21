@@ -1,0 +1,486 @@
+{
+  "ts_code": "002407.SZ",
+  "generated_at": "2026-06-20T16:55:45.846603",
+  "stock_name": "多氟多",
+  "industry": "化工原料",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 216.9561,
+    "pe_ttm": 88.1712,
+    "pb": 5.2637,
+    "total_mv": 461.64972350000005,
+    "circ_mv": 418.34595894,
+    "dv_ratio": 0.5021,
+    "dv_ttm": 0.5008,
+    "turnover_rate": 16.6776,
+    "volume_ratio": 0.82,
+    "roe": 4.3749,
+    "roe_ttm": null,
+    "latest_price": 38.78,
+    "change": 0.31,
+    "pct_chg": 0.8058,
+    "pre_close": 38.47,
+    "high_52w": 43.89,
+    "low_52w": 11.13,
+    "pct_from_high": -11.642743221690589,
+    "pct_from_low": 248.4276729559748,
+    "volume": 1799120.61,
+    "amount": 6855759.57756,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002407.SZ",
+      "name": "多氟多",
+      "industry": "化工原料",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 16:55:10",
+    "business": {
+      "description": "冰晶石、氟化铝等无机氟化物产品的研发、生产和销售业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "李凌云",
+          "in_de": "DE",
+          "change_vol": 1875500.0,
+          "change_ratio": 0.1736
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 8040
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 38.78,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260529",
+          "open": 35.01,
+          "high": 35.1,
+          "low": 33.35,
+          "close": 33.7,
+          "vol": 1116151.1,
+          "amount": 3799482.102
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260601",
+          "open": 33.77,
+          "high": 35.67,
+          "low": 33.77,
+          "close": 34.42,
+          "vol": 1264696.49,
+          "amount": 4414415.549
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260602",
+          "open": 34.46,
+          "high": 34.82,
+          "low": 32.15,
+          "close": 33.1,
+          "vol": 1053004.75,
+          "amount": 3471555.21
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260603",
+          "open": 33.01,
+          "high": 33.8,
+          "low": 32.46,
+          "close": 33.27,
+          "vol": 796494.77,
+          "amount": 2655947.457
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260604",
+          "open": 32.85,
+          "high": 33.11,
+          "low": 32.28,
+          "close": 32.76,
+          "vol": 672603.4,
+          "amount": 2202485.696
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260605",
+          "open": 32.23,
+          "high": 34.15,
+          "low": 31.56,
+          "close": 33.2,
+          "vol": 1265233.72,
+          "amount": 4190312.869
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260608",
+          "open": 31.82,
+          "high": 34.79,
+          "low": 31.82,
+          "close": 33.63,
+          "vol": 1299242.9,
+          "amount": 4382479.068
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260609",
+          "open": 33.63,
+          "high": 34.51,
+          "low": 31.7,
+          "close": 33.94,
+          "vol": 1466652.81,
+          "amount": 4828083.85575
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260610",
+          "open": 33.2,
+          "high": 35.34,
+          "low": 33.05,
+          "close": 34.72,
+          "vol": 1551577.09,
+          "amount": 5354871.42156
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260611",
+          "open": 35.5,
+          "high": 38.19,
+          "low": 34.74,
+          "close": 38.19,
+          "vol": 2171712.36,
+          "amount": 7919655.77534
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260612",
+          "open": 38.0,
+          "high": 40.1,
+          "low": 36.67,
+          "close": 39.67,
+          "vol": 2708379.62,
+          "amount": 10430392.5117
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260615",
+          "open": 39.28,
+          "high": 41.0,
+          "low": 37.81,
+          "close": 40.14,
+          "vol": 2261286.29,
+          "amount": 8858663.1567
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260616",
+          "open": 39.0,
+          "high": 41.5,
+          "low": 38.51,
+          "close": 39.33,
+          "vol": 2133238.24,
+          "amount": 8504305.40892
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260617",
+          "open": 38.0,
+          "high": 38.98,
+          "low": 37.37,
+          "close": 38.47,
+          "vol": 1744180.52,
+          "amount": 6660444.58243
+        },
+        {
+          "ts_code": "002407.SZ",
+          "trade_date": "20260618",
+          "open": 38.14,
+          "high": 39.04,
+          "low": 37.07,
+          "close": 38.78,
+          "vol": 1799120.61,
+          "amount": 6855759.57756
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 33.7,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 33.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 39.67,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 38.78,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "李凌云",
+          "in_de": "DE",
+          "change_vol": 1875500.0,
+          "change_ratio": 0.1736
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "多氟多",
+    "ts_code": "002407.SZ",
+    "industry": "化工原料",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "无机氟化物",
+          "revenue_contribution": "估计占主营收入约45%",
+          "characteristics": "冰晶石、氟化铝等传统氟化盐产品，行业标准制定者"
+        },
+        {
+          "name": "电子级氢氟酸",
+          "revenue_contribution": "估计占主营收入约25%",
+          "characteristics": "半导体级湿电子化学品，国产替代核心产品，已切入主流芯片厂供应链"
+        },
+        {
+          "name": "六氟磷酸锂",
+          "revenue_contribution": "估计占主营收入约20%",
+          "characteristics": "锂电池电解液核心溶质，国内产能前三，但价格波动极大"
+        }
+      ],
+      "business_model": "B2B工业品供应商，产品型+解决方案型，下游覆盖电解铝、半导体、新能源电池三大赛道",
+      "market_rank": "无机氟化物行业龙头，六氟磷酸锂国内前三，电子级氢氟酸国内首批突破企业之一",
+      "market_share_estimate": "冰晶石/氟化铝全球市占率约30%，六氟磷酸锂国内约15%",
+      "brand_strength": "强",
+      "regional_coverage": "国内为主，海外客户覆盖北美、欧洲、日韩等电解铝及半导体产业区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "电子级氢氟酸提纯技术",
+          "description": "金属杂质含量控制在ppb级别的超高纯化学品生产工艺，是半导体湿法清洗/蚀刻的关键材料",
+          "patent_count": 0
+        },
+        {
+          "name": "六氟磷酸锂结晶技术",
+          "description": "高纯度六氟磷酸锂的合成与连续结晶工艺，直接影响产品良率和电解液性能",
+          "patent_count": 0
+        },
+        {
+          "name": "无水氟化氢生产技术",
+          "description": "其上游原料AHF的自有工艺，实现产业链一体化",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "部分依赖进口，电子级氢氟酸核心检测设备和高洁净管路仍以日、德进口为主，但工艺Know-how已自主掌握",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内最早实现电子级氢氟酸G5级别突破并打入台积电/中芯国际供应链的企业之一；六氟磷酸锂量产能力全球第一梯队",
+      "rnd_personnel_ratio": "估计超过15%",
+      "rnd_positioning": "研发强度居化工行业前列，聚焦氟基新材料的横向拓展"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约40%（电解铝及锂电池客户）"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约30%（电子级氢氟酸及氟化盐出口）"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约20%（大型半导体及铝业国企）"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "电子级氢氟酸订单多为长期协议，六氟磷酸锂订单以月度/季度为主，长协覆盖率正在提升",
+      "order_acquisition_mode": "战略合作框架协议+直销为主，辅助渠道分销",
+      "repeat_purchase_rate": "高（工业耗材属性强）",
+      "key_customers": [
+        "台积电（电子级氢氟酸）",
+        "中芯国际",
+        "比亚迪（六氟磷酸锂）",
+        "俄罗斯铝业（氟化铝）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "萤石（氟化钙）为核心基础原料，国内萤石资源相对丰富但品位在下降；硫酸、碳酸锂等也是重要原料",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "六氟磷酸锂产能扩张受限于碳酸锂供给和自身新建产能爬坡周期；电子级氢氟酸受限于高等级洁净厂房扩建",
+      "outsourcing_ratio": "低，核心工序以高品质自产为主",
+      "key_talent_dependence": "电子级化学品研发及工程化人才是关键，有部分流失至新进入企业的风险",
+      "ecosystem_dependence": "对下游半导体/新能源头部客户验证周期依赖度高，一旦通过验证则粘性极强"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "直接受益于半导体材料国产替代的产业大基金和地方配套补贴",
+        "六氟磷酸锂项目曾获地方政府招商优惠和税收减免",
+        "公司或子公司大概率入选专精特新小巨人名单",
+        "氟化工纳入国家新材料十四五规划重点方向"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "氟化工属于危化品和高能耗行业，面临日益严格的环保排放限制和安全生产监管，新项目审批趋严"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "李世江",
+      "pledge_ratio_estimate": "估计低于20%，较低质押风险",
+      "recent_trading": "近半年内，董事李凌云于2026年3月31日公告减持约187.55万股，减持比例0.17%，为小幅套现行为",
+      "governance_violations": [
+        "暂无重大历史违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略执行能力强，从传统氟化盐成功切入半导体材料和新能源材料，转型路径清晰且已初步兑现"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "六氟磷酸锂面临双氟磺酰亚胺锂等下一代电解液溶质的替代压力；电子级化学品存在纯度不断提升的研发竞赛"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高纯检测仪表、洁净管路阀门等易受海外限制，但备品备件和国内替代方案已逐步建立"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "六氟磷酸锂业务高度绑定少数头部电池厂，其采购策略变化会对公司产生较大波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "化工生产涉及三废排放和安全生产，新项目环评安评门槛高，已发生行业事故可能引发全行业大整顿"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "半导体级化学品研发和品控人才稀缺，被新入局者高薪挖角的风险持续存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未见重大技术侵权纠纷，自身专利布局较强"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从33元附近启动，最后5日量价齐升突破至38-41元区间，累计涨幅约15%，短期趋势强劲",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近几日日均成交额升至8-10亿元，较前期4亿元级别显著放大，市场关注度激增",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "由33元区域快速脱离近7周均线成本区，均线拐头向上，中期趋势转为多头排列",
+      "shareholder_signal": "净减持（但力度轻微）",
+      "shareholder_detail": "2026年3月公司董事李凌云减持约0.17%股份，时机处于股价相对低位，信号略偏负面，但数额不大，应关注后续是否有更大规模减持",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格突破并站稳7周均线、成交量显著放大、短期上升趋势明确；唯一的干扰信号是前期的小幅减持记录，但已被强势价格走势消化"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "电子级氢氟酸打入新一家全球TOP5芯片制造商供应链",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "六氟磷酸锂价格触底反弹，头部电池厂集中签订长单",
+        "timeline": "2026年第四季度",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "半导体级电子化学品已形成高壁垒先发优势，深度绑定核心客户，受益国产替代最强逻辑",
+        "氟化工一体化产业链完备，传统无机氟化物提供稳定现金流，反哺新材料业务扩张"
+      ],
+      "top_risks": [
+        "六氟磷酸锂业务强周期性波动，对整体盈利稳定性构成显著扰动",
+        "危化品生产面临的环保与安全监管持续加码，新项目扩建和存量产能存在不确定性"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司技术赛道和行业卡位极佳，长期国产替代逻辑清晰；但六氟磷酸锂盈利波动大，叠加近期股价快速拉高后的筹码消化需求，短期追高风险增加。中长期需持续跟踪核心客户渗透和价格周期。"
+    }
+  }
+}

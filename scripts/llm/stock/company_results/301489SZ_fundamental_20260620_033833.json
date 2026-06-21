@@ -1,0 +1,484 @@
+{
+  "ts_code": "301489.SZ",
+  "generated_at": "2026-06-20T03:38:33.943924",
+  "stock_name": "思泉新材",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 321.775,
+    "pe_ttm": 280.7635,
+    "pb": 17.7194,
+    "total_mv": 193.90131654,
+    "circ_mv": 119.33803008000001,
+    "dv_ratio": 0.0744,
+    "dv_ttm": 0.0625,
+    "turnover_rate": 16.1484,
+    "volume_ratio": 1.58,
+    "roe": 2.4488,
+    "roe_ttm": null,
+    "latest_price": 171.51,
+    "change": 12.51,
+    "pct_chg": 7.8679,
+    "pre_close": 159.0,
+    "high_52w": 291.91,
+    "low_52w": 51.4,
+    "pct_from_high": -41.2455893939913,
+    "pct_from_low": 233.67704280155638,
+    "volume": 112361.68,
+    "amount": 1877319.74125,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301489.SZ",
+      "name": "思泉新材",
+      "industry": "元器件",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 03:38:05",
+    "business": {
+      "description": "研发、生产和销售热管理材料、磁性材料、纳米防护材料等",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260428",
+          "holder_name": "吴攀",
+          "in_de": "DE",
+          "change_vol": 417518.0,
+          "change_ratio": 0.8771
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1317
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 171.51,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260529",
+          "open": 250.0,
+          "high": 251.07,
+          "low": 218.08,
+          "close": 220.71,
+          "vol": 58376.15,
+          "amount": 1343408.136
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260601",
+          "open": 161.48,
+          "high": 167.4,
+          "low": 154.03,
+          "close": 154.18,
+          "vol": 62696.6,
+          "amount": 1009826.207
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260602",
+          "open": 157.39,
+          "high": 170.88,
+          "low": 152.8,
+          "close": 170.0,
+          "vol": 78522.16,
+          "amount": 1270633.944
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260603",
+          "open": 169.99,
+          "high": 182.0,
+          "low": 150.0,
+          "close": 154.6,
+          "vol": 131297.96,
+          "amount": 2168653.715
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260604",
+          "open": 154.0,
+          "high": 163.0,
+          "low": 143.51,
+          "close": 150.26,
+          "vol": 132752.89,
+          "amount": 2008498.207
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260605",
+          "open": 150.0,
+          "high": 155.39,
+          "low": 146.47,
+          "close": 152.21,
+          "vol": 79231.14,
+          "amount": 1205480.456
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260608",
+          "open": 144.88,
+          "high": 148.88,
+          "low": 132.66,
+          "close": 137.0,
+          "vol": 84148.66,
+          "amount": 1179031.505
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260609",
+          "open": 139.96,
+          "high": 144.99,
+          "low": 137.0,
+          "close": 144.08,
+          "vol": 58579.89,
+          "amount": 829764.34321
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260610",
+          "open": 142.65,
+          "high": 147.6,
+          "low": 138.86,
+          "close": 141.5,
+          "vol": 41781.21,
+          "amount": 595468.18199
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260611",
+          "open": 141.4,
+          "high": 142.0,
+          "low": 135.0,
+          "close": 139.17,
+          "vol": 39471.34,
+          "amount": 547043.65188
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260612",
+          "open": 142.0,
+          "high": 147.68,
+          "low": 140.85,
+          "close": 144.19,
+          "vol": 65103.53,
+          "amount": 934062.44369
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260615",
+          "open": 144.19,
+          "high": 148.98,
+          "low": 142.6,
+          "close": 146.0,
+          "vol": 85095.42,
+          "amount": 1237418.1322
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260616",
+          "open": 146.0,
+          "high": 155.8,
+          "low": 144.04,
+          "close": 153.04,
+          "vol": 90486.51,
+          "amount": 1370271.92227
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260617",
+          "open": 150.0,
+          "high": 159.44,
+          "low": 149.9,
+          "close": 159.0,
+          "vol": 76137.68,
+          "amount": 1190384.86021
+        },
+        {
+          "ts_code": "301489.SZ",
+          "trade_date": "20260618",
+          "open": 159.05,
+          "high": 176.66,
+          "low": 157.0,
+          "close": 171.51,
+          "vol": 112361.68,
+          "amount": 1877319.74125
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 220.71,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 152.21,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 144.19,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 171.51,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260428",
+          "holder_name": "吴攀",
+          "in_de": "DE",
+          "change_vol": 417518.0,
+          "change_ratio": 0.8771
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "思泉新材",
+    "ts_code": "301489.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "热管理材料",
+          "revenue_contribution": "约60%",
+          "characteristics": "人工合成石墨散热膜/片、导热垫片等，应用于消费电子散热"
+        },
+        {
+          "name": "磁性材料",
+          "revenue_contribution": "约25%",
+          "characteristics": "纳米晶隔磁片、铁氧体等，用于无线充电及电磁屏蔽"
+        },
+        {
+          "name": "纳米防护材料",
+          "revenue_contribution": "约15%",
+          "characteristics": "纳米防水涂层，用于消费电子/汽车电子防护"
+        }
+      ],
+      "business_model": "B2B电子功能性材料解决方案供应商",
+      "market_rank": "国内导热材料行业第二梯队",
+      "market_share_estimate": "人工合成石墨领域约8%-10%",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，覆盖华东、华南消费电子产业集群，海外初步拓展"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "人工合成石墨膜制备工艺",
+          "description": "PI膜碳化-石墨化连续生产线",
+          "patent_count": 0
+        },
+        {
+          "name": "纳米晶磁性材料配方与成型",
+          "description": "高磁导率纳米晶带材制备技术",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心设备部分国产、部分进口，石墨化炉等关键设备依赖日本/德国",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与中石科技、飞荣达等国内同行处于相近水平，与松下、GrafTech等国际龙头有代差",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发强度处于行业中游，低于国际龙头但高于小型企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/品牌终端",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "OEM/模组厂",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单可覆盖未来1-2个月生产，存在季节性波动",
+      "order_acquisition_mode": "竞争性报价+供应商认证审核",
+      "repeat_purchase_rate": "较高，通过终端认证后形成稳定供应关系",
+      "key_customers": [
+        "vivo",
+        "小米",
+        "传音",
+        "闻泰科技",
+        "华勤技术"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "PI膜、石墨化炉、高性能磁性粉体",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "石墨化炉产能限制及设备采购周期长，存在扩产瓶颈",
+      "outsourcing_ratio": "约20%",
+      "key_talent_dependence": "石墨化工艺工程师、纳米材料配方工程师依赖度高，人才稀缺",
+      "ecosystem_dependence": "深度嵌入消费电子供应链，受终端品牌出货波动影响大"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "新质生产力",
+        "专精特新",
+        "国产替代",
+        "数字经济"
+      ],
+      "policy_support_signals": [
+        "受益于电子材料国产替代政策导向",
+        "可能享受高新技术企业所得税优惠",
+        "符合专精特新方向，但未明确纳入国家级小巨人"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "环保监管趋严对石墨化环节有潜在影响；贸易摩擦可能导致终端客户出口受限间接影响供应链"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "不详（实控人信息缺失）",
+      "pledge_ratio_estimate": "不详",
+      "recent_trading": "2026年4月28日，高管吴攀披露减持41.75万股（占总股本0.88%），为明确看空信号",
+      "governance_violations": [],
+      "litigation_risk": "中",
+      "strategy_stability": "相对稳定",
+      "strategic_execution": "聚焦导热及磁性材料主业，无重大跨界记录"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "石墨烯、均热板等新技术可能对人工合成石墨形成替代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端石墨化炉依赖进口，若地缘政治恶化可能影响设备采购"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "依赖少数头部消费电子品牌及ODM大厂，单客流失影响大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "化工/热处理环节面临日益严格的环保检查"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "石墨化工艺、材料配方高度依赖经验型工程师，行业内人才争夺激烈"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "与行业龙头可能存在专利纠纷隐患，但尚未有重大诉讼记录"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日经历高位放量崩跌后弱势反弹，自251元区间急挫至132元后反弹至171元，整体仍处于大幅回落通道",
+      "volume_ratio_signal": "无法判断",
+      "volume_ratio_detail": "无当前量比数据；近期日成交量从5.8万手放大至13万手后回落至11万手，高位换手剧烈",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "最新收盘171.51元处于快速均线压制之下，中期趋势偏弱",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "高管吴攀于2026年4月公告减持41.75万股（占总股本0.88%），明确看空/套现信号",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "高位放量下跌后反弹无力，成交活跃但重心下移，叠加高管减持，筹码结构恶化"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "折叠屏/5G手机散热升级带来的单机价值量提升",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "通过三星/苹果等国际大客户审核",
+        "timeline": "2026年",
+        "probability": "低"
+      },
+      {
+        "catalyst": "新能源汽车电池散热材料导入",
+        "timeline": "2026-2027年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "已切入主流消费电子品牌供应链，具备客户粘性",
+        "产品矩阵覆盖散热/磁材/防护，可提供综合解决方案"
+      ],
+      "top_risks": [
+        "股价高位剧烈波动叠加高管减持信号，市场风险加剧",
+        "核心客户集中度高，且技术路线面临潜在替代威胁"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司质地中等，处于成长期的中游供应商，但近期市场行为显示风险释放过程中，内部人减持削弱信心"
+    }
+  }
+}

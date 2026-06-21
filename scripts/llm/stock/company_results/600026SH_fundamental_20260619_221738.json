@@ -1,0 +1,473 @@
+{
+  "ts_code": "600026.SH",
+  "generated_at": "2026-06-19T22:17:38.233310",
+  "stock_name": "中远海能",
+  "industry": "水运",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 26.126,
+    "pe_ttm": 19.1706,
+    "pb": 2.1877,
+    "total_mv": 1054.7876144,
+    "circ_mv": 737.6457298,
+    "dv_ratio": 0.9056,
+    "dv_ttm": 0.9056,
+    "turnover_rate": 3.3522,
+    "volume_ratio": 1.37,
+    "roe": 4.5938,
+    "roe_ttm": null,
+    "latest_price": 19.3,
+    "change": -0.39,
+    "pct_chg": -1.9807,
+    "pre_close": 19.69,
+    "high_52w": 27.17,
+    "low_52w": 9.99,
+    "pct_from_high": -28.96577107103423,
+    "pct_from_low": 93.1931931931932,
+    "volume": 1281213.52,
+    "amount": 2482469.261,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600026.SH",
+      "name": "中远海能",
+      "industry": "水运",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:16:55",
+    "business": {
+      "description": "沿海、远洋、长江货物运输、国际旅客运输、船舶租赁、货物代理代运业务等。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 7979
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 19.3,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260528",
+          "open": 20.1,
+          "high": 20.29,
+          "low": 19.74,
+          "close": 19.85,
+          "vol": 503465.23,
+          "amount": 1003727.95
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260529",
+          "open": 19.64,
+          "high": 19.95,
+          "low": 19.25,
+          "close": 19.48,
+          "vol": 670405.63,
+          "amount": 1308574.423
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260601",
+          "open": 19.66,
+          "high": 19.68,
+          "low": 18.68,
+          "close": 18.8,
+          "vol": 645039.92,
+          "amount": 1229260.55
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260602",
+          "open": 18.98,
+          "high": 19.0,
+          "low": 18.15,
+          "close": 18.55,
+          "vol": 678511.91,
+          "amount": 1249336.113
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260603",
+          "open": 18.44,
+          "high": 18.5,
+          "low": 17.75,
+          "close": 17.94,
+          "vol": 681441.25,
+          "amount": 1223307.485
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260604",
+          "open": 17.9,
+          "high": 18.2,
+          "low": 17.59,
+          "close": 17.7,
+          "vol": 609974.76,
+          "amount": 1087929.82
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260605",
+          "open": 17.99,
+          "high": 18.0,
+          "low": 17.29,
+          "close": 17.59,
+          "vol": 590649.73,
+          "amount": 1040106.182
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260608",
+          "open": 17.51,
+          "high": 17.75,
+          "low": 16.72,
+          "close": 16.75,
+          "vol": 612499.52,
+          "amount": 1046906.019
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260609",
+          "open": 16.92,
+          "high": 17.01,
+          "low": 16.43,
+          "close": 16.81,
+          "vol": 519299.95,
+          "amount": 865037.188
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260610",
+          "open": 16.81,
+          "high": 17.41,
+          "low": 16.37,
+          "close": 16.58,
+          "vol": 544142.54,
+          "amount": 911385.389
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260611",
+          "open": 16.75,
+          "high": 16.85,
+          "low": 15.99,
+          "close": 16.65,
+          "vol": 552431.61,
+          "amount": 913867.663
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260612",
+          "open": 16.93,
+          "high": 17.88,
+          "low": 16.93,
+          "close": 17.5,
+          "vol": 1089144.49,
+          "amount": 1897853.099
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260615",
+          "open": 19.25,
+          "high": 19.25,
+          "low": 19.25,
+          "close": 19.25,
+          "vol": 171828.83,
+          "amount": 330770.498
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260616",
+          "open": 19.77,
+          "high": 19.97,
+          "low": 17.5,
+          "close": 17.9,
+          "vol": 1798831.34,
+          "amount": 3315493.233
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260617",
+          "open": 18.1,
+          "high": 19.69,
+          "low": 18.0,
+          "close": 19.69,
+          "vol": 1067793.61,
+          "amount": 2028316.755
+        },
+        {
+          "ts_code": "600026.SH",
+          "trade_date": "20260618",
+          "open": 19.9,
+          "high": 20.1,
+          "low": 18.88,
+          "close": 19.3,
+          "vol": 1281213.52,
+          "amount": 2482469.261
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 19.48,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 17.59,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 17.5,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 19.3,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中远海能",
+    "ts_code": "600026.SH",
+    "industry": "水运",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "油品运输",
+          "revenue_contribution": "约60-70%（核心业务，以外贸油运为主）",
+          "characteristics": "全球最大的油轮运力之一，受益于全球能源贸易路线重构。"
+        },
+        {
+          "name": "LNG运输",
+          "revenue_contribution": "约20-30%（快速增长的第二曲线）",
+          "characteristics": "中国LNG运输绝对龙头，依托中国天然气进口增长，锁定长期合约。"
+        },
+        {
+          "name": "干散货及其他",
+          "revenue_contribution": "约5-10%",
+          "characteristics": "煤炭、矿石运输，与国内沿海及沿江能源保供相关。"
+        }
+      ],
+      "business_model": "B2B国际航运服务商，重资产船队运营，以即期市场和长协锁定相结合的模式。",
+      "market_rank": "国内油运与LNG运输双料龙头",
+      "market_share_estimate": "中国沿海原油运输约55%以上，中国LNG运输约50%以上，全球油轮运力前五。",
+      "brand_strength": "强",
+      "regional_coverage": "全球航线，重点覆盖中东-远东、大西洋-亚洲、以及中国沿海与长江干线。"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "大型LNG船队运营管理",
+          "description": "运营大型薄膜型LNG船，拥有极端低温货物管理与高可靠性交付的核心know-how。",
+          "patent_count": 0
+        },
+        {
+          "name": "超大型油轮（VLCC）能效管理",
+          "description": "通过气象导航、船体涂层优化、主机能效监控降低单吨海里油耗。",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "船舶建造依赖国内船厂（如沪东中华），核心设备（如LNG薄膜围护系统、主机）部分依赖专利许可或进口，但运营端自主可控。",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "船队规模与运营经验全球一流，但在超高端船型设计、核心专利设备方面与海外头部船东无显著技术代差。",
+      "rnd_personnel_ratio": "~5%（以船舶管理与航海技术研发为主）",
+      "rnd_positioning": "传统航运业研发强度低，主要投入在数字化运营与减排技术。"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约30%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "LNG运输在手订单覆盖未来10-15年，油运即期市场波动大但长协比例逐步提升。",
+      "order_acquisition_mode": "战略合作、长期包运合同、即期租船市场招投标。",
+      "repeat_purchase_rate": "极高（LNG与COA合同锁定运力）",
+      "key_customers": [
+        "中石化",
+        "中石油",
+        "中海油",
+        "Shell",
+        "BP"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游依赖国内外大型造船厂及燃油供应商、港口服务商。",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "全球造船产能紧张，新船交付周期长（3-4年），产能瓶颈明显。",
+      "outsourcing_ratio": "低，船舶为自有核心资产。",
+      "key_talent_dependence": "对持有特殊液货船证书的高级船员依赖度极高，全球高级海员短缺构成长期风险。",
+      "ecosystem_dependence": "依赖全球主要运河（苏伊士、巴拿马）及主要产油国出口政策。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "双碳",
+        "国产化配套"
+      ],
+      "policy_support_signals": [
+        "国家能源战略：作为国油国运、国气国运的旗舰执行者",
+        "税收优惠：享受国际航运免税或增值税优惠",
+        "承担国家LNG保供储备运输任务",
+        "入选国资委重点央企序列"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "国内外环保法规（IMO碳排放强度指标、EU ETS）趋严，增加老旧船队不合规风险与合规成本。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国远洋海运集团有限公司（国务院国资委）",
+      "pledge_ratio_estimate": "0%",
+      "recent_trading": "无显著增减持",
+      "governance_violations": [
+        "未发现重大违规记录"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "稳定",
+      "strategic_execution": "聚焦油气运输主业，持续剥离杂货等非核心资产，LNG船队扩张执行力强。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "船舶动力系统向零碳燃料（氨、氢、甲醇）转型期存在路线选择风险，但作为船东被动接受主流船厂技术路径，主动风险较低。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "中美关系极端恶化下，若涉及船用主机或LNG液货系统卡脖子制裁，可能影响新船交付。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "依赖国内三桶油及少数国际大租家，若国内进口需求下降或客户优先使用自有运力，可能影响合同续签。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "全球航运碳税、欧盟排放交易体系等合规成本上升，吞噬利润。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "LNG高级船员国际争夺激烈，民营船东及外资高薪挖角风险持续存在。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "技术依赖造船厂，运营层面知识产权风险极低。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "暂无"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日盘面经历剧烈洗盘，从20元附近急速暴跌至16元下方后，近3日突发V型反转拉回19元区间，多空分歧巨大。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期成交剧烈放大，说明底部有大额资金博弈，承接力度极强。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "虽然本周经历深蹲，但收盘价强势站上7周均线（估算约17.5-18元），中期趋势转为多头修复。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "暂无公开的大股东或高管大幅增减持记录，筹码主要为机构与国有法人持有。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "大阴线后快速V型反转并持续放出巨量，通常为强庄或主力资金护盘吸筹的信号，短线看多情绪浓厚。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "欧盟对俄第16轮制裁落地，油轮运距拉长效应再次显现",
+        "timeline": "2026Q3",
+        "probability": "高"
+      },
+      {
+        "catalyst": "新一批国产大型LNG船交付并投入长期锁定项目",
+        "timeline": "2026H2",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "作为国家安全战略载体的LNG运输绝对垄断地位，具备长期稳健收益特征",
+        "全球能源贸易重构下的VLCC弹性之王，基本面与地缘溢价双支撑"
+      ],
+      "top_risks": [
+        "全球碳税政策增加船舶运营刚性成本，削弱盈利弹性",
+        "LNG高级船员及全球造船产能瓶颈可能限制远期运力扩张节奏"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司兼具国家战略安全资产的稳定属性与油轮运价弹性。近期市场行为显示19元附近有极强护盘资金，中期趋势转好，非财务基本面牢固。"
+    }
+  }
+}

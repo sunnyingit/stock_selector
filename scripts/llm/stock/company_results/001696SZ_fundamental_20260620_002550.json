@@ -1,0 +1,474 @@
+{
+  "ts_code": "001696.SZ",
+  "generated_at": "2026-06-20T00:25:50.761583",
+  "stock_name": "宗申动力",
+  "industry": "摩托车",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 41.8257,
+    "pe_ttm": 45.5703,
+    "pb": 5.0083,
+    "total_mv": 278.35603939,
+    "circ_mv": 216.69571781000002,
+    "dv_ratio": 0.8227,
+    "dv_ttm": 0.8227,
+    "turnover_rate": 13.938,
+    "volume_ratio": 0.83,
+    "roe": 3.1351,
+    "roe_ttm": null,
+    "latest_price": 24.31,
+    "change": 0.09,
+    "pct_chg": 0.3716,
+    "pre_close": 24.22,
+    "high_52w": 28.0,
+    "low_52w": 13.98,
+    "pct_from_high": -13.178571428571434,
+    "pct_from_low": 73.89127324749641,
+    "volume": 1242408.25,
+    "amount": 2997555.33469,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "001696.SZ",
+      "name": "宗申动力",
+      "industry": "摩托车",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 00:25:09",
+    "business": {
+      "description": "开发、生产和销售各类摩托车发动机、通用动力机械及零配件。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 9412
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 24.31,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260529",
+          "open": 15.27,
+          "high": 15.48,
+          "low": 14.72,
+          "close": 14.74,
+          "vol": 191343.28,
+          "amount": 287111.629
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260601",
+          "open": 14.7,
+          "high": 15.0,
+          "low": 14.65,
+          "close": 14.86,
+          "vol": 163458.7,
+          "amount": 243032.366
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260602",
+          "open": 14.9,
+          "high": 14.9,
+          "low": 14.41,
+          "close": 14.6,
+          "vol": 167002.71,
+          "amount": 243336.809
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260603",
+          "open": 14.6,
+          "high": 14.77,
+          "low": 14.41,
+          "close": 14.56,
+          "vol": 153168.01,
+          "amount": 223505.728
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260604",
+          "open": 14.45,
+          "high": 14.62,
+          "low": 14.15,
+          "close": 14.26,
+          "vol": 150497.6,
+          "amount": 216021.024
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260605",
+          "open": 14.3,
+          "high": 14.83,
+          "low": 13.98,
+          "close": 14.5,
+          "vol": 290510.58,
+          "amount": 419201.735
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260608",
+          "open": 14.3,
+          "high": 15.95,
+          "low": 14.29,
+          "close": 15.95,
+          "vol": 401346.74,
+          "amount": 628554.649
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260609",
+          "open": 16.21,
+          "high": 17.55,
+          "low": 16.0,
+          "close": 17.55,
+          "vol": 693425.02,
+          "amount": 1189517.7229
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260610",
+          "open": 18.01,
+          "high": 19.31,
+          "low": 17.8,
+          "close": 19.05,
+          "vol": 1808351.33,
+          "amount": 3456557.07609
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260611",
+          "open": 19.0,
+          "high": 20.96,
+          "low": 18.87,
+          "close": 20.96,
+          "vol": 1468197.03,
+          "amount": 2964574.9244
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260612",
+          "open": 21.31,
+          "high": 22.84,
+          "low": 21.24,
+          "close": 22.84,
+          "vol": 936725.4,
+          "amount": 2105919.05576
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260615",
+          "open": 22.05,
+          "high": 23.05,
+          "low": 21.06,
+          "close": 22.85,
+          "vol": 1708512.17,
+          "amount": 3829095.10586
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260616",
+          "open": 22.6,
+          "high": 23.9,
+          "low": 21.74,
+          "close": 23.7,
+          "vol": 1839053.04,
+          "amount": 4222920.04751
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260617",
+          "open": 23.0,
+          "high": 24.37,
+          "low": 22.7,
+          "close": 24.22,
+          "vol": 1534072.56,
+          "amount": 3633911.71311
+        },
+        {
+          "ts_code": "001696.SZ",
+          "trade_date": "20260618",
+          "open": 24.22,
+          "high": 25.16,
+          "low": 23.34,
+          "close": 24.31,
+          "vol": 1242408.25,
+          "amount": 2997555.33469
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 14.74,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 14.5,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 22.84,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 24.31,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宗申动力",
+    "ts_code": "001696.SZ",
+    "industry": "摩托车",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "摩托车发动机",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "公司传统核心业务，涵盖两轮车、三轮车及全地形车发动机，产品线丰富，从50cc到1000cc均有覆盖，以内燃机为主，正拓展新能源动力。"
+        },
+        {
+          "name": "通用动力机械",
+          "revenue_contribution": "约20%-25%",
+          "characteristics": "包括通用汽油机、小型发电机、水泵、微耕机等终端产品，面向农林植保、应急备电、户外作业等场景，B2B与B2C结合。"
+        },
+        {
+          "name": "航空发动机及零部件",
+          "revenue_contribution": "约5%-10%",
+          "characteristics": "新兴战略业务，以中小型航空活塞发动机为主，用于无人机、轻型运动类飞机，是公司‘低空经济’概念的核心载体。"
+        }
+      ],
+      "business_model": "B2B产品型供应商+部分B2C品牌商，摩托车发动机以配套整车厂为主，通用机械有自主品牌零售渠道，航空发动机面向主机厂与特种领域。",
+      "market_rank": "国内摩托车发动机行业前三，通用动力机械出口导向型企业，航空活塞发动机处于国内第一梯队。",
+      "market_share_estimate": "国内摩托车发动机市场份额约15%-20%",
+      "brand_strength": "强",
+      "regional_coverage": "国内覆盖主要摩托车产业集群（重庆、广东、江浙），海外市场覆盖东南亚、非洲、拉美、北美等，出口占比较高。"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "摩托车发动机精密制造与燃烧技术",
+          "description": "掌握电喷系统匹配、轻量化设计、低排放燃烧室技术，满足国四/国五及欧五排放标准。",
+          "patent_count": 300
+        },
+        {
+          "name": "航空活塞发动机总成技术",
+          "description": "涵盖缸体精密铸造、涡轮增压匹配、FADEC（全权限数字发动机控制）系统、可靠性长航时验证技术。",
+          "patent_count": 50
+        },
+        {
+          "name": "新能源动力系统集成",
+          "description": "包括中置电机、侧挂电机、整车控制器（VCU）及电池PACK等电驱动系统方案。",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "摩托车发动机及通用机械完全自研；航空发动机在关键传感器和部分特殊材料上仍部分依赖进口，但整机设计与集成为自主可控。",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在国内摩托车发动机领域具有绝对的技术积淀与品牌号召力；航空活塞发动机项目起步早，在国内民企中率先完成多项适航认证和军方合作，形成先发优势。",
+      "rnd_personnel_ratio": "约15%",
+      "rnd_positioning": "研发投入强度在传统摩托车行业中处于领先地位，正向航空航天级研发标准靠拢。"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "中小企/个人",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "传统业务在手订单通常覆盖1-2个季度；航空发动机因定制化和长周期交付，可见度可达1-2年。",
+      "order_acquisition_mode": "战略合作及框架协议为主，航空发动机以招投标和定制化开发协议获取。",
+      "repeat_purchase_rate": "摩托车发动机因配套关系稳定，客户粘性高，复购率极高。",
+      "key_customers": [
+        "宗申整车事业部",
+        "江苏宗申",
+        "海外知名全地形车品牌",
+        "国内无人机物流/特种无人机企业"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为铝合金、钢材等大宗商品，以及轴承、活塞、ECU芯片、传感器等通用零部件。航空发动机的耐高温合金和特种芯片存在一定供应壁垒。",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "航空发动机精密铸件和特种加工工序的产能扩张缓慢，构成阶段性瓶颈。",
+      "outsourcing_ratio": "约30%",
+      "key_talent_dependence": "航空发动机研发、适航认证、空气动力学设计人才高度依赖行业内资深专家团队，同类人才市场稀缺，流失风险中等偏高。",
+      "ecosystem_dependence": "部分电喷系统标定依赖与博世等国际Tier1的合作生态。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "低空经济",
+        "国产替代",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "航空发动机获得国家专项资金及地方产业基金支持",
+        "享受高新技术企业15%所得税优惠",
+        "承担部分航空发动机预研及演示验证项目",
+        "子公司宗申航发获国家级专精特新‘小巨人’资质"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "摩托车行业面临更严格的排放法规升级（如国五/四阶段油耗标准）；航空领域受民航局适航审定进度和空域管理政策影响，商业化节奏有不确定性。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "左宗申",
+      "pledge_ratio_estimate": "约30%",
+      "recent_trading": "近半年无公开大股东或董监高增减持记录",
+      "governance_violations": [
+        "近5年无重大违规或信披处罚"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司长期坚持‘动力为本’的战略，从摩托车发动机向航空发动机的延伸逻辑清晰，航发业务已实现从产品研发到小批量交付的突破，战略执行较为到位。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "摩托车新能源化（电动化）趋势可能逐步侵蚀传统中小排量内燃机市场，公司电驱动转型速度及盈利能力存在不确定性。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "航空发动机用高精度传感器、特种芯片采购受限国际地缘政治因素影响，存在‘卡脖子’隐忧。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "摩托车发动机主要配套集团内部及关联企业，存在关联交易风险；航空板块客户聚焦在少数特种无人机厂商，单项目依赖度高。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "国内摩托车‘禁限摩’政策在部分城市依然存在，一定程度上压制了国内市场容量上限。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "航空发动机是典型的知识密集型领域，国内成熟人才池极浅，核心总师级人才若流失，将严重拖慢研发和取证进度。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "核心知识产权体系建立较早，拥有大量发明专利，且以自有正向研发为主，历史上未有重大知识产权诉讼纠纷。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日走出了强势的连续逼空行情，价格从14.74元急速拉升至24.31元，创阶段新高，期间无像样回调。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期日均成交量是前期盘整阶段的10倍以上，呈显著放大态势，市场关注度处于极高亢状态。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前股价（24.31）已大幅甩开7周均线，中期趋势处于极强多头形态，但短期乖离率过大，存在技术性修整需求。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的增减持数据作为信号参考，内部人对当前快涨行情的态度不明。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格、成交量、均线系统形成强烈多头共振，资金主动买入意愿极强，但过热情绪也孕育了潜在的高波动风险。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "航空发动机取得型号合格证（TC）或批量订单",
+        "timeline": "未来1年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "低空经济获得国家级大规模基础设施投资政策出台",
+        "timeline": "未来2年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "掌握‘传统内燃机+新能源+航空’多层次动力技术平台，抗产业周期波动能力较强",
+        "在‘低空经济’核心器件（航空活塞发动机）赛道占据先发卡位优势，政策红利确定性高"
+      ],
+      "top_risks": [
+        "航空发动机业务商业化放量进度若不及预期，高企的市场估值溢价将面临回归压力",
+        "摩托车核心市场面临着电动化替代和‘禁限摩’政策的长期结构性压力"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司长期战略架构优秀，乘‘低空经济’东风打开了估值想象空间；但当前股价已出现短期情绪过热信号，且航发业务暂未进入大规模利润兑现阶段，建议理性评估技术性回调风险，等待基本面催化逐步落地。"
+    }
+  }
+}

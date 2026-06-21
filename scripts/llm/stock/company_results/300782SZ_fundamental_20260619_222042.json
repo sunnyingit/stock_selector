@@ -1,0 +1,489 @@
+{
+  "ts_code": "300782.SZ",
+  "generated_at": "2026-06-19T22:20:42.406535",
+  "stock_name": "卓胜微",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 6.2773,
+    "total_mv": 610.0612070000001,
+    "circ_mv": 475.59059749999994,
+    "dv_ratio": 0.0894,
+    "dv_ttm": null,
+    "turnover_rate": 9.2923,
+    "volume_ratio": 1.79,
+    "roe": -1.4733,
+    "roe_ttm": null,
+    "latest_price": 106.1,
+    "change": 6.3,
+    "pct_chg": 6.3126,
+    "pre_close": 99.8,
+    "high_52w": 144.9,
+    "low_52w": 66.9,
+    "pct_from_high": -26.77708764665287,
+    "pct_from_low": 58.59491778774287,
+    "volume": 416524.26,
+    "amount": 4367371.23014,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300782.SZ",
+      "name": "卓胜微",
+      "industry": "半导体",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-19 22:19:53",
+    "business": {
+      "description": "射频前端芯片的研究、开发与销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2301
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 106.1,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260528",
+          "open": 116.96,
+          "high": 118.47,
+          "low": 112.0,
+          "close": 117.09,
+          "vol": 264416.65,
+          "amount": 3053343.711
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260529",
+          "open": 118.49,
+          "high": 120.36,
+          "low": 106.68,
+          "close": 108.1,
+          "vol": 319057.43,
+          "amount": 3575549.677
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260601",
+          "open": 109.89,
+          "high": 110.8,
+          "low": 100.03,
+          "close": 100.35,
+          "vol": 243574.9,
+          "amount": 2521329.646
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260602",
+          "open": 100.14,
+          "high": 103.7,
+          "low": 99.6,
+          "close": 101.32,
+          "vol": 206413.96,
+          "amount": 2092754.038
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260603",
+          "open": 109.0,
+          "high": 110.85,
+          "low": 103.38,
+          "close": 104.55,
+          "vol": 305799.39,
+          "amount": 3299927.967
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260604",
+          "open": 106.22,
+          "high": 108.08,
+          "low": 103.01,
+          "close": 104.85,
+          "vol": 189689.6,
+          "amount": 2004623.609
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260605",
+          "open": 104.05,
+          "high": 108.56,
+          "low": 102.75,
+          "close": 104.77,
+          "vol": 221235.72,
+          "amount": 2341081.851
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260608",
+          "open": 100.0,
+          "high": 101.73,
+          "low": 93.58,
+          "close": 93.87,
+          "vol": 270899.12,
+          "amount": 2632847.148
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260609",
+          "open": 95.62,
+          "high": 101.0,
+          "low": 93.31,
+          "close": 99.0,
+          "vol": 240250.68,
+          "amount": 2331545.60022
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260610",
+          "open": 98.47,
+          "high": 98.98,
+          "low": 93.0,
+          "close": 94.51,
+          "vol": 171674.26,
+          "amount": 1639166.24575
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260611",
+          "open": 93.56,
+          "high": 95.56,
+          "low": 90.51,
+          "close": 91.85,
+          "vol": 181758.67,
+          "amount": 1683578.65572
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260612",
+          "open": 94.01,
+          "high": 95.0,
+          "low": 87.6,
+          "close": 89.76,
+          "vol": 314742.12,
+          "amount": 2837348.86989
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260615",
+          "open": 89.75,
+          "high": 96.83,
+          "low": 88.8,
+          "close": 96.66,
+          "vol": 259552.96,
+          "amount": 2432334.72359
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260616",
+          "open": 96.8,
+          "high": 98.62,
+          "low": 95.0,
+          "close": 97.71,
+          "vol": 193815.11,
+          "amount": 1874367.76993
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260617",
+          "open": 96.5,
+          "high": 101.09,
+          "low": 95.5,
+          "close": 99.8,
+          "vol": 212505.19,
+          "amount": 2104408.29145
+        },
+        {
+          "ts_code": "300782.SZ",
+          "trade_date": "20260618",
+          "open": 99.74,
+          "high": 109.01,
+          "low": 99.2,
+          "close": 106.1,
+          "vol": 416524.26,
+          "amount": 4367371.23014
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 108.1,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 104.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 89.76,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 106.1,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "卓胜微",
+    "ts_code": "300782.SZ",
+    "industry": "半导体",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "射频开关",
+          "revenue_contribution": "约45%",
+          "characteristics": "公司传统优势产品，市场份额国内第一，覆盖2G~5G全频段，客户包括三星、小米等"
+        },
+        {
+          "name": "低噪声放大器(LNA)",
+          "revenue_contribution": "约25%",
+          "characteristics": "与开关搭配销售，性能比肩国际大厂，已进入主流手机供应链"
+        },
+        {
+          "name": "滤波器及模组",
+          "revenue_contribution": "约20%",
+          "characteristics": "包括SAW、IPD滤波器，正向集成化模组（如DiFEM、L-PAMiF）发展，是公司重点突破方向"
+        },
+        {
+          "name": "其他射频器件",
+          "revenue_contribution": "约10%",
+          "characteristics": "包括天线调谐器、射频功率放大器（PA）等，仍处于早期导入阶段"
+        }
+      ],
+      "business_model": "Fabless芯片设计公司（设计+销售，制造外包），B2B模式，下游为手机OEM/ODM和通信模组厂",
+      "market_rank": "国内射频前端芯片龙头，全球射频开关市场前三（仅次于Skyworks、Qorvo）",
+      "market_share_estimate": "国内射频开关市场占有率约25%，全球约8%",
+      "brand_strength": "中",
+      "regional_coverage": "以中国大陆和韩国为核心市场，通过三星、小米等品牌辐射全球；海外营收占比曾高达60%以上，近年国内占比提升"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "RF-SOI工艺射频开关设计",
+          "description": "基于RF-SOI工艺的超低插损、高隔离度开关设计技术，专利覆盖电路拓扑和版图优化",
+          "patent_count": 120
+        },
+        {
+          "name": "SAW/BAW滤波器设计",
+          "description": "自研声表面波（SAW）和体声波（BAW）滤波器，正从单一器件向集成模组演进",
+          "patent_count": 50
+        },
+        {
+          "name": "集成化射频前端模组",
+          "description": "在单一芯片上集成开关、LNA、滤波器的模组化技术，提升性能和减小面积",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "核心电路设计完全自研，EDA工具和部分IP授权依赖海外（如Cadence、ARM），但不存在卡脖子风险；晶圆制造依赖台积电、中芯国际等代工厂，封装测试外包，不掌握制造环节",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在射频开关、LNA领域性能与国际一线厂商相当，已实现大规模替代；在射频模组和滤波器领域正快速追赶，部分产品达到国内领先水平，但仍落后于村田、高通等",
+      "rnd_personnel_ratio": "约45%~50%（根据历史数据推测，公司属于高研发密度设计企业）",
+      "rnd_positioning": "研发投入强度在A股半导体设计公司中处于第一梯队，研发人员占比显著高于行业平均"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/海外品牌",
+          "proportion_estimate": "约70%（如三星、小米、OPPO、vivo等）"
+        },
+        {
+          "type": "中小企/模组厂",
+          "proportion_estimate": "约30%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "手机客户通常按项目周期滚动下单，可见度为3~6个月；因消费电子周期性强，订单波动较大",
+      "order_acquisition_mode": "战略合作+框架协议+直销，大客户长期深度合作，部分以竞标方式获取新项目",
+      "repeat_purchase_rate": "高，同类机型换代通常延续使用既有验证器件",
+      "key_customers": [
+        "三星电子",
+        "小米",
+        "OPPO",
+        "vivo",
+        "传音"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "晶圆代工（台积电、中芯国际、华虹）、EDA工具（Cadence、Synopsys）、封装测试（长电、通富等），均为半导体成熟产业链，但先进工艺节点（如16nm以下RF-SOI）产能曾出现紧张",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "晶圆代工产能紧张时可能影响交付，尤其是手机旺季，但公司可通过多源代工策略（曾从TSMC切换至SMIC）部分缓解",
+      "outsourcing_ratio": "制造和封装测试100%外包，公司只负责设计和销售，属于典型Fabless模式",
+      "key_talent_dependence": "对核心模拟/射频设计工程师依赖度高，行业人才竞争激烈，存在被友商挖角风险",
+      "ecosystem_dependence": "深度依赖安卓手机生态及通信标准演进（3GPP 5G规范），需与平台厂商（高通、MTK）紧密协同"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "国家集成电路产业大基金曾入股（一期、二期均有投资），体现国家层面支持",
+        "享受集成电路设计企业所得税优惠（10%税率）和研发费用加计扣除",
+        "承担过国家重大科技专项、省级技术攻关项目",
+        "入选工信部专精特新“小巨人”企业名单"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主要受全球半导体出口管制间接影响，如美国对华为的制裁曾导致公司间接丢失部分订单；公司本身技术不涉及限制清单，尚未受到直接规则冲击"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "许志翰、冯晨晖、唐壮（一致行动人，创始团队）",
+      "pledge_ratio_estimate": "低于5%，实控人极少质押股份",
+      "recent_trading": "近半年无显著增减持记录，管理层持股相对稳定",
+      "governance_violations": [
+        "无公开重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚持射频前端领域深耕，从分立器件向模组化、高端滤波器稳步推进，未出现非主业跨界并购；2022年推进的滤波器自建产线项目体现了产业链垂直整合的战略定力"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "射频前端模组化、集成化趋势明显，若自研滤波器/PA模组性能未达预期，可能丢失市场份额；同时5.5G/6G新频段带来技术迭代压力"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "晶圆代工产能紧张时交付周期延长，EUV工艺等先进节点可能受限；但公司已实现部分工艺向国内代工厂转移，风险整体可控"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户（三星+小米）收入占比可能超过50%，若某一大客户切换供应商或手机出货量下滑，对业绩冲击显著"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国内政策友好，无直接监管压力；海外出口管制风险为间接影响"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "射频设计人才稀缺，公司依赖创始团队及核心工程师，若发生大规模流失将削弱研发能力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "与国际大厂（Skyworks、Qorvo）存在专利重叠领域，未来可能面临337调查或专利诉讼，但公司已积累足够自有专利应对"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无显著ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15个交易日从108元区域最低下探至87.6元，随后快速反弹至106.1元，呈深V反转形态，短期重回前期震荡平台",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交量约41.6万手，较前15日均量（约24万手）放大约70%，量比约1.7，属显著放量反弹，市场关注度骤升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "根据提供的四周收盘价估算的7周均线约102元，最新收盘106.1元明显站上均线，中期下跌趋势有结束迹象，若能继续站稳则有望转多",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "未提供近期增减持数据，通常表明管理层认为当前价位非极端高估或低估，持仓稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格V型反转、放量上破7周均线，筹码快速交换，表明有资金进场承接，短期多头占优，但需观察后续能否持续放量"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "5G手机换机潮及安卓市场回暖，射频前端用量增加",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "自研高端滤波器/集成模组在品牌客户中导入量产",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "三星大客户新旗舰机型重新采用或份额提升",
+        "timeline": "2026年底",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内射频开关龙头，技术领先且已深度绑定主流手机品牌，护城河显著",
+        "所处赛道受益于5G渗透和国产替代双重逻辑，长期成长空间明确"
+      ],
+      "top_risks": [
+        "客户集中度过高，若三星或小米市场份额波动将对公司业绩造成较大冲击",
+        "高端滤波器/模组技术突破不及预期，可能在下一轮射频集成竞争中掉队"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司质地优良，行业前景积极，但当前股价经历快速杀跌后的反弹更多是市场情绪和技术面修复，仍需观察后续一个季度订单持续性和模组化进展。估值层面（未分析财务），结合消费电子周期，宜等待更明确需求复苏信号或技术突破后介入。"
+    }
+  }
+}

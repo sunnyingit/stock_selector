@@ -1,0 +1,113 @@
+{
+  "ts_code": "600601.SH",
+  "generated_at": "2026-06-20T09:28:55.821901",
+  "stock_name": "方正科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "600601.SH",
+    "stock_name": "方正科技",
+    "industry": "元器件",
+    "sub_sector": "PCB/电子电路",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "PCB制造与电子电路",
+      "us_search_scope": "美股PCB制造商（TTMI、JBL）、PCB关键材料/设备商、以及数据中心基础设施（VRT）作为下游需求映射",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TTMI",
+        "us_name": "TTM Technologies",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "TTM Technologies是美国最大的PCB制造商之一，产品覆盖高多层板、HDI、IC载板，与方正科技在通信设备、数据中心、汽车电子等终端市场直接竞争。其股价波动直接反映全球PCB行业景气度与AI/服务器需求预期，对方正的估值和情绪有强标杆作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "下游需求方",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv是数据中心电源与热管理基础设施龙头，其高速扩张拉动高层数服务器PCB的增量需求。虽非直接采购方，但作为数据中心资本开支的晴雨表，情绪上可传导至PCB板块。映射强度中等，属于需求拉动型间接映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TTMI",
+        "us_name": "TTM Technologies",
+        "recent_3d_change_pct": 0.89,
+        "recent_3d_volatility": "窄幅震荡，先抑后扬，振幅约3%",
+        "underlying_driver": "市场对AI服务器与高速网络设备用PCB的长期订单可见性维持乐观，尽管短期宏观谨慎，但PCB周期底部回升预期支撑股价。",
+        "transmission_path": "行业景气度对标：TTMI作为全球PCB行业情绪指标，其稳定走势强化市场对国内PCB企业出口及高端品类接单能力的信心，进而通过板块效应传导至方正科技。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "同行业直接对标，TTMI的走势是PCB制造环节最核心的情绪锚，正累计变化形成心理支撑。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先涨后跌、整体收高，振幅约4%",
+        "underlying_driver": "受北美云计算资本开支指引及AI推动的电力与冷却设施需求驱动，股价高位震荡。",
+        "transmission_path": "下游需求情绪传导：数据中心基础设施的强劲需求意味着服务器/交换机用PCB需求持续旺盛，方正科技作为国内主要服务器板供应商之一可间接受益于这一景气预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "间接映射，影响力弱于直接PCB同行；但其正收益对PCB需求端信心有补充作用。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "TTMI的行业对标走势是方正科技最重要的外部价格信号，其次为VRT的下游需求情绪。",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "方正科技PCB主业收入保持两位数增长（15.64%），利润2.32亿，但净利率偏低；公司聚焦高端服务器与通信板，受益于国产替代与AI硬件需求，但行业竞争激烈，利润弹性有限。内资博弈氛围较重，有一定独立运作能力。",
+      "offsetting_factor": "国内PCB需求结构中通信基建、消费电子比重较大，与北美AI逻辑存在差异；人民币汇率与原材料价格对内资主导的A股定价权重更高。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TTMI",
+        "event": "TTM Technologies二季度财报发布（预期指引）",
+        "expected_date": "2026-07-28",
+        "potential_impact": "若TTMI上调全年展望，将直接抬升全球PCB估值中枢，对方正科技形成强正向催化；反之则构成压力。",
+        "action_signal": "关注财报前TTMI股价是否提前price in乐观预期，若提前拉涨而估值已高，应警惕利多出尽。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若TTMI或VRT出现单日跌幅超过5%，可能触发A股PCB板块的情绪性回调。",
+        "trigger_level": "TTMI单日跌幅>5% 或 连续两日累计跌幅>7%",
+        "suggested_action": "对方正科技进行减仓或设置止损，待美股企稳后再重新评估。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内PCB厂商在高端服务器板领域产能集中释放，可能导致价格战与毛利压缩。",
+        "trigger_level": "行业毛利率低于15%持续两个季度",
+        "suggested_action": "降低PCB板块权重，转向具备技术壁垒或海外产能优势的标的。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股PCB龙头及数据中心下游均给出正面的需求信号，但目前幅度温和，且方正科技自身基本面缺乏超预期催化剂，净利率低导致股价弹性受限。内资情绪与美股尚未形成强共振，需等待更明确的方向突破。",
+      "entry_signal": "当TTMI股价突破前高且单日涨幅>3%，同时方正科技成交量放大至20日均量1.5倍以上时，可作为跟进入场信号。",
+      "exit_signal": "若方正科技跌破近20日均线伴随美股PCB标的同步破位，则执行止盈/止损。",
+      "key_watch_level": "方正科技股价在关键的3.5元（假设）平台能否站稳，同时观察TTMI能否守住近期低点。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射提供正向背景但强度有限，A股自身利润弹性不足，当前缺乏明确上攻动能；维持现有仓位等待右侧信号更为稳妥。",
+      "position_advice": "中性偏低仓位，不超过总仓位15%，如已持有可继续持有但不追高。",
+      "stop_loss_signal": "方正科技有效跌破近一个月低点（假设前低3.2元），或美PCB股同步出现放量下跌，执行止损。",
+      "take_profit_signal": "若在美股积极催化下快速拉升至关键技术位（如前高4.2元）而量能无法持续，可分批止盈。"
+    }
+  }
+}

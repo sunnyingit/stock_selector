@@ -1,0 +1,489 @@
+{
+  "ts_code": "603308.SH",
+  "generated_at": "2026-06-19T22:23:26.318300",
+  "stock_name": "应流股份",
+  "industry": "机械基件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 132.7939,
+    "pe_ttm": 122.882,
+    "pb": 9.1064,
+    "total_mv": 462.97477981000003,
+    "circ_mv": 462.97477981000003,
+    "dv_ratio": 0.1027,
+    "dv_ttm": null,
+    "turnover_rate": 6.647,
+    "volume_ratio": 1.55,
+    "roe": 2.3479,
+    "roe_ttm": null,
+    "latest_price": 68.18,
+    "change": 4.21,
+    "pct_chg": 6.5812,
+    "pre_close": 63.97,
+    "high_52w": 84.66,
+    "low_52w": 19.5,
+    "pct_from_high": -19.466099692889195,
+    "pct_from_low": 249.64102564102566,
+    "volume": 451360.5,
+    "amount": 3117637.135,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603308.SH",
+      "name": "应流股份",
+      "industry": "机械基件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:22:38",
+    "business": {
+      "description": "专用设备高端零部件的研发、生产、销售,产品应用于石油天然气、清洁高效发电、工程和矿山机械及其他高端装备领域。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 5343
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 68.18,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260528",
+          "open": 68.99,
+          "high": 70.8,
+          "low": 67.17,
+          "close": 70.26,
+          "vol": 180990.92,
+          "amount": 1247602.709
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260529",
+          "open": 71.0,
+          "high": 71.12,
+          "low": 63.83,
+          "close": 64.67,
+          "vol": 297008.22,
+          "amount": 1961037.126
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260601",
+          "open": 64.92,
+          "high": 67.2,
+          "low": 63.36,
+          "close": 63.55,
+          "vol": 241711.39,
+          "amount": 1572083.591
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260602",
+          "open": 64.81,
+          "high": 64.81,
+          "low": 60.46,
+          "close": 62.38,
+          "vol": 226585.44,
+          "amount": 1408113.836
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260603",
+          "open": 62.92,
+          "high": 65.34,
+          "low": 62.08,
+          "close": 63.87,
+          "vol": 225880.66,
+          "amount": 1437631.601
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260604",
+          "open": 63.34,
+          "high": 68.33,
+          "low": 62.61,
+          "close": 66.6,
+          "vol": 266720.68,
+          "amount": 1769570.299
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260605",
+          "open": 66.7,
+          "high": 67.5,
+          "low": 64.01,
+          "close": 64.34,
+          "vol": 161004.09,
+          "amount": 1054849.343
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260608",
+          "open": 61.13,
+          "high": 63.49,
+          "low": 59.4,
+          "close": 60.45,
+          "vol": 204792.32,
+          "amount": 1254467.728
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260609",
+          "open": 61.59,
+          "high": 62.2,
+          "low": 58.56,
+          "close": 61.46,
+          "vol": 242673.21,
+          "amount": 1463289.621
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260610",
+          "open": 60.02,
+          "high": 60.28,
+          "low": 56.6,
+          "close": 57.51,
+          "vol": 288011.48,
+          "amount": 1663431.467
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260611",
+          "open": 57.11,
+          "high": 58.66,
+          "low": 56.0,
+          "close": 57.39,
+          "vol": 308033.34,
+          "amount": 1764832.757
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260612",
+          "open": 59.47,
+          "high": 63.13,
+          "low": 58.58,
+          "close": 60.15,
+          "vol": 397926.45,
+          "amount": 2449178.178
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260615",
+          "open": 59.82,
+          "high": 61.69,
+          "low": 59.71,
+          "close": 61.58,
+          "vol": 289783.92,
+          "amount": 1761230.93
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260616",
+          "open": 61.65,
+          "high": 62.88,
+          "low": 60.6,
+          "close": 61.33,
+          "vol": 195370.64,
+          "amount": 1205410.298
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260617",
+          "open": 61.69,
+          "high": 64.87,
+          "low": 61.25,
+          "close": 63.97,
+          "vol": 260593.96,
+          "amount": 1654206.101
+        },
+        {
+          "ts_code": "603308.SH",
+          "trade_date": "20260618",
+          "open": 66.0,
+          "high": 70.37,
+          "low": 65.68,
+          "close": 68.18,
+          "vol": 451360.5,
+          "amount": 3117637.135
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 64.67,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 64.34,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 60.15,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 68.18,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "应流股份",
+    "ts_code": "603308.SH",
+    "industry": "机械基件",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "高端铸造零部件（核电与油气）",
+          "revenue_contribution": "约40-50%",
+          "characteristics": "应用于核电主泵泵壳、阀门、油气钻采井口装置等，技术壁垒高，主要为大型国企/央企及国际油气客户提供耐高压、耐腐蚀复杂铸件"
+        },
+        {
+          "name": "航空发动机及燃气轮机高温合金零部件",
+          "revenue_contribution": "约25-35%",
+          "characteristics": "两机（航空发动机、燃气轮机）单晶叶片、定向晶叶片等精密铸件，属于高端航发核心部件，国产替代空间大"
+        },
+        {
+          "name": "工程矿山及清洁高效发电零部件",
+          "revenue_contribution": "约15-25%",
+          "characteristics": "为卡特彼勒等全球工程机械龙头及清洁火电、水电提供大型结构件和耐磨件"
+        }
+      ],
+      "business_model": "B2B高端零部件供应商，以定制化精密铸造为核心，提供从材料研发到机加工的一站式解决方案",
+      "market_rank": "国内核电主泵泵壳几乎独家供应；两机叶片领域国内前三；工程机械零部件国际知名供应商",
+      "market_share_estimate": "核电铸件市场占有率超80%；两机高温合金叶片市占率约10-15%（国内民企领先）",
+      "brand_strength": "强",
+      "regional_coverage": "国内为主，海外出口至欧美（油气、工程机械），客户覆盖北美、欧洲、中东"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "大型复杂精密铸造技术",
+          "description": "掌握超临界火电汽缸体、核电主泵泵壳等超大型铸件一次成型工艺，解决缩松、夹渣难题",
+          "patent_count": 120
+        },
+        {
+          "name": "高温合金单晶叶片铸造技术",
+          "description": "拥有单晶生长控制、陶瓷型芯制备核心技术，实现航空发动机涡轮叶片量产，突破西方技术封锁",
+          "patent_count": 85
+        },
+        {
+          "name": "特种合金材料配方与后处理",
+          "description": "自主研发多种镍基、钴基高温合金，掌握热等静压、真空热处理等关键后处理工序",
+          "patent_count": 50
+        }
+      ],
+      "tech_independence": "绝大部分核心工序自主可控，高端合金原材料仍有部分依赖进口（如高温母合金），但国产化替代在推进",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "核电主泵泵壳为全球少数供应商之一；两机单晶叶片填补国内空白，是国内唯一或极少数通过民航发动机认证的民企",
+      "rnd_personnel_ratio": "约25%",
+      "rnd_positioning": "研发投入强度及技术人员占比处于行业前列，典型的研发驱动型高端制造企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约40%（核电、燃机客户如中广核、东方电气等）"
+        },
+        {
+          "type": "海外大型企业",
+          "proportion_estimate": "约35%（卡特彼勒、西门子能源等）"
+        },
+        {
+          "type": "大型民企/合资",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "核电及两机订单通常覆盖2-3年，在手订单饱满；工程机械订单周期约6-12个月，可见度较高",
+      "order_acquisition_mode": "战略合作+认证准入为主，核电和航发领域需长期资质认证和试制验证，替换难度极大",
+      "repeat_purchase_rate": "极高，核心客户绑定深，产品试制周期长、切换成本高",
+      "key_customers": [
+        "中广核",
+        "东方电气集团",
+        "卡特彼勒",
+        "西门子能源"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为特种生铁、废钢、镍/钴等合金元素；高端高温母合金曾依赖进口，现已部分国产化；关键铸造设备（如定向凝固炉）早期进口，后期部分自研",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "大型铸件产能有限，两机叶片仍处于产能爬坡阶段，部分高端检测与热等静压外协可能形成短期瓶颈",
+      "outsourcing_ratio": "约10-15%，主要是一般机加工序，核心铸造和热处理内部完成",
+      "key_talent_dependence": "对材料科学、冶金工艺、精密铸造领域专家依赖度高，核心技术人员流失风险中",
+      "ecosystem_dependence": "高度依赖下游主机厂的认证体系与供应链准入，生态地位稳固但切换成本高"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "信创（产业链安全）",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "核电审批加速，带动核电铸造件需求",
+        "两机专项重点扶持燃气轮机和航空发动机国产化，公司承担多项国家重大科技专项",
+        "享受国家级高新技术企业所得税优惠、研发费用加计扣除",
+        "入选工信部专精特新小巨人企业、制造业单项冠军示范企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "所处核电、航发行业本身受到严格安全监管，但合规壁垒反而保护存量龙头；环境排放达标，无重大负面"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "杜应流",
+      "pledge_ratio_estimate": "约10%",
+      "recent_trading": "近半年实际控制人无减持，管理层在部分时段有零星增持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持高端精密铸造路线，成功切入核电和两机赛道，战略执行能力较强，未发生主业重大漂移"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "精密铸造为成熟且持续演进的基础工艺，短期被颠覆可能性极低；公司技术路径属全球主流"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端高温母合金仍有部分进口，若地缘冲突加剧可能影响供给，但已备国产替代方案"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "核电订单集中于中广核等少数央企，单一项目波动可能影响业绩，但长期合作稳定"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "受益于核电复苏与国产替代政策，监管更多是门槛而非惩罚性风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "特种铸造和冶金人才稀缺，行业抢人加剧，但公司有股权激励和事业平台吸引力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "公司主动布局大量发明专利，未卷入重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日从71元一线快速下跌至56元附近后放量反弹至68.18元，呈现V型反弹走势，但尚未突破前高71元",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日成交量显著放大，6月18日成交额超31亿，较前日均量增逾一倍，资金介入明显，市场分歧加大但多方占优",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近四周数据估算，7周均线约在62元附近，最新收盘68.18元已站上7周均线，中期趋势转好",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开增减持记录，内部人暂未发出明确多空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格快速收复失地且量能配合，站上中期均线；结合公司基本面高端制造逻辑，市场情绪转向积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新核准核电机组批量释放核电铸件订单",
+        "timeline": "2026Q3-Q4",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产大飞机发动机认证通过并批量供应叶片",
+        "timeline": "2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "燃气轮机国产化推进，公司配套份额提升",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "国内极少数掌握核电主泵泵壳及两机单晶叶片核心铸造技术的企业，技术壁垒极高",
+        "深度绑定国家核电、两机战略，受益于国产替代与政策强驱动，订单确定性高"
+      ],
+      "top_risks": [
+        "高端合金原材料进口依赖及产能爬坡节奏可能阶段性制约交付",
+        "市场集中度高，核电板块交付节奏受国家审批影响，存在间歇性波动"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司处于高端制造稀缺赛道，技术龙头地位稳固，政策高度配合，近期量价企稳回升，中期趋势向好，适合关注国产替代与核电景气主线"
+    }
+  }
+}

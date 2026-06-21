@@ -1,0 +1,227 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "688018.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260529",
+        "open": 181.3,
+        "high": 181.87,
+        "low": 166.0,
+        "close": 167.6,
+        "vol": 74344.34,
+        "amount": 1276776.789
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260601",
+        "open": 170.92,
+        "high": 175.68,
+        "low": 164.28,
+        "close": 164.78,
+        "vol": 60319.31,
+        "amount": 1031339.958
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260602",
+        "open": 165.11,
+        "high": 165.94,
+        "low": 158.5,
+        "close": 162.72,
+        "vol": 46961.43,
+        "amount": 761313.43
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260603",
+        "open": 165.64,
+        "high": 171.72,
+        "low": 164.24,
+        "close": 168.0,
+        "vol": 58702.46,
+        "amount": 984765.245
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260604",
+        "open": 165.55,
+        "high": 174.0,
+        "low": 162.77,
+        "close": 168.6,
+        "vol": 40674.41,
+        "amount": 689475.069
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260605",
+        "open": 118.5,
+        "high": 123.69,
+        "low": 117.07,
+        "close": 120.25,
+        "vol": 59395.34,
+        "amount": 719727.602
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260608",
+        "open": 114.0,
+        "high": 117.72,
+        "low": 110.69,
+        "close": 115.01,
+        "vol": 84914.59,
+        "amount": 970246.156
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260609",
+        "open": 117.19,
+        "high": 120.98,
+        "low": 115.57,
+        "close": 119.89,
+        "vol": 58637.59,
+        "amount": 697305.779
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260610",
+        "open": 118.45,
+        "high": 119.49,
+        "low": 115.09,
+        "close": 116.09,
+        "vol": 46834.53,
+        "amount": 548626.07
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260611",
+        "open": 115.42,
+        "high": 117.88,
+        "low": 111.12,
+        "close": 112.44,
+        "vol": 48592.2,
+        "amount": 551038.653
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260612",
+        "open": 114.54,
+        "high": 116.48,
+        "low": 110.89,
+        "close": 112.0,
+        "vol": 77164.78,
+        "amount": 878843.382
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260615",
+        "open": 112.78,
+        "high": 119.38,
+        "low": 111.31,
+        "close": 119.09,
+        "vol": 64961.0,
+        "amount": 755156.097
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260616",
+        "open": 120.0,
+        "high": 123.0,
+        "low": 119.31,
+        "close": 121.0,
+        "vol": 53547.88,
+        "amount": 647742.333
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260617",
+        "open": 119.46,
+        "high": 122.66,
+        "low": 118.56,
+        "close": 122.4,
+        "vol": 43654.93,
+        "amount": 528457.504
+      },
+      {
+        "ts_code": "688018.SH",
+        "trade_date": "20260618",
+        "open": 122.5,
+        "high": 130.13,
+        "low": 121.4,
+        "close": 127.96,
+        "vol": 90212.29,
+        "amount": 1139221.162
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 127.96
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 167.6,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 120.25,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 112.0,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 127.96,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "乐鑫信息科技(上海)股份有限公司",
+      "main_business": "集成电路的设计及销售",
+      "business_scope": "一般项目：集成电路设计；软件开发；软件销售；人工智能基础软件开发；人工智能应用软件开发；信息技术咨询服务；集成电路销售；集成电路芯片及产品销售；电子产品销售；物联网设备销售；灯具销售；货物进出口；技术进出口；电子元器件批发；电子元器件零售。（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）许可项目：出版物批发；出版物零售。（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以相关部门批准文件或许可证件为准）。",
+      "introduction": "公司是一家由外籍人士在上海创办的Wi-Fi解决方案供应商，专注于从事无线系统级(SoC)芯片的研发、设计与销售，为客户提供量身定制的半导体通信产品，致力于研发设计用于物联网的Wi-Fi、蓝牙的无线系统级芯片。根据半导体行业研究机构Techno Systems Research2017年2月及2018年2月发布的各年度研究报告《Wireless Connectivity Market Analysis》，在物联网Wi-Fi MCU芯片领域，公司是唯一一家与高通、德州仪器、美满、赛普拉斯、瑞昱、联发科等同属于第一梯队的大陆企业，产品具有较强的进口替代实力和国际市场竞争力。",
+      "employees": 898
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 10:06:35"
+  }
+}

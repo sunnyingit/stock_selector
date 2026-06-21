@@ -1,0 +1,237 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "688235.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260528",
+        "open": 239.0,
+        "high": 241.92,
+        "low": 231.1,
+        "close": 233.25,
+        "vol": 35472.64,
+        "amount": 832218.956
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260529",
+        "open": 232.27,
+        "high": 245.3,
+        "low": 226.6,
+        "close": 243.9,
+        "vol": 61359.48,
+        "amount": 1455400.004
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260601",
+        "open": 241.3,
+        "high": 248.88,
+        "low": 233.3,
+        "close": 234.62,
+        "vol": 51620.35,
+        "amount": 1241620.989
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260602",
+        "open": 232.0,
+        "high": 232.0,
+        "low": 218.89,
+        "close": 220.82,
+        "vol": 57455.99,
+        "amount": 1278766.682
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260603",
+        "open": 218.98,
+        "high": 225.97,
+        "low": 217.39,
+        "close": 222.41,
+        "vol": 30978.05,
+        "amount": 687199.516
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260604",
+        "open": 224.69,
+        "high": 231.1,
+        "low": 222.22,
+        "close": 223.98,
+        "vol": 29581.01,
+        "amount": 668783.28
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260605",
+        "open": 226.99,
+        "high": 228.88,
+        "low": 219.69,
+        "close": 220.18,
+        "vol": 32870.48,
+        "amount": 734520.364
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260608",
+        "open": 215.17,
+        "high": 222.0,
+        "low": 213.61,
+        "close": 214.57,
+        "vol": 28866.2,
+        "amount": 625609.517
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260609",
+        "open": 215.12,
+        "high": 217.51,
+        "low": 209.11,
+        "close": 213.9,
+        "vol": 28381.04,
+        "amount": 604837.872
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260610",
+        "open": 212.8,
+        "high": 215.13,
+        "low": 207.13,
+        "close": 213.34,
+        "vol": 33396.14,
+        "amount": 707227.451
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260611",
+        "open": 210.01,
+        "high": 212.49,
+        "low": 205.51,
+        "close": 208.0,
+        "vol": 33812.29,
+        "amount": 704239.152
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260612",
+        "open": 209.05,
+        "high": 216.88,
+        "low": 206.48,
+        "close": 216.36,
+        "vol": 41994.05,
+        "amount": 894397.012
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260615",
+        "open": 216.35,
+        "high": 219.3,
+        "low": 213.01,
+        "close": 216.78,
+        "vol": 29013.31,
+        "amount": 625808.204
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260616",
+        "open": 215.88,
+        "high": 217.69,
+        "low": 211.37,
+        "close": 213.31,
+        "vol": 28865.28,
+        "amount": 616258.035
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260617",
+        "open": 213.39,
+        "high": 215.33,
+        "low": 210.5,
+        "close": 211.72,
+        "vol": 32776.11,
+        "amount": 695154.708
+      },
+      {
+        "ts_code": "688235.SH",
+        "trade_date": "20260618",
+        "open": 211.17,
+        "high": 223.32,
+        "low": 211.17,
+        "close": 218.22,
+        "vol": 54702.06,
+        "amount": 1190341.911
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 218.22
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 243.9,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 220.18,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 216.36,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 218.22,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "百济神州有限公司",
+      "main_business": "研究、开发、生产以及商业化创新型药物。",
+      "business_scope": "主要从事研发分子靶向药物、创立免疫肿瘤疗法、优化联合的用药方案",
+      "introduction": "百济神州有限公司是一家主要从事生物制药业务的公司。该公司主要从事用于治疗癌症的创新分子靶向及免疫肿瘤药物的研发，生产和销售业务。该公司的主要产品包括Zanubrutinib（BGB-3111），Tislelizumab（BGB-A317）和Pamiparib（BGB-290）等。",
+      "employees": 11825
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-19 22:14:27"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "ts_code": "001696.SZ",
+  "generated_at": "2026-06-20T08:51:06.451129",
+  "stock_name": "宗申动力",
+  "industry": "摩托车",
+  "current_price": 24.31,
+  "raw_analysis_time": "2026-06-20 08:50:22",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 41.8257,
+    "pe_ttm": 45.5703,
+    "pb": 5.0083,
+    "total_mv": 278.35603939,
+    "circ_mv": 216.69571781000002,
+    "dv_ratio": 0.8227,
+    "dv_ttm": 0.8227,
+    "turnover_rate": 13.938,
+    "volume_ratio": 0.83,
+    "roe": 3.1351,
+    "roe_ttm": null,
+    "latest_price": 24.31,
+    "change": 0.09,
+    "pct_chg": 0.3716,
+    "pre_close": 24.22,
+    "high_52w": 28.0,
+    "low_52w": 13.98,
+    "pct_from_high": -13.178571428571434,
+    "pct_from_low": 73.89127324749641,
+    "volume": 1242408.25,
+    "amount": 2997555.33469,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 30.68,
+      "operate_profit_yi": 2.01,
+      "net_profit_yi": 1.79,
+      "net_profit_parent_yi": 1.72,
+      "basic_eps": 0.1499,
+      "diluted_eps": 0.1499
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "宗申动力",
+    "ts_code": "001696.SZ",
+    "industry": "摩托车",
+    "analysis_date": "2026-06-20",
+    "current_price": 24.31,
+    "overall_rating": "回避",
+    "confidence": 0.65,
+    "summary": "当前PE(TTM)45.6倍对应ROE仅3.1%，估值严重透支；一季报利润质量因缺乏现金流数据存疑，盈利能力薄弱，缺乏安全边际，建议回避。",
+    "valuation_method_selection": {
+      "industry_type": "消费/制造",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺乏自由现金流数据，且盈利波动大，不适用"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "缺乏EBITDA及债务数据，无法可靠计算"
+        },
+        {
+          "method": "股息率",
+          "reason": "当前股息率仅0.82%，无显著吸引力"
+        }
+      ],
+      "selection_rationale": "摩托车行业属于可选消费制造，盈利相对稳定，PE作为主流估值方法；结合成长性判断可辅以PEG，但考虑到ROE极低，PB参考意义有限。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约8%~10%，基于摩托车行业需求平稳及公司一季报营收30.68亿，年化约120亿，缺乏爆发式增长点。",
+      "net_profit_growth_assumption": "预计净利润增速约10%，基本与营收同步，假设净利率维持5.6%左右，无重大一次性损益。",
+      "forecast_net_profit": 6.5,
+      "forecast_basis": "依据2026Q1归母净利润1.72亿，简单年化6.87亿，给予保守折让至6.5亿；无历史数据可对标，假设行业平稳。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 45.57,
+        "industry_avg_pe": "20~30倍",
+        "historical_pe_range": "15~40倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE达到45.6倍，远高于摩托车行业历史中枢及平均水平，对应ROE仅3.1%，盈利回报极低，估值明显泡沫化。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.0083,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达5.0倍，而ROE仅3.1%，PB-ROE严重错配，净资产创造价值能力不足，市净率缺乏基本面支撑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 10,
+        "estimated_peg": 4.56,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于2026年预测净利润增速10%，PEG高达4.56，远超1.0的合理水平，成长性完全无法支撑当前估值。"
+      },
+      "dcf_logic": "不适用：缺乏长期自由现金流数据，且ROE极低，永续增长假设不成立。",
+      "target_price_range": {
+        "low": 11.3,
+        "high": 14.2,
+        "basis": "基于预测2026年净利润6.5亿，总股本11.45亿股，对应EPS 0.568元；给予行业合理PE 20~25倍，对应目标价11.3~14.2元。"
+      },
+      "safety_margin": "当前价格24.31元远高于目标价上限14.2元，溢价超70%，毫无安全边际，下行风险显著。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收30.68亿元，规模尚可，但无同比数据，无法判断增长趋势。",
+        "net_profit": "一季度归母净利润1.72亿元，EPS 0.15元，净利率约5.6%，盈利能力偏弱。",
+        "gross_margin": "毛利率未披露，无法点评。",
+        "cash_flow_quality": "经营现金流数据缺失，无法评估利润含金量。",
+        "roe_trend": "ROE仅3.14%，处于极低水平，资产运用效率差，盈利能力难以为继。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足：未披露非经常性损益明细，但从营业利润2.01亿与净利润1.79亿的差距看，非经营性项目影响较小，推测一次性损益占比较低。",
+      "cash_profit_ratio": null,
+      "related_party_ratio": "数据缺失，无法评估。",
+      "revenue_recognition_risk": "数据缺失，无法评估应收款与预收款变动，收入确认风险未知。",
+      "quality_conclusion": "存疑，需关注：关键现金流、资产负债表数据缺失，无法全面验证利润真实性；尽管营业利润与净利润差距不大，但缺乏现金流佐证，利润质量暂时无法确认。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度实现正盈利，归母净利润1.72亿，未出现亏损",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "2026Q1 net_profit_parent=1.72亿"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用0.83亿，占营收2.7%，存在技术投入意愿",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "rd_expense=0.83亿"
+      },
+      {
+        "rank": 3,
+        "signal": "营收规模30.68亿，具备一定的市场基础",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "total_revenue=30.68亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE(TTM)高达45.6倍，ROE仅3.14%，估值严重脱离基本面",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "pe_ttm=45.57, roe=3.14%"
+      },
+      {
+        "rank": 2,
+        "signal": "盈利能力薄弱：净利率仅5.6%，PB高达5倍，净资产回报极低",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "净利率估算5.6%，pb=5.01"
+      },
+      {
+        "rank": 3,
+        "signal": "缺乏现金流数据，利润真实性无法验证，存在爆雷风险",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "现金流量表缺失"
+      },
+      {
+        "rank": 4,
+        "signal": "52周相对高位回落，但依然溢价历史低点73%，获利盘压力大",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "low_52w=13.98, latest=24.31, pct_from_low=73.9%"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "一季度实现正盈利，未亏损",
+      "most_important_bear": "PE(TTM)45.6倍对应ROE仅3.1%，估值泡沫明显",
+      "decisive_factor": "极低ROE与高估值无法调和，市场情绪若降温股价面临大幅修正"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "8分：净利率仅5.6%，ROE 3.14%，盈利水平在制造业中处于弱势。",
+        "growth": "10分：无历史数据，假定10%增速，缺乏亮点，成长性一般。",
+        "cash_flow": "0分：现金流数据完全缺失，无法评分。",
+        "balance_sheet": "10分：资产负债及应收等数据缺失，已知PB高企，资产效率低。"
+      },
+      "earnings_quality_adjustment": "因缺乏现金流及一次性损益数据，利润真实性存疑，额外扣减5分。",
+      "conclusion": "财务质量较差，盈利能力弱，信息不全导致风险极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "不低于15%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未知",
+        "threshold": "大于0.8",
+        "direction": "不能跌破",
+        "verify_timing": "2026半年报"
+      },
+      {
+        "metric": "净资产收益率ROE",
+        "current_value": "3.14%",
+        "threshold": "5%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年报"
+      },
+      {
+        "metric": "市盈率PE(TTM)",
+        "current_value": "45.57",
+        "threshold": "30倍以下",
+        "direction": "需要向下修复",
+        "verify_timing": "每日监测"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "减仓",
+      "reason": "当前股价24.31元对应预测盈利目标价仅11.3-14.2元，溢价超70%，且ROE仅3.14%无法支撑5倍PB，估值崩溃风险极高。建议利用反弹逐步减仓，切勿因短期交易热度盲目追高。",
+      "position_advice": "前期持仓者建议降至总仓位5%以下或清仓；空仓者不宜介入。",
+      "stop_loss": "若股价跌破52周均线22元或ROE进一步下滑至2%以下，应无条件止损。"
+    },
+    "risk_disclaimer": "本分析基于有限的公开一季报数据，缺少资产负债表和现金流量表，盈利预测及估值存在较大不确定性，不构成投资建议，市场有风险，投资需谨慎。"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-19T21:35:53.988171",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688981.SH",
+    "stock_name": "中芯国际",
+    "industry": "半导体",
+    "sub_sector": "晶圆代工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "半导体晶圆代工",
+      "us_search_scope": "美股中搜索晶圆代工行业龙头及核心半导体设备供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "台积电是全球晶圆代工绝对龙头，与中芯国际同处晶圆代工细分赛道，其产能利用率、资本开支、定价策略及技术节点突破直接反映代工行业景气度，全球客户订单趋势与中芯国际高度相关，估值体系具有强对标性。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "mapping_type": "供应商",
+        "mapping_strength": 8,
+        "relationship_detail": "应用材料是全球最大半导体设备供应商之一，中芯国际是其重要客户，设备交付节奏与资本开支指引直接影响中芯国际的产能扩建进度；设备出口管制政策变化通过AMAT股价反映，进而联动中芯国际的供应链安全与远期扩产能力。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "recent_3d_change_pct": -1.1,
+        "recent_3d_volatility": "连续两日小幅下跌后反弹无力，整体弱势震荡",
+        "underlying_driver": "市场对美国可能进一步收紧对华芯片代工限制的担忧，叠加近期全球智能手机/消费电子需求复苏不及预期，导致台积电先进制程产能利用率预期下修。",
+        "transmission_path": "台积电作为行业定价锚，其估值下移直接引发全球代工板块估值收缩；中芯国际虽然客户结构以国内为主，但成熟制程价格仍受全球周期影响，且海外客户的间接敞口将传导至业绩预期。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "台积电下跌主要通过估值对标和行业景气度预期拖累中芯国际，但中芯国际国产替代逻辑部分对冲。"
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "recent_3d_change_pct": -0.2,
+        "recent_3d_volatility": "先跌后涨再小幅回落，振幅较小，相对抗跌",
+        "underlying_driver": "美国对华半导体设备出口管制传闻再起，但未出现实质性政策落地，市场对设备股持谨慎观望态度，但AI相关的设备需求仍提供支撑。",
+        "transmission_path": "若AMAT因出口管制预期大幅下跌，代表市场定价中芯国际获取先进设备的不确定性上升，对其扩产及先进制程研发形成直接供应链风险；目前小幅波动，说明市场尚未充分反映极端利空，但隐忧未消。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "设备股并未大幅走弱，暂时对中芯国际的供应链情绪压力有限，但仍需关注后续政策节点。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -3,
+      "confidence": "中",
+      "key_driver_us": "TSM",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "国产替代政策持续支撑国内客户订单，产能利用率维持高位，但全球半导体周期下行和出口管制风险仍会压制估值弹性。",
+      "offsetting_factor": "国内政策扶持、科创板流动性独立于海外、华为等国内大客户订单确定性较高"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSM",
+        "event": "台积电月度营收报告（预计近日公布）",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若营收不及预期，将进一步确认代工行业下行压力，可能对中芯国际带来额外低开；反之则缓和负面情绪。",
+        "action_signal": "关注台积电5月营收数据，作为判断行业景气度的先行指标。"
+      },
+      {
+        "us_code": "AMAT",
+        "event": "美国对华半导体设备出口新规传闻可能落地",
+        "expected_date": "待定",
+        "potential_impact": "若限制范围扩大至成熟制程设备，将对中芯国际扩产构成重大打击，股价可能出现剧烈下跌；若无新规或范围有限，则利空出尽反弹。",
+        "action_signal": "密切关注美国商务部设备管制清单更新动态，消息确认前保持轻仓。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国扩大对华半导体设备出口管制至成熟制程，导致中芯国际关键设备供应中断，扩产计划受阻。",
+        "trigger_level": "AMAT单日跌幅超过5%且伴随管制清单新增条目",
+        "suggested_action": "若AMAT暴跌且消息确认为扩大管制，中芯国际应考虑清仓避险。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "台积电因宏观需求恶化引发盈利下修，导致全球代工板块估值系统性收缩。",
+        "trigger_level": "TSM跌破当前平台（约135美元）并连续两日无反弹",
+        "suggested_action": "若台积电持续破位，中芯国际同步减仓至防御仓位。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股龙头台积电走势偏弱，设备出口管制传闻悬而未决，对代工板块形成情绪压制；中芯国际虽有国产替代与政策支撑，但难以完全脱离全球行业周期，短期下行风险大于上行机会。建议等待负面催化落地或台积电企稳后再评估。",
+      "entry_signal": "台积电连续两日放量上涨或美国设备管制预期明确未升级，同时中芯国际回踩关键技术支撑位不破。",
+      "exit_signal": "台积电破位下跌或设备管制正式升级至成熟制程，中芯国际再度放量跌破近期低点。",
+      "key_watch_level": "中芯国际科创板价格观察前低附近支撑强度，台积电美股135美元关口。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏空且供应链风险未消除，但国产替代逻辑提供韧性，博弈性机会需等待利空释放后的左侧信号，当前追空或抄底均非高性价比。",
+      "position_advice": "保持轻仓或空仓等待，如已有仓位则不超过总资产10%。",
+      "stop_loss_signal": "若中芯国际有效跌破近期平台下沿（对应前低）且伴随台积电继续下滑，无条件止损。",
+      "take_profit_signal": "暂不设止盈，等待重新介入信号；若持仓，反弹至压力区但美股未改善时可减仓。"
+    }
+  }
+}

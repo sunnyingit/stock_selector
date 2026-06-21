@@ -1,0 +1,262 @@
+{
+  "ts_code": "300576.SZ",
+  "generated_at": "2026-06-20T17:16:39.020210",
+  "stock_name": "容大感光",
+  "industry": "染料涂料",
+  "current_price": 49.77,
+  "raw_analysis_time": "2026-06-20 17:15:47",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 169.7888,
+    "pe_ttm": 181.7355,
+    "pb": 11.5225,
+    "total_mv": 200.57524010999998,
+    "circ_mv": 126.11553759000002,
+    "dv_ratio": 0.1367,
+    "dv_ttm": 0.1279,
+    "turnover_rate": 9.9957,
+    "volume_ratio": 0.58,
+    "roe": 1.5552,
+    "roe_ttm": null,
+    "latest_price": 49.77,
+    "change": -1.45,
+    "pct_chg": -2.8309,
+    "pre_close": 51.22,
+    "high_52w": 54.94,
+    "low_52w": 32.85,
+    "pct_from_high": -9.41026574444848,
+    "pct_from_low": 51.50684931506849,
+    "volume": 253288.07,
+    "amount": 1258129.03894,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.71,
+      "operate_profit_yi": 0.34,
+      "net_profit_yi": 0.27,
+      "net_profit_parent_yi": 0.27,
+      "basic_eps": 0.0733,
+      "diluted_eps": 0.0732
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "容大感光",
+    "ts_code": "300576.SZ",
+    "industry": "染料涂料（实际为电子化学品/光刻胶，归属成长科技）",
+    "analysis_date": "2026-06-20",
+    "current_price": 49.77,
+    "overall_rating": "强烈回避",
+    "confidence": 0.85,
+    "summary": "估值严重脱离基本面，PE_TTM高达181.7倍，ROE仅1.56%，一季度净利润2685万对应200亿市值近乎泡沫化；利润质量因数据缺失存疑，研发投入虽高但尚未转化为盈利，当前价格已透支数年高增长预期，安全边际严重不足。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "当前静态PE近182倍，处于极端水平，且盈利波动大，PE作为价值锚定失真"
+        },
+        {
+          "method": "PB",
+          "reason": "公司属于轻资产技术驱动型，净资产与价值关联度低，且PB已11.5倍、ROE仅1.56%，无参照意义"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "缺乏完整资产负债表及折旧摊销数据，无法可靠计算，且行业特性不适用"
+        },
+        {
+          "method": "股息率",
+          "reason": "股息率仅0.13%，公司尚处成长期，不以分红回报为特征"
+        }
+      ],
+      "selection_rationale": "容大感光主营PCB光刻胶、IC光刻胶，属于半导体材料成长赛道，盈利规模小但增长弹性高，更适合用PEG结合远期自由现金流折现来跨越当前低盈利期定价；PB、PE等静态方法无法体现成长溢价或泡沫边界。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026全年营收增速35%，基于半导体材料国产化加速、公司光刻胶产品放量，但一季度营收2.71亿仅体现单季，假设季节性均衡及新品导入。",
+      "net_profit_growth_assumption": "预计2026全年净利润增速50%，主要受毛利率改善及费用率摊薄驱动；一季度净利率约9.9%，若规模效应显现全年净利率有望提升至11~12%。",
+      "forecast_net_profit": 1.22,
+      "forecast_basis": "以2026Q1净利润0.2685亿简单年化1.074亿为基数，给予50%增长至全年1.22亿；需注意历史数据不足，单季波动可能较大，此为乐观假设。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 181.74,
+        "industry_avg_pe": "电子化学品板块平均PE约35~50倍（成熟企业）",
+        "historical_pe_range": "2024-2026年历史PE区间100~250倍（概念驱动）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE处于历史中高水位，且远超同类可比公司；即使以预测净利润1.22亿计算，动态PE仍高达164倍，难以消化。"
+      },
+      "pb_analysis": {
+        "current_pb": 11.52,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅1.56%，市净率高达11.5倍，显见账面价值无法支撑市值，典型的概念溢价。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 50.0,
+        "estimated_peg": 3.63,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "PEG=181.7/50=3.63，远高于通常成长股的合理区间1~2；即使动态PE以预测净利润计算约164倍，对应增速50%，PEG仍达3.28，估值泡沫明显。"
+      },
+      "dcf_logic": "基于现有低盈利、高资本支出的特征，DCF终端价值高度依赖远期假设。假设未来5年收入CAGR30%、第5年净利率15%、永续增长3%，折现率10%，测算股权价值约90~110亿，较当前200亿市值折价50%以上，进一步证实定价超前。",
+      "target_price_range": {
+        "low": 22.3,
+        "high": 29.8,
+        "basis": "基于预测2026年净利润1.22亿，给予主导方法PEG 1.5~2.0倍，对应PE 75~100倍，合理市值91.5~122亿，总股本约4.03亿（市值200.58亿÷价格49.77），折合每股22.30~29.80元。"
+      },
+      "safety_margin": "当前股价49.77元，高于目标价上限29.80元达67%，低于目标价下限22.30元123%，几乎没有安全边际，风险极高。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收2.71亿元，同比数据缺失，但单季规模折算年化约10.8亿，若增长符合预期则全年有望达13亿以上。",
+        "net_profit": "归母净利润2684.89万元，单季净利率约9.9%，盈利能力偏弱。",
+        "gross_margin": "毛利率未直接披露，从营业利润3449万、营收2.71亿反推毛利率约12.7%（假设成本结构），属于较低水平，定价权受限。",
+        "cash_flow_quality": "现金流量表缺失，无法直接评估利润现金含量；从经营利润与净利润差额较小推测，非现金科目干扰较少，但无法确认经营性现金流是否覆盖净利润。",
+        "roe_trend": "TTM ROE仅1.56%，显著低于资本成本，表明公司资产利用效率极低，当前盈利无法支撑高PB估值。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "一季报经营利润3449万、净利润2656万，差额约793万可能为资产减值、所得税或非经常项目，但无明细；保守估计一次性损益占净利润比例低于10%，但需完整年报确认。",
+      "cash_profit_ratio": "无法计算，现金流量表缺失，经营现金流数据不可得，利润含金量存疑。",
+      "related_party_ratio": "未披露关联交易数据，暂时无法评估，视为中性。",
+      "revenue_recognition_risk": "仅一季报数据，应收款、预收款变动不可得，无法判断收入确认激进程度；需关注后续应收账款周转率变化。",
+      "quality_conclusion": "存疑，需关注（因缺失现金流表及完整资产负债表，利润质量无法可靠评估）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度研发费用1524.7万元，占营收5.62%，研发投入高，支撑光刻胶等高端产品技术突破。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "Q1研发费用1524.7万，绝对额及比例在电子化学品行业属中上水平"
+      },
+      {
+        "rank": 2,
+        "signal": "作为光刻胶国产替代核心标的，半导体材料国产化政策长期利好，营收具备弹性增长潜力。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "行业政策预期，非财务数据"
+      },
+      {
+        "rank": 3,
+        "signal": "一季度基本每股收益0.0733元，若全年维持稳定，年化EPS约0.29元，较历史可能增长。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "EPS 0.0733元（一季报）"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值严重泡沫化，PE_TTM 181.7倍，PB 11.5倍，对应ROE仅1.56%，市值200亿几乎没有盈利支撑。",
+        "category": "估值泡沫",
+        "impact": "高",
+        "data_support": "PE=181.7，PB=11.5，ROE=1.56%，总市值200.58亿"
+      },
+      {
+        "rank": 2,
+        "signal": "盈利能力单薄，一季度净利率约9.9%，扣非后或更低；在竞争加剧下毛利率可能进一步承压。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "Q1营业利润3449万，营收2.71亿，隐含毛利率低，净利率9.9%"
+      },
+      {
+        "rank": 3,
+        "signal": "总市值200亿匹配不足1.1亿年化净利润，换手率高达9.99%，投机氛围浓厚，股价波动剧烈。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率9.99%，52周高位54.94元，低位32.85元"
+      },
+      {
+        "rank": 4,
+        "signal": "现金流量表及资产负债表缺失，无法验证利润真实性及负债水平，信息风险显著。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "最新财报仅披露利润表，关键表缺失"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发投入强度较高（Q1研发费用率5.62%），为长期技术突破提供可能",
+      "most_important_bear": "PE_TTM 181.7倍、ROE 1.56%，估值已完全脱离基本面，泡沫特征明显",
+      "decisive_factor": "市场对光刻胶概念的炒作情绪能否维持，与未来1~2个季度营收及利润能否出现爆发式增长"
+    },
+    "financial_quality_score": {
+      "score": 35,
+      "dimensions": {
+        "profitability": "8分（ROE仅1.56%，净利率9.9%，盈利能力极弱）",
+        "growth": "12分（假设营收增速35~50%具备想象空间，但单季数据尚无法验证持续高增）",
+        "cash_flow": "5分（现金流量表缺失，利润含金量无法评估，给最低分）",
+        "balance_sheet": "10分（无资产负债表，无法判断负债与资产质量，默认中性偏低）"
+      },
+      "earnings_quality_adjustment": "因关键财务表缺失，利润质量存疑，综合下调10分至35分。",
+      "conclusion": "财务质量极弱，基石数据不全，投资不确定性极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收同比增速",
+        "current_value": "无法计算（仅有单期数据）",
+        "threshold": ">30%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "季度毛利率",
+        "current_value": "估算约12.7%",
+        "threshold": "提升至20%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "无数据",
+        "threshold": ">1.0",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "TTM ROE",
+        "current_value": "1.56%",
+        "threshold": "不能跌破1%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前股价49.77元远超基于乐观盈利预测的合理估值上限29.80元，PE/PB均处于泡沫区间；ROE仅1.56%，利润质量存疑，基本面无法支撑市值。即使考虑成长性，PEG高达3.6倍也完全不具备安全边际。建议卖出，等待业绩兑现验证后再行评估。",
+      "position_advice": "不宜持仓，若已有持仓建议清仓；无持仓者坚决回避。",
+      "stop_loss": "若股价跌破45元（逼近52周中轴）且量能暴增，可视为技术止损信号；基本面止损条件为半年报营收增速低于20%或毛利率低于15%。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报有限数据及市场估值，未获完整资产负债与现金流量表，预测存在高度不确定性；市场炒作情绪可能短期内维持高估值，投资者需自行承担投资风险，本报告不构成投资建议。"
+  }
+}

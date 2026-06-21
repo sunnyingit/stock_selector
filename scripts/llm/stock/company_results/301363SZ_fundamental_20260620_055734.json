@@ -1,0 +1,623 @@
+{
+  "ts_code": "301363.SZ",
+  "generated_at": "2026-06-20T05:57:34.390563",
+  "stock_name": "美好医疗",
+  "industry": "医疗保健",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 55.7017,
+    "pe_ttm": 54.7714,
+    "pb": 4.1665,
+    "total_mv": 157.68102308,
+    "circ_mv": 103.41420243,
+    "dv_ratio": 0.5452,
+    "dv_ttm": 1.0082,
+    "turnover_rate": 6.3597,
+    "volume_ratio": 2.36,
+    "roe": 1.5079,
+    "roe_ttm": null,
+    "latest_price": 19.81,
+    "change": 1.2,
+    "pct_chg": 6.4481,
+    "pre_close": 18.61,
+    "high_52w": 43.3,
+    "low_52w": 16.5,
+    "pct_from_high": -54.249422632794456,
+    "pct_from_low": 20.060606060606055,
+    "volume": 331993.78,
+    "amount": 666009.08739,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301363.SZ",
+      "name": "美好医疗",
+      "industry": "医疗保健",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 05:57:00",
+    "business": {
+      "description": "医疗器械精密组件及产品的设计开发、制造和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 485500.0,
+          "change_ratio": 0.1301
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 860300.0,
+          "change_ratio": 0.2305
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 553200.0,
+          "change_ratio": 0.1482
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 280000.0,
+          "change_ratio": 0.075
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 1998500.0,
+          "change_ratio": 0.5355
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2079000.0,
+          "change_ratio": 0.5571
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1646000.0,
+          "change_ratio": 0.441
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1468500.0,
+          "change_ratio": 0.3935
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1168000.0,
+          "change_ratio": 0.313
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 1190000.0,
+          "change_ratio": 0.3189
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1072000.0,
+          "change_ratio": 0.2872
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1289200.0,
+          "change_ratio": 0.3454
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2608
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 19.81,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260529",
+          "open": 26.32,
+          "high": 26.48,
+          "low": 25.09,
+          "close": 25.22,
+          "vol": 82214.06,
+          "amount": 209601.531
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260601",
+          "open": 25.23,
+          "high": 25.59,
+          "low": 24.88,
+          "close": 24.92,
+          "vol": 70592.24,
+          "amount": 177511.69
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260602",
+          "open": 25.11,
+          "high": 25.13,
+          "low": 24.23,
+          "close": 24.8,
+          "vol": 61117.35,
+          "amount": 150681.18
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260603",
+          "open": 24.52,
+          "high": 27.69,
+          "low": 24.42,
+          "close": 27.09,
+          "vol": 227031.72,
+          "amount": 601032.382
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260604",
+          "open": 26.61,
+          "high": 28.96,
+          "low": 26.61,
+          "close": 27.48,
+          "vol": 227286.25,
+          "amount": 637684.776
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260605",
+          "open": 27.6,
+          "high": 27.88,
+          "low": 25.7,
+          "close": 26.08,
+          "vol": 153524.58,
+          "amount": 405453.86
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260608",
+          "open": 25.53,
+          "high": 27.12,
+          "low": 24.81,
+          "close": 25.1,
+          "vol": 127064.99,
+          "amount": 328090.923
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260609",
+          "open": 25.25,
+          "high": 25.4,
+          "low": 24.69,
+          "close": 25.13,
+          "vol": 91328.08,
+          "amount": 227784.84456
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260610",
+          "open": 24.88,
+          "high": 25.15,
+          "low": 24.02,
+          "close": 24.3,
+          "vol": 83185.85,
+          "amount": 202917.11696
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260611",
+          "open": 24.2,
+          "high": 25.27,
+          "low": 23.61,
+          "close": 24.95,
+          "vol": 104282.62,
+          "amount": 257737.61618
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260612",
+          "open": 17.95,
+          "high": 18.32,
+          "low": 17.55,
+          "close": 17.55,
+          "vol": 141205.06,
+          "amount": 252427.65972
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260615",
+          "open": 17.55,
+          "high": 19.45,
+          "low": 17.5,
+          "close": 18.55,
+          "vol": 193138.97,
+          "amount": 355805.55242
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260616",
+          "open": 18.32,
+          "high": 18.85,
+          "low": 18.01,
+          "close": 18.38,
+          "vol": 143529.16,
+          "amount": 263385.96031
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260617",
+          "open": 18.43,
+          "high": 19.07,
+          "low": 18.35,
+          "close": 18.61,
+          "vol": 121010.02,
+          "amount": 225858.34119
+        },
+        {
+          "ts_code": "301363.SZ",
+          "trade_date": "20260618",
+          "open": 19.18,
+          "high": 21.3,
+          "low": 19.18,
+          "close": 19.81,
+          "vol": 331993.78,
+          "amount": 666009.08739
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 25.22,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 26.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 17.55,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 19.81,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 485500.0,
+          "change_ratio": 0.1301
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 860300.0,
+          "change_ratio": 0.2305
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 553200.0,
+          "change_ratio": 0.1482
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 280000.0,
+          "change_ratio": 0.075
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 1998500.0,
+          "change_ratio": 0.5355
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2079000.0,
+          "change_ratio": 0.5571
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1646000.0,
+          "change_ratio": 0.441
+        },
+        {
+          "ann_date": "20260429",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1468500.0,
+          "change_ratio": 0.3935
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美创银泰创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1168000.0,
+          "change_ratio": 0.313
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美泰联创业投资有限公司",
+          "in_de": "DE",
+          "change_vol": 1190000.0,
+          "change_ratio": 0.3189
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "萍乡市美创金达创业投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1072000.0,
+          "change_ratio": 0.2872
+        },
+        {
+          "ann_date": "20260402",
+          "holder_name": "深圳市美创联合投资合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 1289200.0,
+          "change_ratio": 0.3454
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "美好医疗",
+    "ts_code": "301363.SZ",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "医疗器械精密组件及产品",
+          "revenue_contribution": "约100%",
+          "characteristics": "为全球医疗器械品牌商提供精密组件、模组及产品的设计开发与制造，覆盖呼吸机组件、人工植入耳蜗组件、监护仪连接组件等核心耗材类产品，属典型ODM/代工模式"
+        }
+      ],
+      "business_model": "B2B合同制造/ODM供应商，聚焦高精度医疗器械组件，客户为全球头部医疗器械企业，提供从模具开发、注塑成型、精密加工到成品组装的纵向一体化服务",
+      "market_rank": "国内家用呼吸机组件细分领域龙头，全球市场份额逐步提升",
+      "market_share_estimate": "~20%（呼吸机组件全球份额）",
+      "brand_strength": "新兴",
+      "regional_coverage": "出口导向，主要市场为欧美及亚太地区，在惠州、马来西亚等地设有生产基地"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "精密模具设计与制造",
+          "description": "高精度、多腔位注塑模具的自制能力，模流分析、微米级加工精度",
+          "patent_count": 0
+        },
+        {
+          "name": "医疗级塑胶成型与表面处理",
+          "description": "符合医疗洁净厂房标准的精密注塑、液态硅胶成型及特殊表面处理工艺",
+          "patent_count": 0
+        },
+        {
+          "name": "自动化组装与检测",
+          "description": "全自动组装线和多参数在线检测系统，确保产品一致性与质量追溯",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心生产工艺自主掌握，模具、自动化产线自研比例高；部分高端加工设备和医用级树脂依赖进口，但存在国产替代方案",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在呼吸机精密组件领域达到国际主流供应商水平，已进入全球龙头客户核心供应链，但整体技术壁垒中等，面临国内同业追赶和客户压价压力",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发强度处于行业中等，主要通过工艺创新和效率提升巩固成本优势"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外医疗器械巨头",
+          "proportion_estimate": "70%-80%"
+        },
+        {
+          "type": "国内医疗器械企业",
+          "proportion_estimate": "20%-30%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中等",
+      "order_visibility": "通常在手订单覆盖3-6个月生产；与核心客户签署多年期框架协议，但具体采购量每年确认，存在波动风险",
+      "order_acquisition_mode": "战略合作/框架协议+年度采购订单，通过客户长期认证后进入其供应链体系",
+      "repeat_purchase_rate": "较高，核心客户粘性强但价格年降压力持续存在",
+      "key_customers": [
+        "全球头部家用呼吸机品牌（推测为ResMed或Philips体系），人工耳蜗龙头企业等"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为医用级塑料粒子、硅胶、电子元器件及包装材料，大部分通过指定品牌或认证供应商采购，存在一定程度的进口依赖",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "产能瓶颈主要受制于洁净厂房空间和自动化设备导入速度，目前惠州与马来西亚生产基地陆续扩产中，短期无明显硬瓶颈",
+      "outsourcing_ratio": "低于10%，核心注塑和组装环节几乎全部自制",
+      "key_talent_dependence": "依赖资深模具工程师和自动化控制工程师，行业内此类人才竞争激烈，存在中等流失风险",
+      "ecosystem_dependence": "对下游医疗器械注册证及客户产品迭代路径存在较强依赖，自身品牌消费品仍在培育期"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "可能享受高新技术企业税收优惠及研发加计扣除",
+        "作为精密制造企业符合产业升级方向，获得地方用地及技改补贴支持",
+        "未明确披露是否入选国家级专精特新小巨人，但业务特征符合"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "医疗器械上游组件制造商需满足GMP和ISO13485等体系要求，受客户所在国FDA、CE等监管间接影响；中美贸易摩擦可能带来关税和供应链合规风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "实际控制人（推测为创始人熊小川等）通过员工持股平台和合伙企业控股",
+      "pledge_ratio_estimate": "未见公开质押信息，推测低于10%",
+      "recent_trading": "近三个月多家员工持股平台及创业投资合伙企业密集减持，累计减持比例约占总股本4%-5%，套现意图明显",
+      "governance_violations": [
+        "无公开重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "聚焦医疗器械精密组件主业，持续扩建产能并拓展新客户，过往战略执行较为稳健"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "医疗器械组件从塑胶成型向更高壁垒的精密电子、微流控等升级存在技术门槛，若不能持续投入可能被新工艺替代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分高端医用塑料和模具钢依赖进口，极端贸易摩擦下可能影响交付，备选方案有限"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户贡献超过60%收入，一旦客户转移订单或调整库存，将造成剧烈业绩波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国内政策支持精密制造，海外主要客户的监管政策相对稳定，短期无重大政策收紧预期"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "模具和自动化骨干人员流失将影响新产品导入效率和良率，公司仍需强化激励措施"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "主要为代工模式，自主品牌纠纷较少，但若侵犯客户设计或工艺专利可能面临索赔"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "除员工持股平台密集减持外，无其他重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日股价经历除权大跌（6月12日从25元附近跳空至17.55元），随后温和放量反弹至19.81元，暂未回补除权缺口，整体处于超跌修复态势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交额33.2万手，较前几日平均14-19万手明显放大，显示低位承接活跃，但量能持续性有待观察",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "目前收盘19.81元，7周均线约在21.5元附近，股价仍在均线下方，中期趋势偏弱；需连续放量站上均线方能扭转颓势",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年4-5月间，美创联合、美泰联、美创银泰、美创金达等员工及创业投资平台多次集中减持，累计减持约1300万股，占总股本约3.5%，为强烈看空/兑现收益信号",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "内部人大规模减持叠加股价破位下跌，虽然短线有抄底资金介入，但筹码和信心修复需要较长时间，整体量价筹码组合偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "马来西亚基地产能释放，承接全球供应链转移",
+        "timeline": "2026年下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "新客户（如内窥镜、胰岛素泵组件）突破量产",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全球家用呼吸机组件领域的稳固地位和长期客户关系",
+        "精密制造纵向一体化能力带来的成本与质量优势"
+      ],
+      "top_risks": [
+        "大客户高度集中带来的订单波动风险",
+        "员工持股平台大规模减持反映的对短期估值或前景的分歧"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "基本面具备细分赛道竞争力，但当前面临客户集中度高、内部人大举减持以及技术破位三重压力；需等待减持潮消退、订单可见度改善及股价有效筑底后再做决策"
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "ts_code": "688001.SH",
+  "generated_at": "2026-06-20T00:24:15.066730",
+  "stock_name": "华兴源创",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 477.4869,
+    "pe_ttm": 337.3214,
+    "pb": 11.261,
+    "total_mv": 382.39254504,
+    "circ_mv": 382.39254504,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 3.9719,
+    "volume_ratio": 1.48,
+    "roe": 0.0845,
+    "roe_ttm": null,
+    "latest_price": 81.09,
+    "change": 7.4,
+    "pct_chg": 10.0421,
+    "pre_close": 73.69,
+    "high_52w": 85.45,
+    "low_52w": 23.61,
+    "pct_from_high": -5.102399063779988,
+    "pct_from_low": 243.45616264294793,
+    "volume": 187303.11,
+    "amount": 1454825.934,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688001.SH",
+      "name": "华兴源创",
+      "industry": "专用机械",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 00:23:39",
+    "business": {
+      "description": "行业领先的工业自动化测试设备与整线系统解决方案提供商。基于在电子、光学、声学、射频、AOI、机械自动化等多学科交叉融合的核心技术为客户提供芯片、SIP、模块、系统、整机等各个工艺节点及整线的自动化测试设备。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2263
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 81.09,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260529",
+          "open": 75.93,
+          "high": 77.8,
+          "low": 70.71,
+          "close": 71.45,
+          "vol": 127423.06,
+          "amount": 937398.759
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260601",
+          "open": 71.5,
+          "high": 73.99,
+          "low": 67.26,
+          "close": 69.7,
+          "vol": 133665.94,
+          "amount": 939523.268
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260602",
+          "open": 69.57,
+          "high": 72.23,
+          "low": 65.77,
+          "close": 70.86,
+          "vol": 148626.23,
+          "amount": 1028998.28
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260603",
+          "open": 70.55,
+          "high": 73.5,
+          "low": 69.0,
+          "close": 70.45,
+          "vol": 123025.84,
+          "amount": 879997.25
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260604",
+          "open": 69.68,
+          "high": 75.48,
+          "low": 68.48,
+          "close": 75.19,
+          "vol": 131413.52,
+          "amount": 957099.94
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260605",
+          "open": 73.69,
+          "high": 73.88,
+          "low": 68.97,
+          "close": 69.4,
+          "vol": 133082.63,
+          "amount": 945887.248
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260608",
+          "open": 62.5,
+          "high": 66.49,
+          "low": 62.1,
+          "close": 63.58,
+          "vol": 131362.9,
+          "amount": 843391.93
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260609",
+          "open": 64.35,
+          "high": 65.74,
+          "low": 62.28,
+          "close": 64.69,
+          "vol": 119377.99,
+          "amount": 762102.857
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260610",
+          "open": 62.51,
+          "high": 64.2,
+          "low": 60.93,
+          "close": 62.14,
+          "vol": 77415.78,
+          "amount": 481554.032
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260611",
+          "open": 61.3,
+          "high": 62.24,
+          "low": 58.99,
+          "close": 60.0,
+          "vol": 112340.95,
+          "amount": 677958.616
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260612",
+          "open": 63.0,
+          "high": 63.0,
+          "low": 58.3,
+          "close": 58.74,
+          "vol": 86343.58,
+          "amount": 518480.684
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260615",
+          "open": 59.59,
+          "high": 62.97,
+          "low": 59.14,
+          "close": 61.95,
+          "vol": 102420.11,
+          "amount": 626538.075
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260616",
+          "open": 62.21,
+          "high": 71.15,
+          "low": 61.43,
+          "close": 70.64,
+          "vol": 170325.82,
+          "amount": 1147350.67
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260617",
+          "open": 68.02,
+          "high": 75.5,
+          "low": 68.02,
+          "close": 73.69,
+          "vol": 160272.76,
+          "amount": 1153124.739
+        },
+        {
+          "ts_code": "688001.SH",
+          "trade_date": "20260618",
+          "open": 72.5,
+          "high": 82.12,
+          "low": 72.06,
+          "close": 81.09,
+          "vol": 187303.11,
+          "amount": 1454825.934
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 71.45,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 69.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 58.74,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 81.09,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "华兴源创",
+    "ts_code": "688001.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "平板显示检测设备",
+          "revenue_contribution": "约60%",
+          "characteristics": "提供LCD/OLED等面板检测所需的自动化测试设备与解决方案，涵盖Cell/Module制程"
+        },
+        {
+          "name": "半导体测试设备",
+          "revenue_contribution": "约30%",
+          "characteristics": "面向SoC、射频、存储等芯片的ATE测试机及分选机，具备部分国产替代能力"
+        },
+        {
+          "name": "新能源/其他自动化设备",
+          "revenue_contribution": "约10%",
+          "characteristics": "涉及电池检测、车载电子检测等新业务，处于拓展阶段"
+        }
+      ],
+      "business_model": "B2B工业自动化检测设备与整线解决方案提供商，主要为大型消费电子与半导体制造企业提供定制化检测设备",
+      "market_rank": "国内平板显示检测设备领域前三；半导体测试设备处于国内第二梯队",
+      "market_share_estimate": "国内面板检测设备市占率约15%",
+      "brand_strength": "中",
+      "regional_coverage": "以中国大陆为核心，产品出口韩国、越南、中国台湾等地区，服务苹果、三星等全球供应链"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高精度光学检测技术",
+          "description": "自主研发的AOI光学检测系统，可检测微米级缺陷，适用于OLED、Mini/Micro LED面板",
+          "patent_count": 0
+        },
+        {
+          "name": "射频与声学测试技术",
+          "description": "针对5G毫米波射频模组与音频器件的自动化测试方案",
+          "patent_count": 0
+        },
+        {
+          "name": "半导体ATE系统架构",
+          "description": "自研数字、混合信号测试通道，支持高速Serdes、PMIC等芯片测试",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "大部分核心技术自研，但部分高端ATE板卡及射频器件仍依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在消费电子显示检测领域与国际一线厂商近似水平，但半导体ATE与泰瑞达、爱德万等仍有代差",
+      "rnd_personnel_ratio": "约35%",
+      "rnd_positioning": "研发强度高于国内同行，但绝对研发投入规模弱于国际龙头"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外大型消费电子厂商（苹果产业链）",
+          "proportion_estimate": "50%"
+        },
+        {
+          "type": "国内面板厂/模组厂（京东方、TCL华星等）",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "半导体设计/封测企业",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "其他",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常可覆盖3-4个月生产，受消费电子新品发布周期影响，季节性强",
+      "order_acquisition_mode": "招投标与战略合作相结合，苹果系通过指定代工厂采购",
+      "repeat_purchase_rate": "大型客户复购率较高，但单次订单规模波动明显",
+      "key_customers": [
+        "Apple（通过代工厂商）",
+        "三星电子",
+        "京东方",
+        "TCL华星",
+        "国内某头部封测厂"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心零部件如高精度运动平台、FPGA芯片、射频线缆等依赖进口品牌，国内替代方案尚不成熟",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端射频测试模块及ATE关键板卡存在供应瓶颈，定制化周期长",
+      "outsourcing_ratio": "约30%的机械加工和部分模块组装外包",
+      "key_talent_dependence": "跨学科研发人才依赖度高，尤其是在射频、ATE及算法工程师岗位，行业内薪酬竞争激烈",
+      "ecosystem_dependence": "对苹果产品设计变更及测试规范高度依赖，需持续跟踪客户技术路线"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业所得税优惠及研发费用加计扣除",
+        "多次承担国家02专项、省级重点研发计划",
+        "入选国家级专精特新小巨人企业，获得设备更新贴息贷款"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "检测设备行业无特殊负面监管，但技术出口管制可能影响对部分海外客户的交付"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "陈文源、张茜夫妇",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无重要股东增减持记录",
+      "governance_violations": [
+        "无历史违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续执行检测设备平台化战略，半导体业务布局稳步推进，但新能源业务拓展速度较预期慢"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "半导体ATE技术快速迭代，若自研高端测试机未能紧跟国际巨头步伐，可能被淘汰"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分核心电子元器件和测试模块依赖美国、日本供应商，地缘政治下存在供应不确定性"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "苹果产业链订单占比过高，单一客户需求波动或产业链转移将显著冲击业绩"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "设备出口美国可能受限，但当前海外业务主要面向韩国、台湾，风险可控"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "半导体和射频测试人才竞争激烈，公司地处长三角，面临上海、无锡等地高薪挖角"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "行业知识产权纠纷偶发，但目前无重大诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日经历先抑后扬走势，从71元附近快速下跌至58元后企稳，随后连续放量反弹至81元，突破前期整理平台，短线多头强势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最近一日成交量较前5日均量放大逾60%，显示买盘积极，市场关注度急剧上升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "以近期周收盘价估算7周均线约在67-68元，当前价格81元远超均线，中期趋势转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无内部人增减持记录，筹码情绪未受内部资金干扰",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格V型反转且伴随放量，站在7周均线上方，无内部人减持压力，短线筹码积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "苹果新款iPhone测试设备订单落地",
+        "timeline": "2026Q3",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产半导体ATE在龙头封测厂验证通过并批量采购",
+        "timeline": "2026下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国内面板厂扩产及设备更新政策带动订单增长",
+        "timeline": "2026-2027",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "跨学科技术平台构建的检测解决方案能力，受大客户认可度高",
+        "政策强力支持半导体设备国产替代，享受国家层面战略红利"
+      ],
+      "top_risks": [
+        "订单高度依赖苹果产业链，客户集中度过高导致业绩波动剧烈",
+        "高端半导体ATE仍需突破技术代差，产业化进度存在不确定性"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司技术禀赋与政策环境良好，但业务抗风险能力不足；短线价格虽强势，但中期仍需观察苹果订单及半导体业务放量进展，建议逢低关注，不宜追高"
+    }
+  }
+}

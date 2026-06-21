@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-20 09:01:40",
+    "expires_at": "2026-06-27 09:01:40",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "002741.SZ",
+    "symbol": "002741",
+    "name": "光华科技",
+    "industry": "化工原料",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20150216"
+  }
+}

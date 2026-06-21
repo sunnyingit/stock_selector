@@ -1,0 +1,152 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-20T09:58:32.867733",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688981.SH",
+    "stock_name": "中芯国际",
+    "industry": "半导体",
+    "sub_sector": "晶圆代工（成熟制程为主）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "晶圆代工",
+      "us_search_scope": "美股纯晶圆代工及半导体设备龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA（电动车，与晶圆代工无产业链关联）",
+        "NVDA（芯片设计，虽属半导体但非代工对标，且高阶制程与中芯关系极弱）",
+        "VRT（数据中心基础设施，与晶圆制造无直接关联）"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "UMC",
+        "us_name": "联电",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "联电是全球第三大晶圆代工厂，与中芯国际同属成熟制程代工赛道，客户、工艺节点高度重叠，两者估值与周期预期直接可比。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "GFS",
+        "us_name": "格芯",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "格芯是全球第二大纯晶圆代工厂（不含台积电），主要制程覆盖14nm及以上成熟节点，与中芯国际在汽车、工业等应用领域直接竞争，其订单与产能利用率预期对中芯具有指引性。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "mapping_type": "技术对标",
+        "mapping_strength": 7,
+        "relationship_detail": "台积电作为全球代工绝对龙头，其股价反映全球半导体周期情绪，虽工艺领先中芯明显，但整体代工板块情绪仍高度联动。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "mapping_type": "供应商",
+        "mapping_strength": 6,
+        "relationship_detail": "应用材料是核心半导体设备供应商，中芯国际的扩产与资本开支高度依赖设备采购；设备股走势反映全球晶圆厂投资景气，直接传导至中芯产能扩张预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "UMC",
+        "us_name": "联电",
+        "recent_3d_change_pct": 1.28,
+        "recent_3d_volatility": "窄幅震荡，累计小幅上涨，波动性较低",
+        "underlying_driver": "市场预期全球半导体库存接近底部，成熟制程需求逐步回温，联电产能利用率有望触底反弹",
+        "transmission_path": "联电作为中芯国际最直接的可比公司，其估值修复将通过A/H股溢价通道及北向资金风险偏好传导至中芯国际定价，同时影响产业链对国内代工利润的预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "联电温和走强传递成熟制程景气改善信号，提升市场对中芯下半年订单能见度的信心，但中芯受海外设备限制，弹性受限。"
+      },
+      {
+        "us_code": "GFS",
+        "us_name": "格芯",
+        "recent_3d_change_pct": 0.99,
+        "recent_3d_volatility": "温和上涨后小幅回吐，总体平稳",
+        "underlying_driver": "格芯受益于美国本土半导体制造激励以及汽车芯片稳定订单，近期无负面消息，股价持续在高位整理",
+        "transmission_path": "格芯的稳定表现强化成熟制程代工价值叙事，对中芯国际形成正面估值参照，尤其对其车规级芯片代工业务预期产生积极映射。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "格芯未出现深度回调，表明全球成熟制程代工未出现系统性风险，中芯国内份额稳定，但产能扩张受地缘政治制约。"
+      },
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "recent_3d_change_pct": 0.74,
+        "recent_3d_volatility": "先抑后扬再回落，振幅约2.5%，属正常波动",
+        "underlying_driver": "台积电3nm利用率持续满载，但市场对消费电子复苏节奏存疑，导致股价高位震荡",
+        "transmission_path": "台积电作为代工板块情绪指标，其稳健走势支撑整体行业估值中枢，间接减轻中芯国际的下行压力，但先进制程情绪对成熟制程的溢出有限。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "台积电方向不明确，对中芯更多是象征性情绪影响，没有直接订单或定价传导。"
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "recent_3d_change_pct": 1.05,
+        "recent_3d_volatility": "稳步小涨后微幅回落，趋势稳定",
+        "underlying_driver": "全球晶圆厂资本支出韧性仍强，设备订单预期未现恶化，投资者对半导体设备维持偏多看法",
+        "transmission_path": "设备股走强代表全球晶圆厂持续投资，中芯国际未来的设备进口预期（尽管存在限制）和整体产业景气预期将因此获得支撑。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "设备需求不减意味着代工端中长期产能仍被看好，对中芯长期逻辑形成小幅正向加持。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 5,
+      "confidence": "中",
+      "key_driver_us": "UMC",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "中芯国际作为中国大陆最大晶圆代工厂，享有国产替代政策红利，但先进制程受限、海外设备进口不确定性及利润偏薄制约其独立走强能力。",
+      "offsetting_factor": "内资主导科创板交易，北向资金影响力有限；国内自主可控情绪可能阶段性抵消美股波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "UMC",
+        "event": "联电月度营收或产能利用率指引更新",
+        "expected_date": "2026-06月初",
+        "potential_impact": "若指引积极，可能推动市场上调中芯下半年营收预期，引发短期上涨",
+        "action_signal": "关注联电6月营收快报，若环比增长超预期，可视为中芯加仓参考"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "政策风险",
+        "description": "美国进一步限制向中芯国际出口半导体设备和技术，可能影响其扩产及先进制程研发",
+        "trigger_level": "美国商务部新增实体清单或设备出口许可规则收紧的消息",
+        "suggested_action": "消息确认后若放量跌破近期平台，应立即减仓至轻仓或空仓"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若代工板块龙头联电、格芯因宏观或行业因素出现连续3日累计跌幅超过5%的走势",
+        "trigger_level": "UMC或GFS单周跌超5%",
+        "suggested_action": "对应降低中芯国际仓位，以防御全球半导体周期下行情绪冲击"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的整体温和偏多，但幅度有限且波动不大；中芯自身受制于地缘政治及利润弹性不足，缺乏独立强逻辑。短期跟涨动力不足，但下行风险同样可控，宜等待更强信号。",
+      "entry_signal": "联电周涨超3%并站稳，同时中芯放量突破近期整理平台并配合科创板半导体板块整体走强",
+      "exit_signal": "UMC单日放量跌逾4%或AMAT出现破位，或中芯自身跌破前低支撑位",
+      "key_watch_level": "联电股价站稳7.95美元上方、中芯国际A股站稳48元人民币（假设价格附近）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射偏正面但力度不足，中芯自身缺乏催化，短期上行空间有限，下行有支撑，不宜追涨亦无需杀跌，宜等待更明确联动信号或自主政策催化。",
+      "position_advice": "维持现有仓位，不加仓；若已有持仓可设好止损持有，总仓位建议不超过10%",
+      "stop_loss_signal": "UMC收盘跌破7.50美元或中芯国际A股跌破近期平台下沿",
+      "take_profit_signal": "联电快速拉升至8.20美元上方且中芯跟涨至前期成交密集区上沿，可分批止盈"
+    }
+  }
+}

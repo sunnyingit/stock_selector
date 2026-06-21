@@ -1,0 +1,240 @@
+{
+  "ts_code": "603556.SH",
+  "generated_at": "2026-06-20T08:08:58.266319",
+  "stock_name": "海兴电力",
+  "industry": "电器仪表",
+  "current_price": 23.12,
+  "raw_analysis_time": "2026-06-20 08:08:12",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 15.4197,
+    "pe_ttm": 16.5562,
+    "pb": 1.5071,
+    "total_mv": 112.42428304,
+    "circ_mv": 112.42428304,
+    "dv_ratio": 3.0043,
+    "dv_ttm": 3.0043,
+    "turnover_rate": 1.8035,
+    "volume_ratio": 2.39,
+    "roe": 1.2257,
+    "roe_ttm": null,
+    "latest_price": 23.12,
+    "change": 0.06,
+    "pct_chg": 0.2602,
+    "pre_close": 23.06,
+    "high_52w": 43.28,
+    "low_52w": 22.92,
+    "pct_from_high": -46.58040665434381,
+    "pct_from_low": 0.8726003490401365,
+    "volume": 87696.35,
+    "amount": 206328.773,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 11.26,
+      "operate_profit_yi": 0.94,
+      "net_profit_yi": 0.89,
+      "net_profit_parent_yi": 0.91,
+      "basic_eps": 0.19,
+      "diluted_eps": 0.19
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 111
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-19",
+        "days_from_end": 50
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "海兴电力",
+    "ts_code": "603556.SH",
+    "industry": "电器仪表",
+    "analysis_date": "2026-06-20",
+    "current_price": 23.12,
+    "overall_rating": "推荐",
+    "confidence": 0.65,
+    "summary": "估值处于历史低位，PE仅16.56倍且高股息，但2026Q1净利率偏低，需后续财报验证盈利质量；股价接近52周低点，具备安全边际，建议等待半年报确认业绩拐点。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺乏长期自由现金流预测数据，且行业项目制现金流波动较大，影响估值可靠性"
+        },
+        {
+          "method": "PB",
+          "reason": "PB仅作辅助参考，成长型制造企业资产重估价值有限"
+        }
+      ],
+      "selection_rationale": "海兴电力属于智能配用电设备领域，具有稳定成长性，PE是市场上最常用的估值锚，结合PEG可平衡增长预期；PB因ROE适中而作为辅助。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速10%，基于智能配用电海外市场拓展及国内新型电力系统建设需求",
+      "net_profit_growth_assumption": "预计净利润增速12%，受益于产品结构优化和费用控制",
+      "forecast_net_profit": 7.6,
+      "forecast_basis": "2026Q1营收11.26亿元，TTM净利润约6.79亿元（根据总市值112.42亿/PE 16.56反推），考虑到海外AMI及国内配网景气度延续，给予全年12%增速，预测净利润7.6亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 16.5562,
+        "industry_avg_pe": "20~25倍",
+        "historical_pe_range": "15~35倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前PE处于历史偏低水平，智能电表行业受益于海外AMI建设和国内配网升级，盈利能力稳健，PE具备修复空间。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.5071,
+        "pb_conclusion": "合理偏低",
+        "pb_interpretation": "假设全年ROE约13%，PB1.5对应ROE/PB=8.6%，估值略低，资产效率尚可。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 12,
+        "estimated_peg": 1.38,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "基于2026年预测净利润增速12%，PEG约1.38，略高于1，反映当前市场对增长预期不高；若实际增速超预期，估值有弹性。"
+      },
+      "dcf_logic": "不适用（缺乏长期自由现金流预测数据，且行业项目制现金流波动较大）",
+      "target_price_range": {
+        "low": 28.0,
+        "high": 35.0,
+        "basis": "基于预测2026年净利润7.6亿元（EPS约1.56元），给予主导方法PE 18~22倍，对应目标价28~35元。"
+      },
+      "safety_margin": "当前价格23.12元，处于目标价下限附近，具备约21%的潜在上涨空间，安全边际较足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入11.26亿元，规模稳健，但缺乏同比数据，需关注增速趋势。",
+        "net_profit": "归母净利润9093万元，净利率8.08%，单季度盈利绝对值尚可，但利润率偏低，待观察。",
+        "gross_margin": "未披露毛利率，无法点评。",
+        "cash_flow_quality": "现金流量表数据缺失，无法评估利润含金量。",
+        "roe_trend": "ROE 1.23%（年化约5%），远低于历史15%左右的水平，需关注全年ROE能否恢复。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，无法计算；营业利润与净利润差额不大，初步判断非经常性损益影响较小。",
+      "cash_profit_ratio": "数据缺失，无法计算。",
+      "related_party_ratio": "数据缺失，无法评估。",
+      "revenue_recognition_risk": "暂无预收款和应收账款周转数据，仅从营收规模看，未发现异常信号。",
+      "quality_conclusion": "数据不足，无法全面评估，初步判断盈利质量正常。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "当前PE仅16.56倍，远低于历史中位数及行业平均，且股息率高达3%，兼具防御与弹性。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE(TTM)=16.56，52周跌幅达46%，股息率3.0%。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用率高达7.96%，持续高研发投入增强产品竞争力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用8969万元，占营收7.96%。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价接近52周低点22.92元，技术面超卖，可能吸引资金布局估值修复。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "最新价23.12元，距52周低点仅0.87%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1净利率仅8.08%，显著低于历史水平，若全年维持则盈利将不及预期。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "净利率8.08%，营业利润率8.36%。"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE年化约5%，远低于历史15%左右，盈利质量若持续低迷将压制估值。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "market_valuation ROE=1.2257%（年化约5%）。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺乏资产负债表和现金流量表数据，应收账款、商誉及现金流风险不明。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "仅披露利润表，无法评估资产质量和现金流。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "当前PE仅16.56倍，远低于历史中位数及行业平均，具备明显估值优势。",
+      "most_important_bear": "2026Q1净利率仅8.08%，若全年维持则盈利将不及预期，需关注后续季度改善。",
+      "decisive_factor": "2026年全年业绩增速与毛利率能否回升，将决定估值修复空间。"
+    },
+    "financial_quality_score": {
+      "score": 60,
+      "dimensions": {
+        "profitability": "15/25 2026Q1净利率偏低，但历史ROE较好，需观察后续利润率恢复情况",
+        "growth": "15/25 缺乏同比数据，营收规模尚可，成长性有待验证",
+        "cash_flow": "10/25 现金流量表缺失，无法评估利润现金含量，暂给低分",
+        "balance_sheet": "20/25 虽然无最新数据，但历史资产负债表相对稳健，假设健康"
+      },
+      "earnings_quality_adjustment": "数据不足，无法调整。",
+      "conclusion": "财务质量中等，需关注后续完整财报。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026Q2营收同比增速",
+        "current_value": "未知",
+        "threshold": "15%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "35%",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未知",
+        "threshold": "0.8",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前PE低估提供安全边际，但2026Q1盈利质量待验证，且缺乏完整财报数据。建议等待半年报确认业绩拐点（营收增速>15%、毛利率回升）后再行介入。若Q2数据不及预期，则应回避。",
+      "position_advice": "暂不建仓，观察至半年报披露后，若满足条件可配置不超过总仓位15%，分2批建仓。",
+      "stop_loss": "若半年报净利润同比下滑10%以上或经营现金流/净利润低于0.7，则放弃介入；持有中若跌破22元（前低）止损。"
+    },
+    "risk_disclaimer": "本分析基于有限历史财报数据，市场存在不确定性，不构成投资建议。"
+  }
+}

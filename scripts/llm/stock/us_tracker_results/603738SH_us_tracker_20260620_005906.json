@@ -1,0 +1,114 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-06-20T00:59:06.956584",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "频率元器件/晶振",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "频率控制元器件（石英晶体谐振器、振荡器）",
+      "us_search_scope": "美股中频率控制元器件（含MEMS振荡器）制造商、精密计时解决方案供应商及相关行业ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "SiTime 是全球 MEMS 计时芯片领导者，其 MEMS 振荡器广泛应用于5G、汽车、工业等领域，与传统石英晶振形成直接替代竞争关系；泰晶科技作为国内石英晶振龙头，两者同处频率控制元器件赛道，SiTime 的估值、景气预期及技术创新方向对泰晶科技有最直接的标杆效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "mapping_type": "行业同类",
+        "mapping_strength": 7,
+        "relationship_detail": "CTS 生产压电陶瓷谐振器、振荡器及频率控制组件，与泰晶科技的石英晶振同属元器件行业的频率控制分支，下游应用覆盖汽车、工业、通信等，其业绩展望及股价波动会通过行业景气度和产业链全球需求预期传导至泰晶。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "recent_3d_change_pct": 1.59,
+        "recent_3d_volatility": "先涨后调整再反弹，整体振幅约3%，量能温和放大",
+        "underlying_driver": "市场预期 MEMS 计时在 AI 边缘设备渗透加速，叠加公司近期获大客户设计导入消息，科技板块轮动中资金流向高壁垒芯片子行业",
+        "transmission_path": "SiTime 股价走强强化全球频率器件行业景气上行的共识，通过估值对标与产业链情绪传导，抬升 A 股石英晶振龙头的估值中枢，并可能拉动国产替代预期",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "作为同赛道最直接对标，SiTime 的正面走势会显著提振泰晶科技的行业关注度与估值溢价"
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "recent_3d_change_pct": 0.85,
+        "recent_3d_volatility": "窄幅震荡上行，波动约2%，成交量平稳",
+        "underlying_driver": "工业及汽车传感器需求稳步复苏，公司二季度指引略超预期，但受大盘震荡抑制涨幅",
+        "transmission_path": "CTS 的稳健走势确认频率元件终端需求韧性，间接强化泰晶科技下游消费电子、汽车电子订单回升的逻辑",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "映射强度稍弱，但作为同类元器件商，其温和上涨为泰晶提供基本面支撑情绪"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 7,
+      "confidence": "高",
+      "key_driver_us": "SITM（SiTime）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026年Q1营收2.49亿元，净利润0.23亿元，业绩回暖但绝对值仍偏低，ROE改善尚需观察；公司具备国产替代与高端晶振扩产逻辑，但短期业绩弹性有限，独立行情能力中等",
+      "offsetting_factor": "内资主导的题材炒作可能削弱美股联动；若国内 5G /物联网政策加码或下游大客户订单落地，可产生独立行情"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SITM",
+        "event": "SiTime 2026年第二季度财报发布",
+        "expected_date": "2026-07-28",
+        "potential_impact": "若财报超预期并上修全年计时芯片出货指引，将对泰晶科技形成强正向催化，可能推动A股频率器件板块估值抬升5%~8%；若不及预期，则带来短期情绪压制",
+        "action_signal": "密切关注 SITM 二季度营收增速及 MEMS 渗透率数据，于发布前适度控制仓位波动"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若 SITM 因整体科技股回调而跌破关键支撑位（如 180 美元），将削弱行业映射情绪",
+        "trigger_level": "SITM 收盘价连续两日低于 180 美元",
+        "suggested_action": "若泰晶科技同步跌破 20 日均线并伴随放量，建议减仓至低配或观望"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "MEMS 振荡器对传统石英晶振的渗透加速，可能导致石英晶振市场份额预期下调",
+        "trigger_level": "SITM 市占率数据在财报中显著提升且管理层指引 MEMS 替代比例快速上升",
+        "suggested_action": "重估泰晶科技在高端晶振领域的布局进度，若技术替代风险加大，转为防御性配置"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股频率器件龙头 SITM 短期走势偏强，提供正面行业映射，但泰晶科技自身业绩弹性有限，且 A 股整体风格尚未转向元器件板块，独立行情催化不足；当前适合持有观察，等待美股财报催化或国内量价信号明确。",
+      "entry_signal": "SITM 放量突破前高且泰晶科技同步出现低位放量阳线，或泰晶科技单季度营收同比增速重回 20% 以上",
+      "exit_signal": "SITM 单日跌幅超 6% 并带量破均线，或泰晶科技年报预告不及预期",
+      "key_watch_level": "SITM 价格 180 美元支撑位，泰晶科技 30 元附近（假设当前价格区间）"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股映射正面但 A 股标的尚未启动，基本面改善过程不宜清仓，适合维持现有仓位等待催化",
+      "position_advice": "中性仓位，约 30%-40%，进可攻退可守",
+      "stop_loss_signal": "SITM 跌破 180 美元且 A 股连续 3 日收于 20 日均线之下",
+      "take_profit_signal": "SITM 财报大幅超预期带动泰晶科技单周涨幅超 15%，可部分止盈"
+    }
+  }
+}

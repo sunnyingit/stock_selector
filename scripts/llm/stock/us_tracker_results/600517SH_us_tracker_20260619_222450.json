@@ -1,0 +1,133 @@
+{
+  "ts_code": "600517.SH",
+  "generated_at": "2026-06-19T22:24:50.835474",
+  "stock_name": "国网英大",
+  "industry": "多元金融",
+  "ai_analysis": {
+    "stock_code": "600517.SH",
+    "stock_name": "国网英大",
+    "industry": "多元金融",
+    "sub_sector": "信托与证券（央企金控）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "其他金融（信托、证券）",
+      "us_search_scope": "美股综合金融服务业，重点寻找信托银行、资产管理及券商类标的。国网英大核心为英大信托（信托业务）和英大证券（证券业务），因此锁定美国信托银行及头部投行/资管机构。",
+      "mapping_gap": "美股无完全对标的央企金控平台，但存在业务模式相似的综合金融服务公司。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MS",
+        "us_name": "摩根士丹利",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "摩根士丹利是全球领先的投资银行与财富管理机构，与国网英大旗下的英大证券在证券承销、资产管理、财富管理业务上具有直接可比性。其走势反映了全球资本市场活跃度及投行估值中枢，对A股券商板块具有显著的情绪与估值锚定效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BK",
+        "us_name": "纽约梅隆银行",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "纽约梅隆银行是全球最大的托管银行和资产服务公司，其核心业务信托与托管（Trust and Custody）与国网英大旗下英大信托的信托及资产管理业务高度契合。其运营数据（如托管资产规模、费率压力）和股价走势能直接反映海外信托行业的景气度与预期变化。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BLK",
+        "us_name": "贝莱德",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "贝莱德是全球最大的资产管理公司，与国网英大信托及证券业务中的资管部分有映射关系。其资产管理规模（AUM）增长和盈利表现是全球资管行业景气度的风向标，影响A股对信托和券商资管业务的估值情绪。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "BK",
+        "us_name": "纽约梅隆银行",
+        "recent_3d_change_pct": 0.68,
+        "recent_3d_volatility": "温和上涨，低波动",
+        "underlying_driver": "美国通胀数据放缓预期提升，债券收益率企稳，有利于托管银行净息差及资产估值。同时，市场预期全球资产托管需求稳定增长。",
+        "transmission_path": "纽约梅隆银行的信托/托管业务盈利预期改善，通过行业对标逻辑，提振A股市场对信托行业（尤其是具备资产管理属性的英大信托）的估值容忍度。此为商业逻辑的估值映射传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "作为信托托管行业龙头，其温和上涨释放积极信号，但中美信托业态差异削弱部分影响力。"
+      },
+      {
+        "us_code": "MS",
+        "us_name": "摩根士丹利",
+        "recent_3d_change_pct": -1.15,
+        "recent_3d_volatility": "前两个交易日反弹后回落，盘中波动加剧",
+        "underlying_driver": "对美联储延迟降息的担忧反复，投行交易与承销业务前景转为谨慎；部分获利盘了结。",
+        "transmission_path": "摩根士丹利的回落直接反映了市场对投行/证券业务盈利前景的担忧，通过券商板块的估值对标，向A股券商股（包括英大证券部分）传导负面情绪。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "作为全球投行标杆，其对资本市场活跃度的敏感度极高，回落对A股证券板块产生即时估值压力。"
+      },
+      {
+        "us_code": "BLK",
+        "us_name": "贝莱德",
+        "recent_3d_change_pct": -0.45,
+        "recent_3d_volatility": "冲高回落，振幅较小",
+        "underlying_driver": "跟随市场对利率预期的反复而波动，但资管行业基本面稳固，资金流入对冲了一部分宏观压力。",
+        "transmission_path": "影响介于信托与证券之间，其稳定性表明全球资管需求仍在，可部分中和券商业务波动带来的负面冲击，对联通的信托资管业务算是一种间接支撑。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "整体呈小幅震荡格局，未形成明确的单边影响信号，对A股资管类业务的联动性暂时不显著。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.6,
+      "confidence": "高",
+      "key_driver_us": "摩根士丹利（MS）因直接对标英大证券；纽约梅隆银行（BK）对标英大信托",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "国网英大作为国家电网旗下央企金控平台，业务高度绑定于集团内部产融协同（如电网供应链金融、清洁能源信托），收入来源对国内信贷政策和电网投资周期的依赖度远超海外资本市场波动。",
+      "offsetting_factor": "存在强力对冲因素：受益于国内‘双碳’目标下的电网建设投资增长，其信托业务（绿色金融/供应链金融）和证券业务（国网体系IPO/再融资）具备独立于海外券商股的成长逻辑。内资主导定价，外资参与度极低。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "BK",
+        "event": "美国CPI数据发布",
+        "expected_date": "2026-05-12",
+        "potential_impact": "若CPI低于预期，美债收益率下行将直接利好托管银行估值；高通胀则反之。通过信托行业映射，将对国网英大产生顺周期情绪提振或拖累。",
+        "action_signal": "关注美股金融板块盘后反应，作为判断A股集合竞价的短线信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "政策风险",
+        "description": "国内对信托行业监管进一步收紧，或要求压降融资类信托规模，冲击英大信托基础收入。此风险完全独立于美股影响。",
+        "trigger_level": "国内出台针对信托业的新规或窗口指导",
+        "suggested_action": "若相关政策落地，需无视美股任何积极信号，坚决按国内政策节奏减仓避险。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美联储释放鹰派信号导致美股金融板块系统性下挫，MS/BK股价持续破位，将加剧A股金融板块的避险情绪，可能短暂覆盖其自身独立逻辑。",
+        "trigger_level": "摩根士丹利（MS）单日跌幅超3%",
+        "suggested_action": "此为被动跟跌观察点，若因此出现非理性下跌，反而是基于电网投资独立逻辑的左侧加仓机会。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射给出偏负面的情绪信号（尤其是证券端），但国网英大的央企金控平台逻辑具备极强的内资主导性和逆周期对冲能力（电网投资）。短期美股扰动可能制造买点，但整体仍处独立行情酝酿期，需等待国内催化。",
+      "entry_signal": "美股因宏观数据（如CPI）剧烈下跌并拖累国网英大跌至前期平台支撑位，或国内发布关于电网建设超预期投资规划的新闻。",
+      "exit_signal": "纽约梅隆银行和摩根士丹利出现连续放量破位下跌，且传导至A/H股金融板块出现系统性恐慌抛售。",
+      "key_watch_level": "美股的MS 85美元和BK 42美元为关键情绪观察价位；A股本股关注国内电网投资政策变动。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射的短期情绪偏负面，但不足以驱动卖出；自身基本面的电网产融协同逻辑较强，但缺乏立刻上涨的催化剂。风险收益比中性。",
+      "position_advice": "维持当前仓位，暂不追加。",
+      "stop_loss_signal": "若因非基本面因素（如市场流动性恐慌）跟随券商板块放量跌破长期均线支撑，需执行纪律性减仓。",
+      "take_profit_signal": "无需根据美股上涨设置止盈，应基于A股自身逻辑兑现，例如英大信托内绿色信托AUM公布超预期增长，或国家电网出台重大投资计划。"
+    }
+  }
+}

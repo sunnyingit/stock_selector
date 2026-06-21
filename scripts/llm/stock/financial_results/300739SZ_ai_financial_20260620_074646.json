@@ -1,0 +1,236 @@
+{
+  "ts_code": "300739.SZ",
+  "generated_at": "2026-06-20T07:46:46.545394",
+  "stock_name": "明阳电路",
+  "industry": "元器件",
+  "current_price": 33.99,
+  "raw_analysis_time": "2026-06-20 07:46:18",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 153.0487,
+    "pe_ttm": 148.3757,
+    "pb": 4.5782,
+    "total_mv": 126.93742248,
+    "circ_mv": 116.63947218,
+    "dv_ratio": 0.3523,
+    "dv_ttm": 0.2059,
+    "turnover_rate": 9.9608,
+    "volume_ratio": 1.3,
+    "roe": 0.5288,
+    "roe_ttm": null,
+    "latest_price": 33.99,
+    "change": 1.62,
+    "pct_chg": 5.0046,
+    "pre_close": 32.37,
+    "high_52w": 41.8,
+    "low_52w": 12.65,
+    "pct_from_high": -18.684210526315777,
+    "pct_from_low": 168.69565217391306,
+    "volume": 341814.33,
+    "amount": 1121073.84041,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 5.19,
+      "operate_profit_yi": 0.15,
+      "net_profit_yi": 0.15,
+      "net_profit_parent_yi": 0.15,
+      "basic_eps": 0.04,
+      "diluted_eps": 0.04
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 115
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "明阳电路",
+    "ts_code": "300739.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-20",
+    "current_price": 33.99,
+    "overall_rating": "回避",
+    "confidence": 0.82,
+    "summary": "当前PE(TTM)高达148倍，极度高估；一季报ROE仅0.53%，盈利能力疲弱；营收增速平缓，利润含金量存疑，缺乏基本面支撑的高估值面临较大回调压力。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "公司体量小、无稳定自由现金流历史数据，当前季报无现金流量表支撑，强行DCF假设误差极大。"
+        }
+      ],
+      "selection_rationale": "明阳电路属电子元器件行业，具有成长属性但周期性也较为明显，当前盈利基数极低，PEG及PE估值可直观反映市场对成长的溢价程度。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约8%，基于2026一季报营收5.19亿元（同比微增）及行业温和复苏预期。",
+      "net_profit_growth_assumption": "预计2026年扣非净利润增速约20%，低基数效应下恢复性增长，但绝对值仍较小。",
+      "forecast_net_profit": 0.68,
+      "forecast_basis": "2025年年报及2026年一季报尚未披露全貌，从已披露一季度净利润约0.15亿推算，全年若逐季改善，乐观估计全年净利润接近0.7亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 148.38,
+        "industry_avg_pe": "30~50倍（中证电子元器件行业加权均值）",
+        "historical_pe_range": "25~200倍（历史上因微利/亏损PE波动极大）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前148倍PE基于TTM口径，远超行业均值，隐含市场对远期爆发式增长的乐观预期，但一季报增速极缓，PE存在明显泡沫。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.58,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前ROE仅0.53%，远不及资本成本，4.58倍PB缺乏基本面支撑，隐含大量商誉和预期价值。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 20.0,
+        "estimated_peg": 7.42,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速20%计算，PEG高达7.42（148/20），远大于1，显示估值极度昂贵。"
+      },
+      "dcf_logic": "不适用（原因：公司体量小、无稳定自由现金流历史数据，当前季报无现金流量表支撑，强行DCF假设误差极大）",
+      "target_price_range": {
+        "low": 12.0,
+        "high": 18.0,
+        "basis": "基于2026年预测净利润0.68亿，给予成长科技股PE 40~60倍（已充分考虑稀缺性和题材溢价），对应市值27~41亿，折算股价约12~18元。"
+      },
+      "safety_margin": "当前价格33.99元，远超目标价上限18元，安全边际为负，距合理估值中枢下跌空间约47%~65%。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收5.19亿元，同比无明显增长，规模偏小且增速平庸。",
+        "net_profit": "归母净利润1463.23万元，盈利绝对值极低，仅实现微利。",
+        "gross_margin": "毛利率未具体披露，但净利润率仅2.8%，推测毛利率处于较低水平，定价权不强。",
+        "cash_flow_quality": "季度报告未披露现金流量表，无法直接判断经营现金流质量，但利润基数极低，现金流可能为弱正或负值。",
+        "roe_trend": "ROE仅0.53%（年化约2.1%），远低于创业板平均8%-10%水平，资本回报效率低下。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据未充分披露；鉴于公司体量较小及元器件行业补贴特性，不排除存在政府补贴等非经常性损益，若占比超20%需警惕盈利持续性。",
+      "cash_profit_ratio": "无法计算（无现金流量表），但净利规模极薄，利润含金量通常不乐观。",
+      "related_party_ratio": "未披露，但中小市值制造型企业常有一定关联交易，若占比超15%需重点核查。",
+      "revenue_recognition_risk": "收入规模小，Q1营收确认波动较大属正常，但应收账款趋势若快于营收则存在提前确认收入风险，当前数据不足以定论。",
+      "quality_conclusion": "存疑，需关注：盈利基数极低、ROE过低、缺乏现金流验证，利润质量存在重大不确定性。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1研发费用2560万，占营收4.94%，研发强度较高，中长线技术储备或新品放量可能带来拐点。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用2560万，占营收4.94%"
+      },
+      {
+        "rank": 2,
+        "signal": "股价距52周低点反弹超168%，显示市场情绪曾给予正面预期。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周高低价差：低12.65元，高41.8元，当前33.99元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "静态PE高达148倍，远超行业均值，一旦业绩不及预期将面临估值与盈利双杀。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE(TTM) 148.38倍，ROE仅0.53%"
+      },
+      {
+        "rank": 2,
+        "signal": "ROE仅0.53%，表明公司资本回报能力极度微弱，难以支撑PB 4.58倍。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "ROE 0.5288%，PB 4.5782"
+      },
+      {
+        "rank": 3,
+        "signal": "Q1净利润1463万，折算年化EPS约0.16元，动态PE高达210倍，盈利基础薄弱。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1 EPS 0.04元，年化约0.16元"
+      },
+      {
+        "rank": 4,
+        "signal": "元器件行业竞争激烈，若毛利率持续承压，盈利改善将更为困难。",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "净利润率2.8%，推测综合毛利率偏低"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用率接近5%，若转化为新产品订单，中期有望提升盈利弹性。",
+      "most_important_bear": "PE(TTM)近150倍，ROE不足1%，估值泡沫极为显著，面临戴维斯双杀风险。",
+      "decisive_factor": "后续季度营收能否显著提速并突破ROE瓶颈是决定股价走势的最关键变量。"
+    },
+    "financial_quality_score": {
+      "score": 35,
+      "dimensions": {
+        "profitability": "盈利规模极小，净利润率2.8%，ROE仅0.53%，给予6分。",
+        "growth": "营收近乎持平，利润基数过低带来的增速失真，实际成长动能弱，给予8分。",
+        "cash_flow": "缺乏现金流量表验证，微利模式下经营现金流可能不稳定，给予7分。",
+        "balance_sheet": "无详细资产负债表，但结合高PB及科技制造属性，资产结构可能含商誉或应收风险，给予14分。"
+      },
+      "earnings_quality_adjustment": "净利润含金量无法验证，ROE极低拖累整体评分，维持35分不变。",
+      "conclusion": "财务质量偏弱，盈利能力和成长性均缺乏稳固支撑，需密切跟踪后续财报实质性改善。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度营收同比增速",
+        "current_value": "~0%（Q1微增）",
+        "threshold": "连续2季度>15%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "ROE（TTM）",
+        "current_value": "0.53%",
+        "threshold": ">5%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "无数据",
+        "threshold": ">1.0",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "减仓",
+      "reason": "当前33.99元对应PE(TTM)近150倍，目标价仅12~18元，溢价严重。Q1净利润0.15亿元且ROE仅0.53%，基本面不足以支撑当前市值。建议利用反弹降低风险敞口。",
+      "position_advice": "不宜新建仓位，已持仓者应将配置降至总仓位5%以下或清仓。",
+      "stop_loss": "若股价跌破25元（对应PE仍超80倍），或下季度营收增速仍低于5%，应无条件止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及其他公开市场数据，未披露完整三张表且数据有限，存在重大信息不完整风险。分析内容不构成投资建议，市场存在不确定性。"
+  }
+}

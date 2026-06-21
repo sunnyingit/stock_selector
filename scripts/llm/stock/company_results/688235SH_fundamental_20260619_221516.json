@@ -1,0 +1,487 @@
+{
+  "ts_code": "688235.SH",
+  "generated_at": "2026-06-19T22:15:16.919691",
+  "stock_name": "百济神州",
+  "industry": "生物制药",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 215.2868,
+    "pe_ttm": 99.4221,
+    "pb": 9.5204,
+    "total_mv": 3144.71517432,
+    "circ_mv": 251.07367566,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 4.7544,
+    "volume_ratio": 1.64,
+    "roe": 5.0503,
+    "roe_ttm": null,
+    "latest_price": 218.22,
+    "change": 6.5,
+    "pct_chg": 3.0701,
+    "pre_close": 211.72,
+    "high_52w": 346.0,
+    "low_52w": 205.51,
+    "pct_from_high": -36.93063583815029,
+    "pct_from_low": 6.184613887402077,
+    "volume": 54702.06,
+    "amount": 1190341.911,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688235.SH",
+      "name": "百济神州",
+      "industry": "生物制药",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:14:27",
+    "business": {
+      "description": "研究、开发、生产以及商业化创新型药物。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 11825
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 218.22,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260528",
+          "open": 239.0,
+          "high": 241.92,
+          "low": 231.1,
+          "close": 233.25,
+          "vol": 35472.64,
+          "amount": 832218.956
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260529",
+          "open": 232.27,
+          "high": 245.3,
+          "low": 226.6,
+          "close": 243.9,
+          "vol": 61359.48,
+          "amount": 1455400.004
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260601",
+          "open": 241.3,
+          "high": 248.88,
+          "low": 233.3,
+          "close": 234.62,
+          "vol": 51620.35,
+          "amount": 1241620.989
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260602",
+          "open": 232.0,
+          "high": 232.0,
+          "low": 218.89,
+          "close": 220.82,
+          "vol": 57455.99,
+          "amount": 1278766.682
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260603",
+          "open": 218.98,
+          "high": 225.97,
+          "low": 217.39,
+          "close": 222.41,
+          "vol": 30978.05,
+          "amount": 687199.516
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260604",
+          "open": 224.69,
+          "high": 231.1,
+          "low": 222.22,
+          "close": 223.98,
+          "vol": 29581.01,
+          "amount": 668783.28
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260605",
+          "open": 226.99,
+          "high": 228.88,
+          "low": 219.69,
+          "close": 220.18,
+          "vol": 32870.48,
+          "amount": 734520.364
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260608",
+          "open": 215.17,
+          "high": 222.0,
+          "low": 213.61,
+          "close": 214.57,
+          "vol": 28866.2,
+          "amount": 625609.517
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260609",
+          "open": 215.12,
+          "high": 217.51,
+          "low": 209.11,
+          "close": 213.9,
+          "vol": 28381.04,
+          "amount": 604837.872
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260610",
+          "open": 212.8,
+          "high": 215.13,
+          "low": 207.13,
+          "close": 213.34,
+          "vol": 33396.14,
+          "amount": 707227.451
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260611",
+          "open": 210.01,
+          "high": 212.49,
+          "low": 205.51,
+          "close": 208.0,
+          "vol": 33812.29,
+          "amount": 704239.152
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260612",
+          "open": 209.05,
+          "high": 216.88,
+          "low": 206.48,
+          "close": 216.36,
+          "vol": 41994.05,
+          "amount": 894397.012
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260615",
+          "open": 216.35,
+          "high": 219.3,
+          "low": 213.01,
+          "close": 216.78,
+          "vol": 29013.31,
+          "amount": 625808.204
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260616",
+          "open": 215.88,
+          "high": 217.69,
+          "low": 211.37,
+          "close": 213.31,
+          "vol": 28865.28,
+          "amount": 616258.035
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260617",
+          "open": 213.39,
+          "high": 215.33,
+          "low": 210.5,
+          "close": 211.72,
+          "vol": 32776.11,
+          "amount": 695154.708
+        },
+        {
+          "ts_code": "688235.SH",
+          "trade_date": "20260618",
+          "open": 211.17,
+          "high": 223.32,
+          "low": 211.17,
+          "close": 218.22,
+          "vol": 54702.06,
+          "amount": 1190341.911
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 243.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 220.18,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 216.36,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 218.22,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "百济神州",
+    "ts_code": "688235.SH",
+    "industry": "生物制药",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "泽布替尼（百悦泽）",
+          "revenue_contribution": "预计占产品收入50%以上",
+          "characteristics": "核心自研BTK抑制剂，主要针对血液瘤，已在中美欧等主要市场获批，处于全球放量期"
+        },
+        {
+          "name": "替雷利珠单抗（百泽安）",
+          "revenue_contribution": "预计占产品收入30%-40%",
+          "characteristics": "PD-1抗体，主要针对实体瘤，国内市场份额领先，持续推进全球注册"
+        },
+        {
+          "name": "其他自研及授权产品（如帕米帕利等）",
+          "revenue_contribution": "约10%-20%",
+          "characteristics": "处于早期商业化或临床阶段的管线产品构成补充"
+        }
+      ],
+      "business_model": "B2B与B2C混合，以自研驱动、全球商业化为核心的创新生物药研发生产销售一体化模式",
+      "market_rank": "中国创新药出海龙头，全球BTK抑制剂市场主要竞争者",
+      "market_share_estimate": "泽布替尼在全球BTK市场处于挑战者地位；替雷利珠单抗在国内PD-1市场稳居第一梯队",
+      "brand_strength": "强",
+      "regional_coverage": "全球布局，覆盖中国、美国、欧洲、亚太、南美等60余个市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "新一代小分子药物设计与筛选平台",
+          "description": "针对高难度靶点进行差异化分子设计，如泽布替尼的构效关系优化以提升选择性和药代动力学特性",
+          "patent_count": 0
+        },
+        {
+          "name": "免疫肿瘤抗体工程平台",
+          "description": "涵盖单抗、双抗及融合蛋白技术，具备端到端的临床前到工艺开发能力",
+          "patent_count": 0
+        },
+        {
+          "name": "临床开发与转化医学平台",
+          "description": "具备全球多中心临床试验的自主设计与执行能力，结合生物标志物驱动精准开发",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心产品全部自研，研发体系自主可控；早期研发工具和部分高端试剂存在进口依赖但非卡脖子环节",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "基于泽布替尼在头对头III期临床中击败伊布替尼的优效性数据，验证了其分子设计能力已达全球一流水平；替雷利珠单抗的抗体工程特性同样差异化明显",
+      "rnd_personnel_ratio": "研发人员占比约35%-45%（基于行业估算）",
+      "rnd_positioning": "研发投入强度在国内生物药企中持续领先，与全球一线Biotech对标"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外分销/供应链合作伙伴（如AmerisourceBergen等）",
+          "proportion_estimate": "主导海外市场销售"
+        },
+        {
+          "type": "国内医院终端及处方医生",
+          "proportion_estimate": "泽布替尼和替雷利珠单抗通过院内药房、DTP药房及医保通道销售"
+        },
+        {
+          "type": "全球大型授权合作伙伴（如诺华、安进）",
+          "proportion_estimate": "部分产品的全球权益已对外授权，收入以里程碑和分成体现"
+        }
+      ],
+      "customer_concentration": "相对集中（泽布替尼和替雷利珠单抗贡献多数产品收入）",
+      "top_customer_risk": "中（产品端高度依赖两大核心品种的商业化表现）",
+      "order_stability": "中（创新药需求相对刚性，但面临同类竞品和医保谈判压力）",
+      "order_visibility": "产品为连续供应型，订单可视性与医生处方、渠道库存周期相关，管线端为新药注册审批周期驱动",
+      "order_acquisition_mode": "战略合作+国家医保准入+医院招标采购+全球分销协议",
+      "repeat_purchase_rate": "高（肿瘤药需持续用药，具长期黏性）",
+      "key_customers": [
+        "AmerisourceBergen",
+        "诺华",
+        "国内头部三甲医院"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖全球CDMO（如药明康德、康伦博泰等）进行原料药和制剂生产，原辅包供应链相对分散但可替代性强",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "泽布替尼全球放量阶段存在API产能匹配挑战，但通过多地供应基地建设和第二供应商管理逐步缓解",
+      "outsourcing_ratio": "生产高度外包，自制产能有限（广州基地正在建设中），当前外包比例超80%",
+      "key_talent_dependence": "高度依赖王晓东、欧雷强等核心科学家及管理层的研发与战略决策，中层研发人才流失风险中等",
+      "ecosystem_dependence": "中度依赖全球CXO生态及国内外临床研究机构网络"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "专精特新",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "泽布替尼、替雷利珠单抗均通过优先审评或突破性疗法认定获批，享受加速审评政策红利",
+        "获国家重大新药创制专项等资金支持（历史期间）",
+        "核心产品多次纳入国家医保目录，虽降价但获得放量空间",
+        "2022年获工信部制造业单项冠军示范企业认定"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "全球多国药品监管政策变动（如美国IRA法案下的药价谈判、国内医保控费常态化）、FDA现场检查风险以及数据合规要求升高"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般（无实际控制人）",
+      "controller_name": "无（股权高度分散，安进持股约20%为第一大股东，高瓴资本、Baker Bros. 等机构持股显著，管理层通过AB股机制维持一定投票权）",
+      "pledge_ratio_estimate": "极低（无实际控制人，机构股东一般不质押）",
+      "recent_trading": "近半年未获取到明确增减持信号，历史记录显示安进长期持有，部分早期机构在锁定期后存在有序退出",
+      "governance_violations": [
+        "暂无公开重大违规记录"
+      ],
+      "litigation_risk": "中（创新药企面临专利诉讼风险较高，如泽布替尼曾在海外遭遇专利挑战但已和解，未来管线产品依然存在类似风险）",
+      "strategy_stability": "稳定（长期坚持全球化自主研发与商业化战略）",
+      "strategic_execution": "过往战略目标达成度较高，泽布替尼和替雷利珠单抗均成功实现中美欧主流市场获批，海外收入占比持续扩大"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "BTK抑制剂和PD-1赛道已有多个强劲竞品，下一代技术和新模态（CART、ADC等）可能挤压现有产品空间"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心产品大量生产依赖单一或少数CDMO，尽管采取二供策略，但全球地缘风险和物流中断仍可能影响供应稳定性"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "产品收入高度集中在泽布替尼和替雷利珠单抗，任一产品的商业化严重不及预期都将对公司整体基本面造成重大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "中美欧三地药品定价与支付改革方向均对创新药价格形成中长期压力，FDA监管趋严可能导致新增适应证获批节奏放缓"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "对创始科学家及全球临床开发负责人的依赖度极高，关键人才变动可能影响研发管线推进的效率和成功率"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "已遭遇并成功化解专利挑战，但仿制药企持续挑战核心产品专利将增加法律成本与可能的独占期缩减风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低（实验室和外包生产为主，环境负荷相对传统制药更小）",
+      "social_risk": "中（全球定价公平性、临床试验伦理及患者可及性压力长期存在）",
+      "governance_risk": "中（无实控人的治理架构在重大战略博弈时可能效率不足，但管理层激励到位）",
+      "esg_incidents": [
+        "暂未发现重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日从高点244附近持续回调，最低探至205.51，呈现显著的下行趋势，周五反弹至218.22但尚未扭转梯级下行结构",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "量比数据缺失，前后对比看5月29日长阳日成交量极高，随后逐级缩量，显示卖压减弱但买盘并未显著进场",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "以日线推算，价格跌破5月底形成的高位平台，目前远低于当时约230-240的周线区间，反映中期趋势偏弱",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无披露的明显增减持动作，主要机构股东总体稳定，市场表现主要由二级市场情绪和行业轮动驱动",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "价格破位下行后反弹无力，量能结构呈现下跌放量、反弹缩量的不利局面，且无明显内部人托市行为，筹码信号中性偏负面"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "泽布替尼新增全球适应证获批（如滤泡性淋巴瘤等）及持续渗透扩大海外市场份额",
+        "timeline": "2026下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "替雷利珠单抗欧美上市获批转化为实质性海外收入贡献",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "在研BCL-2、BTK CDAC等下一代血液瘤管线临床数据读出或授权交易",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "已验证的全球一流创新药研发实力和差异化分子设计能力",
+        "全球化商业化网络成型，具备在主流规范市场和新兴市场同时放量的稀缺能力"
+      ],
+      "top_risks": [
+        "产品收入高度集中于两大核心品种，若任一面临强烈竞争或政策扰动则基本面承受巨大压力",
+        "无实控人架构下，若主要机构股东未来大幅减持或理念分歧，可能引发治理动荡和战略摇摆"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面在非财务维度相当扎实，具备技术壁垒和全球化优势，但当前市场行为偏空且核心产品集中度风险突出，中期预期需结合财务及管线进展进一步确认"
+    }
+  }
+}

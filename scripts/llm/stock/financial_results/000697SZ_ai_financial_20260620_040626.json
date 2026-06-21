@@ -1,0 +1,223 @@
+{
+  "ts_code": "000697.SZ",
+  "generated_at": "2026-06-20T04:06:26.097171",
+  "stock_name": "炼石航空",
+  "industry": "航空",
+  "current_price": 11.5,
+  "raw_analysis_time": "2026-06-20 04:05:57",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 4.7641,
+    "total_mv": 160.5501545,
+    "circ_mv": 75.1073395,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 5.2273,
+    "volume_ratio": 1.55,
+    "roe": 0.0363,
+    "roe_ttm": null,
+    "latest_price": 11.5,
+    "change": -0.34,
+    "pct_chg": -2.8716,
+    "pre_close": 11.84,
+    "high_52w": 13.28,
+    "low_52w": 6.72,
+    "pct_from_high": -13.40361445783132,
+    "pct_from_low": 71.13095238095238,
+    "volume": 341401.0,
+    "amount": 404556.689,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 5.81,
+      "operate_profit_yi": 0.01,
+      "net_profit_yi": 0.01,
+      "net_profit_parent_yi": 0.01,
+      "basic_eps": 0.0009,
+      "diluted_eps": 0.0009
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-20",
+        "days_from_end": 79
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-28",
+        "days_from_end": 59
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "炼石航空",
+    "ts_code": "000697.SZ",
+    "industry": "航空",
+    "analysis_date": "2026-06-20",
+    "current_price": 11.5,
+    "overall_rating": "回避",
+    "confidence": 0.55,
+    "summary": "当前PB估值畸高（4.76倍），ROE仅0.0363%几乎为零，盈利能力极度薄弱。2026一季报显示营收5.81亿元、归母净利润仅122万元，利润质量因数据不全尚无法完全定性，但极低的利润率与高估值构成重大风险，缺乏安全边际。",
+    "valuation_method_selection": {
+      "industry_type": "航空",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "不适用。航空制造业资本开支巨大，且公司目前盈利能力极弱，未来现金流预测可靠性极低。"
+        },
+        {
+          "method": "PEG",
+          "reason": "不适用。净利润基数极低（122万元），增速计算失真，无法有效衡量成长性。"
+        },
+        {
+          "method": "股息率",
+          "reason": "不适用。公司目前微利，无分红能力。"
+        }
+      ],
+      "selection_rationale": "航空制造业属于典型的重资产周期性行业，盈利波动剧烈。在公司处于微利状态（ROE 0.0363%）时，PE失去参考价值，净资产是更稳定的估值锚定基础，故以PB为主导方法。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速5%。基于2026一季报营收5.81亿元，假设后续季度平稳，全年营收约24亿元，同比低个位数增长。航空零部件制造行业需求复苏缓慢，但公司或有一定订单支撑。",
+      "net_profit_growth_assumption": "预计2026年净利润增速极高（低基数效应），但绝对值极低。2025年报及2026一季报均显示微利，2026一季报归母净利润仅122万元，预计全年归母净利润约500万元。",
+      "forecast_net_profit": 0.05,
+      "forecast_basis": "2026一季报归母净利润121.93万元，对应EPS 0.0009元。假设全年营收约24亿元，净利率维持0.2%左右的极低水平，对应净利润约500万元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "无法有效评估，盈利过低",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "公司处于微利状态，市盈率将畸高至数千倍，无法提供有效的估值参考，强行使用会严重误导。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.7641,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "公司ROE仅0.0363%，意味着一元的净资产仅能产生0.000363元的利润，净资产几乎不创造价值。给予4.76倍的PB溢价毫无基本面支撑。合理PB应低于1倍，当前估值存在巨大泡沫风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润基数极低，增速失真，无法计算有效的PEG指标。"
+      },
+      "dcf_logic": "不适用。公司当前处于微利状态，经营性现金流情况未知，未来资本开支和自由现金流的可预测性极差，DCF模型输入变量高度不确定，强行推算没有意义。",
+      "target_price_range": {
+        "low": 2.0,
+        "high": 3.5,
+        "basis": "基于航空制造业在微利状态下通常给予0.8~1.5倍PB。假设公司无重大资产减值风险，净资产约2.4元（基于总市值160.55亿/PB 4.76≈净资产33.7亿，总股本约14亿股倒推），给予1~1.5倍PB，对应股价2.4~3.6元。"
+      },
+      "safety_margin": "当前价格11.5元，远高于目标价上限3.5元，溢价超过228%，完全无安全边际，股价存在大幅下跌的风险。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "总营收5.81亿元。未提供同比增速，但从EPS 0.0009元看，收入规模尚可但转化成利润的能力极差。",
+        "net_profit": "归母净利润121.93万元。处于盈亏平衡边缘，盈利极度脆弱。任何微小的成本波动都可能使公司再次陷入亏损。",
+        "gross_margin": "无法计算。数据缺失，但从总营收5.81亿、营业利润仅70.5万来看，毛利率和净利率均极低，成本控制或产品定价能力存在严重问题。",
+        "cash_flow_quality": "无法判断。现金流量表数据缺失，无法评估经营现金流与净利润的匹配程度。",
+        "roe_trend": "ROE仅0.0363%（市场估值数据），接近零。表明公司资产运用效率极低，股东资本几乎不产生回报，盈利不具备可持续的基础。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法精确计算。财报细节缺失，但净利润仅122万，任何政府补贴或资产处置收益的存在都意味着利润完全依赖非经常性损益。",
+      "cash_profit_ratio": "无法计算。现金流量表数据缺失，无法得出经营现金流/净利润比值。",
+      "related_party_ratio": "数据缺失，无法评估。",
+      "revenue_recognition_risk": "数据缺失，无法评估。需关注收入确认是否激进，但当前核心矛盾在于极低的利润率。",
+      "quality_conclusion": "存疑，需关注。在数据极为有限的背景下，公司利润处于盈亏红线，质量令人担忧。即使净利润为真，其持续性也存疑。风险远大于机会。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "公司维持正盈利状态，未出现亏损。2026一季报归母净利润122万元，避免了连续亏损被ST的风险。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026一季报归母净利润121.93万元。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "盈利能力极度薄弱。2026一季报营业利润仅70.5万，归母净利润122万，对应5.81亿营收，净利率仅0.21%，企业价值创造能力几乎为零。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "总营收5.81亿 vs 营业利润70.5万。"
+      },
+      {
+        "rank": 2,
+        "signal": "估值严重偏离基本面。当前PB为4.76倍，而ROE仅0.0363%，估值与盈利能力的背离达到极端水平。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "PB 4.7641, ROE 0.0363。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发投入与产出不匹配。2026一季报研发费用388万元，远超营业利润70.5万元，巨额研发未能有效转化为利润，可能侵蚀股东价值。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "研发费用387.7万 vs 营业利润70.5万。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "公司暂未亏损，2026一季报归母净利润122万元，保壳压力暂时缓解。",
+      "most_important_bear": "净利率仅0.21%，盈利能力极其薄弱，5.81亿元营收仅换来122万元净利润，商业模式盈利能力堪忧。",
+      "decisive_factor": "公司能否将营收规模有效转化为持续、稳定的经营性利润，是目前股价能否止跌的关键；目前看不到任何改善迹象。"
+    },
+    "financial_quality_score": {
+      "score": 15,
+      "dimensions": {
+        "profitability": "5分（满分25分）。净利率0.21%，ROE 0.0363%，盈利能力处于非ST公司的最差水平，无法为股东创造价值。",
+        "growth": "10分（满分25分）。从EPS 0.0009元看，基本无实质增长。低基数下的微弱盈利增长无意义。",
+        "cash_flow": "0分（满分25分）。因数据缺失，但极低的利润率往往伴随糟糕的现金流。",
+        "balance_sheet": "0分（满分25分）。资产负债表数据缺失，无法评估。但高PB暗示市场对其资产质量可能存在误判。"
+      },
+      "earnings_quality_adjustment": "利润质量存疑，净利润处于盈亏边缘且数据不全。在15分基础上不再下调，因已计入最悲观预期。",
+      "conclusion": "财务质量极差。核心指标ROE、净利率均处于灾难性水平，显示公司商业模式存在严重缺陷。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度净利润（扣非）",
+        "current_value": "122万（归母）",
+        "threshold": "单季净利润持续高于1000万元",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "净资产收益率（ROE）",
+        "current_value": "0.0363%",
+        "threshold": "持续高于2%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前11.5元的价格意味着160亿总市值，对应年化仅500万级别的预测净利润，估值泡沫巨大。净资产盈利能力几乎为零，4.76倍PB缺乏基本面支撑。在盈利能力出现实质性、持续性改善之前，应坚决回避。",
+      "position_advice": "零仓位。不推荐任何形式的买入配置。",
+      "stop_loss": "已持有者应在股价跌破10元关口或季报显示净利润转为亏损时无条件止损。该股不适合设置向上止盈位。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026一季报及市场估值等有限历史数据，财务信息存在严重缺失，分析结论的局限性较高。市场存在不确定性，不构成投资建议。投资者应查阅完整年报、半年报以获取更全面的信息。"
+  }
+}

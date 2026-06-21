@@ -1,0 +1,121 @@
+{
+  "ts_code": "600875.SH",
+  "generated_at": "2026-06-20T11:04:38.422500",
+  "stock_name": "东方电气",
+  "industry": "电气设备",
+  "ai_analysis": {
+    "stock_code": "600875.SH",
+    "stock_name": "东方电气",
+    "industry": "电气设备",
+    "sub_sector": "发电设备制造",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "发电设备（火电/水电/核电/风电/燃机等）",
+      "us_search_scope": "美股独立发电设备制造商、燃气轮机与风核设备龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "GEV",
+        "us_name": "GE Vernova",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "GE Vernova是全球燃气轮机、风电及电网设备龙头，与东方电气在大型发电设备领域形成直接竞争，尤其在H级燃机、海上风电和核电机组备件出口方面高度重叠；GEV订单趋势直接反映全球电力基础设施投资热度，对东方电气海外订单预期有前瞻指引。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SMNEY",
+        "us_name": "Siemens Energy ADR",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "西门子能源是另一全球发电及输电设备巨头，与东方电气在燃机、风电变流器、核蒸汽供应系统等细分市场竞争，其股价波动反映了欧洲及全球能源转型资产定价中枢，通过全球设备招标竞争格局间接影响东方电气出口定价与份额预期。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "GEV",
+        "us_name": "GE Vernova",
+        "recent_3d_change_pct": 0.63,
+        "recent_3d_volatility": "先跌后涨再小幅回落，波动约2%",
+        "underlying_driver": "AI数据中心带来燃气轮机订单超预期，但市场对高估值开始出现分歧，部分资金获利了结",
+        "transmission_path": "GEV燃机订单增长 → 全球燃气发电投资上行 → 东方电气作为中国燃机出口主力，海外工程承包和设备出口订单预期上调 → 盈利预测与估值抬升",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "东方电气燃机业务占比约15%-20%，GEV强劲订单直接增强市场对全球燃机景气持续性的信心，但对A股传导受国内项目周期和外汇因素稀释"
+      },
+      {
+        "us_code": "SMNEY",
+        "us_name": "Siemens Energy ADR",
+        "recent_3d_change_pct": 0.92,
+        "recent_3d_volatility": "稳步上行，成交温和放大",
+        "underlying_driver": "欧洲能源安全与可再生能源并网需求推动电网与风电设备订单，西门子能源上调全年收入指引",
+        "transmission_path": "西门子能源风电及电网设备需求提升 → 全球风电装机加速 → 东方电气风电整机及核心部件出口预期改善；同时欧洲核电延寿与新建计划带动核岛主设备需求，东方电气核电装备出口逻辑强化",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "风电与核电是东方电气十四五重点增长极，SMNEY的积极信号通过全球设备供应链竞单情绪传导，但实际业绩兑现仍需看国内项目交付节奏"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "GE Vernova (GEV) 燃机订单周期与全球电力投资情绪",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "国内电力保供与煤电升级改造需求刚性，大型水/核项目排产饱满，2026Q1营收174.7亿元、净利润15.85亿元维持高位，海外订单占比提升且主要来自一带一路国家，与美国政策变化关联度有限",
+      "offsetting_factor": "内资定价主导，国内电力央企资本开支逆周期特征强，A股估值更多受国内煤电增量市场和抽水蓄能项目驱动，美股短期波动冲击有限"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "GEV",
+        "event": "GE Vernova 2026Q2订单指引（预期中旬发布）",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若燃机订单同比再增20%+，可能强化全球燃机景气共振，提升东方电气出口合同预期，股价或高开1-2%",
+        "action_signal": "关注GEV披露前一周的全球发电设备板块交易量异动，可作为加仓信号"
+      },
+      {
+        "us_code": "SMNEY",
+        "event": "西门子能源分拆风电业务进展",
+        "expected_date": "2026-06-01",
+        "potential_impact": "分拆若明确改善盈利结构，风电设备估值重估，东方电气风电业务有望获跟随性估值修复",
+        "action_signal": "分拆方案公布当日若SMNEY涨超3%，可跟踪A股风电设备龙头联动，酌情增配东方电气"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若GEV因AI主题退潮或保守指引单日急跌超过5%，可能触发A股电力设备板块情绪降温，但东方电气因国内订单确定性高，回撤幅度料小于美股映射标的",
+        "trigger_level": "GEV跌破190美元或单日跌幅>4%",
+        "suggested_action": "若GEV破位且东方电气同步低开2%以上，可观望至日内企稳再行操作，不盲目跟跌减仓"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、钢材等原材料若受美国关税/基建政策扰动急涨，将挤压东方电气制造毛利，美股卡特彼勒等工业股同步承压，形成交叉验证",
+        "trigger_level": "LME铜价突破11000美元/吨",
+        "suggested_action": "若铜价突破阈值且美股工业板块连续两日下跌，东方电气可减仓至半仓，待成本端压力消化后再回补"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "美股全球发电设备龙头订单周期向上，情绪偏多，但东方电气核心驱动力来自国内电力投资与央企项目交付，基本面对冲美股波动能力强；当前处于业绩兑现与海外订单加速期，适合积极操作。",
+      "entry_signal": "GEV日线企稳于5日均线且东方电气价格缩量回踩20日线时入场",
+      "exit_signal": "GEV破60日均线或东方电气单季海外订单增速降至个位数时考虑退出",
+      "key_watch_level": "东方电气股价若站稳22元（前高区域），则中期上行空间打开"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射情绪正面提供安全边际，自身订单饱满、估值合理，独立行情有望延续，可借助全球电力设备景气共振增配",
+      "position_advice": "可将仓位提升至组合的15%-20%，以25日均线作为动态加仓依据",
+      "stop_loss_signal": "东方电气跌破20元（即60日均线）且美股GEV同时跌破185美元",
+      "take_profit_signal": "短期目标23.5元（前期高点压力），若突破则上调止盈至25元，对应23E PE 18x"
+    }
+  }
+}

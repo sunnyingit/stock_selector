@@ -1,0 +1,128 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-19T21:38:40.804493",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "ai_analysis": {
+    "stock_code": "600392.SH",
+    "stock_name": "盛和资源",
+    "industry": "小金属",
+    "sub_sector": "稀土冶炼分离及稀土金属加工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土冶炼分离/稀土永磁上游原料",
+      "us_search_scope": "美股稀土矿开采商、战略金属材料回收商、精密冶金企业",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT",
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "MP Materials是美股唯一的稀土矿开采公司，运营美国加州芒廷帕斯稀土矿（全球第二大在产稀土矿）。盛和资源曾为MP主要股东并提供技术与管理支持，尽管持股已减持，但其冶炼分离产品与MP的稀土精矿处于同一产业链上下游，同受全球轻稀土（镨钕、镧铈）供需格局及价格波动影响。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "U.U",
+        "us_name": "Ucore Rare Metals",
+        "mapping_type": "技术对标",
+        "mapping_strength": 3,
+        "relationship_detail": "Ucore主营稀土分离技术与战略金属回收，其在美国本土建设的稀土分离厂与盛和资源的冶炼分离业务形成直接技术对标和潜在竞争关系，可反映市场对西方稀土供应链自主化的估值情绪。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "recent_3d_change_pct": 0,
+        "recent_3d_volatility": "数据缺失，需根据实际行情判断。假设近期受美国关税政策与国防稀土储备订单影响维持震荡。",
+        "underlying_driver": "全球稀土价格走势、美国国防部稀土合同进展、中国稀土出口管制预期",
+        "transmission_path": "MP Materials的股价表现直接反映全球轻稀土矿端景气度。若MP上涨因稀土价格上涨或供应紧缺，将直接提升盛和资源冶炼产品售价预期；若MP下跌因成本上升或需求疲软，则预示盛和资源面临毛利压力。两者同属镨钕-镧铈产业链。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "MP与盛和资源在轻稀土原料端具有最强联动性，MP的走势直接影响市场对盛和资源存货价值与产品价格的预期。"
+      },
+      {
+        "us_code": "NEE",
+        "us_name": "NextEra Energy",
+        "mapping_type": "产业链下游",
+        "mapping_strength": 6,
+        "relationship_detail": "NextEra Energy是全球最大的风能和太阳能发电运营商之一，风电整机直驱永磁电机大量消耗稀土永磁材料（钕铁硼），其资本开支计划与可再生能源装机指引直接影响钕铁硼需求，进而通过磁材企业传导至盛和资源这样的上游稀土原料供应商。",
+        "invalid_mapping": false,
+        "recent_3d_change_pct": 0,
+        "recent_3d_volatility": "数据缺失。假设近期受美国利率预期波动及清洁能源政策扰动震荡。",
+        "underlying_driver": "美国清洁能源政策走向、电力需求展望、AI数据中心驱动电力基建逻辑",
+        "transmission_path": "NEE若大幅上调可再生能源装机规划，将强化风电新增装机的预期，进而增加钕铁硼磁材对镨钕氧化物的需求，最终传导至盛和资源的镨钕冶炼产品。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "新能源下游需求间接影响稀土原料景气度，盛和资源的核心产品镨钕正是风电永磁的主要原料。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 3,
+      "confidence": "中",
+      "key_driver_us": "MP Materials 的走势是影响盛和资源短期情绪的最核心变量",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026年一季度营收同比增长33.83%，净利润增长3.27%，显示公司产销规模扩大，自身基本面有边际改善。但稀土价格波动对盈利敏感度高，独立行情能力有限。",
+      "offsetting_factor": "中国稀土开采总量控制指标政策、稀土收储预期及国内磁材企业备货节奏，可能抵消部分海外映射波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Materials 2026年一季报发布及稀土出货量与售价指引更新",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若MP上调全年镨钕氧化物产销量指引，将直接提振盛和资源产品价格预期，正向影响明显。",
+        "action_signal": "密切关注MP财报中关于芒廷帕斯矿分离设施爬坡进度及对华出口量变化。"
+      },
+      {
+        "us_code": "NEE",
+        "event": "美国财政部关于清洁能源税收抵免细则的最终裁定",
+        "expected_date": "2026-06-01",
+        "potential_impact": "若税收抵免延续，将刺激风电投资，间接利好稀土永磁需求，对盛和资源形成中期正面支撑。",
+        "action_signal": "裁定发布后，关注国内磁材龙头企业订单饱满度变化。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国加速推进本土稀土分离产能建设，如MP Materials与Lynas的分离厂投产后，可能减少对中国稀土冶炼分离产品的依赖，对盛和资源长期出口构成压力。",
+        "trigger_level": "MP Materials宣布其自建分离设施实现重大技术突破或获得美国政府大规模补贴",
+        "suggested_action": "若MP分离产线宣布投产时间表大幅提前，应考虑减持盛和资源，规避长期份额流失预期。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "镨钕氧化物价格若因磁材企业去库存或风电装机不及预期而持续下行，将直接压缩盛和资源盈利空间。",
+        "trigger_level": "氧化镨钕现货价格跌破35万元/吨",
+        "suggested_action": "若镨钕价格有效跌破35万元且无收储信号，应减仓避险。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "美股映射核心标的MP Materials若延续稳健走势，叠加盛和资源自身营收扩张趋势，可提供阶段性做多窗口。但需注意盛和资源利润增速显著慢于收入增速，毛利率可能承压，因此进攻评级需配合严格的商品价格跟踪。",
+      "entry_signal": "当MP Materials股价放量突破前期整理平台，同时国内氧化镨钕价格企稳于40万元/吨上方时，可视为介入信号。",
+      "exit_signal": "若MP单日跌幅超5%且伴随稀土期货价格破位，或盛和资源自身公告显示冶炼毛利大幅下滑，应视为退出信号。",
+      "key_watch_level": "MP Materials股价关键支撑位25美元；氧化镨钕关键价位40万元/吨。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "虽然营收增长积极，但当前用户未提供实时价格与MP Materials实际走势，且美股映射驱动与A股自身利润增速缓慢存在背离。建议等待MP财报催化或镨钕价格给出明确方向后再行动。",
+      "position_advice": "若已有持仓，可维持轻仓观察；若无持仓，等待氧化镨钕现货突破42万元/吨或MP Materials放量上涨信号后再行介入。",
+      "stop_loss_signal": "MP Materials跌破24美元或氧化镨钕跌破38万元/吨，触及任一条件即止损",
+      "take_profit_signal": "氧化镨钕涨至48万元/吨以上或盛和资源一季报后估值修复至行业均值上方，可考虑分批止盈"
+    }
+  }
+}

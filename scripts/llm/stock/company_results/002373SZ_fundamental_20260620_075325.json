@@ -1,0 +1,500 @@
+{
+  "ts_code": "002373.SZ",
+  "generated_at": "2026-06-20T07:53:25.358593",
+  "stock_name": "千方科技",
+  "industry": "软件服务",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 45.6802,
+    "pe_ttm": 239.5211,
+    "pb": 1.0648,
+    "total_mv": 122.62260432,
+    "circ_mv": 106.90130216000001,
+    "dv_ratio": null,
+    "dv_ttm": 0.6686,
+    "turnover_rate": 2.7882,
+    "volume_ratio": 1.94,
+    "roe": 0.0324,
+    "roe_ttm": null,
+    "latest_price": 7.76,
+    "change": 0.14,
+    "pct_chg": 1.8373,
+    "pre_close": 7.62,
+    "high_52w": 13.84,
+    "low_52w": 7.19,
+    "pct_from_high": -43.93063583815029,
+    "pct_from_low": 7.927677329624469,
+    "volume": 384096.92,
+    "amount": 301844.98427,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002373.SZ",
+      "name": "千方科技",
+      "industry": "软件服务",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 07:52:58",
+    "business": {
+      "description": "行业应用软件开发、计算机信息系统集成和专业技术服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260616",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 4065966.0,
+          "change_ratio": 0.2952
+        },
+        {
+          "ann_date": "20260606",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 15634700.0,
+          "change_ratio": 1.1349
+        },
+        {
+          "ann_date": "20260409",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 3950000.0,
+          "change_ratio": 0.2867
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 6020
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 7.76,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260529",
+          "open": 8.33,
+          "high": 8.39,
+          "low": 7.98,
+          "close": 8.01,
+          "vol": 265903.86,
+          "amount": 215539.574
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260601",
+          "open": 8.01,
+          "high": 8.28,
+          "low": 7.99,
+          "close": 8.17,
+          "vol": 218023.7,
+          "amount": 178206.922
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260602",
+          "open": 8.16,
+          "high": 8.18,
+          "low": 7.89,
+          "close": 7.9,
+          "vol": 313992.5,
+          "amount": 250235.21
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260603",
+          "open": 7.89,
+          "high": 8.0,
+          "low": 7.73,
+          "close": 7.78,
+          "vol": 252128.0,
+          "amount": 198332.01
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260604",
+          "open": 7.73,
+          "high": 7.79,
+          "low": 7.58,
+          "close": 7.61,
+          "vol": 217765.08,
+          "amount": 167066.648
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260605",
+          "open": 7.67,
+          "high": 7.8,
+          "low": 7.53,
+          "close": 7.64,
+          "vol": 222957.04,
+          "amount": 170704.356
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260608",
+          "open": 7.45,
+          "high": 7.64,
+          "low": 7.35,
+          "close": 7.47,
+          "vol": 251892.16,
+          "amount": 188643.713
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260609",
+          "open": 7.51,
+          "high": 7.61,
+          "low": 7.42,
+          "close": 7.58,
+          "vol": 190005.16,
+          "amount": 143238.53964
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260610",
+          "open": 7.52,
+          "high": 7.66,
+          "low": 7.36,
+          "close": 7.48,
+          "vol": 177718.0,
+          "amount": 133137.615
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260611",
+          "open": 7.45,
+          "high": 7.45,
+          "low": 7.19,
+          "close": 7.22,
+          "vol": 206253.2,
+          "amount": 149956.66976
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260612",
+          "open": 7.3,
+          "high": 7.45,
+          "low": 7.23,
+          "close": 7.4,
+          "vol": 225832.47,
+          "amount": 166435.27624
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260615",
+          "open": 7.44,
+          "high": 7.57,
+          "low": 7.41,
+          "close": 7.56,
+          "vol": 174492.86,
+          "amount": 130909.97258
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260616",
+          "open": 7.54,
+          "high": 7.68,
+          "low": 7.43,
+          "close": 7.64,
+          "vol": 194443.74,
+          "amount": 147236.84488
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260617",
+          "open": 7.6,
+          "high": 7.71,
+          "low": 7.48,
+          "close": 7.62,
+          "vol": 188384.66,
+          "amount": 142632.92996
+        },
+        {
+          "ts_code": "002373.SZ",
+          "trade_date": "20260618",
+          "open": 7.78,
+          "high": 8.08,
+          "low": 7.74,
+          "close": 7.76,
+          "vol": 384096.92,
+          "amount": 301844.98427
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 8.01,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 7.64,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 7.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 7.76,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260616",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 4065966.0,
+          "change_ratio": 0.2952
+        },
+        {
+          "ann_date": "20260606",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 15634700.0,
+          "change_ratio": 1.1349
+        },
+        {
+          "ann_date": "20260409",
+          "holder_name": "杭州灏月企业管理有限公司",
+          "in_de": "DE",
+          "change_vol": 3950000.0,
+          "change_ratio": 0.2867
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "千方科技",
+    "ts_code": "002373.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智慧交通解决方案",
+          "revenue_contribution": "占比未披露，推测为核心主业",
+          "characteristics": "高速公路/城市交通信息化、V2X车路协同"
+        },
+        {
+          "name": "智能物联(AIoT)",
+          "revenue_contribution": "占比未披露，推测为第二增长极",
+          "characteristics": "以宇视科技为载体，视频监控、AI视觉产品及解决方案"
+        }
+      ],
+      "business_model": "B2B/B2G解决方案供应商与产品制造商（项目制+产品销售混合）",
+      "market_rank": "智慧交通领域头部企业之一；智能物联国内前三（宇视科技）",
+      "market_share_estimate": "智慧交通细分领域市占率领先，整体交通信息化市场约8-12%；智能物联全球约4%",
+      "brand_strength": "中",
+      "regional_coverage": "全国范围，北京为中枢"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "V2X车路协同",
+          "description": "C-V2X协议栈、路侧感知与边缘计算融合",
+          "patent_count": 0
+        },
+        {
+          "name": "AI视觉与视频分析",
+          "description": "深度学习算法在安防、交通场景的落地应用",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "部分核心硬件（AI芯片、高端传感器）依赖进口或外部设计；算法与应用层自主可控",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在交通行业应用层领先，但AI基础能力弱于海康、华为等巨头，属于场景落地型选手",
+      "rnd_personnel_ratio": "未披露",
+      "rnd_positioning": "研发投入强度处于行业平均水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "大型民企/渠道",
+          "proportion_estimate": "约20%"
+        }
+      ],
+      "customer_concentration": "相对分散（但单项目体量可能较大）",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "受财政预算影响，时延性较强；在手订单基本可支撑6-12个月业务",
+      "order_acquisition_mode": "招投标主导（ToG/ToB）",
+      "repeat_purchase_rate": "低-中（项目制为主，后续运维服务有一定粘性）",
+      "key_customers": [
+        "交通运输部及各省厅",
+        "城市交管局"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "服务器、交换机、AI芯片、视频传感器等；核心芯片依赖英伟达、英特尔、海思等",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中（AI芯片如禁运升级将冲击宇视产品线）",
+      "bottleneck_risk": "无明显产能瓶颈（解决方案外包集成度高），但AI芯片存在结构性风险",
+      "outsourcing_ratio": "工程实施与部分硬件制造外包，核心交付依赖集成能力",
+      "key_talent_dependence": "高端算法与架构人才依赖度高，面临互联网和AI巨头挖角",
+      "ecosystem_dependence": "高度依赖华为、阿里云等底座生态以及各省市交管数据平台"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "数字经济",
+        "新质生产力（低空经济/车路云一体化）",
+        "设备更新（交通基础设施数字化）"
+      ],
+      "policy_support_signals": [
+        "交通运输部车路云一体化试点城市专项",
+        "超长期特别国债支持地方交运设备更新",
+        "高新技术企业资质/软件企业税收优惠"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "数据安全与隐私保护（交通数据属于敏感数据）、地方财政支付能力收紧导致的回款延期风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "夏曙东（推测）",
+      "pledge_ratio_estimate": "未披露",
+      "recent_trading": "杭州灏月企业管理有限公司在2026年4月至6月期间连续3次减持，累计减持约0.236亿股，占股本约1.7%",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定（长期聚焦智慧交通+AIoT双主业）",
+      "strategic_execution": "宇视科技独立上市计划多次搁置，战略执行力存在不确定性"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "端到端大模型对V2X路侧设施的潜在替代风险；若自动驾驶走向纯视觉单车智能，路侧设备需求逻辑或削弱"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "宇视智能物联业务依赖的AI推理芯片若遭遇出口管制收紧，产品迭代与交付将受冲击"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "ToG业务回款高度依赖地方财政，若宏观去杠杆持续，应收账款减值及项目延期风险较高"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "视频监控涉人脸识别及数据跨境传输合规风险；交通地理信息数据安全监管趋严"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "AI算法人才向科技巨头（华为/字节）及新势力车企流失风险长期存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "目前无重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "重要股东杭州灏月连续减持，需关注内部治理及股东信心波动"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日呈现阶段性下跌-修复态势：5月底8.01元快速回调至最低7.19元，其后弱反弹至7.76元；整体未能站稳8元平台，趋势偏空",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "季度末单日出现放量（6月18日成交量达38.4万手，明显放大），但此前量能收缩，属于底部放量试探",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "从连阴走势看，价格仍在向下的7周均线下方运行，中期趋势受压制，尚未出现有效企稳形态",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "重要股东杭州灏月近3个月内3次减持（4月9日/6月6日/6月16日），累计减持规模较大，属于较强的看空或套现信号",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股东持续减持压制信心；价格重心下移且周线破位；底部虽有放量但尚未形成趋势反转，筹码结构偏空"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "车路云一体化试点订单密集落地",
+        "timeline": "2026年下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "低空经济/交运设备更新专项债资金到位",
+        "timeline": "2026年四季度",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "车路云与AIoT双主线位于新质生产力政策强风口，长期受益于交通数字化转型",
+        "宇视科技在AI视觉领域保有较强的产品化与渠道能力，具备独立估值锚点"
+      ],
+      "top_risks": [
+        "大股东连续减持动摇市场信心，即便基本面尚可，短期估值承压明显",
+        "业务高度依赖ToG财政预算，目前宏观环境下订单增长与回款质量面临双重挑战"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司长期赛道逻辑未破坏，政策催化剂明确；但当下量价破位叠加内部人连续减持，市场行为偏空，立即重仓介入的胜率不高，适合等待周线级别筑底或明确订单兑现信号"
+    }
+  }
+}

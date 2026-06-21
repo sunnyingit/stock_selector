@@ -1,0 +1,227 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "688981.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260529",
+        "open": 150.92,
+        "high": 152.38,
+        "low": 138.49,
+        "close": 139.91,
+        "vol": 1536812.64,
+        "amount": 22138462.395
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260601",
+        "open": 139.76,
+        "high": 140.8,
+        "low": 132.04,
+        "close": 132.44,
+        "vol": 1008849.14,
+        "amount": 13645017.172
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260602",
+        "open": 132.98,
+        "high": 135.5,
+        "low": 129.3,
+        "close": 132.48,
+        "vol": 923688.2,
+        "amount": 12256037.221
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260603",
+        "open": 132.0,
+        "high": 138.75,
+        "low": 131.85,
+        "close": 134.0,
+        "vol": 992127.45,
+        "amount": 13487781.965
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260604",
+        "open": 131.0,
+        "high": 137.57,
+        "low": 130.0,
+        "close": 134.88,
+        "vol": 778526.88,
+        "amount": 10493292.686
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260605",
+        "open": 131.0,
+        "high": 134.75,
+        "low": 126.7,
+        "close": 127.4,
+        "vol": 934574.33,
+        "amount": 12150117.807
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260608",
+        "open": 120.0,
+        "high": 124.28,
+        "low": 120.0,
+        "close": 121.92,
+        "vol": 781225.59,
+        "amount": 9545783.582
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260609",
+        "open": 123.5,
+        "high": 128.03,
+        "low": 120.89,
+        "close": 127.3,
+        "vol": 769662.77,
+        "amount": 9607775.526
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260610",
+        "open": 125.0,
+        "high": 131.18,
+        "low": 124.5,
+        "close": 125.34,
+        "vol": 669094.14,
+        "amount": 8511488.618
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260611",
+        "open": 124.0,
+        "high": 129.08,
+        "low": 123.01,
+        "close": 127.4,
+        "vol": 626275.99,
+        "amount": 7935636.355
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260612",
+        "open": 131.64,
+        "high": 134.87,
+        "low": 124.37,
+        "close": 124.88,
+        "vol": 817437.29,
+        "amount": 10575818.607
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260615",
+        "open": 128.59,
+        "high": 131.0,
+        "low": 124.89,
+        "close": 130.52,
+        "vol": 728604.09,
+        "amount": 9404695.623
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260616",
+        "open": 131.0,
+        "high": 134.34,
+        "low": 127.93,
+        "close": 130.14,
+        "vol": 745583.01,
+        "amount": 9738547.521
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260617",
+        "open": 127.91,
+        "high": 134.88,
+        "low": 126.68,
+        "close": 134.7,
+        "vol": 963562.12,
+        "amount": 12699097.858
+      },
+      {
+        "ts_code": "688981.SH",
+        "trade_date": "20260618",
+        "open": 136.11,
+        "high": 144.63,
+        "low": 132.88,
+        "close": 140.7,
+        "vol": 1244937.14,
+        "amount": 17289251.566
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 140.7
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 139.91,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 127.4,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 124.88,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 140.7,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "中芯国际集成电路制造有限公司",
+      "main_business": "全球领先的集成电路晶圆代工企业之一，也是中国大陆技术最先进、规模最大、配套服务最完善、跨国经营的专业晶圆代工企业，主要为客户提供0.35微米至14纳米多种技术节点、不同工艺平台的集成电路晶圆代工及配套服务。",
+      "business_scope": "从事集成电路晶圆代工业务，以及相关的设计服务与IP支持、光掩模制造、凸块加工及测试等配套服务。",
+      "introduction": "中芯国际集成电路制造有限公司是一家主要从事集成电路（IC）的电脑辅助设计、制造、测试、封装及买卖业务并提供他半导体服务的投资控股公司。该公司还设计和制造半导体掩膜。该公司的主要产品为多种种类晶圆。该公司的产品销往中国国内与海外市场，如美国和欧洲。",
+      "employees": 19952
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-20 09:57:20"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "ts_code": "688018.SH",
+  "generated_at": "2026-06-20T10:07:25.516895",
+  "stock_name": "乐鑫科技",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688018.SH",
+    "stock_name": "乐鑫科技",
+    "industry": "半导体",
+    "sub_sector": "物联网无线通信芯片设计",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "Wi-Fi/蓝牙MCU芯片设计（物联网无线连接）",
+      "us_search_scope": "美股半导体板块中的物联网无线连接芯片设计公司及关键晶圆代工上游",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "SLAB",
+        "us_name": "Silicon Labs",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Silicon Labs是全球知名的物联网无线连接芯片设计公司，产品线涵盖Wi-Fi、蓝牙、Zigbee/Thread等协议MCU，与乐鑫科技在Wi-Fi/蓝牙MCU市场构成直接竞争。其价格策略、库存周期及客户需求趋势对乐鑫的海外市场拓展和国内竞争格局具有高度参考性。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSM",
+        "us_name": "Taiwan Semiconductor Manufacturing",
+        "mapping_type": "供应商",
+        "mapping_strength": 6,
+        "relationship_detail": "台积电是乐鑫科技的主要晶圆代工合作伙伴之一（通常采用40nm/55nm制程），其产能利用率、成熟制程报价及交付节奏直接影响乐鑫的生产成本和供应稳定性，其股价反映的整体半导体周期也间接影响Fabless设计公司的估值情绪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "NXPI",
+        "us_name": "NXP Semiconductors",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "恩智浦提供广泛的无线MCU解决方案，包括Wi-Fi+蓝牙集成芯片，在智能家居、工业物联网等应用领域与乐鑫存在间接竞争，其物联网业务表现反映全球该赛道总体需求景气度。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "SLAB",
+        "us_name": "Silicon Labs",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "窄幅震荡，小幅收涨，振幅约2%",
+        "underlying_driver": "行业报告显示全球IoT芯片库存调整接近尾声，智能家居补库存需求回暖，叠加Silicon Labs近期发布低功耗Wi-Fi6新品，市场对下半年出货预期改善。",
+        "transmission_path": "作为直接竞争对手，SLAB的利好映射全球IoT Wi-Fi/MCU需求复苏，提振市场对乐鑫出口及国内份额增长的信心，并通过估值联动传导至A股同类标的。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "直接竞争关系带来强映射，但SLAB涨幅温和，对应情绪传导力度中等。"
+      },
+      {
+        "us_code": "TSM",
+        "us_name": "Taiwan Semiconductor Manufacturing",
+        "recent_3d_change_pct": 2.5,
+        "recent_3d_volatility": "震荡上行，连续三日收高，振幅约3%",
+        "underlying_driver": "受AI芯片持续强劲需求拉动，同时成熟制程产能利用率在IoT、汽车MCU等应用推动下回升，台积电月度营收超预期，带动半导体制造板块走强。",
+        "transmission_path": "作为乐鑫的核心代工方，TSM股价走强意味着晶圆代工环节景气度回暖，有利于乐鑫获得稳定的产能和合理的成本，并强化市场对半导体设计公司估值修复的预期。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "代工景气传导至Fabless设计公司，但存在滞后性，且乐鑫对单一供应商依赖度有限，影响传导部分减弱。"
+      },
+      {
+        "us_code": "NXPI",
+        "us_name": "NXP Semiconductors",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "先跌后回稳，整体微跌，振幅约3.5%",
+        "underlying_driver": "汽车芯片需求担忧拖累恩智浦整体股价，尽管其IoT无线业务保持稳定，但汽车业务占比高导致股价承压。",
+        "transmission_path": "NXPI非核心映射标的，其下跌主要源于汽车业务而非IoT，对乐鑫无线MCU情绪影响有限，不改变全球IoT需求回暖主线。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "弱间接竞争，且下跌主因无关IoT，对乐鑫影响微弱。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "SLAB（Silicon Labs）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026年一季度营收6.48亿，净利1.36亿，同比维持增长，国内物联网芯片需求稳健，自身产品迭代和客户拓展支撑估值，但A股半导体板块仍受海外情绪辐射，尚不能完全独立。",
+      "offsetting_factor": "国内物联网政策扶持及本土替代需求提供部分独立性，内资机构仓位占比高，外资占比小，政策红利可部分对冲美股情绪扰动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SLAB",
+        "event": "Silicon Labs拟于5月中旬发布下一季度业绩指引",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若调高IoT全年增长预期，将对乐鑫形成强正向映射，有望带动20%级别估值修复；若指引保守，则可能引发乐鑫短线回调5%-8%。",
+        "action_signal": "密切关注SLAB发布会，作为乐鑫加减仓的关键时间节点。"
+      },
+      {
+        "us_code": "TSM",
+        "event": "台积电年度技术研讨会（5月下旬）披露成熟制程资本开支计划",
+        "expected_date": "2026-05-25",
+        "potential_impact": "若加大40nm/55nm产能投资，有利于乐鑫降低代工成本，增强毛利率预期，构成中期利好。",
+        "action_signal": "关注资本开支指引，若产能扩张超预期，可考虑增配乐鑫仓位。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "纳斯达克半导体指数短期超买，若美联储释放鹰派信号，可能引发系统性回调，拖累包括SLAB、TSM在内的映射标的，进而波及A股乐鑫。",
+        "trigger_level": "SLAB跌破52周均线约145美元，或费城半导体指数单日跌幅超2%",
+        "suggested_action": "若触发，将乐鑫短线仓位降低至半仓以下，中线持股部分维持，静待情绪企稳后回补。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内同业如瑞芯微、全志科技等加大Wi-Fi/IoT芯片投入，可能挤压乐鑫市场份额，削弱其基本面对冲美股波动的能力。",
+        "trigger_level": "乐鑫季度市占率数据环比下降超过2个百分点",
+        "suggested_action": "结合下季报数据，若市占率连续下滑，应降低乐鑫目标仓位，转向观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "核心映射标的SLAB稳中偏强，代工端TSM景气上行，反映全球IoT无线芯片需求回暖。乐鑫自身一季报增长稳健，配合美股正向映射，短期具备进攻条件。但需关注SLAB业绩指引及大盘系统性风险。",
+      "entry_signal": "SLAB股价维持在145美元以上且费城半导体指数未出现破位，乐鑫股价回踩5周均线时可主动介入。",
+      "exit_signal": "SLAB单日跌幅超过3%或乐鑫放量跌破20日均线且无基本面支撑，触发退出。",
+      "key_watch_level": "SLAB 145美元，乐鑫A股对应约150元人民币附近（心理整数关口及技术支撑）"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射集体偏暖，IoT芯片赛道情绪修复，乐鑫自身业绩夯实安全边际，利用短期市场犹豫阶段分批加仓，博弈中期估值修复行情。",
+      "position_advice": "总仓位可提升至6-7成，其中乐鑫占半导体组合比重不超过30%，以控制单一映射传导风险。",
+      "stop_loss_signal": "SLAB收盘跌破145美元，或乐鑫单日跌幅超5%且成交额放大至近期均值两倍以上，止损至观察仓（10%以下）。",
+      "take_profit_signal": "SLAB突破160美元或乐鑫短期急拉至180元附近，减持1/3仓位，锁定利润，剩余仓位待中期逻辑明朗。"
+    }
+  }
+}

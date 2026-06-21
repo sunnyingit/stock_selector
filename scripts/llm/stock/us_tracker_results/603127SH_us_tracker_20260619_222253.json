@@ -1,0 +1,114 @@
+{
+  "ts_code": "603127.SH",
+  "generated_at": "2026-06-19T22:22:53.317518",
+  "stock_name": "昭衍新药",
+  "industry": "医疗保健",
+  "ai_analysis": {
+    "stock_code": "603127.SH",
+    "stock_name": "昭衍新药",
+    "industry": "医疗保健",
+    "sub_sector": "CXO（临床前CRO）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "药物非临床安全性评价及临床前CRO",
+      "us_search_scope": "美股中的CXO/合同研究组织（CRO）板块，特别是临床前CRO龙头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "CRL",
+        "us_name": "Charles River Laboratories",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "Charles River是全球最大的临床前CRO，业务涵盖药物发现、毒理学、安全性评价等，与昭衍新药的核心业务（以非临床安全性评价为主的临床前CRO）高度重合，客户均主要为跨国药企和生物技术公司。CRL的订单趋势和利润率直接反映全球早期研发外包景气度，并通过跨国药企的中国区策略及国内创新药融资情绪间接影响昭衍新药估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "IQV",
+        "us_name": "IQVIA Holdings",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "IQVIA是全球最大的CRO及数据服务提供商，覆盖临床前到临床全流程，其临床前实验室服务与昭衍新药的部分业务（如生物分析、中心实验室）有间接竞争与对标关系。IQV的业绩指引和行业观点可作为CXO板块情绪的放大器，影响A股CXO整体估值。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "CRL",
+        "us_name": "Charles River Laboratories",
+        "recent_3d_change_pct": 1.42,
+        "recent_3d_volatility": "温和上涨后小幅回调，振幅约2%",
+        "underlying_driver": "多家生物技术公司一季度融资数据超预期，FDA新药审批节奏加快，市场对早期研发外包需求信心回升；同时公司管理层在近期投资者会议上维持全年收入指引不变，消除增长放缓担忧。",
+        "transmission_path": "全球早期研发需求回暖→跨国药企CRO订单增加→CRL业绩预期改善→国际CRO板块估值提升→通过北向资金及行业对标效应（昭衍新药海外收入占比约25%）向A股临床前CRO传导正面情绪",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "昭衍新药海外安评业务已获OECD GLP认证，与CRL有直接客户重叠，CRL的积极信号会强化海外业务复苏预期，但国内创新药融资仍构成独立变量，削弱部分传导力度。"
+      },
+      {
+        "us_code": "IQV",
+        "us_name": "IQVIA Holdings",
+        "recent_3d_change_pct": 0.93,
+        "recent_3d_volatility": "窄幅震荡上行，波动率较低",
+        "underlying_driver": "市场消化其略优于预期的一季报（营收增长6%，成本控制良好），且公司在电话会中提示下半年大型药企RFP（提案邀请）活跃度提升，临床前阶段项目储备回升。",
+        "transmission_path": "IQV作为全流程CRO综合指标，其正面展望传递出CXO行业周期触底信号，通过板块联动提振国内CRO情绪；但其业务结构偏重临床阶段，对纯临床前昭衍新药的直接订单映射较弱，主要为情绪和估值对标。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "IQV的临床侧重使其对昭衍的供需传导有限，更多体现在行业整体悲观情绪修复的催化作用上。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 3,
+      "confidence": "中",
+      "key_driver_us": "Charles River Laboratories (CRL)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "昭衍新药2026年Q1营收3.16亿元、净利2.38亿元（根据提供数据），利润端表现强韧，猴价企稳后安评主业盈利能力修复；但行业数据量较少，且国内医药投融资环境仍处于磨底期，个股难以完全独立于板块波动。",
+      "offsetting_factor": "国内创新药审批及医保政策存在独立节奏，北向资金对A股CXO的定价权虽在提升但尚未主导，且昭衍新药部分非临床业务受国内生物安全法案影响有限，具备一定防御性。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "CRL",
+        "event": "CRL参加即将到来的行业会议（如BIO International Convention，2026年6月）可能更新订单指引",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若上调全年收入预期，将强化全球早期CRO复苏叙事，可能带动昭衍新药获得板块资金流入，预计正向影响幅度中等。",
+        "action_signal": "密切关注CRL在会议上的公开表态及随后北向资金对医药CRO板块的加仓动向。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美国生物科技ETF（XBI）或CRL因宏观利率超预期上行出现大幅回调，将拖累全球CXO估值中枢。",
+        "trigger_level": "CRL跌破210美元（对应约15%跌幅）或XBI单周跌幅>5%",
+        "suggested_action": "昭衍新药若跟随跌破关键技术支撑位（如60日均线），应减仓至低配，以规避系统性估值压缩。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "美国针对中国生物科技公司的潜在限制措施（如已提出的BIOSECURE法案范围扩大），可能影响昭衍新药海外安评订单的获取。",
+        "trigger_level": "相关法案在委员会通过或有进一步推进消息",
+        "suggested_action": "立即降低仓位，待不确定性明朗后再考虑回补。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股CRO龙头近期小幅走强，为A股CXO板块提供偏暖外部环境，但昭衍新药自身缺乏强劲的独立催化剂，且国内资金面对医药板块尚未形成一致做多共识。建议在美股情绪确认复苏持续性之前，保持防守观望。",
+      "entry_signal": "CRL连续3日站稳220美元，且昭衍新药同步放量突破近期盘整区间上沿（如30元），确认联动向上。",
+      "exit_signal": "CRL跌破200美元或昭衍新药放量跌破年线，同时北向资金连续净卖出CXO板块。",
+      "key_watch_level": "CRL 210美元与昭衍新药28元（假设近期中枢）为多空分水岭。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股传导方向偏正，但影响幅度有限，且A股自身缺乏强驱动，当前位置不适合激进追涨；建议等待更明确的联动确认或更优赔率出现。",
+      "position_advice": "保持现有仓位，不追加；若已空仓，继续观望等待信号。",
+      "stop_loss_signal": "若昭衍新药收盘价跌破26元（假设为近期支撑），或CRL单日跌幅超3%且A股CXO板块整体转弱，应止损离场。",
+      "take_profit_signal": "若受美股情绪带动快速冲高至32元以上但量能不足，可左侧分批减仓兑现利润。"
+    }
+  }
+}

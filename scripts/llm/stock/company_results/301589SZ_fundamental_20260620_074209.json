@@ -1,0 +1,468 @@
+{
+  "ts_code": "301589.SZ",
+  "generated_at": "2026-06-20T07:42:09.236276",
+  "stock_name": "诺瓦星云",
+  "industry": "IT设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 24.6483,
+    "pe_ttm": 24.944,
+    "pb": 3.7841,
+    "total_mv": 144.8937504,
+    "circ_mv": 54.016994499999996,
+    "dv_ratio": 0.7566,
+    "dv_ttm": 0.8987,
+    "turnover_rate": 4.1594,
+    "volume_ratio": 2.03,
+    "roe": 2.5074,
+    "roe_ttm": null,
+    "latest_price": 156.73,
+    "change": 6.87,
+    "pct_chg": 4.5843,
+    "pre_close": 149.86,
+    "high_52w": 219.88,
+    "low_52w": 135.15,
+    "pct_from_high": -28.72021102419502,
+    "pct_from_low": 15.967443581206057,
+    "volume": 14335.25,
+    "amount": 225285.33749,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301589.SZ",
+      "name": "诺瓦星云",
+      "industry": "IT设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 07:41:36",
+    "business": {
+      "description": "主要从事 LED 显示控制系统及视频处理系统等产品的研发、生产和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2973
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 156.73,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260529",
+          "open": 166.65,
+          "high": 167.35,
+          "low": 157.3,
+          "close": 158.6,
+          "vol": 10004.24,
+          "amount": 159977.699
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260601",
+          "open": 157.78,
+          "high": 162.36,
+          "low": 156.38,
+          "close": 157.6,
+          "vol": 8178.0,
+          "amount": 130205.376
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260602",
+          "open": 157.0,
+          "high": 157.69,
+          "low": 151.52,
+          "close": 151.8,
+          "vol": 12373.6,
+          "amount": 189972.784
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260603",
+          "open": 151.8,
+          "high": 155.33,
+          "low": 150.28,
+          "close": 151.37,
+          "vol": 8543.95,
+          "amount": 130440.496
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260604",
+          "open": 150.0,
+          "high": 153.03,
+          "low": 150.0,
+          "close": 152.19,
+          "vol": 6663.19,
+          "amount": 101064.764
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260605",
+          "open": 151.98,
+          "high": 153.25,
+          "low": 149.0,
+          "close": 150.49,
+          "vol": 7560.22,
+          "amount": 114230.186
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260608",
+          "open": 147.49,
+          "high": 148.98,
+          "low": 141.11,
+          "close": 142.56,
+          "vol": 9880.57,
+          "amount": 142918.126
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260609",
+          "open": 142.58,
+          "high": 144.44,
+          "low": 140.98,
+          "close": 143.89,
+          "vol": 5553.35,
+          "amount": 79243.94375
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260610",
+          "open": 142.49,
+          "high": 144.98,
+          "low": 139.94,
+          "close": 141.9,
+          "vol": 5720.11,
+          "amount": 81053.43915
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260611",
+          "open": 141.74,
+          "high": 144.7,
+          "low": 140.0,
+          "close": 141.26,
+          "vol": 6008.32,
+          "amount": 85149.8979
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260612",
+          "open": 143.37,
+          "high": 148.88,
+          "low": 143.31,
+          "close": 145.74,
+          "vol": 9991.27,
+          "amount": 146477.29026
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260615",
+          "open": 148.24,
+          "high": 150.5,
+          "low": 145.77,
+          "close": 148.0,
+          "vol": 7460.83,
+          "amount": 110194.24596
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260616",
+          "open": 147.9,
+          "high": 150.0,
+          "low": 146.55,
+          "close": 149.4,
+          "vol": 6453.53,
+          "amount": 95881.01681
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260617",
+          "open": 149.36,
+          "high": 151.0,
+          "low": 147.47,
+          "close": 149.86,
+          "vol": 5467.58,
+          "amount": 81819.36742
+        },
+        {
+          "ts_code": "301589.SZ",
+          "trade_date": "20260618",
+          "open": 149.85,
+          "high": 161.51,
+          "low": 148.9,
+          "close": 156.73,
+          "vol": 14335.25,
+          "amount": 225285.33749
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 158.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 150.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 145.74,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 156.73,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "诺瓦星云",
+    "ts_code": "301589.SZ",
+    "industry": "计算机设备",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "LED显示控制系统",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "公司的核心业务，包括接收卡、发送卡（控制器），是LED显示屏的‘大脑’，技术壁垒高，全球市占率领先。"
+        },
+        {
+          "name": "视频处理系统",
+          "revenue_contribution": "约25%-35%",
+          "characteristics": "包括视频拼接器、切换器、云联网多媒体播放器等，配合5G+8K超高清视频趋势，是公司第二增长曲线，已切入Mini/Micro LED高端市场。"
+        }
+      ],
+      "business_model": "B2B工业品/解决方案型供应商，主要面向LED显示屏制造商、集成商及大型终端用户。",
+      "market_rank": "全球市场龙头，国内市场绝对领先",
+      "market_share_estimate": "全球LED显示控制系统市占率超60%，国内市场超70%",
+      "brand_strength": "强",
+      "regional_coverage": "立足中国，覆盖全球，尤其在欧美、东南亚等高端租赁和固装市场有深度布局。"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "超大分辨率图像处理引擎",
+          "description": "支持超8K分辨率视频的实时缩放、拼接与同步处理，核心算法自研。",
+          "patent_count": 500
+        },
+        {
+          "name": "高精度全灰阶校正技术",
+          "description": "逐点亮色度校正，解决LED屏幕一致性问题，行业标准级技术。",
+          "patent_count": 200
+        },
+        {
+          "name": "5G+4K/8K超高清视频播控技术",
+          "description": "端到端低延迟传输与播放解决方案，适配新兴超高清应用。",
+          "patent_count": 150
+        }
+      ],
+      "tech_independence": "核心技术全部自研，核心芯片（FPGA/ASIC）设计自主，但芯片制造依赖台积电等外部晶圆厂，EDA工具依赖海外。",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "全球LED显示控制领域的技术标准制定者之一，与行业主要竞争对手如Brompton、卡莱特相比，在出货量、应用场景覆盖和高端技术参数上保持领先。",
+      "rnd_personnel_ratio": "约35%-40%",
+      "rnd_positioning": "研发强度显著高于同行，属于研发驱动型企业。"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "LED显示屏厂商（如利亚德、洲明等）及专业集成商",
+          "proportion_estimate": "80%"
+        },
+        {
+          "type": "大型终端用户（如政府、舞台租赁公司、大型企业）",
+          "proportion_estimate": "20%"
+        }
+      ],
+      "customer_concentration": "相对分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "订单能见度约1-2个季度，主要跟随下游LED屏厂的订单周期，但因其市占率高，营收与全球LED显示屏出货量高度相关。",
+      "order_acquisition_mode": "直销为主，部分通过渠道分销；采用‘战略合作+框架协议’模式与头部屏厂深度绑定。",
+      "repeat_purchase_rate": "极高（技术生态锁定效应强，切换成本高）",
+      "key_customers": [
+        "利亚德",
+        "洲明科技",
+        "艾比森",
+        "强力巨彩",
+        "三星电子"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心芯片（FPGA/ASIC）依赖赛灵思（AMD）、英特尔等供应商；PCB、连接器等通用物料供应充足。",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "高端FPGA芯片供应受国际半导体环境影响，是产能的主要瓶颈。",
+      "outsourcing_ratio": "生产环节全部外包（Fabless模式），委外加工比例接近100%。",
+      "key_talent_dependence": "极高，依赖核心算法和硬件设计团队，人才流失将直接影响技术迭代速度。",
+      "ecosystem_dependence": "对赛灵思/英特尔的FPGA生态和台积电的先进制程产能有一定依赖。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "超高清视频产业",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "作为核心设备商，深度受益于‘5G+8K’超高清视频产业发展行动计划。",
+        "国家级专精特新‘小巨人’企业、制造业单项冠军产品（已获批或积极认定中）。",
+        "享受国家规划布局内重点软件企业和集成电路设计企业税收优惠，税率低于10%。",
+        "承担多项国家级、省级重大科技专项及超高清视频相关课题。"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主要风险来自潜在的美国对华半导体出口管制升级，若限制高端FPGA芯片对华出口，将造成供应链冲击。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "袁胜春、宗靖国（一致行动人）",
+      "pledge_ratio_estimate": "极低（接近0，创始人资金需求小）",
+      "recent_trading": "近期股东无增减持记录，筹码稳定，信号中性。",
+      "governance_violations": [
+        "公开信息无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "管理层技术出身，战略聚焦LED显示控制和视频处理两大核心领域，未发生重大偏离，目标达成度高。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "硅基显示、Micro LED等新技术未来可能改变控制方式，但公司已提前布局，且现有基于PCB的显示技术生命周期仍长。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "核心FPGA/ASIC芯片依赖美国供应商，地缘政治风险下存在断供可能，虽有一定库存与国产替代方案（如紫光同创），但性能切换仍需时间。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "虽客户相对分散，但业绩高度绑定LED显示屏行业，行业周期性波动将直接影响公司营收。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "半导体出口管制是最大的政策风险，而非国内监管。国内超高清政策若落地不及预期，可能影响视频处理系统的增长斜率。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "技术高度依赖核心研发团队，尽管有股权激励，但行业人才竞争激烈，存在被竞争对手挖角的风险。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "行业标准制定者，专利布局深厚，目前无重大知识产权纠纷。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低（Fabless模式无重污染生产环节）",
+      "social_risk": "低（近3000名员工，研发人员占比高，社会评价正面）",
+      "governance_risk": "低（实控人稳定，无负面记录）",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日经历触底反弹：从158.6下跌至141.26低点后，最后一个交易日放量上涨至156.73，形成V型反转，接近前期高位。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最后一日成交量14335手，为前5日平均成交量约6000手的2.3倍以上，显示放量上攻，资金介入迹象明显。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价156.73元，已站上约151元的7周均线，中期趋势由弱转强，发出买入或持股信号。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "监测期内无重要股东增减持记录，筹码层面无明显看多或看空指引，行情由市场合力驱动。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "1. 股价完成V型反转且放量突破7周均线，中期趋势扭转；2. 反弹至前期平台高点附近，量能配合良好；3. 无内部人减持形成的抛压信号。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "Micro/Mini LED在电影屏、一体机等商用市场的规模化应用，将带动高端控制系统和视频处理器需求爆发。",
+        "timeline": "未来1-3年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "海外市场（尤其是东南亚、北美）LED显示屏渗透率提升，作为核心供应商持续受益。",
+        "timeline": "正在进行",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产替代加速，在信创背景下，国内客户加速将视频处理系统转向公司自研芯片方案。",
+        "timeline": "未来2-3年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球LED显示控制领域绝对龙头，市占率与生态壁垒极强，订单稳定性极高。",
+        "精准卡位‘超高清视频’与‘数字经济’新质生产力赛道，政策红利持续性强。"
+      ],
+      "top_risks": [
+        "核心芯片（FPGA）对美国供应商存在‘卡脖子’依赖，构成最大的供应链风险。",
+        "股价处于高位区间，虽量价信号偏多，但一旦下游LED行业需求放缓或芯片供应出问题，估值面临回调压力。"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司在LED显示控制领域具备垄断级竞争优势，技术和生态壁垒突出，并成功切入视频处理新赛道。当前量价行为显示中期趋势转强。长期看好其作为‘新质生产力’核心标的的增长潜力。"
+    }
+  }
+}

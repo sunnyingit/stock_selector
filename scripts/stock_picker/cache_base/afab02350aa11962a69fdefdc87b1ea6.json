@@ -1,0 +1,237 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "600026.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260528",
+        "open": 20.1,
+        "high": 20.29,
+        "low": 19.74,
+        "close": 19.85,
+        "vol": 503465.23,
+        "amount": 1003727.95
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260529",
+        "open": 19.64,
+        "high": 19.95,
+        "low": 19.25,
+        "close": 19.48,
+        "vol": 670405.63,
+        "amount": 1308574.423
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260601",
+        "open": 19.66,
+        "high": 19.68,
+        "low": 18.68,
+        "close": 18.8,
+        "vol": 645039.92,
+        "amount": 1229260.55
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260602",
+        "open": 18.98,
+        "high": 19.0,
+        "low": 18.15,
+        "close": 18.55,
+        "vol": 678511.91,
+        "amount": 1249336.113
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260603",
+        "open": 18.44,
+        "high": 18.5,
+        "low": 17.75,
+        "close": 17.94,
+        "vol": 681441.25,
+        "amount": 1223307.485
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260604",
+        "open": 17.9,
+        "high": 18.2,
+        "low": 17.59,
+        "close": 17.7,
+        "vol": 609974.76,
+        "amount": 1087929.82
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260605",
+        "open": 17.99,
+        "high": 18.0,
+        "low": 17.29,
+        "close": 17.59,
+        "vol": 590649.73,
+        "amount": 1040106.182
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260608",
+        "open": 17.51,
+        "high": 17.75,
+        "low": 16.72,
+        "close": 16.75,
+        "vol": 612499.52,
+        "amount": 1046906.019
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260609",
+        "open": 16.92,
+        "high": 17.01,
+        "low": 16.43,
+        "close": 16.81,
+        "vol": 519299.95,
+        "amount": 865037.188
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260610",
+        "open": 16.81,
+        "high": 17.41,
+        "low": 16.37,
+        "close": 16.58,
+        "vol": 544142.54,
+        "amount": 911385.389
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260611",
+        "open": 16.75,
+        "high": 16.85,
+        "low": 15.99,
+        "close": 16.65,
+        "vol": 552431.61,
+        "amount": 913867.663
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260612",
+        "open": 16.93,
+        "high": 17.88,
+        "low": 16.93,
+        "close": 17.5,
+        "vol": 1089144.49,
+        "amount": 1897853.099
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260615",
+        "open": 19.25,
+        "high": 19.25,
+        "low": 19.25,
+        "close": 19.25,
+        "vol": 171828.83,
+        "amount": 330770.498
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260616",
+        "open": 19.77,
+        "high": 19.97,
+        "low": 17.5,
+        "close": 17.9,
+        "vol": 1798831.34,
+        "amount": 3315493.233
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260617",
+        "open": 18.1,
+        "high": 19.69,
+        "low": 18.0,
+        "close": 19.69,
+        "vol": 1067793.61,
+        "amount": 2028316.755
+      },
+      {
+        "ts_code": "600026.SH",
+        "trade_date": "20260618",
+        "open": 19.9,
+        "high": 20.1,
+        "low": 18.88,
+        "close": 19.3,
+        "vol": 1281213.52,
+        "amount": 2482469.261
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 19.3
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 19.48,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 17.59,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 17.5,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 19.3,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "中远海运能源运输股份有限公司",
+      "main_business": "沿海、远洋、长江货物运输、国际旅客运输、船舶租赁、货物代理代运业务等。",
+      "business_scope": "主营沿海、远洋、长江货物运输，船舶租赁，货物代理、代运业务；兼营船舶买卖、集装箱修造、船舶配备件代购代销，船舶技术咨询和转让；国内沿海散货船、油船海务管理、机务管理及船舶检修、保养；国际船舶管理业务。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+      "introduction": "中远海运能源运输股份有限公司(简称「中远海运能源」或「本公司」,连同其附属公司,统称「本集团」)是中国远洋海运集团有限公司旗下从事油品和天然气等能源运输的专业化公司,其前身为中海发展股份有限公司(01138,600026),总部设在上海。公司下属单位先后荣获「全国安全诚信公司」、「中国货运业最佳船公司」金奖、中国国际海事「油轮运营商奖」和「全国文明单位」等荣誉称号。",
+      "employees": 7979
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-19 22:17:20"
+  }
+}

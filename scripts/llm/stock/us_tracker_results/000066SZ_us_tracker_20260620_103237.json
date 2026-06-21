@@ -1,0 +1,113 @@
+{
+  "ts_code": "000066.SZ",
+  "generated_at": "2026-06-20T10:32:37.355288",
+  "stock_name": "中国长城",
+  "industry": "IT设备",
+  "ai_analysis": {
+    "stock_code": "000066.SZ",
+    "stock_name": "中国长城",
+    "industry": "IT设备",
+    "sub_sector": "国产计算硬件/信创终端",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "国产计算硬件/信创（桌面PC、服务器、安全设备）",
+      "us_search_scope": "美股个人电脑、服务器制造商及数据中心基础设施提供商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "DELL",
+        "us_name": "Dell Technologies",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "全球最大的PC和服务器制造商之一，产品线与长城（桌面计算机、服务器）高度重叠，其业绩指引、库存周期对国内IT硬件估值形成直接对标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 6,
+        "relationship_detail": "全球数据中心基础设施（电源、热管理）龙头，与长城服务器及电源业务存在共同终端市场，其景气度间接反映数据中心IT设备需求。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "DELL",
+        "us_name": "Dell Technologies",
+        "recent_3d_change_pct": 0.28,
+        "recent_3d_volatility": "窄幅震荡，先扬后抑，科技板块联动特征明显",
+        "underlying_driver": "AI服务器订单持续增长但传统PC需求疲弱，投资者在强劲转型预期与短期利润压力之间博弈",
+        "transmission_path": "DELL作为全球商用PC/服务器标杆，其产品结构变化和渠道库存信号将影响市场对中国长城信创终端、服务器份额扩张的预期，并产生估值参考效应",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "DELL走势缺乏方向，对长城无显著单边指引，但整体并未恶化，维持中性"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "前半周连续上涨，最后一天小幅回落，累计收涨",
+        "underlying_driver": "AI算力中心建设加速推动电源与冷却设备需求，5月10日回落主要受部分获利了结影响",
+        "transmission_path": "数据中心基础设施高景气表明云计算和AI资本开支强劲，连带推动服务器需求改善，有利于长城服务器及电源配套业务的订单预期",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT相对强势反映数据中心建设周期向上，间接提振服务器市场需求，对长城服务器业务形成温和利好"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0.5,
+      "confidence": "中",
+      "key_driver_us": "VRT",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "信创政策提供确定性需求，但一季度亏损仍压制短期逻辑；产业链自主替代进程独立于美国大盘，但全球IT支出趋势仍影响估值情绪",
+      "offsetting_factor": "国内信创招标下半年通常加速，政策驱动可对冲部分外盘波动"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "全球数据中心建设相关订单披露、英伟达等GPU大厂产能扩张指引",
+        "expected_date": "2026-06-01",
+        "potential_impact": "若数据中心资本开支超预期，可进一步强化服务器需求逻辑，对长城形成正向催化（预计+2%~+5%事件脉冲）",
+        "action_signal": "留意VRT新一轮订单高增信号，若出现则视为中国长城服务器逻辑强化，可小仓位参与"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若DELL或SMCI等美股硬件股因宏观预期转向或AI泡沫担忧出现单日跌幅>5%，将通过情绪渠道带弱A股科技板块",
+        "trigger_level": "DELL单日跌幅≥5%",
+        "suggested_action": "若DELL单日大跌，长城无法免于短期抛压，应减仓回避系统情绪冲击"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "外资品牌服务器在国内渗透率回升或华为/曙光等国内竞品放量，挤压长城份额",
+        "trigger_level": "长城连续两季信创PC/服务器市占率下滑",
+        "suggested_action": "转为观望，重新评估长线逻辑，等待新的国产化政策加码信号"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "数据中心基础设施（VRT）偏强提供温和正向映射，但直接映射标的DELL方向不明，综合外部情绪中性偏积极。长城自身业绩亏损缺乏安全垫，信创政策虽好却未到强催化时间，目前适合观察而非重仓进攻。",
+      "entry_signal": "VRT连续3日放量站上133美元且DELL同步企稳，同时A股信创板块出现2%以上放量阳线",
+      "exit_signal": "VRT跌破125美元或DELL单日跌超5%，或长城自身放量跌破年线",
+      "key_watch_level": "VRT 128美元（20日均线）为短线多空分界"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "外部数据中心景气提供长期逻辑支撑，但A股自身一季报疲弱、短期无明确催化，叠加美股硬件股方向不明，建议等待更好的盈亏比窗口",
+      "position_advice": "当前不宜新建或加重仓位，已有底仓可维持轻仓观察，总仓不超过5%",
+      "stop_loss_signal": "长城股价跌破前低支撑或单日放量下跌超4%",
+      "take_profit_signal": "VRT强势突破前高且长城同步放量站上30日均线时，可考虑分批介入，首目标为前期平台压力位"
+    }
+  }
+}

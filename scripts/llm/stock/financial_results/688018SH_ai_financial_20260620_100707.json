@@ -1,0 +1,237 @@
+{
+  "ts_code": "688018.SH",
+  "generated_at": "2026-06-20T10:07:07.842437",
+  "stock_name": "乐鑫科技",
+  "industry": "半导体",
+  "current_price": 127.96,
+  "raw_analysis_time": "2026-06-20 10:06:37",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 60.2439,
+    "pe_ttm": 55.5632,
+    "pb": 6.6712,
+    "total_mv": 299.91815027999996,
+    "circ_mv": 299.91815027999996,
+    "dv_ratio": 0.2226,
+    "dv_ttm": 0.2791,
+    "turnover_rate": 3.8489,
+    "volume_ratio": 1.57,
+    "roe": 3.0297,
+    "roe_ttm": null,
+    "latest_price": 127.96,
+    "change": 5.56,
+    "pct_chg": 4.5425,
+    "pre_close": 122.4,
+    "high_52w": 225.6,
+    "low_52w": 110.69,
+    "pct_from_high": -43.280141843971634,
+    "pct_from_low": 15.602132080585415,
+    "volume": 90212.29,
+    "amount": 1139221.162,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 6.48,
+      "operate_profit_yi": 1.32,
+      "net_profit_yi": 1.36,
+      "net_profit_parent_yi": 1.36,
+      "basic_eps": 0.816,
+      "diluted_eps": 0.816
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-21",
+        "days_from_end": 21
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-21",
+        "days_from_end": 80
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "乐鑫科技",
+    "ts_code": "688018.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-20",
+    "current_price": 127.96,
+    "overall_rating": "中性",
+    "confidence": 0.62,
+    "summary": "当前PE(TTM)约55.6倍，处于半导体设计行业中位水平，但ROE仅3.03%（年化约12%）令PB高达6.7倍略显昂贵。由于仅有一季报利润表数据，现金流及资产负债表缺失，无法评估利润含金量及资产健康度，构成核心风险。有利信号在于营收增长强劲且研发投入极高，但数据不完整性限制了估值判断的置信度。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "不适用（自由现金流数据缺失，半导体周期性强，长期现金流预测可靠性低）"
+        },
+        {
+          "method": "PB",
+          "reason": "参考意义有限（轻资产IC设计公司，PB通常偏高，仅作辅助参考）"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "不适用（资产负债表缺失，无法计算EV及折旧摊销）"
+        }
+      ],
+      "selection_rationale": "乐鑫科技为科创板轻资产半导体设计公司，属于成长科技板块。成长性是核心定价因子，因此以PEG为主导，PE为辅判断估值水位。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速约25%~30%，基于一季报营收6.48亿（同比增速未提供，但结合52周股价高位及行业IoT芯片景气度修复假设）。",
+      "net_profit_growth_assumption": "暂时假设全年净利润增速略低于营收增速，约20%~25%，主要考虑到研发费用持续高企（一季度研发费用1.54亿，占营收比23.8%）对净利率的压制。",
+      "forecast_net_profit": 6.5,
+      "forecast_basis": "由于仅提供一季度单季数据，无法计算准确同比增速。假设一季度为全年淡季，线性外推全年净利润约5.5亿（1.36亿*4），考虑到半导体行业通常下半年旺季，给予稍乐观的全年6.5亿净利润预测（对应同比增长需历史数据验证）。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 55.56,
+        "industry_avg_pe": "50~70倍（科创板半导体设计可比公司）",
+        "historical_pe_range": "35~90倍（基于52周股价高低点及业绩波动估算）",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE 55.6倍，处于行业平均中位水平。在数据缺失下需警惕，若全年盈利低于预期，实际PE将被动抬高。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.67,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅为3.03%（一季报数据年化约12%），对应PB 6.67倍，PB-ROE性价比偏低。但半导体设计公司普遍PB较高，若下半年利润兑现则ROE有望回升。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 22.5,
+        "estimated_peg": 2.47,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测2026年净利润增速22.5%估算，PEG约2.47（55.56/22.5），远大于1，表明当前估值相对于预期增速偏贵。"
+      },
+      "dcf_logic": "不适用（缺乏自由现金流数据及详尽资产负债表，无法进行DCF建模）。",
+      "target_price_range": {
+        "low": 100.0,
+        "high": 140.0,
+        "basis": "基于2026年预测净利润6.5亿元，给予主导方法PE 35~45倍（成长降速折价），对应市值范围227.5亿~292.5亿，折合股价约101元~130元。上限稍放宽至140元对应极端乐观情绪。当前价127.96元已接近上限。"
+      },
+      "safety_margin": "当前价格127.96元处于目标价区间上沿，安全边际不足。若市场情绪回落或业绩不及预期，股价面临向100元中枢回归的压力。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收6.48亿元，体量稳健。由于无同比数据，无法判断增速拐点。",
+        "net_profit": "归母净利润1.36亿元，对应每股收益0.816元。单季利润尚可，但需关注全年确认节奏。",
+        "gross_margin": "毛利率数据缺失，无法点评。",
+        "cash_flow_quality": "经营现金流数据缺失，无法判断利润含金量，这是重大信息盲点。",
+        "roe_trend": "ROE仅3.03%（年化约12%），对于6.7倍PB的资产来说，回报率偏低，需下半年利润大幅改善才能拉高ROE。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失，无法计算一次性损益占比。",
+      "cash_profit_ratio": "数据缺失，无法计算现金流比值，无法验证利润是否虚胖。",
+      "related_party_ratio": "数据缺失，无法评估关联交易风险。",
+      "revenue_recognition_risk": "数据缺失，无法分析应收预收变动。",
+      "quality_conclusion": "存疑，需关注（由于资产负债表及现金流量表完全缺失，利润质量无法评估，存在潜在暴雷风险，建议获取完整财报后重新评估）。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "单季营收规模达6.48亿，体现公司在IoT Wi-Fi MCU领域的市场地位牢固。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1营收6.48亿"
+      },
+      {
+        "rank": 2,
+        "signal": "研发投入极高，一季度研发费用1.54亿，占营收23.8%，有利于长期技术壁垒构建。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用1.54亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "财务数据极度不完整，缺资产负债表、现金流量表及历史同比，真实经营健康状况不明。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "输入数据仅包含一期利润表"
+      },
+      {
+        "rank": 2,
+        "signal": "PEG估值偏高（>2），且PB-ROE匹配度差，显示当前股价已包含较多乐观预期。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "PE 55.6倍，ROE仅3.03%"
+      },
+      {
+        "rank": 3,
+        "signal": "股价距52周高点回撤43%，技术面趋势偏弱，反映市场此前的杀估值压力。",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "高点225.6元，现价127.96元"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "单季营收体量可观（6.48亿），且持续高强度的研发投入（1.54亿）为长期成长蓄力。",
+      "most_important_bear": "财务数据严重缺失，无法评估现金流及资产质量，存在因信息盲区导致的误判风险。",
+      "decisive_factor": "2026年中报能否交出营收加速增长且经营性现金流大幅回正的答卷，是决定估值能否维持的关键。"
+    },
+    "financial_quality_score": {
+      "score": 40,
+      "dimensions": {
+        "profitability": "10/25分。单季利润尚可，但ROE偏低，且缺乏毛利率及净利率趋势验证。",
+        "growth": "15/25分。营收利润体量不错，但缺乏历史增速对比，成长性打分基于假设。",
+        "cash_flow": "5/25分。现金流量表缺失，完全无法评价现金流创造能力，得分极低。",
+        "balance_sheet": "10/25分。资产负债表缺失，商誉、应收、存货及负债水平未知，存在重大不确定性。"
+      },
+      "earnings_quality_adjustment": "因数据严重缺失，整体评分受限，无法进行精细调整，直接给予较低基础分。",
+      "conclusion": "财务数据不全，评分仅供参考。需等待完整中报披露后方能做出可靠判断。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营现金流/净利润比率",
+        "current_value": "缺失",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年中报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "缺失",
+        "threshold": ">40%",
+        "direction": "不能跌破",
+        "verify_timing": "2026年中报"
+      },
+      {
+        "metric": "应收账款周转率",
+        "current_value": "缺失",
+        "threshold": "趋势持平或加快",
+        "direction": "需要保持",
+        "verify_timing": "2026年中报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前价格127.96元已贴近目标价上沿，且PEG > 2显示短期估值偏高。最重要的是，本次分析严重受限于财报数据缺失（无现金流/资产负债表），无法排除利润虚胖和资产风险。建议等待2026年中报完整披露，若经营性现金流强劲且营收增速>30%，可再考虑介入。",
+      "position_advice": "暂不建议建仓。若后续数据验证基本面强劲，可配置不超过总仓位10%。",
+      "stop_loss": "若后续建仓，以股价跌破100元（对应35倍PE下限）或季报经营性现金流为负作为强制止损信号。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026年一季报的极度有限数据（仅一期利润表），缺少现金流量表、资产负债表及关键财务指标。分析结果置信度较低，不构成投资建议。市场存在因信息不完整导致的重大误判风险，请务必结合完整财报后再做决策。"
+  }
+}

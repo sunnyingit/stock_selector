@@ -1,0 +1,489 @@
+{
+  "ts_code": "603127.SH",
+  "generated_at": "2026-06-19T22:22:58.961967",
+  "stock_name": "昭衍新药",
+  "industry": "医疗保健",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 89.7182,
+    "pe_ttm": 53.9748,
+    "pb": 3.1229,
+    "total_mv": 267.21756812,
+    "circ_mv": 224.7838798,
+    "dv_ratio": 0.0837,
+    "dv_ttm": 0.0837,
+    "turnover_rate": 4.3762,
+    "volume_ratio": 1.72,
+    "roe": 2.8238,
+    "roe_ttm": null,
+    "latest_price": 35.66,
+    "change": 3.24,
+    "pct_chg": 9.9938,
+    "pre_close": 32.42,
+    "high_52w": 45.95,
+    "low_52w": 15.67,
+    "pct_from_high": -22.393906420021775,
+    "pct_from_low": 127.56860242501592,
+    "volume": 275854.1,
+    "amount": 951896.211,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603127.SH",
+      "name": "昭衍新药",
+      "industry": "医疗保健",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:22:03",
+    "business": {
+      "description": "以药物非临床安全性评价服务为主的药物临床前研究服务和实验动物及附属产品的销售业务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2649
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 35.66,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260528",
+          "open": 36.7,
+          "high": 37.95,
+          "low": 35.78,
+          "close": 36.46,
+          "vol": 239759.47,
+          "amount": 882543.819
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260529",
+          "open": 36.29,
+          "high": 37.19,
+          "low": 35.09,
+          "close": 35.17,
+          "vol": 286802.47,
+          "amount": 1025836.198
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260601",
+          "open": 34.67,
+          "high": 36.08,
+          "low": 33.5,
+          "close": 33.56,
+          "vol": 278209.43,
+          "amount": 958734.39
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260602",
+          "open": 33.36,
+          "high": 33.76,
+          "low": 32.32,
+          "close": 32.97,
+          "vol": 201385.27,
+          "amount": 663410.74
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260603",
+          "open": 32.9,
+          "high": 34.48,
+          "low": 32.5,
+          "close": 33.71,
+          "vol": 194204.31,
+          "amount": 653120.473
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260604",
+          "open": 33.56,
+          "high": 33.98,
+          "low": 33.0,
+          "close": 33.42,
+          "vol": 118352.55,
+          "amount": 395124.314
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260605",
+          "open": 34.07,
+          "high": 34.35,
+          "low": 32.36,
+          "close": 32.6,
+          "vol": 216343.59,
+          "amount": 718070.103
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260608",
+          "open": 31.61,
+          "high": 32.8,
+          "low": 31.0,
+          "close": 31.37,
+          "vol": 161994.41,
+          "amount": 513729.874
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260609",
+          "open": 31.68,
+          "high": 31.68,
+          "low": 30.7,
+          "close": 31.43,
+          "vol": 133375.24,
+          "amount": 416004.877
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260610",
+          "open": 31.22,
+          "high": 32.18,
+          "low": 31.22,
+          "close": 31.91,
+          "vol": 147200.71,
+          "amount": 466478.146
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260611",
+          "open": 31.58,
+          "high": 32.44,
+          "low": 31.15,
+          "close": 31.39,
+          "vol": 136853.98,
+          "amount": 433123.461
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260612",
+          "open": 31.6,
+          "high": 32.93,
+          "low": 30.8,
+          "close": 32.52,
+          "vol": 190564.19,
+          "amount": 612642.676
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260615",
+          "open": 32.6,
+          "high": 32.85,
+          "low": 31.92,
+          "close": 32.74,
+          "vol": 185245.84,
+          "amount": 599297.168
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260616",
+          "open": 32.7,
+          "high": 32.74,
+          "low": 31.91,
+          "close": 32.38,
+          "vol": 152797.09,
+          "amount": 493179.664
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260617",
+          "open": 32.28,
+          "high": 32.9,
+          "low": 32.1,
+          "close": 32.42,
+          "vol": 134637.18,
+          "amount": 436645.163
+        },
+        {
+          "ts_code": "603127.SH",
+          "trade_date": "20260618",
+          "open": 32.3,
+          "high": 35.66,
+          "low": 32.2,
+          "close": 35.66,
+          "vol": 275854.1,
+          "amount": 951896.211
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 35.17,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 32.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 32.52,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 35.66,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "昭衍新药",
+    "ts_code": "603127.SH",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "药物非临床安全性评价（GLP业务）",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "核心业务，涵盖单次给药毒性、重复给药毒性、生殖毒性、遗传毒性、致癌性等全套GLP安评服务，是药物临床前研究的刚需环节"
+        },
+        {
+          "name": "药物临床前药效/药代研究",
+          "revenue_contribution": "约15%-20%",
+          "characteristics": "包括药效学、药代动力学（DMPK）等，与安评业务形成协同，提供一站式临床前CRO服务"
+        },
+        {
+          "name": "实验动物及附属产品销售",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "主要供应非人灵长类、大小鼠等实验动物，既用于自用消化，也对外销售，成本端与收入端双重受益于动物模型需求增长"
+        }
+      ],
+      "business_model": "B2B药物研发外包服务商（CRO），以项目制GLP安评服务为核心，辅以实验动物销售，客户为制药企业、生物科技公司",
+      "market_rank": "国内药物非临床安全性评价领域龙头企业之一，市场地位稳固",
+      "market_share_estimate": "约8%-10%（国内药物安评市场相对分散，公司处于第一梯队）",
+      "brand_strength": "强",
+      "regional_coverage": "以国内客户为主，同时承接部分海外订单，客户覆盖中国、北美、欧洲等主要医药市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "GLP全谱系安评技术体系",
+          "description": "拥有覆盖ICH指导原则全部类别的非临床安全性评价技术能力，尤其在生殖毒性、致癌性等高壁垒子领域具有优势",
+          "patent_count": 0
+        },
+        {
+          "name": "非人灵长类实验动物模型",
+          "description": "在食蟹猴等大动物模型的繁育、质控及实验应用上积累深厚，形成成本与供应稳定性优势",
+          "patent_count": 0
+        },
+        {
+          "name": "生物药/细胞基因治疗安评技术",
+          "description": "针对大分子、ADC、CAR-T等新一代药物建立了专门的安评方法和检测平台",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心技术以自研为主，主要实验设备部分依赖进口，但技术平台和评价体系完全自主可控",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内唯二具备全面GLP安评资质的企业之一，在非人灵长类动物模型储备和生物药评价经验上显著领先国内同行",
+      "rnd_personnel_ratio": "约25%-30%",
+      "rnd_positioning": "研发投入力度在CRO行业中处于中上水平，尤其在动物模型开发与新技术平台建设上持续领先"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/上市公司（创新药企）",
+          "proportion_estimate": "约45%-50%"
+        },
+        {
+          "type": "中小型生物科技公司",
+          "proportion_estimate": "约30%-35%"
+        },
+        {
+          "type": "国企/央企（大型制药集团、国家队药企）",
+          "proportion_estimate": "约10%-15%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约5%-10%"
+        }
+      ],
+      "customer_concentration": "相对分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "在手订单通常可覆盖未来9-12个月收入，CRO行业订单一般提前2-4个季度签订，可见度较高",
+      "order_acquisition_mode": "以战略合作与框架协议为主，辅以竞争性谈判和项目竞标，大客户多通过长期合作关系获取",
+      "repeat_purchase_rate": "行业内客户粘性极强，同一客户新药研发管线推进后复购率接近90%以上",
+      "key_customers": [
+        "恒瑞医药",
+        "百济神州",
+        "信达生物",
+        "康方生物等国内创新药头部企业"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为实验动物（食蟹猴、大小鼠等）、试剂耗材和检测设备，其中非人灵长类动物繁育周期长、供给弹性小，是核心资源",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "非人灵长类实验动物供应紧张是全行业瓶颈，公司通过自建繁育基地和预付款锁定上游资源来缓解，但若猴源供给大幅收缩，仍可能影响产能扩张节奏",
+      "outsourcing_ratio": "较低（约10%-15%），仅部分非核心检测环节和通用耗材外采，核心GLP实验全部自营",
+      "key_talent_dependence": "对资深毒理学家、病理学家、兽医专业人才依赖度极高，行业成熟人才稀缺，核心团队流失将显著削弱业务交付能力",
+      "ecosystem_dependence": "对国内创新药研发景气度高度依赖，行业投融资环境变化会间接传导至订单需求"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业税收优惠，适用15%所得税率",
+        "部分地方政府对生物医药CRO企业给予研发补贴和人才引进支持",
+        "公司或下属机构曾参与国家级新药创制重大专项课题"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "GLP资质受NMPA定期核查与飞行检查，若出现重大合规瑕疵可能面临资质暂停风险；另外，实验动物伦理法规持续趋严，可能增加合规成本与设施改造压力"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "实际控制人为创始人冯宇霞及管理层团队",
+      "pledge_ratio_estimate": "较低（估计低于10%）",
+      "recent_trading": "近半年无公开披露的大规模增减持记录，显示管理层筹码锁定意愿较强",
+      "governance_violations": [
+        "暂未发现重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司长期聚焦临床前CRO主业，未出现频繁跨界或主营业务漂移，过往产能扩张和营收增长目标均基本达成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "安评技术路径成熟稳定，GLP标准受ICH长期指导，短期不存在颠覆性替代技术"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "食蟹猴等核心实验动物供需紧平衡，若出现疫情、出口管制或繁育瓶颈，可能导致产能利用率下降和成本攀升"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户群体广泛，前五大客户占比常年处于合理水平，单一新药项目失败对公司整体收入影响有限"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "GLP资质维系需持续合规投入，一旦出现严重违规可能影响全部业务；实验动物伦理法规趋严也构成边际变化风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "资深毒理和病理人才全行业稀缺，若核心研究负责人被同业争抢或创业，将直接影响项目承接和交付质量"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "以服务模式为主，自身不开发新药，涉及专利纠纷概率较低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "暂未发现重大ESG负面事件，但动物实验本身存在ESG争议，海外部分机构对动物福利标准日益提高，可能构成长期品牌压力"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日价格由35.17元震荡下探至31元附近后，最后一个交易日突然放量拉升35.66元，形成底部反弹态势，但整体尚未脱离震荡区间",
+      "volume_ratio_signal": "缩量后放量",
+      "volume_ratio_detail": "15天前期逐日缩量至地量水平（换手率极低），最后一日成交额较前日接近翻倍，成交量明显放大，显示短期博弈资金显著涌入",
+      "weekly_ma7_position": "价格在7周均线附近交叉",
+      "weekly_ma7_detail": "近4周7周均线从35元上方逐渐下移，股价最后一日由32元附近强力上穿逼近均线，中期趋势有由弱转平的迹象",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无公开增减持记录，内部人行为信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "连续缩量下跌后出现单日放量长阳，空头动能已充分释放，低位承接意愿增强；叠加量价结构呈现底部反转初步信号，短期市场情绪转向乐观"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "创新药投融资环境显著回暖",
+        "timeline": "6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "非人灵长类繁育基地产能释放，成本结构优化",
+        "timeline": "12-24个月",
+        "probability": "高"
+      },
+      {
+        "catalyst": "海外安评订单取得突破性增长",
+        "timeline": "12-18个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内临床前安全评价绝对龙头，GLP全谱系资质+充足的非人灵长类动物储备构成宽护城河",
+        "客户粘性极强，在手订单可见度接近一年，收入确定性强于多数CRO同行"
+      ],
+      "top_risks": [
+        "核心毒理/病理人才流失可能动摇公司技术交付根基",
+        "行业层面新药投融资持续低迷可能压制新签订单增速"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本面质地优秀，非财务竞争力突出，但当前面临行业周期下行与核心人才流失的结构性风险，短期市场行为虽有回暖信号，但暂不宜过度乐观，适合在创新药景气度明确回升信号出现后加大关注"
+    }
+  }
+}

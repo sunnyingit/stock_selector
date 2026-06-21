@@ -1,0 +1,470 @@
+{
+  "ts_code": "688598.SH",
+  "generated_at": "2026-06-20T09:22:23.456068",
+  "stock_name": "金博股份",
+  "industry": "矿物制品",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 3.2135,
+    "total_mv": 124.02492724999999,
+    "circ_mv": 121.636421,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 14.9922,
+    "volume_ratio": 1.16,
+    "roe": -2.0199,
+    "roe_ttm": null,
+    "latest_price": 59.75,
+    "change": 9.96,
+    "pct_chg": 20.004,
+    "pre_close": 49.79,
+    "high_52w": 59.75,
+    "low_52w": 21.1,
+    "pct_from_high": 0.0,
+    "pct_from_low": 183.17535545023696,
+    "volume": 305204.37,
+    "amount": 1774749.784,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688598.SH",
+      "name": "金博股份",
+      "industry": "矿物制品",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 09:21:43",
+    "business": {
+      "description": "先进碳基复合材料及产品的研发、生产和销售，现阶段聚焦于碳/碳复合材料及产品，主要应用于光伏行业的晶硅制造热场系统。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 598
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 59.75,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260529",
+          "open": 33.88,
+          "high": 34.7,
+          "low": 30.98,
+          "close": 31.21,
+          "vol": 134951.8,
+          "amount": 434636.022
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260601",
+          "open": 31.13,
+          "high": 31.59,
+          "low": 29.9,
+          "close": 30.06,
+          "vol": 96896.9,
+          "amount": 296881.327
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260602",
+          "open": 29.65,
+          "high": 31.33,
+          "low": 29.51,
+          "close": 30.51,
+          "vol": 93049.21,
+          "amount": 283945.592
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260603",
+          "open": 30.6,
+          "high": 32.16,
+          "low": 30.05,
+          "close": 30.47,
+          "vol": 90771.16,
+          "amount": 283209.282
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260604",
+          "open": 29.99,
+          "high": 34.43,
+          "low": 29.99,
+          "close": 34.0,
+          "vol": 186137.24,
+          "amount": 613056.33
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260605",
+          "open": 33.2,
+          "high": 35.28,
+          "low": 32.79,
+          "close": 34.28,
+          "vol": 171420.01,
+          "amount": 590810.411
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260608",
+          "open": 32.5,
+          "high": 33.6,
+          "low": 31.35,
+          "close": 31.96,
+          "vol": 126613.38,
+          "amount": 410038.052
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260609",
+          "open": 32.6,
+          "high": 34.0,
+          "low": 31.76,
+          "close": 33.77,
+          "vol": 136562.31,
+          "amount": 450156.566
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260610",
+          "open": 33.03,
+          "high": 33.19,
+          "low": 32.01,
+          "close": 32.71,
+          "vol": 103985.06,
+          "amount": 338259.133
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260611",
+          "open": 32.53,
+          "high": 35.98,
+          "low": 32.01,
+          "close": 34.59,
+          "vol": 208742.02,
+          "amount": 712559.781
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260612",
+          "open": 35.2,
+          "high": 38.55,
+          "low": 33.9,
+          "close": 33.9,
+          "vol": 260564.91,
+          "amount": 945898.551
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260615",
+          "open": 34.5,
+          "high": 39.8,
+          "low": 34.34,
+          "close": 39.37,
+          "vol": 252622.53,
+          "amount": 936299.978
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260616",
+          "open": 39.92,
+          "high": 41.49,
+          "low": 39.2,
+          "close": 41.49,
+          "vol": 246212.2,
+          "amount": 995639.445
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260617",
+          "open": 40.0,
+          "high": 49.79,
+          "low": 40.0,
+          "close": 49.79,
+          "vol": 346789.83,
+          "amount": 1565465.415
+        },
+        {
+          "ts_code": "688598.SH",
+          "trade_date": "20260618",
+          "open": 52.27,
+          "high": 59.75,
+          "low": 52.27,
+          "close": 59.75,
+          "vol": 305204.37,
+          "amount": 1774749.784
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 31.21,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 34.28,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 33.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 59.75,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "金博股份",
+    "ts_code": "688598.SH",
+    "industry": "矿物制品",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "碳/碳复合材料热场系列产品",
+          "revenue_contribution": "约90%以上",
+          "characteristics": "包括坩埚、导流筒、保温筒、加热器等，用于单晶硅拉制炉热场系统，是光伏硅片制造的关键耗材，具有耐高温、长寿命、纯度高等优势"
+        },
+        {
+          "name": "碳/碳复合材料其他应用产品",
+          "revenue_contribution": "不足10%",
+          "characteristics": "拓展至半导体、碳陶刹车盘、氢燃料电池双极板等领域，处于培育期"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以直销模式向光伏硅片制造商提供高纯度热场部件及综合解决方案",
+      "market_rank": "国内光伏碳/碳热场材料领域龙头",
+      "market_share_estimate": "约35%-40%",
+      "brand_strength": "强",
+      "regional_coverage": "国内主要覆盖西北、西南、内蒙古等光伏产业集聚区；海外已进入东南亚、欧洲等光伏市场，出口占比逐步提升"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "化学气相沉积(CVD)增密技术",
+          "description": "在大尺寸碳/碳复合材料制备中实现高密度、均匀致密，提升产品综合性能",
+          "patent_count": 200
+        },
+        {
+          "name": "碳纤维预制体自制工艺",
+          "description": "自主设计、制备针刺/网胎/布交替结构的碳纤维预制体，降低对外购依赖，保障产品一致性",
+          "patent_count": 120
+        },
+        {
+          "name": "高温石墨化处理技术",
+          "description": "控制材料晶相结构，提高热导率和高温强度，满足N型大尺寸硅片热场要求",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "全部自研，关键设备及原材料（预制体、CVD炉）已实现国内配套，彻底打破海外垄断，完成国产替代",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内最早实现大尺寸碳/碳热场部件批量供应的企业，产品性能比肩日本等国际同行，成本优势明显；在光伏热场领域占有主导份额，并为行业主要工业硅片产线提供热场升级方案",
+      "rnd_personnel_ratio": "~20%",
+      "rnd_positioning": "研发人员占比及设备投入强度均处于行业前列，引领碳/碳复合材料应用从光伏向半导体、新能源车制动等领域延伸"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企及大型民企",
+          "proportion_estimate": "约80%以上"
+        },
+        {
+          "type": "中小型硅片企业",
+          "proportion_estimate": "约10%-15%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约5%-10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "订单以年度框架协议为主，单季度确认交付节奏，在手订单可覆盖约3-6个月生产；但光伏行业扩产节奏波动导致订单能见度有所下降",
+      "order_acquisition_mode": "战略合作+框架协议+直销",
+      "repeat_purchase_rate": "高，热场部件属于高值耗材，按坩埚使用寿命需定期更换，客户续单率高",
+      "key_customers": [
+        "TCL中环",
+        "隆基绿能",
+        "上机数控",
+        "双良节能",
+        "高景太阳能等"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为碳纤维原丝及预制体，部分碳纤维原丝需从日本东丽等海外企业采购，但预制体自产比例较高，整体对外依赖度可控",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "CVD沉积及石墨化工序时间长，导致大尺寸产品产能扩充存在一定周期，可能有阶段性供应紧张，但已通过多基地扩产逐步缓解",
+      "outsourcing_ratio": "小于10%，核心工序自研自产",
+      "key_talent_dependence": "对材料科学、热场设计、CVD工艺控制等高技术人才有依赖，核心技术人员均为创始团队或长期培养，流失风险中等",
+      "ecosystem_dependence": "与光伏硅片制造设备（如单晶炉）协同设计，与下游客户深度耦合，但对外部平台依赖较低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "新材料产业"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业所得税优惠（15%）及研发费用加计扣除",
+        "承担国家科技重大专项及省级新材料关键技术攻关项目",
+        "入选国家级专精特新‘小巨人’企业名单",
+        "获得地方新建产能投资补贴及绿色工厂奖励"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "产品及生产环节不涉及高污染或限制类工艺，主要受环保一般监管，暂无针对性收紧政策"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "廖寄乔",
+      "pledge_ratio_estimate": "小于5%",
+      "recent_trading": "近半年无公开披露的增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续围绕碳/碳复合材料进行纵向拓展（预制体自制）和横向应用拓展（半导体热场、碳陶刹车盘），战略执行延续性好，光伏热场市占率稳步提升"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光伏热场长期存在碳/碳与等静压石墨的竞争，虽然碳/碳份额持续扩大，但不排除石墨材料出现性能突破或成本优势的可能；半导体热场对纯度要求更高，公司仍处于追赶阶段"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分高性能碳纤维原丝依赖进口，若地缘摩擦或出口管制升级，可能影响原料获取，但公司已加大国产碳纤维导入和自制能力"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前三大客户收入占比可能超过60%，个别大客户压价或自身扩产滞后，将显著冲击公司营收和产能利用率"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业处于国家鼓励方向，短期内无重大负面政策预期"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "新材料技术壁垒高，核心工艺工程师稀缺，若股权激励不到位或行业人才争夺加剧，可能造成人才流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局较全面，未发现重大侵权诉讼，但需警惕海外竞争对手在出口目的地市场的专利挑战"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日从31.21元急涨至59.75元，涨幅超90%，其中最后3日连续涨停，呈极度强势上涨特征",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期日均成交量较前期显著放大，最后一日成交30.5万手，属于历史高位量能，显示多头资金强烈介入",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格59.75远高于最近几周收盘均价（约34-35元），中期趋势明显脱离成本区域，超买信号强烈",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无重要股东或管理层增减持公告，无内部人交易指引信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价齐升，放量连续涨停，市场情绪极度亢奋，但短期积累巨大涨幅后波动风险不可忽视"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "光伏N型大尺寸硅片全面替代P型，带动大尺寸碳/碳热场部件更换需求提升",
+        "timeline": "2026下半年-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "半导体晶体生长用碳/碳热场验证通过并实现批量供货，打开第二成长曲线",
+        "timeline": "2026年四季度-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "碳陶刹车盘获得整车厂定点并开始量产，进入新能源车制动部件蓝海市场",
+        "timeline": "2027年及以后",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "光伏碳/碳热场材料绝对龙头，技术壁垒和规模优势显著，是光伏硅片高效化趋势的核心受益者",
+        "碳纤维预制体自研自产、CVD工艺成熟，成本及交付能力远超竞争对手，具备强国产替代和出海扩张能力"
+      ],
+      "top_risks": [
+        "客户集中度极高且与光伏行业扩产节奏深度绑定，一旦下游产能过剩或大客户订单骤减，将面临量价双杀",
+        "短期股价连续大幅上涨已脱离基本面可解释区间，情绪退潮后可能出现剧烈回调"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司非财务基本面稳固，技术护城河和政策产业逻辑清晰，中长期成长空间存在；但极端的价格波动、高位放量和过高的市场情绪使得当前风险收益比不理想，需等待估值消化和市场情绪降温后再评估"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "ts_code": "600026.SH",
+  "generated_at": "2026-06-19T22:17:22.094406",
+  "stock_name": "中远海能",
+  "industry": "水运",
+  "current_price": 19.3,
+  "raw_analysis_time": "2026-06-19 22:16:45",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 26.126,
+    "pe_ttm": 19.1706,
+    "pb": 2.1877,
+    "total_mv": 1054.7876144,
+    "circ_mv": 737.6457298,
+    "dv_ratio": 0.9056,
+    "dv_ttm": 0.9056,
+    "turnover_rate": 3.3522,
+    "volume_ratio": 1.37,
+    "roe": 4.5938,
+    "roe_ttm": null,
+    "latest_price": 19.3,
+    "change": -0.39,
+    "pct_chg": -1.9807,
+    "pre_close": 19.69,
+    "high_52w": 27.17,
+    "low_52w": 9.99,
+    "pct_from_high": -28.96577107103423,
+    "pct_from_low": 93.1931931931932,
+    "volume": 1281213.52,
+    "amount": 2482469.261,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 73.03,
+      "operate_profit_yi": 29.54,
+      "net_profit_yi": 22.95,
+      "net_profit_parent_yi": 21.73,
+      "basic_eps": 0.3977,
+      "diluted_eps": 0.3971
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-27",
+        "days_from_end": 86
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "中远海能",
+    "ts_code": "600026.SH",
+    "industry": "水运",
+    "analysis_date": "2026-06-19",
+    "current_price": 19.3,
+    "overall_rating": "中性",
+    "confidence": 0.65,
+    "summary": "2026Q1业绩大幅增长，但鉴于仅提供单季度财报且缺失资产负债表与现金流数据，无法全面评估利润含金量与资产质量。当前估值处于周期股中等水平，安全边际不足，建议等待完整财务数据披露后再决策。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 19.17,
+        "industry_avg_pe": "12~22倍（强周期行业估值波动大）",
+        "historical_pe_range": "10~50倍（受油运景气度剧烈影响）",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE 19倍处于行业历史估值中枢附近，但作为强周期股，需结合运价景气度判断。2026Q1单季EPS达0.398元已展现较强盈利弹性，但全年化盈利可持续性存疑，当前PE定价未明显低估。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.19,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "PB 2.19倍对应ROE仅4.59%（TTM），净资产溢价较高。若行业景气度回升带动ROE提升至10%以上，当前PB方具备支撑；若景气度下滑，PB存在回调压力。结合重资产行业特性，估值中性。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "因缺乏可同比增速（仅提供单季度数据），无法精确计算PEG。若2026年净利润全年化估算约87亿元（Q1×4简单年化），对应增速较高，但此假设缺乏历史对比及季度性验证，PEG参考意义有限。"
+      },
+      "dcf_logic": "缺乏现金流量表数据，无法对经营现金流、自由现金流趋势做出准确推演。理论上，油运行业固定资产折旧高，若运价维持高位，FCF应逐步改善，但缺乏实际数据支撑，DCF内在价值测算不确定性较高。",
+      "target_price_range": {
+        "low": 15.0,
+        "high": 22.0,
+        "basis": "基于2026年保守~乐观情景：假设全年净利润50~80亿元（考虑油运季节性波动），给予15~20倍PE（周期股中枢），对应市值750~1600亿，折合股价14.7~31.2元。取中性偏保守区间15~22元。"
+      },
+      "safety_margin": "当前价19.3元处于目标价区间中上部，距下限15元约28.7%下行空间，距上限22元约14%上行空间。安全边际不足，赔率一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收73.03亿元，单季表现强劲，但缺乏同期对比数据，无法确认增长加速趋势。",
+        "net_profit": "归母净利润21.73亿元，净利率约29.75%，盈利能力突出，但需观察后续季度是否可持续。",
+        "gross_margin": "未提供营业成本数据，无法计算毛利率，无法点评。",
+        "cash_flow_quality": "缺失现金流量表，无法对比经营现金流与净利润，利润含金量无法验证，存在重大信息盲区。",
+        "roe_trend": "TTM口径ROE仅4.59%（市场估值数据），与单季度高盈利形成反差，暗示历史上存在低盈利或亏损季度，盈利能力波动剧烈。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1单季营收超73亿元，归母净利润21.73亿元，年化盈利能力显著高于当前市值所隐含的水平，若全年维持高景气，估值将大幅下降。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收73.03亿，净利润21.73亿"
+      },
+      {
+        "signal": "单季基本EPS达0.398元，已接近部分年度预期值，显示公司盈利弹性极大，在油运运价上行周期中存在超额收益潜力。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "EPS=0.3977"
+      },
+      {
+        "signal": "当前股价较52周高点27.17元折价约29%，若景气度确认反转，存在估值修复空间。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "52周高27.17，当前19.3，折价29%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "资产负债表与现金流量表完全缺失，无法评估应收账款、商誉、负债率及经营现金流质量，核心财务健康度盲区极大，投资决策面临重大信息不对称风险。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "数据缺失"
+      },
+      {
+        "signal": "TTM口径ROE仅4.59%，而单季度高盈利，暗示历史上存在显著亏损或低效运营季度，盈利能力波动剧烈，缺乏稳定性，不适合以单季盈利线性外推全年。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "ROE TTM=4.59%"
+      },
+      {
+        "signal": "作为强周期行业，运价受全球宏观经济、地缘政治、OPEC产量等多因素影响，当前盈利高增可能仅为阶段性脉冲，缺乏持续动力。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "行业属性"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "8/25 单季盈利亮眼但TTM ROE低，利润波动巨大，可持续性存疑。",
+        "growth": "15/25 单季营收与利润规模可观，展现强增长弹性，但无历史对比无法确认趋势。",
+        "cash_flow": "5/25 完全缺失现金流数据，利润含金量无法评估，存在重大盲区。",
+        "balance_sheet": "5/25 完全缺失资产负债表数据，杠杆水平、资产质量、商誉减值风险均无法判断。"
+      },
+      "conclusion": "财务质量不可靠（数据严重不完整），基于现有信息无法做出稳健的价值判断。建议等待完整年报及半年报披露后再行评估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "毛利率水平及趋势（需完整利润表）",
+        "current_value": "null",
+        "threshold": "30%以上",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流/净利润比值（需现金流量表）",
+        "current_value": "null",
+        "threshold": "持续大于1",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "资产负债率及有息负债趋势（需资产负债表）",
+        "current_value": "null",
+        "threshold": "不超过65%",
+        "direction": "不能跌破"
+      },
+      {
+        "metric": "TTM ROE能否回升至10%以上",
+        "current_value": "4.59%",
+        "threshold": "10%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "2026Q1业绩亮眼但数据极度不完整，无法验证利润含金量与资产负债表健康度，强周期股的单季暴利易形成‘价值陷阱’。当前估值处于中性区间，安全边际不足，建议等待2026半年报（含现金流量表及资产负债表）完整披露后再评估投资价值。",
+      "position_advice": "现阶段不建议入场。若半年报证实经营现金流充裕、负债率可控且盈利可持续，可考虑配置不超过总仓位10%。",
+      "stop_loss": "若半年报显示经营现金流大幅低于净利润，或资产负债率攀升至70%以上，则继续观望或卖出。若运价指数持续回落至盈亏平衡线以下，应立即离场。"
+    },
+    "risk_disclaimer": "本分析基于2026Q1单季度极不完整的财务数据，缺失资产负债表及现金流量表，无法全面评估公司财务健康状况与内在价值。油运行业属强周期板块，盈利波动性极大，历史业绩不代表未来表现。市场存在宏观经济、地缘政治、运价波动等重大不确定性，本分析不构成任何投资建议，投资者需独立审慎决策并承担相应风险。"
+  }
+}

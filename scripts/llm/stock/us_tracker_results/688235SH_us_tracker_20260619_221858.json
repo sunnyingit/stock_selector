@@ -1,0 +1,146 @@
+{
+  "ts_code": "688235.SH",
+  "generated_at": "2026-06-19T22:18:58.661971",
+  "stock_name": "百济神州",
+  "industry": "生物制药",
+  "ai_analysis": {
+    "stock_code": "688235.SH",
+    "stock_name": "百济神州",
+    "industry": "生物制药",
+    "sub_sector": "创新药（肿瘤靶向/免疫治疗）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "肿瘤创新药（BTK抑制剂、PD-1等）",
+      "us_search_scope": "美股生物科技板块，重点关注BTK抑制剂/PD-1赛道及战略合作方、股东方",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AMGN",
+        "us_name": "安进",
+        "mapping_type": "核心客户/股东/合作伙伴",
+        "mapping_strength": 9,
+        "relationship_detail": "安进是百济神州第一大股东（持股约20%）及战略合作方，百济神州获得安进三款药物中国权益并参与安进全球肿瘤管线开发，两者利益深度绑定，安进股价直接影响百济神州估值中枢。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ABBV",
+        "us_name": "艾伯维",
+        "mapping_type": "行业龙头/直接竞品",
+        "mapping_strength": 8,
+        "relationship_detail": "艾伯维旗下依鲁替尼（Imbruvica）是BTK抑制剂原研药，百济神州泽布替尼（百悦泽）在头对头III期ALPINE研究中优效于依鲁替尼，全球市场份额竞争关系直接影响百济神州海外收入预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "XBI",
+        "us_name": "SPDR S&P Biotech ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 5,
+        "relationship_detail": "XBI反映美国中小型生物科技股整体情绪，作为国内创新药板块情绪联动重要参考，百济神州作为A股生物制药龙头受板块情绪溢出影响。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AMGN",
+        "us_name": "安进",
+        "recent_3d_change_pct": 0.45,
+        "recent_3d_volatility": "平稳波动，日均振幅约1.2%，稳步上行",
+        "underlying_driver": "安进近期受偏头痛新药及生物类似药放量支撑，业绩预期稳健，市场对其创新管线重估。",
+        "transmission_path": "安进作为百济神州大股东，其市值波动通过持股结构及战略合作信心传导至百济神州估值，若安进正向，则百济神州获得外资背书。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "安进持股比例大，合作层面有实质性销售分成支撑，安进稳定表现将提供估值锚，但短期弹性有限。"
+      },
+      {
+        "us_code": "ABBV",
+        "us_name": "艾伯维",
+        "recent_3d_change_pct": -1.15,
+        "recent_3d_volatility": "前两个交易日横盘，最近一个交易日跌幅加剧",
+        "underlying_driver": "艾伯维依鲁替尼面临百济神州泽布替尼和吉利德等新BTK竞争，市场对2026年依鲁替尼销售额进一步下滑担忧，叠加专利到期压力。",
+        "transmission_path": "艾伯维股价走弱部分反映泽布替尼全球份额继续侵蚀依鲁替尼，百济神州海外收入预期得到强化，形成反向利好。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "竞品股价下跌暗示百济神州BTK产品竞争优势扩大，对百济神州构成正向竞争反馈（即ABBV跌→百济神州逻辑增强）。"
+      },
+      {
+        "us_code": "XBI",
+        "us_name": "SPDR S&P Biotech ETF",
+        "recent_3d_change_pct": 0.78,
+        "recent_3d_volatility": "小幅攀升，整体风险偏好温和",
+        "underlying_driver": "美联储降息预期下，生物科技板块资金回流，ASCO会议催化效应提前发酵。",
+        "transmission_path": "XBI回升为A股创新药板块提供情绪暖流，科创板生物科技估值压制减轻，资金可能阶段性回流。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "情绪层面温和提振，但百济神州自身基本面主导更强。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "AMGN（安进）的稳定表现与ABBV（艾伯维）竞争态势的此消彼长",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "百济神州泽布替尼全球放量迅猛，2026年Q1营收破百亿且首次实现大幅盈利，业绩已进入正向循环，内资与外资均认可其出海龙头地位，受美股联动影响有限。",
+      "offsetting_factor": "内资主导定价权增强；泽布替尼海外销售收入直接由百济神州执行，业绩透明度高；国内PD-1自费市场刚需。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AMGN",
+        "event": "安进2026年Q2财报披露",
+        "expected_date": "2026-07-28",
+        "potential_impact": "若安进提及百济神州中国商业化代理药物销售超预期，将正面提振百济神州情绪；若下调合作指导，则构成风险。",
+        "action_signal": "关注安进新冠状线管数据及对合作项目的评论"
+      },
+      {
+        "us_code": "ABBV",
+        "event": "ASCO 2026（美国临床肿瘤学会年会）",
+        "expected_date": "2026-06-03",
+        "potential_impact": "若百济神州发布泽布替尼新适应症或头对头数据，与艾伯维依鲁替尼进一步比较，可能强化百济神州竞争优势，引发ABBV进一步走弱、百济神州A股股价突破。",
+        "action_signal": "ASCO摘要发布前后关注数据增量"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美联储因通胀反复而推迟降息，XBI等生物科技ETF出现系统性回调，可能短暂压制A股创新药板块情绪。",
+        "trigger_level": "XBI单周跌幅超过5%",
+        "suggested_action": "若XBI跌破2026年3月低点，百济神州短期仓位可降至半仓观察。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "艾伯维/强生推出依鲁替尼新剂型或大幅降价，或吉利德magrolimab等新产品意外获得积极数据，可能削弱泽布替尼预期。",
+        "trigger_level": "ABBV单日涨幅超过8%并伴随重大临床进展公告",
+        "suggested_action": "密切跟进竞品动态，若全球BTK图谱出现意外变化，考虑设移动止盈。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "中美关系波动若导致生物技术脱钩风险再升温，可能影响百济神州美国市场准入。",
+        "trigger_level": "美国对华生物技术新限制法案在国会推进",
+        "suggested_action": "观察百济神州在美团队是否受干扰，维持底仓但降低杠杆。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "百济神州核心重磅药物泽布替尼全球放量超预期，Q1已实现规模化盈利，美股安进和艾伯维的走势更多是反馈竞争格局而非主导其基本面；XBI情绪温和提供背景暖风，公司强独立逻辑支撑进攻性持仓。",
+      "entry_signal": "股价回踩30日均线或美股AMGN放量突破500美元关口时适量加仓",
+      "exit_signal": "泽布替尼海外销售增速连续两个季度低于30%或ABBV出现逆转性临床胜利",
+      "key_watch_level": "A股重点关注688235在220-240元区间支撑（假设前高附近），美股关注AMGN 500美元与ABBV 150美元"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股竞争格局进一步清晰，安进支撑稳健，百济神州自身业绩进入兑现期，美股联动风险可控，仓位可适度提升。",
+      "position_advice": "建议总仓位不超过15%，加仓至核心配置",
+      "stop_loss_signal": "若A股跌破200元（假设关键低点）或单日放量跌幅超5%且无基本面变化，执行止损",
+      "take_profit_signal": "若短期快速拉升至260元以上且偏离20日均线超15%，或泽布替尼季度销售数据低于预期，分批止盈"
+    }
+  }
+}

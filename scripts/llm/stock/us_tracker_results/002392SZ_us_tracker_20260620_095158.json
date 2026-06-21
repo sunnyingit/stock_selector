@@ -1,0 +1,114 @@
+{
+  "ts_code": "002392.SZ",
+  "generated_at": "2026-06-20T09:51:58.629955",
+  "stock_name": "北京利尔",
+  "industry": "其他建材",
+  "ai_analysis": {
+    "stock_code": "002392.SZ",
+    "stock_name": "北京利尔",
+    "industry": "其他建材",
+    "sub_sector": "耐火材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "耐火材料（钢铁/高温工业用耐火材料）",
+      "us_search_scope": "美股中同一细分赛道（耐火材料企业）及钢铁产业链ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MTX",
+        "us_name": "Minerals Technologies Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "MTX 是全球特种矿物及耐火材料龙头，产品覆盖钢铁、玻璃、铸造等高温工业，与北京利尔同样处于耐火材料细分赛道，其北美及全球订单趋势可反映全球耐火材料需求景气度，并通过全球耐火原料定价间接影响国内镁砂、铝矾土成本与销售价格预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "SLX",
+        "us_name": "SPDR S&P Steel ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 6,
+        "relationship_detail": "钢铁行业是北京利尔最核心的下游客户群，SLX 代表美国及全球上市钢铁企业的整体表现，其走势反映全球钢铁资本开支和产量预期，间接传导至国内钢铁产量及耐材采购需求。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MTX",
+        "us_name": "Minerals Technologies",
+        "recent_3d_change_pct": -0.19,
+        "recent_3d_volatility": "窄幅震荡，先跌后涨再微跌，波动率偏低",
+        "underlying_driver": "北美钢铁产能利用率小幅回落，以及全球耐火原料（镁砂、石墨）海运价格弱势震荡，市场对二季度工业矿物板块利润率存在保守预期",
+        "transmission_path": "全球耐火材料龙头 MTX 的估值与订单预期通过①全球耐火原料定价（进口镁砂、氧化铝基原料价格）影响北京利尔的成本端预期；②国际耐材价格竞争格局传导至国内耐材出口竞争力，进而影响利尔海外工程收入；③通过中游钢铁企业资本开支情绪联动，影响国内耐材服务板块的招标量预期。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "MTX 微跌但未破位，反映全球耐材需求平稳偏弱但没有大幅恶化，对北京利尔的成本支撑与出口预期呈中性影响，暂不构成方向性压力。"
+      },
+      {
+        "us_code": "SLX",
+        "us_name": "SPDR S&P Steel ETF",
+        "recent_3d_change_pct": -1.45,
+        "recent_3d_volatility": "连续两日下探后小幅反弹，波动有所放大",
+        "underlying_driver": "美国热卷钢价回调以及对中国钢铁出口关税传闻的担忧，拖累钢铁板块，但周五有短线资金回补",
+        "transmission_path": "钢铁 ETF 下跌意味着市场下调全球钢铁需求和产量展望，作为北京利尔第一大下游客户群，国内钢厂预计将出现检修增多、耐材招标压价倾向，直接影响利尔的季度订单量和毛利率。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "SLX 下跌幅度有限但也未企稳，对市场情绪形成偏负面引导，削弱北京利尔短期估值修复动力，但由于中国钢铁产量对内需政策的依赖度高，外盘映射强度部分被政策对冲。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": -0.4,
+      "confidence": "中",
+      "key_driver_us": "SLX 钢铁ETF走势为主要风向标，MTX 耐材龙头为辅助",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "北京利尔 2026 年一季报营收同比+18.75% 显示订单量仍较饱满，但净利润同比仅+1.3% 反映成本端压力或减值影响，内需刺激政策（如地下管网、设备更新）为耐材提供对冲，但自身弹性不足以完全独立于全球钢铁周期。",
+      "offsetting_factor": "国内稳增长基建政策和钢铁行业自律减产可能阶段性改善边际盈利，同时在估值低位下内资做多意愿较强，对美股负面传导形成对冲。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SLX",
+        "event": "美国商务部钢铁贸易调查相关公告",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若释放反倾销升级信号，对全球钢铁股情绪产生压制，间接施压北京利尔；若调查终止或温和，则可能缓解钢铁板块压力，形成短期正面催化。",
+        "action_signal": "密切跟踪 SLX 在公告日前后量价变化，若 SLX 放量跌破近期低点，应考虑减仓北京利尔；若快速收复则持股观望。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "进口电熔镁砂、高纯镁砂价格若因海外通胀或供给中断突然跳涨，将大幅侵蚀北京利尔毛利，因利润增速已低于营收增速。",
+        "trigger_level": "电熔镁砂价格月涨幅超过 15%",
+        "suggested_action": "触发后暂停加仓，等待成本端冲击消化，若股价跌破 2026 年 4 月低点则考虑减仓。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内耐材行业整合加速，若竞争对手如濮耐、青花等在海外项目或国内大客户抢占份额，将导致北京利尔份额下滑。",
+        "trigger_level": "下一季报营收增速回落至个位数",
+        "suggested_action": "若半年报营收同比增速低于 10%，调低仓位至防守水平。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股耐火材料及钢铁板块近期走势整体偏弱，对北京利尔形成情绪及供应链预期方面的轻度拖累，但北京利尔一季度营收增长表明国内订单韧性较强，且存在政策对冲，自身基本面可部分消化美股波动；当前缺乏明确方向性信号，因此建议观望。",
+      "entry_signal": "SLX 钢铁 ETF 出现连续两日放量上涨且站上 30 日均线，同时 MTX 止跌回升，国内耐材龙头股价突破 20 日均量压制时，可试探性介入。",
+      "exit_signal": "若 SLX 周线收盘跌破 5 月第一周低点，或北京利尔出现单日下跌超 5% 且北上资金大幅流出，则离场观望。",
+      "key_watch_level": "北京利尔股价 4.20 元（前期平台支撑），SLX 100 美元关口"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射信号偏弱但未形成趋势逆转，A股自身收入增长尚可但利润承压，短期缺乏强催化，应等待下游钢铁需求明确回暖或成本端利好兑现。",
+      "position_advice": "现有仓位维持 20% 以下，不急于加仓",
+      "stop_loss_signal": "北京利尔收盘价跌破 4.10 元或 SLX ETF 跌破 98 美元",
+      "take_profit_signal": "北京利尔连续两日放量突破 4.80 元且 SLX 反弹至 110 美元以上时可部分止盈"
+    }
+  }
+}

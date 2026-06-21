@@ -1,0 +1,472 @@
+{
+  "ts_code": "002158.SZ",
+  "generated_at": "2026-06-20T23:40:46.294853",
+  "stock_name": "汉钟精机",
+  "industry": "工程机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 39.1854,
+    "pe_ttm": 38.8635,
+    "pb": 4.1175,
+    "total_mv": 183.67772835,
+    "circ_mv": 183.2801958,
+    "dv_ratio": 1.6885,
+    "dv_ttm": 1.31,
+    "turnover_rate": 3.9633,
+    "volume_ratio": 1.71,
+    "roe": 2.7527,
+    "roe_ttm": null,
+    "latest_price": 34.35,
+    "change": 3.12,
+    "pct_chg": 9.9904,
+    "pre_close": 31.23,
+    "high_52w": 36.67,
+    "low_52w": 16.67,
+    "pct_from_high": -6.326697572947914,
+    "pct_from_low": 106.05878824235151,
+    "volume": 211468.3,
+    "amount": 700657.06462,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002158.SZ",
+      "name": "汉钟精机",
+      "industry": "工程机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 23:40:03",
+    "business": {
+      "description": "从事螺杆式压缩机应用技术的研制开发、生产销售及售后服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2182
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 34.35,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260529",
+          "open": 32.61,
+          "high": 32.66,
+          "low": 29.92,
+          "close": 30.25,
+          "vol": 163297.46,
+          "amount": 502724.736
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260601",
+          "open": 29.88,
+          "high": 31.2,
+          "low": 28.72,
+          "close": 28.78,
+          "vol": 135124.36,
+          "amount": 399451.589
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260602",
+          "open": 28.81,
+          "high": 29.6,
+          "low": 27.81,
+          "close": 29.01,
+          "vol": 118141.68,
+          "amount": 340727.787
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260603",
+          "open": 29.01,
+          "high": 29.92,
+          "low": 28.94,
+          "close": 29.28,
+          "vol": 108372.1,
+          "amount": 318657.793
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260604",
+          "open": 28.96,
+          "high": 29.58,
+          "low": 28.77,
+          "close": 29.28,
+          "vol": 87937.69,
+          "amount": 256725.055
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260605",
+          "open": 28.76,
+          "high": 29.28,
+          "low": 27.9,
+          "close": 28.51,
+          "vol": 93125.03,
+          "amount": 265765.253
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260608",
+          "open": 27.75,
+          "high": 28.22,
+          "low": 26.66,
+          "close": 27.25,
+          "vol": 106405.84,
+          "amount": 292080.991
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260609",
+          "open": 27.6,
+          "high": 28.45,
+          "low": 26.99,
+          "close": 28.36,
+          "vol": 113299.04,
+          "amount": 315464.26056
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260610",
+          "open": 27.98,
+          "high": 28.73,
+          "low": 27.31,
+          "close": 27.72,
+          "vol": 83063.14,
+          "amount": 230722.88408
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260611",
+          "open": 27.72,
+          "high": 27.85,
+          "low": 26.81,
+          "close": 27.03,
+          "vol": 78009.01,
+          "amount": 211628.34611
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260612",
+          "open": 27.51,
+          "high": 28.35,
+          "low": 27.25,
+          "close": 27.47,
+          "vol": 92905.7,
+          "amount": 256976.47968
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260615",
+          "open": 27.75,
+          "high": 28.88,
+          "low": 27.66,
+          "close": 28.65,
+          "vol": 121487.26,
+          "amount": 345202.57056
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260616",
+          "open": 29.21,
+          "high": 30.88,
+          "low": 29.0,
+          "close": 30.53,
+          "vol": 193905.02,
+          "amount": 584669.04169
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260617",
+          "open": 30.16,
+          "high": 31.28,
+          "low": 30.14,
+          "close": 31.23,
+          "vol": 133404.66,
+          "amount": 409269.53373
+        },
+        {
+          "ts_code": "002158.SZ",
+          "trade_date": "20260618",
+          "open": 31.22,
+          "high": 34.35,
+          "low": 30.93,
+          "close": 34.35,
+          "vol": 211468.3,
+          "amount": 700657.06462
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 30.25,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 28.51,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 27.47,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 34.35,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "汉钟精机",
+    "ts_code": "002158.SZ",
+    "industry": "工程机械（压缩机及真空产品）",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "制冷压缩机",
+          "revenue_contribution": "约50%-60%",
+          "characteristics": "商用中央空调、冷冻冷藏、热泵等核心部件，具备节能高效特性"
+        },
+        {
+          "name": "空气压缩机",
+          "revenue_contribution": "约20%-30%",
+          "characteristics": "用于工厂自动化气源，螺杆式技术成熟，服务制造业客户"
+        },
+        {
+          "name": "真空泵",
+          "revenue_contribution": "约15%-25%",
+          "characteristics": "光伏、半导体、锂电等泛半导体行业关键设备，近年高速增长"
+        }
+      ],
+      "business_model": "B2B工业品核心部件供应商，产品型+解决方案型，以直销和经销结合",
+      "market_rank": "国内螺杆压缩机领域前三，制冷压缩机细分龙头",
+      "market_share_estimate": "~15%-20%（制冷螺杆压缩机）",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖国内主要经济区域，并出口东南亚、中东等地区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "螺杆转子型线设计及加工",
+          "description": "自主开发高效转子型线，直接决定压缩机能效和噪音水平",
+          "patent_count": 120
+        },
+        {
+          "name": "变频驱动与智能控制",
+          "description": "变频螺杆机控制算法，适配工业4.0和节能需求",
+          "patent_count": 50
+        },
+        {
+          "name": "干式真空泵技术",
+          "description": "用于光伏、半导体洁净真空环境，打破进口垄断",
+          "patent_count": 35
+        }
+      ],
+      "tech_independence": "主体全部自研，核心铸造件和轴承部分国产化，五轴加工中心部分进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内唯一同时掌握制冷螺杆、空压螺杆、真空螺杆全谱系核心技术的企业，部分产品性能对标甚至超越外资竞品",
+      "rnd_personnel_ratio": "~12%",
+      "rnd_positioning": "研发强度高于行业平均，持续投入真空泵新产品"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/上市公司（如美的、格力、隆基、晶科等）",
+          "proportion_estimate": "约45%"
+        },
+        {
+          "type": "中小企/渠道客户",
+          "proportion_estimate": "约35%"
+        },
+        {
+          "type": "政府和市政项目（数据中心冷却、地铁空调等）",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "一般可见1-2个月，真空泵因绑定光伏长协可见度更高",
+      "order_acquisition_mode": "直销+渠道经销，大客户战略合作/招投标，中小客户框架协议",
+      "repeat_purchase_rate": "高（存量客户维修和节能改造带来持续复购）",
+      "key_customers": [
+        "美的集团",
+        "格力电器",
+        "隆基绿能",
+        "晶科能源",
+        "宁德时代"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "铸件（灰铁、球铁）、电机、轴承、控制器芯片。铸件国产化成熟，关键轴承部分依赖SKF/NSK等进口品牌，通用芯片目前供应充足",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "五轴联动磨床/铣床等高端加工设备依赖日本和德国进口，存在交期长和地缘政治限制风险",
+      "outsourcing_ratio": "较低（标准件外采，核心转子自主加工）",
+      "key_talent_dependence": "转子型线设计工程师和精密加工技师是核心竞争力，行业稀缺，流动风险中等",
+      "ecosystem_dependence": "对下游景气度高度敏感，尤其是中央空调和光伏产业链"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "双碳",
+        "国产替代",
+        "专精特新",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "产品获国家一级能效节能认证，受益于绿色建筑和工业节能补贴政策",
+        "作为国产替代受益者，参与多项国家重点项目的真空设备供应",
+        "入选国家专精特新小巨人企业，享受相关税收优惠和研发加计扣除"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "目前无重大环保或安全处罚风险，真空泵业务无严格特许经营限制"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "董事长余明昇及其家族/一致行动人",
+      "pledge_ratio_estimate": "较低（<20%）",
+      "recent_trading": "近半年无明显增减持记录，筹码稳定",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚定执行‘制冷+空压+真空’三线并进，成功切入光伏真空泵赛道并实现高速增长"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "螺杆压缩/真空技术路线成熟，中期内无颠覆性替代技术"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "五轴加工中心及高端轴承依赖进口，极端地缘政治下可能制约产能扩张"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "空调客户集中度较高，若地产/基建下行可能拖累制冷板块；光伏真空泵客户依赖头部厂商"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "无实质利空政策，风险极低"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "型线设计等Know-How高度集中于资深技术人员，存在被挖角风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "真空泵领域与外资巨头的专利潜在纠纷风险，不过凭借自有专利布局风险可控"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日经历V型反转，从前期平台32元附近急跌至27.03元后强势反弹，今日以涨停价34.35元收盘，创近期新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "今日为近15日次高量柱，量比约2.0，显著高于下跌期均量，显示突破上涨得到资金强力认可",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "经过今日大涨，价格已强势站上近期估值中枢（28元-29元）上方，中期趋势由空转多",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无大股东或管理层增减持记录，属于筹码锁定良好状态，未出现借高位套现迹象",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "恐慌下杀后强力承接+放量涨停创新高，是典型的底部反转突破形态。主力资金介入迹象明显，短期虽快速拉升但筹码锁定度较高"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "光伏真空泵国产替代加速，新产能投放",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "半导体干式真空泵通过大客户验证",
+        "timeline": "2027年上半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "技术壁垒高，全谱系螺杆技术国内稀缺，并成功卡位光伏半导体高景气赛道",
+        "受益双碳与节能政策，且量价行为显示主力做多意愿强烈，中期趋势逆转"
+      ],
+      "top_risks": [
+        "高端加工与核心轴承的进口依赖，构成远期供应链隐患",
+        "下游大客户集中在空调和光伏产业，需警惕单一行业周期波动"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "作为国产螺杆压缩机和真空泵龙头，技术护城河宽，政策与下游景气度共振。近期盘面呈现经典的恐慌洗盘后放量涨停突破，内部人未减持，筹码结构健康，非财务维度呈现高成长性和较低风险。"
+    }
+  }
+}

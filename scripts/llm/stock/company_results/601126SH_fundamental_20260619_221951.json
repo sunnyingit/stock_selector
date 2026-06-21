@@ -1,0 +1,483 @@
+{
+  "ts_code": "601126.SH",
+  "generated_at": "2026-06-19T22:19:51.464138",
+  "stock_name": "四方股份",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 75.0023,
+    "pe_ttm": 72.4528,
+    "pb": 12.0252,
+    "total_mv": 621.74663465,
+    "circ_mv": 615.7612340200001,
+    "dv_ratio": 0.9649,
+    "dv_ttm": 0.9648,
+    "turnover_rate": 5.8108,
+    "volume_ratio": 1.55,
+    "roe": 5.3782,
+    "roe_ttm": null,
+    "latest_price": 74.63,
+    "change": 3.76,
+    "pct_chg": 5.3055,
+    "pre_close": 70.87,
+    "high_52w": 88.88,
+    "low_52w": 15.57,
+    "pct_from_high": -16.03285328532853,
+    "pct_from_low": 379.3192035966602,
+    "volume": 479440.37,
+    "amount": 3585455.102,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "601126.SH",
+      "name": "四方股份",
+      "industry": "电气设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 22:19:04",
+    "business": {
+      "description": "智慧发电及新能源、智能电网、新型配电网、智慧用电等领域，提供继电保护、自动化与控制系统、电力电子、一二次融合、智慧物联等产品及解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 4110
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 74.63,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260528",
+          "open": 85.2,
+          "high": 85.83,
+          "low": 79.83,
+          "close": 82.02,
+          "vol": 360374.25,
+          "amount": 2955770.41
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260529",
+          "open": 82.03,
+          "high": 83.92,
+          "low": 77.0,
+          "close": 77.9,
+          "vol": 364227.62,
+          "amount": 2924325.319
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260601",
+          "open": 77.95,
+          "high": 79.95,
+          "low": 75.0,
+          "close": 75.66,
+          "vol": 317880.86,
+          "amount": 2451079.479
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260602",
+          "open": 75.32,
+          "high": 77.63,
+          "low": 71.33,
+          "close": 76.66,
+          "vol": 337962.25,
+          "amount": 2525683.788
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260603",
+          "open": 76.59,
+          "high": 79.68,
+          "low": 74.52,
+          "close": 76.5,
+          "vol": 267102.71,
+          "amount": 2060986.872
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260604",
+          "open": 75.55,
+          "high": 76.49,
+          "low": 74.3,
+          "close": 74.58,
+          "vol": 216096.34,
+          "amount": 1626771.208
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260605",
+          "open": 73.96,
+          "high": 74.57,
+          "low": 71.19,
+          "close": 72.05,
+          "vol": 292030.73,
+          "amount": 2123657.909
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260608",
+          "open": 71.4,
+          "high": 72.5,
+          "low": 66.33,
+          "close": 67.96,
+          "vol": 289108.32,
+          "amount": 1997887.16
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260609",
+          "open": 70.38,
+          "high": 72.26,
+          "low": 68.5,
+          "close": 70.96,
+          "vol": 256916.07,
+          "amount": 1809802.537
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260610",
+          "open": 69.67,
+          "high": 70.52,
+          "low": 67.0,
+          "close": 68.34,
+          "vol": 195568.9,
+          "amount": 1341856.386
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260611",
+          "open": 68.75,
+          "high": 70.25,
+          "low": 66.01,
+          "close": 67.07,
+          "vol": 184350.78,
+          "amount": 1254568.673
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260612",
+          "open": 69.5,
+          "high": 69.5,
+          "low": 66.88,
+          "close": 67.18,
+          "vol": 203109.14,
+          "amount": 1382633.844
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260615",
+          "open": 67.99,
+          "high": 70.66,
+          "low": 67.41,
+          "close": 70.4,
+          "vol": 306311.45,
+          "amount": 2127768.167
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260616",
+          "open": 70.88,
+          "high": 73.9,
+          "low": 69.89,
+          "close": 72.07,
+          "vol": 477998.16,
+          "amount": 3445153.541
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260617",
+          "open": 71.74,
+          "high": 73.36,
+          "low": 69.54,
+          "close": 70.87,
+          "vol": 371635.73,
+          "amount": 2648136.166
+        },
+        {
+          "ts_code": "601126.SH",
+          "trade_date": "20260618",
+          "open": 70.5,
+          "high": 77.82,
+          "low": 70.3,
+          "close": 74.63,
+          "vol": 479440.37,
+          "amount": 3585455.102
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 77.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 72.05,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 67.18,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 74.63,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "四方股份",
+    "ts_code": "601126.SH",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智能电网自动化与控制系统",
+          "revenue_contribution": "约45-50%（估算，含继电保护及自动化）",
+          "characteristics": "电网二次设备核心供应商，产品用于输变电控制与保护，高壁垒、高客户粘性"
+        },
+        {
+          "name": "新能源及智慧发电解决方案",
+          "revenue_contribution": "约25-30%（估算）",
+          "characteristics": "新能源场站并网控制、微电网及储能EMS，受益于风光大基地和智能化升级"
+        },
+        {
+          "name": "电力电子与一二次融合设备",
+          "revenue_contribution": "约15-20%（估算）",
+          "characteristics": "电能质量治理、柔性输电、一二次融合开关等，契合新型配电网建设需求"
+        }
+      ],
+      "business_model": "B2B工业品解决方案商，以招投标和战略合作为主，提供软硬一体、项目制交付的电力二次设备和系统集成",
+      "market_rank": "国内继电保护领域前四，新能源并网控制细分领域市场领先，综合实力位居电力自动化行业第一梯队",
+      "market_share_estimate": "继电保护市场份额约10-12%，新能源场站二次设备份额约15%+",
+      "brand_strength": "强",
+      "regional_coverage": "全国性覆盖，海外业务正在拓展（东南亚、非洲等），以国内市场为主（占比超90%）"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "新能源并网控制与孤岛防护",
+          "description": "适应高比例新能源接入的并网控制算法、故障穿越技术、黑启动技术",
+          "patent_count": 0
+        },
+        {
+          "name": "新一代智能继电保护与自动控制",
+          "description": "基于IEC 61850标准的数字化保护、广域同步测量与稳定控制",
+          "patent_count": 0
+        },
+        {
+          "name": "电力电子变换与电能质量治理",
+          "description": "SVG/APF等有源电力滤波器、柔直电力电子控制平台",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心二次设备及控制算法自研率极高，软件平台国产化完成；部分高端电力电子核心器件（如高压IGBT）仍依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在继电保护和新能源并网控制领域积淀深厚，是国家电网、南方电网的重要技术标准制定参与者，整体技术水平与南瑞继保、许继电气等并列第一梯队",
+      "rnd_personnel_ratio": "~25-30%（4110名员工中研发人员近1000人，估算）",
+      "rnd_positioning": "研发强度在电气自动化行业属偏高水平，持续投入平台化软件和新一代电力电子技术"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端|国企/央企",
+          "proportion_estimate": "~70%（国网、南网、五大发电集团等）"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "~20%（新能源开发商、大型工商业用户）"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "~10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "受益于电网刚性投资和新基建，框架协议及历史中标份额稳定，在手订单通常可覆盖未来6-12个月生产",
+      "order_acquisition_mode": "公开招投标（电网集中招标为主）",
+      "repeat_purchase_rate": "极高，继电保护等二次设备全生命周期有稳定升级、更换需求",
+      "key_customers": [
+        "国家电网各省公司",
+        "南方电网",
+        "华能集团",
+        "国家能源集团",
+        "远景能源"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心物料为芯片（MCU、DSP、FPGA、ADC等）、电子元器件及少量特种钢材；芯片和高端电力电子器件对国际供应链有一定依赖",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端电力电子器件（高压IGBT等）全球供应紧张时存在潜在交付瓶颈；通用芯片通过备货和国产替代可大致对冲",
+      "outsourcing_ratio": "低，核心软硬件开发与系统集成均由自有工厂完成，仅机加工等非核心环节部分外包",
+      "key_talent_dependence": "依赖电力系统自动化、电力电子等领域的资深专家和算法工程师，行业高端人才竞争较激烈，但公司整体平台吸引力较强",
+      "ecosystem_dependence": "深度整合于两大电网生态体系，产品需与电网调度、信息标准高度兼容，对电网规则变化敏感"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "新型电力系统建设直接带动继电保护、配网自动化、新能源并网控制等核心产品需求",
+        "设备更新政策支持老旧保护设备换代，推动数字化智能运维",
+        "国产替代要求电网关键二次设备自主可控，四方股份是核心受益标的",
+        "拥有专精特新小巨人等资质"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主要风险来自电网集采规则变化和价格压力，但公司作为核心入围供应商，格局相对稳定"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "四方电气集团（管理层持股平台），实际控制人为管理层和核心技术团队",
+      "pledge_ratio_estimate": "极低或基本无质押，管理层质押风险不显著",
+      "recent_trading": "近期无大股东或高管集中减持公告，持股结构稳定",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "一贯专注电力自动化领域，战略未发生重大漂移，近年积极向新能源和电力电子方向延伸，节奏稳健"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "二次设备技术迭代周期长，现有技术路线成熟；但在新型电力系统重大变革中，若不能及时跟进新架构可能被边缘化，目前公司反应迅速"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端电力电子核心器件（IGBT等）和部分高端芯片仍有进口依赖，地缘政治或产能紧缺时可构成短期扰动"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "收入高度依赖两大电网招标，集采价格下行压力及份额波动会影响短期业绩"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "电网投资和新能源并网政策长期向好，短期内政策转向风险极低"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "电力电子和数字化人才争夺加剧，若激励不足可能造成关键研发人员流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "行业技术壁垒高但专利诉讼不频繁，公司有扎实的自主IP体系"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "自82元附近快速回调至67元区间，近3个交易日从70元附近放量反弹至74.63元，形成短期底部回补格局",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近两日日均成交额约35亿+，明显高于前期缩量下跌时的13-20亿，市场关注度快速提升，多头入场信号增强",
+      "weekly_ma7_position": "价格在7周均线下方（回升中）",
+      "weekly_ma7_detail": "当前价格74.63元大致接近或仍略低于7周均线（按周收盘约77.9→72.05→67.18→74.63趋势，7周均线约72-73附近），属于均线回归修复阶段；若继续站稳7周均线上方，中期趋势有望转平或转升",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无披露的大股东或高管增减持记录，内部人未出现一致看空或看多信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "经历持续缩量下跌后，近3日出现价涨量增的反弹，资金承接力度加强，量价结构短期偏多，属于底部反弹区间"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新型电力系统建设加速，电网二次设备及配网自动化招标放量",
+        "timeline": "2026H2-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产替代政策推动高端保护及电力电子芯片自主产品份额提升",
+        "timeline": "2026-2028",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "电网二次设备核心技术自主可控，继电保护与新能源并网控制双赛道壁垒极高",
+        "深度卡位新型电力系统建设，政策持续强力支撑，长期需求可见度强"
+      ],
+      "top_risks": [
+        "高度依赖两大电网集采，客户集中度和价格竞争构成主要盈利波动源",
+        "高端电力电子核心器件仍存进口依赖，在地缘政治扰动下构成供应链潜在瓶颈"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司具备较强的技术护城河和长期赛道优势，治理结构稳健；但短期面临电网集采价格压力和供应链扰动，市场行为显示超跌反弹但未完全脱离中期弱势，整体估值性价比需结合财务面进一步判断，非财务维度给予中性评价"
+    }
+  }
+}

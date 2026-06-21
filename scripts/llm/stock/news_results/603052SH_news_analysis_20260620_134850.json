@@ -1,0 +1,308 @@
+{
+  "ts_code": "603052.SH",
+  "stock_name": "可川科技",
+  "generated_at": "2026-06-20T13:48:50.438796",
+  "raw_news_count": 25,
+  "ai_analysis": {
+    "stock_name": "可川科技",
+    "ts_code": "603052.SH",
+    "analysis_date": "2026-06-20",
+    "analysis_time": "13:48:00",
+    "total_news_count": 25,
+    "analyzed_news_count": 20,
+    "valid_news_count": 6,
+    "expired_news_count": 14,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "经时效筛查，实控人施惠庆减持计划首次公告于2026年5月27日（新闻10-12），距今已超过30天，属T4已过期事件。市场已有充足时间消化；6月15日的减持公告为已有计划的再次披露（新闻3/8），属于重复性新闻。当前无新增未反映的极端利空。",
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": "牛散屠文斌举牌及硅光芯片量产预期驱动了5月中旬的连续涨停，但相关新闻（14-20）均为5月12-15日发布，距今超过1个月，属T4已过期事件，市场已充分反应。当前无新增催化事件。",
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "当前有效新闻（T1~T3）仅6条，其中T1即时新闻1条（主力资金流入，中性），T2近一周新闻3条（涨停分析偏中性、减持公告偏空、操盘质疑偏空），T3衰减新闻2条（资金流向，中性偏低）。过期新闻14条已全部排除。整体看，T2期间的股东减持计划与媒体质疑构成主要风险点，T1尚无强力利好对冲，舆情轻微偏向空方，动能不足。",
+    "confidence": 0.62,
+    "bullish_count": 0,
+    "bearish_count": 2,
+    "neutral_count": 4,
+    "sentiment_score": {
+      "bullish_weighted_score": 0,
+      "bearish_weighted_score": 4.9,
+      "net_score": -4.9,
+      "bull_bear_ratio": "0:1",
+      "score_note": "T1新闻1条为中性，不计入多空。T2利空新闻2条（新闻3减持公告时效降级后★★★，权重0.7计2.1分；新闻4质疑报道时效降级后★★★，权重0.7计2.1分；两者后为重复报道仅计首次）加上T2中性新闻1条（新闻2涨停分析时效降级后★，权重0.7但中性不计分）。T3新闻2条为已过期或重复，已大幅降权（计0.7分）。所有T4过期新闻14条均已排除不计分。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏空",
+      "signal_description": "偏空信号，近48小时内无新增催化，T2减持公告与负面质疑为主要压力，但T1资金面有少量流入提供缓冲，整体卖压不重，处于消息静默下的弱势整理。",
+      "upside_condition": "大盘情绪好转且公司发布实质性业务层面利好（如硅光芯片送样获突破性进展）打破消息真空。",
+      "downside_condition": "大盘继续走弱或出现新的减持相关公告，触发T2利空进一步发酵。",
+      "time_window": "T+0~T+3短线",
+      "limit_up_signal": "无，当前无明显涨停驱动力。",
+      "limit_down_signal": "弱，若无新增利空，正常交易逻辑下触及跌停概率较低；若大盘极端恶化或新利空出现，才可能加速下跌。",
+      "key_uncertainty_factors": [
+        "大盘整体环境（沪指走势）",
+        "硅光芯片送样进展是否会有官方公告",
+        "实控人是否实际在二级市场执行减持操作",
+        "是否有新的资金（如其他牛散、机构）介入博弈"
+      ]
+    },
+    "summary": "偏空（中等信号）：近48小时消息面平淡，上周减持公告与操盘质疑构成短线压力，若无新利好对冲或有进一步走弱可能，但下跌动能有限，主要取决于大盘及后续减持实际执行情况。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "股票行情快报：可川科技（603052）6月17日主力资金净买入386.38万元",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-17 11:51",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "距今3天，市场消化尚不充分，原始冲击力评级保持。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，小额主力资金流入，多空意义不明确，对股价难有方向性驱动。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "常规交易数据，386万净买入对总市值近200亿的个股影响微乎其微，属市场噪音，不构成交易信号。"
+      },
+      {
+        "rank": 2,
+        "title": "6月15日可川科技（603052）涨停分析：牛散举牌、硅光量产驱动",
+        "source": "Sohu",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 07:38",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "距今5天，市场已部分消化，原始★★降为★。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，属历史行情复盘，T2时效下已无新增指导意义。",
+        "impact_time_window": "参考价值有限（T4已过期事件被T2降级）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该文为对6月15日涨停的事后分析，提及的举牌与硅光概念均为5月事件的延续，已充分反映在股价中。T2时效下，其作为新驱动信号的价值已大幅衰减。"
+      },
+      {
+        "rank": 3,
+        "title": "可川科技：施惠庆拟减持不超2%公司股份",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-15 01:09",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "距今5天，市场已部分消化。此为重复性公告，首次披露于5月27日，冲击力进一步减弱。原始★★★★降为★★★。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "减持计划首次公告于2026年5月27日（新闻10/11/12），此为后续进展公告，不叠加冲击力。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号，实控人减持为持续压制项，因重复报道且时效衰减，短线再大幅杀跌动能不强。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "作为持续减持计划的后续披露，信号强度低于首次公告。T2时效及重复性质使其更多是压制反弹的因素，而非新的恐慌性抛售触发器。"
+      },
+      {
+        "rank": 4,
+        "title": "起底屠文斌家族“操盘术”：举牌推高股价，实控人同步减持，牛散或已套现，谁在裸泳？",
+        "source": "QQ News",
+        "source_credibility": "社交媒体",
+        "credibility_pct": 30,
+        "published_at": "2026-06-13 23:16",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "距今7天，处于T2与T3临界点，市场消化较充分。原始★★★★降为★★★。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号，揭露举牌与减持同步操作，打击市场信心。因时效衰减，突发恐慌性影响减弱，转为中期基本面疑虑。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "虽源自社交媒体，可信度需交叉验证，但其内容关联了公开的减持与举牌事件，逻辑链条可信，加剧了市场对内部人信心不足的担忧。T2时效下，该逻辑已逐步被市场消化。"
+      },
+      {
+        "rank": 5,
+        "title": "可川科技（603052）6月12日主力资金净卖出4797.64万元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-12 07:25",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "距今8天，超过7天，处于T3窗口。市场大概率已消化，冲击力评级下调2档。原始★★降为已过期。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "参考价值有限，历史资金流向数据。",
+        "impact_time_window": "参考价值有限（T3过期）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "8天前的资金流向数据，已无法指导当前操作。T3时效下，仅作为过去资金态度的背景参考。"
+      },
+      {
+        "rank": 6,
+        "title": "股票行情快报：可川科技（603052）6月11日主力资金净买入574.08万元",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-11 11:56",
+        "fetched_at": "2026-06-20 13:47",
+        "timeliness_level": "T3",
+        "timeliness_label": "衰减中",
+        "timeliness_note": "距今9天，超过7天，处于T3窗口。冲击力评级下调2档。原始★★降为已过期。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "已过期",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "已过期",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "参考价值有限，历史资金流向数据。",
+        "impact_time_window": "参考价值有限（T3过期）",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "9天前的资金流入，时效性已过，不再对当前股价形成驱动力。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [],
+      "negative_factors": [
+        "（T2）实控人施惠庆拟减持不超2%股份，构成短线反弹压制（新闻3）",
+        "（T2）媒体质疑牛散举牌与实控人减持同步操作，打击市场信心（新闻4）"
+      ],
+      "neutral_factors": [
+        "（T1）6月17日主力资金小额净流入，无方向性（新闻1）",
+        "（T2）6月15日涨停复盘分析，无新增信息（新闻2）"
+      ],
+      "expired_factors": [
+        "（T4，5月12-15日）牛散屠文斌豪掷9亿举牌，驱动股价连续涨停，市场已充分反应（新闻16-20）",
+        "（T4，5月14日）公司提示存在较大回调风险（新闻14）",
+        "（T4，5月15日）大摩称光通信行业远未到终点，现已过期（新闻13）",
+        "（T4，5月27日）实控人拟减持套现3.67亿公告，首次发布已过期（新闻10-12）",
+        "（T3，6月5日-12日）多日主力资金流向及盘中异动，已过期（新闻5-9）",
+        "（T4，6月10日）2025年年度报告，属常规披露，时效已过（新闻7）"
+      ],
+      "geopolitical_factors": [
+        "（T4，5月14日）黄仁勋随特朗普访华，CPO概念股上涨，事件已过期，当前无新增地缘催化。（新闻15）"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "T1主力资金小额流入（无方向性）"
+        ],
+        "signal": "中性偏弱，无明确驱动，盘面受市场情绪与前期利空余波主导"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "T2实控人减持计划压制",
+          "T2媒体负面质疑，考验市场承接力"
+        ],
+        "signal": "偏空，若无强劲利好对冲，股价大概率承压，但向下空间或受前低支撑而有限"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "T4牛散举牌与硅光芯片送样进展（已过期，仅作背景）",
+          "T4实控人大额减持计划的执行进度（已过期）"
+        ],
+        "signal": "方向性不明确，取决于硅光业务商业化的实际突破与减持完成情况，不确定性较高"
+      }
+    },
+    "risk_assessment": {
+      "level": "中",
+      "main_risks": [
+        {
+          "risk": "实控人后续在二级市场实际减持，形成持续抛压",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，压制股价反弹，但非恐慌性抛售",
+          "trigger_condition": "公司发布减持进展公告，显示实控人已在二级市场卖出"
+        },
+        {
+          "risk": "牛散屠文斌家族后续减持，或市场对其‘操盘术’信心崩塌",
+          "signal": "强烈看空",
+          "potential_impact_signal": "强烈看空，可能引发恐慌性跟风抛售，触发短期急跌",
+          "trigger_condition": "屠文斌家族披露减持计划或大宗交易数据显示其出货"
+        }
+      ],
+      "tail_risk": "双方主要股东（实控人与举牌牛散）同时或相继大规模减持，叠加硅光芯片业务进展不及预期，可能对股价形成戴维斯双杀，造成趋势性下跌。触发前提：公司硅光业务商业化失败，且两大股东持续抛售。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "不紧急（可择机）",
+      "reason": "当前时效内（48小时~7天）缺乏足够的增量利好信息，唯一T1新闻为无方向性的资金流数据，而T2减持利空仍在消化中。在无新增催化事件前，入场做多胜率不高。建议保持观望，等待明确的右侧信号或更优的盈亏比位置。",
+      "entry_strategy": "不介入。若股价能缩量回踩关键支撑位并企稳，同时伴随硅光业务公告实质性进展，可考虑小仓位试多。否则维持观望。",
+      "position_size": "零仓位，耐心等待信号。",
+      "key_watch_points": [
+        "公司是否发布硅光芯片送样进展或量产订单公告",
+        "实控人施惠庆的减持进展公告",
+        "屠文斌家族后续持股动向",
+        "二季度或半年度业绩预告（若有）"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-20 13:47:54",
+      "news_time_range": "Fri, 05 Ju 至 Wed, 28 Ja"
+    }
+  }
+}

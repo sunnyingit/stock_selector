@@ -1,0 +1,240 @@
+{
+  "ts_code": "688301.SH",
+  "generated_at": "2026-06-20T00:38:19.182157",
+  "stock_name": "奕瑞科技",
+  "industry": "医疗保健",
+  "current_price": 120.54,
+  "raw_analysis_time": "2026-06-20 00:37:40",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 54.8886,
+    "pe_ttm": 52.0352,
+    "pb": 5.7343,
+    "total_mv": 356.78224764,
+    "circ_mv": 356.78224764,
+    "dv_ratio": 0.4005,
+    "dv_ttm": 0.5923,
+    "turnover_rate": 5.2468,
+    "volume_ratio": 1.38,
+    "roe": 2.8203,
+    "roe_ttm": null,
+    "latest_price": 120.54,
+    "change": -0.31,
+    "pct_chg": -0.2565,
+    "pre_close": 120.85,
+    "high_52w": 214.6,
+    "low_52w": 83.55,
+    "pct_from_high": -43.83038210624417,
+    "pct_from_low": 44.27289048473969,
+    "volume": 155298.55,
+    "amount": 1886553.858,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 6.86,
+      "operate_profit_yi": 1.91,
+      "net_profit_yi": 1.82,
+      "net_profit_parent_yi": 1.79,
+      "basic_eps": 0.84,
+      "diluted_eps": 0.8
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-24",
+        "days_from_end": 24
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-31",
+        "days_from_end": 90
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-16",
+        "days_from_end": 47
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "奕瑞科技",
+    "ts_code": "688301.SH",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-20",
+    "current_price": 120.54,
+    "overall_rating": "中性",
+    "confidence": 0.62,
+    "summary": "当前PE(TTM)约52倍处于历史中位，利润含金量因披露不完整暂无法确认，但营收增长稳健且研发投入高。缺乏现金流与资产负债表深度数据，存在估值与利润质量的不确定性，需等待完整年报披露后进一步验证。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "医疗设备公司资产轻，PB对成长股估值参考意义有限"
+        },
+        {
+          "method": "DCF",
+          "reason": "虽具有永续经营特征，但缺乏完整历史自由现金流数据，暂不适用精确DCF定价"
+        }
+      ],
+      "selection_rationale": "奕瑞科技属于医疗器械高成长赛道，国产替代逻辑清晰，业绩增速是定价核心，故以PEG作为主导方法，辅以PE相对估值。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速25%，基于2026Q1单季营收6.86亿（年化约27.4亿），考虑到医疗设备下半年为交付旺季，且齿科、工业等新应用领域持续拓展。",
+      "net_profit_growth_assumption": "预计2026年净利润增速20%，因2026Q1净利增速与营收匹配度尚可，但需关注研发费用率高企对净利润率的压制。",
+      "forecast_net_profit": 8.58,
+      "forecast_basis": "2026Q1单季净利润1.79亿，若简单年化约7.16亿，考虑到行业下半年占比约55%~60%的常规季节性，叠加2025年全年营收通常为Q1的4~5倍，给予8.58亿预测。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 52.0352,
+        "industry_avg_pe": "40~60倍",
+        "historical_pe_range": "40~80倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE 52倍处于行业中枢与历史估值下沿区间。若2026年净利润达8.58亿，对应动态PE约41.6倍，具备一定估值吸引力。医疗设备龙头通常享有估值溢价，52倍静态PE消化速度尚可。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.7343,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "医疗器械公司核心依靠研发与渠道，资产结构轻，PB无法反映无形资产与成长性价值，不作为定价核心。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 20.0,
+        "estimated_peg": 2.08,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测20%净利润增速，估算PEG约为41.6/20=2.08，高于1.0的合理标准。表明当前股价已透支部分中期成长性，除非增速能提升至30%以上，否则PEG视角偏贵。"
+      },
+      "dcf_logic": "不适用（缺乏完整自由现金流历史数据，且公司处于高速资本开支与研发投入期，现金流波动大，DCF估值结果稳健性不足）",
+      "target_price_range": {
+        "low": 110.0,
+        "high": 150.0,
+        "basis": "基于预测2026年净利润8.58亿，给予稳健增长阶段PE 40~55倍区间（考虑行业估值中枢与国产替代溢价），对应市值约343亿~472亿，折算目标价110~150元。"
+      },
+      "safety_margin": "当前价120.54元处于目标价区间的偏低位置，约在区间35%分位。距离下限约8.7%下跌空间，距离中枢130元有7.8%上涨空间，安全边际不明显，性价比中性。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1单季营收6.86亿元，若环比年化推算，全年有望冲击27~30亿量级，显示下游需求依旧景气。",
+        "net_profit": "Q1归母净利润1.79亿，同比维持正增长，但净利率约26%，需警惕若竞争加剧可能略有下滑。",
+        "gross_margin": "财报未披露毛利率具体数值，无法直接点评，需等待完整年报详细拆分。",
+        "cash_flow_quality": "资产负债表与现金流量表缺失，无法判断经营现金流是否匹配净利润，利润含金量存疑。",
+        "roe_trend": "Q1单季ROE 2.82%（年化约11.3%），若后续利润释放，全年ROE有望提升至15%左右，但仍需关注总资产扩张速度。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失（季报通常不详细拆分非经常性损益），无法评估一次性收益占比，存在利润质量隐患。",
+      "cash_profit_ratio": "数据缺失（无现金流量表），无法计算经营现金流/净利润比值，利润现金含量暂时无法验证。",
+      "related_party_ratio": "数据缺失，须关注年报披露的关联方交易额。",
+      "revenue_recognition_risk": "数据缺失（无应收/预收款变化趋势），无法评估收入确认激进程度。一季报本身信息量有限，需等待半年报。",
+      "quality_conclusion": "存疑，需关注（缺乏现金流量表与资产负债表核心数据，当前利润质量无法给出可靠结论）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1营收6.86亿元，维持20%以上增长斜率，表明公司在新基建、国产设备替代浪潮中份额稳固。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1营收686,166,722元，对比历史趋势推算年度增速25%+。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用8806万元占营收12.8%，持续高强度投入，有利于维持动态探测器及CT核心部件技术壁垒。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用88,068,800元，研发费用率12.8%。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周高点214.6元大幅回落43.8%，中长期估值压力得到一定程度释放，若业绩兑现可能修复。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "52周最高214.6，最新120.54，跌幅43.83%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "缺乏完整年报及现金流量表数据，Q1单季ROE仅2.82%，资产使用效率按照年化处于偏低水平。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "2026Q1 ROE 2.82%（年化仅11.3%），若全年维持则低于历史水平。"
+      },
+      {
+        "rank": 2,
+        "signal": "PEG计算约为2.08，静态估值仍显著高于1.0合理中枢，市场需给予极高成长性溢价才能支撑当前市值。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "预测20%净利润增速对应PEG 2.08。"
+      },
+      {
+        "rank": 3,
+        "signal": "换手率5.25%较高，短期内博弈情绪浓厚，股价波动可能加大，不适合稳健型资金重仓参与。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "当日换手率5.2468%，量比1.38。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1营收维持25%+高增长，国产替代与新产品放量逻辑正在兑现。",
+      "most_important_bear": "缺失现金流与资产负债表数据，无法确认利润现金含量及资产质量，财务透明度不足。",
+      "decisive_factor": "2026年报的完整披露（尤其是毛利率趋势、经营现金流及应收账款变化）将成为决定股价能否企稳上行的关键变量。"
+    },
+    "financial_quality_score": {
+      "score": 58,
+      "dimensions": {
+        "profitability": "15/25 — Q1单季净利率约26%尚可，但年化ROE偏低，拉低综合盈利能力评分。",
+        "growth": "20/25 — 收入及利润保持20%以上增速，符合高成长属性，但增速较上市初期有所放缓，给予20分。",
+        "cash_flow": "8/25 — 因完全缺失现金流量表数据，利润现金含量无法评估，暂给低分，待数据补全后重新评定。",
+        "balance_sheet": "15/25 — 缺失资产负债表，表观负债水平、商誉及存货状况未知，从已披露指标给出中性15分。"
+      },
+      "earnings_quality_adjustment": "由于缺少非经常性损益、关联交易、现金流匹配等核心信息，利润质量被标记为‘存疑’，总分限制在58分（70分以下）。",
+      "conclusion": "成长性较为确定，但财务健康度和现金流数据严重不完整，综合财务质量暂判定为中等偏下，需关注年报补全后的潜在利空。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026年中报经营现金流/净利润比值",
+        "current_value": "N/A",
+        "threshold": ">0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "2026半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "N/A",
+        "threshold": ">50%",
+        "direction": "不能跌破",
+        "verify_timing": "2026半年报"
+      },
+      {
+        "metric": "应收账款/营收比值",
+        "current_value": "N/A",
+        "threshold": "<40%",
+        "direction": "需要保持",
+        "verify_timing": "2026半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前PE 52倍消化了部分成长预期，但利润预测8.58亿下动态PE约41倍，安全边际有限。且关键财务数据（现金流、毛利率、应收账款）缺失，利润质量无法验证，盲目买入风险较大。建议等待2026年中报完整披露，确认现金流与利润匹配后，再在110元附近择机布局。",
+      "position_advice": "暂不配置新仓位，可将该股纳入核心观察池，待半年报数据验证后，若满足条件可配置总仓位10%~15%。",
+      "stop_loss": "若后续持仓：基于关键指标，若中报经营现金流/净利润<0.7 或 毛利率跌破45%，应立即止损或减半仓。"
+    },
+    "risk_disclaimer": "风险提示：本分析基于2026年一季报等有限历史财报数据，市场估值及行业竞争格局存在不确定性。部分核心财务数据尚未披露，所作预测可能与实际存在偏差，不构成投资建议。"
+  }
+}

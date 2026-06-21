@@ -1,0 +1,184 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-19T21:38:09.157501",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "current_price": 31.66,
+  "raw_analysis_time": "2026-06-19 21:37:39",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 66.1425,
+    "pe_ttm": 55.6047,
+    "pb": 4.3122,
+    "total_mv": 554.94490156,
+    "circ_mv": 554.94490156,
+    "dv_ratio": 0.4738,
+    "dv_ttm": 0.4738,
+    "turnover_rate": 15.2305,
+    "volume_ratio": 1.42,
+    "roe": 2.5621,
+    "roe_ttm": null,
+    "latest_price": 31.66,
+    "change": 2.88,
+    "pct_chg": 10.0069,
+    "pre_close": 28.78,
+    "high_52w": 33.68,
+    "low_52w": 11.49,
+    "pct_from_high": -5.997624703087885,
+    "pct_from_low": 175.54395126196692,
+    "volume": 2669646.03,
+    "amount": 8311378.475,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 33.83,
+      "operate_profit_yi": 3.91,
+      "net_profit_yi": 3.33,
+      "net_profit_parent_yi": 3.27,
+      "basic_eps": 0.1867,
+      "diluted_eps": 0.1867
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 120
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "盛和资源",
+    "ts_code": "600392.SH",
+    "industry": "小金属",
+    "analysis_date": "2026-06-19",
+    "current_price": 31.66,
+    "overall_rating": "中性",
+    "confidence": 0.3,
+    "summary": "短期季报显示营收与利润均大幅增长，但数据孤立且缺乏现金流与资产负债表交叉验证，当前估值处于历史高位且ROE偏低，安全边际不足，建议等待完整年报披露后再做决策。",
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 55.6,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前55.6倍PE(TTM)显著高于行业小金属板块平均25~35倍估值，同时逼近历史PE区间上沿60倍，即便考虑成长性溢价，估值压力显著。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.31,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅2.56%，PB却高达4.31倍，净资产溢价严重透支。高PB低ROE组合通常意味着市场过度定价了尚未证实的资源弹性或资产重估逻辑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "无法判断",
+        "peg_interpretation": "仅凭单季度数据无法计算可靠的净利润增速，缺乏同比及未来指引，PEG估值暂无法提供有效参考。"
+      },
+      "dcf_logic": "暂无现金流表数据，无法对自由现金流进行定量分析。鉴于小金属行业资本开支大、周期性强，隐含的自由现金流波动风险较高，内在价值中枢不确定性强。",
+      "target_price_range": {
+        "low": null,
+        "high": null,
+        "basis": "由于缺乏多期财报与现金流数据，暂无法计算合理目标价区间。"
+      },
+      "safety_margin": "当前价格31.66元已接近52周高点33.68元，且PE/PB均处于高位，安全边际严重不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收33.83亿元，单季数据看似可观，但缺乏环比及同比增速数据，难以判断趋势是否加速。",
+        "net_profit": "归母净利润3.27亿元，对应EPS 0.19元，若年化则PE极高，需观察后续季度能否持续。",
+        "gross_margin": "暂未提供毛利率数据，无法判断成本端与定价权变化。",
+        "cash_flow_quality": "缺失现金流报表，无法验证净利润的现金含量，利润质量存疑。",
+        "roe_trend": "ROE仅2.56%（年化约10%），对于4倍PB的资源型公司而言，此回报水平难以支撑当前估值。"
+      }
+    },
+    "bull_signals": [
+      {
+        "signal": "2026Q1单季营收达33.83亿元，体量在同类小金属公司中较大，显示业务规模尚可。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "2026Q1营收33.83亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "signal": "研发费用仅18.63万元，占营收比几乎为零，对于技术密集型或资源深加工企业而言，未来产品升级与成本护城河堪忧。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用18.63万元"
+      },
+      {
+        "signal": "财务报表数据严重缺失（无资产负债表、无现金流量表、无同比数据），无法验证资产质地与现金流健康度，存在信息盲区风险。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "仅提供单季度利润表"
+      },
+      {
+        "signal": "当前股价31.66元距52周低点11.49元涨幅超175%，短期累积巨大获利盘，换手率高达15.23%，筹码稳定性差。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率15.23%，52周低点11.49元"
+      }
+    ],
+    "financial_quality_score": {
+      "score": 30,
+      "dimensions": {
+        "profitability": "8/25 单季利润尚可，但ROE极低，盈利质量未经现金流验证。",
+        "growth": "12/25 缺乏历史对比，成长性无法可靠评估。",
+        "cash_flow": "5/25 无现金流数据，利润含金量完全未知。",
+        "balance_sheet": "5/25 无资产负债表，资产质量、负债率、商誉等关键风险均无法识别。"
+      },
+      "conclusion": "财务信息严重不完整，现有数据指向一家低盈利效率、高估值且缺乏透明度的公司，财务质量疑点较多。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "ROE是否回升至10%以上",
+        "current_value": "2.56%",
+        "threshold": "10%",
+        "direction": "需要向上突破"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "无数据",
+        "threshold": "大于1",
+        "direction": "需要保持"
+      },
+      {
+        "metric": "研发费用占营收比例",
+        "current_value": "约0.0006%",
+        "threshold": "不低于1%",
+        "direction": "需要向上突破"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值严重偏高（PE 55倍、PB 4.3倍、ROE仅2.56%），且财报信息极度不完整，无法评估公司真实资产质量与现金流。建议等待完整年报及后续季报验证盈利可持续性后再做决定。",
+      "position_advice": "不建议当前价位建仓。若已持仓，应严格关注后续财报披露完整性及ROE改善信号。",
+      "stop_loss": "若后续披露的资产负债率超过60%或经营现金流持续为负，应无条件离场。"
+    },
+    "risk_disclaimer": "本分析基于用户提供的有限历史财报数据，公司存在大量信息缺失（无现金流向、资产负债明细、同比趋势），市场存在不确定性，不构成投资建议。"
+  }
+}

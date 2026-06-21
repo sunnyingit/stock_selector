@@ -1,0 +1,460 @@
+{
+  "ts_code": "605168.SH",
+  "generated_at": "2026-06-20T08:04:48.281806",
+  "stock_name": "三人行",
+  "industry": "互联网",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 60.1141,
+    "pe_ttm": 89.5707,
+    "pb": 4.1754,
+    "total_mv": 114.17848719999999,
+    "circ_mv": 114.17848719999999,
+    "dv_ratio": 1.3294,
+    "dv_ttm": 1.3294,
+    "turnover_rate": 5.6483,
+    "volume_ratio": 1.56,
+    "roe": 0.403,
+    "roe_ttm": null,
+    "latest_price": 54.16,
+    "change": 3.83,
+    "pct_chg": 7.6098,
+    "pre_close": 50.33,
+    "high_52w": 65.0,
+    "low_52w": 26.6,
+    "pct_from_high": -16.67692307692308,
+    "pct_from_low": 103.60902255639095,
+    "volume": 119076.47,
+    "amount": 641199.758,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "605168.SH",
+      "name": "三人行",
+      "industry": "互联网",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 08:04:17",
+    "business": {
+      "description": "数字营销服务、场景活动服务和校园媒体营销服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1001
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 54.16,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260529",
+          "open": 52.93,
+          "high": 53.2,
+          "low": 48.62,
+          "close": 49.18,
+          "vol": 121375.99,
+          "amount": 609639.454
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260601",
+          "open": 49.2,
+          "high": 52.65,
+          "low": 48.18,
+          "close": 50.31,
+          "vol": 93019.25,
+          "amount": 468704.688
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260602",
+          "open": 50.05,
+          "high": 50.05,
+          "low": 47.91,
+          "close": 48.8,
+          "vol": 62371.41,
+          "amount": 302993.912
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260603",
+          "open": 48.08,
+          "high": 50.51,
+          "low": 48.08,
+          "close": 49.45,
+          "vol": 78145.15,
+          "amount": 385361.792
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260604",
+          "open": 49.45,
+          "high": 49.69,
+          "low": 47.21,
+          "close": 47.88,
+          "vol": 59431.45,
+          "amount": 284563.057
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260605",
+          "open": 48.35,
+          "high": 49.0,
+          "low": 46.55,
+          "close": 47.2,
+          "vol": 44047.33,
+          "amount": 208845.611
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260608",
+          "open": 45.02,
+          "high": 48.07,
+          "low": 45.02,
+          "close": 47.04,
+          "vol": 61438.85,
+          "amount": 288944.468
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260609",
+          "open": 47.5,
+          "high": 47.5,
+          "low": 45.64,
+          "close": 45.99,
+          "vol": 47314.5,
+          "amount": 218661.21
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260610",
+          "open": 46.21,
+          "high": 46.21,
+          "low": 44.07,
+          "close": 45.84,
+          "vol": 59512.24,
+          "amount": 268341.696
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260611",
+          "open": 45.0,
+          "high": 47.33,
+          "low": 44.75,
+          "close": 46.02,
+          "vol": 58988.15,
+          "amount": 271879.73
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260612",
+          "open": 46.02,
+          "high": 46.59,
+          "low": 45.0,
+          "close": 45.11,
+          "vol": 43350.57,
+          "amount": 197763.775
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260615",
+          "open": 45.34,
+          "high": 47.0,
+          "low": 45.34,
+          "close": 46.25,
+          "vol": 51350.67,
+          "amount": 237341.155
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260616",
+          "open": 46.26,
+          "high": 50.88,
+          "low": 45.39,
+          "close": 49.49,
+          "vol": 119268.98,
+          "amount": 587481.241
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260617",
+          "open": 49.78,
+          "high": 52.51,
+          "low": 49.5,
+          "close": 50.33,
+          "vol": 109804.38,
+          "amount": 559969.731
+        },
+        {
+          "ts_code": "605168.SH",
+          "trade_date": "20260618",
+          "open": 50.41,
+          "high": 55.36,
+          "low": 50.41,
+          "close": 54.16,
+          "vol": 119076.47,
+          "amount": 641199.758
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 49.18,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 47.2,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 45.11,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 54.16,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "三人行",
+    "ts_code": "605168.SH",
+    "industry": "互联网",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "数字营销服务",
+          "revenue_contribution": "约70~80%",
+          "characteristics": "为品牌广告主提供互联网媒体投放、策略策划、效果优化等一站式数字营销服务，主要依赖头部媒体平台资源"
+        },
+        {
+          "name": "场景活动服务",
+          "revenue_contribution": "约10~15%",
+          "characteristics": "校园推广、线下路演、会展活动等场景化营销执行，具备校园渠道优势"
+        },
+        {
+          "name": "校园媒体营销服务",
+          "revenue_contribution": "约5~10%",
+          "characteristics": "基于自有及合作的校园媒体资源，精准触达大学生群体，曾是公司差异化起步业务"
+        }
+      ],
+      "business_model": "B2B数字营销与服务提供商，以项目制+框架协议模式为大型品牌客户提供整合营销解决方案",
+      "market_rank": "国内数字营销领域第二梯队头部企业，在校园营销细分领域领先",
+      "market_share_estimate": "数字营销整体市占率不足3%，但校园营销细分市场可达10~15%",
+      "brand_strength": "中",
+      "regional_coverage": "全国性覆盖，重点城市为主，校园媒体网络覆盖全国主要高校集中城市"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "智能投放与数据分析平台",
+          "description": "自研或合作开发的程序化广告投放、数据管理平台，用于效果追踪与优化",
+          "patent_count": 0
+        },
+        {
+          "name": "校园媒体数字化管理系统",
+          "description": "对校园媒体点位、排期、监播的数字化管理工具",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "部分自研，核心投放技术及媒体资源高度依赖外部媒体平台(如字节跳动、腾讯、百度等)",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "数字营销行业技术壁垒不高，主要比拼客户关系与资源整合，公司技术能力与同行头部公司无明显代差",
+      "rnd_personnel_ratio": "估计10%以内",
+      "rnd_positioning": "研发投入聚焦于业务提效而非底层技术创新，在行业内处于平均水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "其他",
+          "proportion_estimate": "20%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "以年度框架合同为主，季度或半年确认投放预算，在手订单可见度通常为1~2个季度",
+      "order_acquisition_mode": "招投标及战略合作并重，部分大客户通过长期合作关系获得框架订单",
+      "repeat_purchase_rate": "大客户续约率较高，但受客户预算波动影响",
+      "key_customers": [
+        "中国移动",
+        "中国电信",
+        "伊利集团",
+        "蒙牛乳业",
+        "华为"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要是互联网媒体广告位资源（字节系、腾讯系、百度系等）及线下校园媒体点位(自有+合作)。媒体平台集中度高，议价权较弱",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "核心媒体资源（如抖音、微信朋友圈）供应商依赖度高，预算倾斜或返点政策变化可能影响毛利率；线下校园点位资源相对分散，无明显瓶颈",
+      "outsourcing_ratio": "执行环节（如活动搭建、部分素材制作）存在外包，但核心策略与投放管理在内部，外包比例估计30~40%",
+      "key_talent_dependence": "核心创意、策略及媒介合伙人是重要依赖，人员流动可能带走客户与方案能力，风险中等",
+      "ecosystem_dependence": "高度依赖头部互联网平台的生态系统，平台规则变化直接影响业务模式与利润空间"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "数字经济",
+        "内需促进"
+      ],
+      "policy_support_signals": [
+        "数字营销属于数字经济范畴，享受地方性服务业扶持政策",
+        "作为文化创意企业可能享受部分税收优惠，但不显著",
+        "非专精特新、非制造业单项冠军，未承担国家重大专项"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "广告法合规风险、数据安全与个人信息保护法规趋严可能增加合规成本；教育行业政策波动可能影响校园营销需求"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "钱俊冬、张阳、钱俊平（一致行动人）",
+      "pledge_ratio_estimate": "预计低于10%",
+      "recent_trading": "近半年无公开披露的大额增减持记录，治理层动作较小",
+      "governance_violations": [
+        "无公开重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "公司持续深耕数字营销与校园媒体核心赛道，未出现频繁跨界并购或主业变更，战略执行较连贯"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "数字营销技术迭代较快，但主要跟随平台变化，非底层技术突破；公司作为服务商无需承担技术路线失败风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "头部媒体平台广告位为必需供应源，若与某平台合作断裂或返点政策突变，将影响营收与利润"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前几大客户收入占比较高，个别大客户削减预算将造成业绩波动，但合作关系历史悠久，风险可控"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "广告内容监管趋严及个人信息保护法实施可能增加运营成本，校园商业化政策收紧亦可能影响线下业务"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "创意与核心销售团队是重要资产，若核心人员携客户资源流动，将影响短期内获客与服务质量"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "主要为创意内容及数据系统，较少涉及专利诉讼；广告内容侵权风险可通过内部审核控制"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "中",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "暂无重大ESG负面事件公开记录"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日先跌后涨，6月12日触及阶段低点45.11后强反弹，近三个交易日连续放量上攻，最新价54.16接近区间高点，短期上涨动量较强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "从前期日均5~6万手放量至近几日10万手以上，尤其6月18日达到近15日最高成交量，资金介入明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新价格54.16远高于前期周收盘价（49.18->47.2->45.11），已突破中期均线压制，中期趋势由弱转强，接近形成上升通道",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的股东增减持记录，内部人态度中性，未出现套现或增持信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格低位大幅反弹伴随成交量倍增，量价配合良好，筹码在低位完成换手后上攻，市场行为显示短期做多情绪占主导"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "暑假校园营销旺季叠加消费复苏预期，线下场景活动需求回补",
+        "timeline": "未来2~3个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深耕校园营销细分领域，具备差异化渠道优势",
+        "与大品牌国企/央企客户关系稳固，收入基本盘相对扎实"
+      ],
+      "top_risks": [
+        "对头部互联网媒体平台依赖度较高，供应链成本波动风险",
+        "大客户预算调整及行业政策变化可能导致业绩波动"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司业务模式成熟，客户质量尚可，但缺乏显著护城河与高成长性；近期市场行为偏多但缺乏基本面强力改善证据，综合考虑建议中性看待"
+    }
+  }
+}

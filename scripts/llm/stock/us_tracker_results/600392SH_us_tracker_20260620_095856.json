@@ -1,0 +1,95 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-20T09:58:56.723321",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "ai_analysis": {
+    "stock_code": "600392.SH",
+    "stock_name": "盛和资源",
+    "industry": "小金属",
+    "sub_sector": "稀土开采与冶炼",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土",
+      "us_search_scope": "美股上市稀土开采、冶炼及稀土永磁材料公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "MP Materials是美国唯一规模化稀土开采与加工商，拥有Mountain Pass稀土矿，与盛和资源同属全球稀土供应链核心环节，其产品定价和产量变动直接影响全球稀土价格，并通过中国稀土出口定价机制传导至盛和资源营收。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials",
+        "recent_3d_change_pct": 2.37,
+        "recent_3d_volatility": "小幅攀升后遇阻回落，整体维持上涨趋势",
+        "underlying_driver": "市场预期中国将收紧稀土出口配额，海外稀土供应趋紧，MP作为美国本土唯一稀土供应商直接受益；同时地缘政治推动美国国防采购订单增加。",
+        "transmission_path": "MP股价上涨→海外稀土现货价格回升→中国稀土出口报价跟随上调→盛和资源出口业务毛利率改善；同时提振A股稀土板块风险偏好，形成估值共振。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "MP上涨对盛和资源构成正向情绪与基本面双重推动，但A股稀土板块受国内政策主导，海外涨幅消化存在时滞，且盛和资源内销占比高，直接影响可控。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "MP",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收同比增长33.83%，净利润增长3.27%，受益于下游新能源、风电需求扩张，且中国稀土开采总量控制政策提供供给端支撑，基本面具备一定独立性。",
+      "offsetting_factor": "国内稀土定价权以工信部开采指标和六大集团格局为主导，外资券商及海外映射影响有限；盛和资源海外业务占比不足30%，内销业务受国内政策与库存周期影响更大。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "MP Q2产量指引更新及Mountain Pass二期分离线投产公告",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若产量超预期或投产顺利，将进一步强化稀土供给短缺预期，推动盛和资源正股及稀土ETF联动上涨，幅度预计3%~5%",
+        "action_signal": "公告前逢低布局，若发布日股价高开则适当减仓锁定利润"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球稀土价格（如氧化镨钕）因海外经济衰退超预期或电动化需求放缓而大幅下跌",
+        "trigger_level": "百川盈孚氧化镨钕现货价格跌破35万元/吨，或MP股价跌破22美元（60日均线）",
+        "suggested_action": "若稀土现货价连续3日位于35万元/吨下方，且MP同步破位，应将盛和资源持仓降至半仓以下"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "中国突然放松稀土开采总量控制或增加出口配额，导致供应宽松",
+        "trigger_level": "工信部发布2026年第二批稀土开采总量控制指标同比增幅超过30%",
+        "suggested_action": "指标公布当日立即减仓至轻仓，规避估值压缩风险"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "进攻",
+      "rating_basis": "MP近期偏强走势映射稀土板块情绪回暖，叠加盛和资源Q1营收高增，估值存在修复空间；国内政策面稳增长与稀土配额管控构成独立支撑，即使美股波动，A股回调空间有限。",
+      "entry_signal": "盛和资源股价回踩20日均线且MP股价同步企稳于26美元上方，或国内稀土现货价止跌回升时",
+      "exit_signal": "MP出现单日跌幅超5%并跌破60日均线，且盛和资源同步跌破10元整数关口",
+      "key_watch_level": "MP关键支撑26美元，盛和资源关键价位11.5元（前高平台）"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "MP映射正向且自身基本面兑现营收高增，短期情绪与业绩共振，低位筹码值得吸纳；当前持仓可增至标准仓位，等待催化兑现",
+      "position_advice": "仓位提升至6-7成，以20日均线作为移动止盈基准",
+      "stop_loss_signal": "MP收盘跌破26美元或盛和资源收盘跌破10元",
+      "take_profit_signal": "盛和资源放量突破13.5元且换手率超5%，可减仓三分之一锁定利润"
+    }
+  }
+}

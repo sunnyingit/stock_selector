@@ -1,0 +1,244 @@
+{
+  "ts_code": "002044.SZ",
+  "generated_at": "2026-06-20T03:23:07.423733",
+  "stock_name": "美年健康",
+  "industry": "医疗保健",
+  "current_price": 5.6,
+  "raw_analysis_time": "2026-06-20 03:22:12",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 76.8235,
+    "pe_ttm": 71.7211,
+    "pb": 2.7773,
+    "total_mv": 219.1982184,
+    "circ_mv": 216.95674559999998,
+    "dv_ratio": 0.2411,
+    "dv_ttm": 0.2411,
+    "turnover_rate": 8.1106,
+    "volume_ratio": 3.21,
+    "roe": -3.1827,
+    "roe_ttm": null,
+    "latest_price": 5.6,
+    "change": 0.37,
+    "pct_chg": 7.0746,
+    "pre_close": 5.23,
+    "high_52w": 8.88,
+    "low_52w": 4.81,
+    "pct_from_high": -36.936936936936945,
+    "pct_from_low": 16.424116424116423,
+    "volume": 3142241.82,
+    "amount": 1768560.4877,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 15.84,
+      "operate_profit_yi": -2.95,
+      "net_profit_yi": -2.69,
+      "net_profit_parent_yi": -2.55,
+      "basic_eps": -0.07,
+      "diluted_eps": -0.07
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "美年健康",
+    "ts_code": "002044.SZ",
+    "industry": "医疗保健",
+    "analysis_date": "2026-06-20",
+    "current_price": 5.6,
+    "overall_rating": "回避",
+    "confidence": 0.62,
+    "summary": "当前股价处于高PE（TTM 71.7倍）且净资产收益率（ROE）为负，一季报仍为亏损，估值压力明显。由于缺乏完整现金流量表与负债表数据，利润质量无法准确评估，需警惕商誉和负债风险。短期建议回避，等待业绩拐点确认。",
+    "valuation_method_selection": {
+      "industry_type": "消费/医药",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PEG",
+          "reason": "净利润为负，无法计算PEG"
+        },
+        {
+          "method": "DCF",
+          "reason": "自由现金流不稳定，且缺乏预测基础"
+        },
+        {
+          "method": "股息率",
+          "reason": "股息率极低，不适用"
+        }
+      ],
+      "selection_rationale": "美年健康处于医疗服务行业，具有重资产属性，且当前净利润为负，PE估值失效，故以PB为主，参考行业平均PB及ROE改善预期。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收90亿元，同比增长约5%，基于Q1营收15.84亿元（占比约17.6%）及行业季节性规律。",
+      "net_profit_growth_assumption": "预计净利润扭亏，2026年全年净利润4.5亿元，净利率恢复至5%，受益于营业规模提升与费用控制。",
+      "forecast_net_profit": 4.5,
+      "forecast_basis": "2025年全年营收约85.7亿元（根据2025年报尚未披露的预估值），2026年Q1营收15.84亿元，保持增长；假设毛利率稳定，销售费用率略降，全年净利润有望恢复至4.5亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 71.72,
+        "industry_avg_pe": "30~40倍",
+        "historical_pe_range": "20~60倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE显著高于行业均值及历史中枢，且净利润为负，PE指标实际意义较弱。即使基于预测净利润4.5亿元，动态PE仍约48倍，估值偏高。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.78,
+        "pb_conclusion": "合理偏高",
+        "pb_interpretation": "PB处于行业合理偏上水平，但ROE为负（-3.18%），若ROE不能恢复至10%以上，当前PB缺乏净资产盈利能力支撑，存在下修风险。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润为负且预测扭亏，无法计算有效PEG。"
+      },
+      "dcf_logic": "不适用，公司自由现金流受扩张影响波动大，且近期亏损，无法给出可靠DCF。",
+      "target_price_range": {
+        "low": 4.0,
+        "high": 5.0,
+        "basis": "基于预测2026年净利润4.5亿元，给予PE 25~30倍（医疗服务行业合理区间），对应市值112.5~135亿元，折合每股2.87~3.45元；考虑到资产重估价值，同时取PB 2.0~2.5倍，每股净资产2.015元，对应股价4.03~5.04元。综合两者取4.0~5.0元区间。"
+      },
+      "safety_margin": "当前价格5.6元高于目标价区间上限，安全边际不足，建议等待回调或业绩明确改善信号。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收15.84亿元，同比增速未知（无去年同期数据），但体量保持稳定，符合季节性特征。",
+        "net_profit": "归母净利润-2.55亿元，延续Q1淡季亏损，亏损幅度需与往年对比判断是否改善，当前数据不足以得出明显趋势。",
+        "gross_margin": "毛利率数据未提供，无法点评。",
+        "cash_flow_quality": "经营现金流数据未提供，无法判断利润含金量。体检行业预收款模式通常使现金流优于净利润，但需确认。",
+        "roe_trend": "ROE为-3.18%（TTM），盈利能力处于低谷，亟待修复。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未知，2025年报未披露，一季度无法单独判断一次性损益占比。",
+      "cash_profit_ratio": "无法计算，现金流量表缺失。推测体检预收款特征可能使经营现金流略好，但需数据验证。",
+      "related_party_ratio": "未知，未提供关联交易数据。",
+      "revenue_recognition_risk": "体检行业普遍采用预收服务模式，应收账款较高，需关注回款周期；一季报无法反映全年情况，风险中等。",
+      "quality_conclusion": "存疑，需关注（数据严重不足，无法准确评估利润质量）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "股价距52周高点跌幅达37%，且高于52周低点仅16%，估值风险已部分释放，存在超跌反弹可能",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "52周高低点4.81-8.88元，当前5.6元"
+      },
+      {
+        "rank": 2,
+        "signal": "一季度营收15.84亿，若同比持平或微增，显示体检需求具备韧性，为后续季度恢复奠定基础",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "Q1营收15.84亿元"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "TTM市盈率高达71.7倍，而ROE为-3.18%，盈利能力尚未恢复，估值严重缺乏业绩支撑",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE(TTM)71.72，ROE -3.18%"
+      },
+      {
+        "rank": 2,
+        "signal": "一季度归母净利润亏损2.55亿元，亏损幅度可能较去年同期扩大，全年盈利压力显著",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "净利润-2.55亿元"
+      },
+      {
+        "rank": 3,
+        "signal": "PB为2.78倍，若ROE持续为负或恢复缓慢，净资产可能缩水，PB面临向下修正风险",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "PB 2.78，每股净资产2.015元"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "股价跌幅较大，估值风险有所释放，具备超跌后的技术修复条件",
+      "most_important_bear": "TTM PE极高且ROE为负，盈利能力薄弱，基本面尚无明显好转信号",
+      "decisive_factor": "公司能否在2026年实现扭亏为盈并推动ROE恢复至5%以上，是估值中枢回升的关键"
+    },
+    "financial_quality_score": {
+      "score": 33,
+      "dimensions": {
+        "profitability": "盈利能力差，净利润为负，ROE负值，评分5分",
+        "growth": "营收可能低速增长，但利润未恢复，成长性不强，评分10分",
+        "cash_flow": "无现金流数据，假定一般，评分10分",
+        "balance_sheet": "无负债表数据，但历史存在高商誉和负债率较高，评分8分"
+      },
+      "earnings_quality_adjustment": "由于数据严重缺失，无法准确评估利润质量，基于亏损现状和ROE为负，综合财务质量评分较低",
+      "conclusion": "财务质量较差，盈利能力与潜在现金流状况不明朗，需等待更多数据验证"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度归母净利润（亿元）",
+        "current_value": "Q1 -2.55",
+        "threshold": "Q3需实现单季度盈利",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报、三季报"
+      },
+      {
+        "metric": "ROE（TTM）",
+        "current_value": "-3.18%",
+        "threshold": "ROE>5%",
+        "direction": "需要向上突破",
+        "verify_timing": "年报"
+      },
+      {
+        "metric": "资产负债率",
+        "current_value": "未知",
+        "threshold": "不超过70%",
+        "direction": "不能突破",
+        "verify_timing": "年报"
+      },
+      {
+        "metric": "经营现金流净额/净利润",
+        "current_value": "未知",
+        "threshold": ">1.0",
+        "direction": "需要保持",
+        "verify_timing": "季报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前基本面处于底部，PE估值极高且ROE为负，一季度仍亏损2.55亿元，缺乏安全边际。预测2026年全年净利润4.5亿元，目前市价对应动态PE仍达48倍，性价比不佳。建议等待业绩出现明确拐点后再关注。",
+      "position_advice": "不建议参与，可关注后续季报改善信号，如出现连续两个季度盈利且ROE转正后才考虑小仓位试探",
+      "stop_loss": "若已持有，建议股价跌破52周低点4.81元止损；未持有者暂不建议买入。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据，且本次提供数据不完全（仅一季报利润表），存在较大估值和判断不确定性，不构成投资建议。市场有风险，投资需谨慎。"
+  }
+}

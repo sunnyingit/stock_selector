@@ -1,0 +1,538 @@
+{
+  "ts_code": "688711.SH",
+  "generated_at": "2026-06-20T17:06:07.172282",
+  "stock_name": "宏微科技",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 502.2629,
+    "pe_ttm": 507.4388,
+    "pb": 8.1748,
+    "total_mv": 85.96163552,
+    "circ_mv": 85.96163552,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 9.8186,
+    "volume_ratio": 0.99,
+    "roe": 0.0837,
+    "roe_ttm": null,
+    "latest_price": 40.34,
+    "change": 1.0,
+    "pct_chg": 2.5419,
+    "pre_close": 39.34,
+    "high_52w": 41.24,
+    "low_52w": 15.83,
+    "pct_from_high": -2.1823472356934976,
+    "pct_from_low": 154.8325963360708,
+    "volume": 209226.8,
+    "amount": 836305.527,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688711.SH",
+      "name": "宏微科技",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-20 17:05:29",
+    "business": {
+      "description": "IGBT、FRED 为主的功率半导体芯片、单管、模块和电源模组的设计、研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260605",
+          "holder_name": "王晓宝",
+          "in_de": "DE",
+          "change_vol": 586800.0,
+          "change_ratio": 0.2754
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "刘利峰",
+          "in_de": "DE",
+          "change_vol": 400000.0,
+          "change_ratio": 0.1877
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "李四平",
+          "in_de": "DE",
+          "change_vol": 115000.0,
+          "change_ratio": 0.054
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "许春凤",
+          "in_de": "DE",
+          "change_vol": 5600.0,
+          "change_ratio": 0.0026
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "王晓宝",
+          "in_de": "DE",
+          "change_vol": 586800.0,
+          "change_ratio": 0.2754
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "刘利峰",
+          "in_de": "DE",
+          "change_vol": 400000.0,
+          "change_ratio": 0.1877
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1175
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 40.34,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260529",
+          "open": 37.55,
+          "high": 37.79,
+          "low": 33.5,
+          "close": 33.9,
+          "vol": 210596.13,
+          "amount": 742781.12
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260601",
+          "open": 33.98,
+          "high": 34.77,
+          "low": 32.76,
+          "close": 32.97,
+          "vol": 121858.86,
+          "amount": 409519.505
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260602",
+          "open": 32.96,
+          "high": 33.45,
+          "low": 31.56,
+          "close": 32.3,
+          "vol": 114772.67,
+          "amount": 371702.134
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260603",
+          "open": 33.43,
+          "high": 34.96,
+          "low": 32.23,
+          "close": 33.83,
+          "vol": 159315.5,
+          "amount": 536016.545
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260604",
+          "open": 34.0,
+          "high": 36.5,
+          "low": 33.83,
+          "close": 34.47,
+          "vol": 159365.11,
+          "amount": 560653.723
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260605",
+          "open": 33.1,
+          "high": 35.2,
+          "low": 32.13,
+          "close": 33.53,
+          "vol": 140848.81,
+          "amount": 471608.179
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260608",
+          "open": 31.5,
+          "high": 32.74,
+          "low": 29.74,
+          "close": 29.74,
+          "vol": 143027.38,
+          "amount": 444476.844
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260609",
+          "open": 31.52,
+          "high": 35.69,
+          "low": 31.52,
+          "close": 35.69,
+          "vol": 261920.94,
+          "amount": 885437.533
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260610",
+          "open": 34.72,
+          "high": 35.85,
+          "low": 33.58,
+          "close": 34.1,
+          "vol": 203522.21,
+          "amount": 705321.031
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260611",
+          "open": 33.7,
+          "high": 36.17,
+          "low": 33.5,
+          "close": 34.63,
+          "vol": 218326.31,
+          "amount": 767673.493
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260612",
+          "open": 35.7,
+          "high": 36.4,
+          "low": 34.16,
+          "close": 34.79,
+          "vol": 187211.01,
+          "amount": 661753.322
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260615",
+          "open": 35.0,
+          "high": 39.66,
+          "low": 35.0,
+          "close": 39.28,
+          "vol": 220558.33,
+          "amount": 827312.499
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260616",
+          "open": 39.88,
+          "high": 41.24,
+          "low": 38.31,
+          "close": 38.55,
+          "vol": 216654.34,
+          "amount": 854237.063
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260617",
+          "open": 37.97,
+          "high": 40.42,
+          "low": 37.72,
+          "close": 39.34,
+          "vol": 213787.11,
+          "amount": 838281.639
+        },
+        {
+          "ts_code": "688711.SH",
+          "trade_date": "20260618",
+          "open": 38.99,
+          "high": 41.0,
+          "low": 38.65,
+          "close": 40.34,
+          "vol": 209226.8,
+          "amount": 836305.527
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 33.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 33.53,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 34.79,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 40.34,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260605",
+          "holder_name": "王晓宝",
+          "in_de": "DE",
+          "change_vol": 586800.0,
+          "change_ratio": 0.2754
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "刘利峰",
+          "in_de": "DE",
+          "change_vol": 400000.0,
+          "change_ratio": 0.1877
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "李四平",
+          "in_de": "DE",
+          "change_vol": 115000.0,
+          "change_ratio": 0.054
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "许春凤",
+          "in_de": "DE",
+          "change_vol": 5600.0,
+          "change_ratio": 0.0026
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "王晓宝",
+          "in_de": "DE",
+          "change_vol": 586800.0,
+          "change_ratio": 0.2754
+        },
+        {
+          "ann_date": "20260605",
+          "holder_name": "刘利峰",
+          "in_de": "DE",
+          "change_vol": 400000.0,
+          "change_ratio": 0.1877
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "宏微科技",
+    "ts_code": "688711.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "功率半导体芯片/单管/模块",
+          "revenue_contribution": "约90%以上（基于IGBT/FRED为核心产品线推测）",
+          "characteristics": "以IGBT和FRED为核心的功率半导体器件，广泛应用于新能源车、光伏、工控等领域，模块化产品附加值较高"
+        }
+      ],
+      "business_model": "Fabless/轻晶圆厂模式或IDM模式（基于行业特性推测为设计与封装测试为主，晶圆部分自研或代工），以B2B工业品供应商为主，同时涉及部分模块化解决方案输出",
+      "market_rank": "国内IGBT细分赛道前列（未提供具体排名，从科创板定位及行业地位推算为国产替代核心梯队之一）",
+      "market_share_estimate": "暂无公开市占率数据，但处于国产IGBT加速渗透期，在部分细分应用领域市占率快速提升中",
+      "brand_strength": "中",
+      "regional_coverage": "以国内市场为主，逐步拓展海外新能源客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "IGBT芯片与模块技术",
+          "description": "第七代IGBT、SiC混合模块等在研，关键参数对标国际龙头",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "部分自研+部分代工，核心设计和封装能力自主可控，但部分高端晶圆或先进工艺可能仍依赖外部代工或进口设备",
+      "import_risk": "中",
+      "tech_leadership": "持平或局部领先（国内一线，但与英飞凌、安森美等仍有代差）",
+      "tech_leadership_rationale": "基于公司在新能源车、光伏IGBT领域的快速导入和产品迭代，多款产品对标国际第七代IGBT，属于国内领先梯队",
+      "rnd_personnel_ratio": "未提供（推测为30%左右，参考科创板半导体企业平均水平）",
+      "rnd_positioning": "研发强度处于行业较高水平，但研发转化效率是核心观察点"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/国企/央企",
+          "proportion_estimate": "70%-80%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "20%-30%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "基于新能源车和光伏逆变器订单的长协性质，在手订单通常可覆盖未来3-6个月，但受下游景气度波动影响较大",
+      "order_acquisition_mode": "战略合作+招投标+框架协议",
+      "repeat_purchase_rate": "较高（一旦通过车规级认证，通常有较长供货周期）",
+      "key_customers": [
+        "新能源车企（推测为比亚迪、蔚来等国内主流车厂Tier1/Tier2）",
+        "光伏逆变器头部企业",
+        "工业变频器厂商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "晶圆代工资源及高端封装设备仍受制于外部，如中芯国际、华虹等国内代工厂产能及先进制程获得性",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "产能扩张速度可能无法匹配下游爆发式需求，尤其在IGBT模块封装产能上存在阶段瓶颈",
+      "outsourcing_ratio": "部分晶圆制造外包，封装测试自建产能为主",
+      "key_talent_dependence": "对功率半导体设计、特别是IGBT芯片设计与模块封装工艺人才依赖度极高，人才争夺战风险",
+      "ecosystem_dependence": "对国内晶圆代工生态、EDA工具及测试设备有一定依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "国家大基金二期投资方向覆盖功率半导体",
+        "享受国家对集成电路设计企业的税收优惠政策",
+        "多项国家及省市级科技攻关项目承担单位（推测）",
+        "国家级专精特新小巨人企业资质（基于科创板功率半导体企业普遍属性推测）"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "目前国内政策全面鼓励国产半导体，监管风险极低，但需关注国际出口管制对部分设备/材料的影响"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "未提供（推测为创始团队或核心管理层持股平台）",
+      "pledge_ratio_estimate": "暂无大比例质押信息",
+      "recent_trading": "近半年王晓宝、刘利峰、李四平、许春凤等人存在集中减持动作，减持总量较大且集中在2026年6月5日前后",
+      "governance_violations": [
+        "暂无公开违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "专注IGBT及模块主业，战略方向清晰，无频繁跨界动作"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "SiC等第三代半导体渗透加速可能对硅基IGBT形成部分替代，需观察公司SiC布局进度"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分高端晶圆代工和先进封装设备仍依赖进口或头部代工厂产能，产能紧张时面临排产风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "下游集中度高，若头部新能源车企或光伏客户切换供应商，短期业绩冲击明显"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "政策面极度友好，短期内无国内监管逆风"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "IGBT设计及模块封装人才稀缺，面临行业高薪挖角风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "暂无重大知识产权诉讼事件"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "2026年6月多名高管集中减持，需关注内部人信号"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡偏多",
+      "price_trend_detail": "近15日从约33元低点反弹至40元上方，呈V型反转走势，5月29日至6月8日快速下探后拉升，近一周在38-41区间强势震荡整理",
+      "volume_ratio_signal": "无最新量比数据",
+      "volume_ratio_detail": "暂无（但近几日成交量维持较高绝对水平，日成交额在8亿元以上，市场交易活跃度显著提升）",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "以约三周前的33-34为基数，现价40.34已显著高于估算的7周均线约35-36位置，中期趋势转强，但需注意均线尚未完全跟上短期急涨节奏",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年6月5日王晓宝、刘利峰等核心人员集中减持，涉及股份比例合计约0.8%，信号偏空，需警惕后续是否有进一步减持计划",
+      "overall_market_sentiment": "中性",
+      "market_sentiment_basis": "短期价格走强、量能放大呈现技术性买入信号，但内部人集中减持形成明显背离，多空信号交织，整体偏中性"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新能源车IGBT模块在头部车企份额进一步扩大",
+        "timeline": "未来6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "SiC混合模块通过车规级认证并开始小批量供货",
+        "timeline": "未来12-18个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国家大基金新一轮投资或产业政策加码功率半导体",
+        "timeline": "不确定",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国产替代核心赛道，政策强力加持，新能源车/光伏双轮驱动需求确定性强",
+        "IGBT模块化产品能力国内领先，已进入头部客户供应链形成较强壁垒"
+      ],
+      "top_risks": [
+        "多名高管集中减持释放内部人对短期估值或后续经营的不确定性信号",
+        "SiC技术迭代风险及高端晶圆供应瓶颈可能限制产能弹性和长期竞争力"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面赛道优质、技术能力较强，但市场行为信号出现内部人减持与价格反弹的背离，且无财务数据交叉验证，当前仅从非财务维度看，建议谨慎乐观，等待更多积极信号确认"
+    }
+  }
+}

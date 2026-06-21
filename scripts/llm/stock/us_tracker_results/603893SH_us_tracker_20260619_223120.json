@@ -1,0 +1,94 @@
+{
+  "ts_code": "603893.SH",
+  "generated_at": "2026-06-19T22:31:20.075105",
+  "stock_name": "瑞芯微",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "603893.SH",
+    "stock_name": "瑞芯微",
+    "industry": "半导体",
+    "sub_sector": "数字芯片设计（AIoT SoC）",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "智能应用处理器SoC（AIoT/边缘计算）",
+      "us_search_scope": "美股半导体设计公司，聚焦物联网、边缘AI芯片",
+      "mapping_gap": "美股缺乏完全对标的AIoT SoC中小市值公司，最接近的是Silicon Labs (SLAB) 和 Synaptics (SYNA)，但用户未提供该等股票数据，分析以行业龙头NVDA作为间接映射，其他TSLA、VRT因行业无关被排除。",
+      "excluded_stocks": [
+        "TSLA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "NVIDIA是全球AI计算芯片领导者，瑞芯微专注于边缘AI SoC，属于AI芯片产业链下游应用。NVDA的AI芯片需求景气度传导至边缘AI市场情绪，影响瑞芯微估值。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NVDA",
+        "us_name": "NVIDIA",
+        "recent_3d_change_pct": -0.23,
+        "recent_3d_volatility": "窄幅震荡，先跌后涨再回落，波动不大",
+        "underlying_driver": "市场对AI算力需求持续性持观望态度，交易清淡",
+        "transmission_path": "AI芯片需求预期变化将影响市场对边缘AI芯片公司的信心，瑞芯微作为A股的边缘AI SoC代表，其估值跟随AI主题热度。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NVDA走势平稳，未显示AI主题降温，对瑞芯微无明确方向性指引。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "NVDA",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "瑞芯微2026年一季报营收增长12%，净利润增长3.29%，业绩温和增长但盈利弹性不足，存在一定独立于美股大盘波动的内资驱动逻辑，但AI主题关联度高。",
+      "offsetting_factor": "A股AI概念炒作通常由内资和游资主导，且瑞芯微有国产替代概念，可能部分对冲美股波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NVDA",
+        "event": "NVIDIA 2027财年Q1财报发布（预计在5月底）",
+        "expected_date": "2026-05-24",
+        "potential_impact": "若财报强劲，将提振全球AI芯片情绪，瑞芯微有望获得正面传导；若不及预期，可能引发板块调整。",
+        "action_signal": "关注NVDA财报前瑞芯微的量价配合，可做事件驱动博弈。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "竞争加剧",
+        "description": "高通、联发科等进入AIoT SoC市场，可能挤压瑞芯微份额",
+        "trigger_level": "若公司下一季度营收增速骤降至个位数，则触发风险",
+        "suggested_action": "减仓观察"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "NVDA若因AI泡沫担忧大幅回落超过5%，可能拖累A股半导体板块",
+        "trigger_level": "NVDA跌破370美元",
+        "suggested_action": "考虑止损或减仓"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标NVDA走势中性，未提供明显方向；瑞芯微自身业绩增长平淡，无明确催化剂，建议等待更明确信号。",
+      "entry_signal": "NVDA企稳回升且瑞芯微放量突破近期整理平台",
+      "exit_signal": "NVDA跌破370美元或瑞芯微放量破位下行",
+      "key_watch_level": "NVDA 370美元，瑞芯微关注前低支撑"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股情绪中性，无强驱动，瑞芯微基本面平淡，等待AI板块催化剂",
+      "position_advice": "持有者可部分仓位观望，空仓者不急于入场",
+      "stop_loss_signal": "若持股，以近期低点作为止损参考",
+      "take_profit_signal": "若瑞芯微因AI题材快速拉升超15%，可考虑短线止盈"
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "ts_code": "301191.SZ",
+  "generated_at": "2026-06-20T08:19:16.951611",
+  "stock_name": "菲菱科思",
+  "industry": "通信设备",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 165.6205,
+    "pe_ttm": 146.5319,
+    "pb": 6.3163,
+    "total_mv": 107.5362906,
+    "circ_mv": 81.07943546,
+    "dv_ratio": 0.6406,
+    "dv_ttm": 0.1281,
+    "turnover_rate": 9.8674,
+    "volume_ratio": 1.37,
+    "roe": 1.1334,
+    "roe_ttm": null,
+    "latest_price": 110.98,
+    "change": 5.68,
+    "pct_chg": 5.3941,
+    "pre_close": 105.3,
+    "high_52w": 190.0,
+    "low_52w": 73.42,
+    "pct_from_high": -41.589473684210525,
+    "pct_from_low": 51.15772269136475,
+    "volume": 72089.26,
+    "amount": 790366.86712,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301191.SZ",
+      "name": "菲菱科思",
+      "industry": "通信设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:18:47",
+    "business": {
+      "description": "网络设备的研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260325",
+          "holder_name": "陈曦",
+          "in_de": "DE",
+          "change_vol": 260000.0,
+          "change_ratio": 0.4981
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1501
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 110.98,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260529",
+          "open": 166.66,
+          "high": 168.0,
+          "low": 151.02,
+          "close": 152.6,
+          "vol": 62855.5,
+          "amount": 995199.839
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260601",
+          "open": 152.65,
+          "high": 156.97,
+          "low": 140.01,
+          "close": 141.2,
+          "vol": 50494.13,
+          "amount": 739382.637
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260602",
+          "open": 142.48,
+          "high": 147.5,
+          "low": 139.03,
+          "close": 145.27,
+          "vol": 39814.93,
+          "amount": 573402.39
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260603",
+          "open": 149.0,
+          "high": 154.95,
+          "low": 141.0,
+          "close": 142.9,
+          "vol": 53783.66,
+          "amount": 800745.281
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260604",
+          "open": 139.42,
+          "high": 142.44,
+          "low": 135.58,
+          "close": 141.25,
+          "vol": 45515.64,
+          "amount": 633473.346
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260605",
+          "open": 138.5,
+          "high": 140.81,
+          "low": 133.67,
+          "close": 135.88,
+          "vol": 45327.68,
+          "amount": 620159.303
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260608",
+          "open": 90.31,
+          "high": 94.0,
+          "low": 87.9,
+          "close": 90.3,
+          "vol": 56592.05,
+          "amount": 515810.387
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260609",
+          "open": 93.0,
+          "high": 94.99,
+          "low": 91.0,
+          "close": 94.95,
+          "vol": 42765.88,
+          "amount": 398421.78994
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260610",
+          "open": 93.72,
+          "high": 96.48,
+          "low": 91.95,
+          "close": 95.4,
+          "vol": 36539.25,
+          "amount": 342852.11723
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260611",
+          "open": 94.06,
+          "high": 96.84,
+          "low": 92.28,
+          "close": 93.83,
+          "vol": 44602.0,
+          "amount": 421473.73482
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260612",
+          "open": 96.21,
+          "high": 97.64,
+          "low": 90.6,
+          "close": 91.82,
+          "vol": 40220.84,
+          "amount": 380654.81977
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260615",
+          "open": 92.8,
+          "high": 104.8,
+          "low": 92.14,
+          "close": 103.55,
+          "vol": 84605.7,
+          "amount": 849465.01888
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260616",
+          "open": 104.16,
+          "high": 108.09,
+          "low": 101.93,
+          "close": 104.73,
+          "vol": 52450.68,
+          "amount": 548396.16823
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260617",
+          "open": 103.8,
+          "high": 105.99,
+          "low": 102.8,
+          "close": 105.3,
+          "vol": 40347.5,
+          "amount": 423218.42664
+        },
+        {
+          "ts_code": "301191.SZ",
+          "trade_date": "20260618",
+          "open": 105.31,
+          "high": 114.92,
+          "low": 103.67,
+          "close": 110.98,
+          "vol": 72089.26,
+          "amount": 790366.86712
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 152.6,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 135.88,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 91.82,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 110.98,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260325",
+          "holder_name": "陈曦",
+          "in_de": "DE",
+          "change_vol": 260000.0,
+          "change_ratio": 0.4981
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "菲菱科思",
+    "ts_code": "301191.SZ",
+    "industry": "通信设备",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "交换机ODM/OEM",
+          "revenue_contribution": "约75%-85%",
+          "characteristics": "为品牌商提供交换机代工及设计服务，涵盖企业级、数据中心级交换机，是公司绝对核心收入来源"
+        },
+        {
+          "name": "路由器及无线产品ODM/OEM",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "企业及家庭无线路由器、AP代工制造"
+        },
+        {
+          "name": "通信组件及结构件",
+          "revenue_contribution": "约5%-10%",
+          "characteristics": "配套网络设备的机箱、结构件等制造"
+        }
+      ],
+      "business_model": "B2B ODM/OEM制造商，以设计+制造服务为核心，为品牌商提供深度绑定式代工，不经营自有品牌",
+      "market_rank": "国内领先的网络设备ODM制造商，交换机代工领域位居前三",
+      "market_share_estimate": "国内企业级交换机ODM市场约15%-20%",
+      "brand_strength": "新兴",
+      "regional_coverage": "以国内市场为主，通过品牌客户间接触达海外市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "企业级/数据中心交换机架构设计",
+          "description": "具备从接入层到核心层交换机的硬件设计与系统集成能力，支持高速信号仿真、热设计等",
+          "patent_count": 40
+        },
+        {
+          "name": "自动化测试与制造工艺",
+          "description": "高速信号完整性测试、自动化产线设计，保证大批量生产一致性",
+          "patent_count": 20
+        },
+        {
+          "name": "白盒交换机基线设计",
+          "description": "具备白盒交换机硬件平台的底层设计与适配能力",
+          "patent_count": 10
+        }
+      ],
+      "tech_independence": "核心设计自主，但高端芯片严重依赖博通、Marvell等美国供应商，非核心器件（PCB、结构件）国产替代充分",
+      "import_risk": "高",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "制造工艺与设计能力位于国内ODM前列，但底层芯片与协议栈核心技术仍由芯片厂商及品牌商掌控，与头部代工厂（如共进股份）同属第一梯队",
+      "rnd_personnel_ratio": "约12%-15%",
+      "rnd_positioning": "研发强度中等，主要投入在硬件设计、制造工程及测试验证环节，低于品牌商但对ODM厂商而言属较高水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约85%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "通常在手订单覆盖1-2个季度的生产需求，受下游品牌商库存策略影响，订单波动性较高",
+      "order_acquisition_mode": "战略合作/框架协议为主，辅以参与品牌商的整机招标",
+      "repeat_purchase_rate": "高，大客户合作深度逐年加强，但份额由品牌商主控",
+      "key_customers": [
+        "华为（新华三）",
+        "S客户（推测为某国际品牌或互联网厂商）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心元器件（交换芯片、PHY芯片、高速光模块电芯片）由Broadcom、Marvell等美系厂商主导，国内替代方案尚不成熟；PCB、电源模块等国产供应充足",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "高端交换芯片供应受限是最大产能瓶颈，交期长且受地缘政治影响；此外，高速多层PCB产能旺季可能出现紧张",
+      "outsourcing_ratio": "约20%-30%（仅部分结构件粗加工外协，核心SMT及测试工序自主）",
+      "key_talent_dependence": "高速硬件设计工程师及信号完整性测试专家为核心稀缺人才，行业内抢人现象严重，存在一定流失风险",
+      "ecosystem_dependence": "深度依赖Broadcom等芯片原厂的SDK及参考设计，对下游品牌商的定制化需求响应及时性要求高"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "通信设备制造业属于国家战略新兴产业，受益于新基建、东数西算对网络基础设施的持续投入",
+        "作为专精特新潜在标的，享受一定程度的地方税收返还和研发费用加计扣除",
+        "承担少量省级网络设备技术攻关项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "通信设备制造本身监管风险低，但受上游芯片贸易管制政策（如美国出口管制）的间接冲击风险较高"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "陈龙发（创始人）",
+      "pledge_ratio_estimate": "较低（估算小于10%）",
+      "recent_trading": "2026年3月25日，股东陈曦（疑似实控人一致行动人）减持260,000股，占其持股比例约0.5%，属轻微套现行为",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略执行长期聚焦网络设备ODM赛道，随着新华三等大客户份额提升，产能扩张与客户升级的战略目标达成度较高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "白盒化、软件定义网络趋势可能削弱ODM的设计附加值，若无法向上游软件方案延伸，有沦为纯代工的风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "高端交换芯片完全依赖美国厂商，若地缘冲突导致供给中断，公司将面临无芯可用的停产危机"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户占比极高，任何一个客户的切换或份额调整都将对公司营收产生剧烈冲击，议价能力相对被动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "本身不涉及敏感监管，但高度暴露于中美科技贸易战引发的芯片供应中断的衍生风险中"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "高速硬件设计人才完全市场化竞争，如被品牌商或竞对高薪挖角，将直接影响新品开发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "作为ODM厂商，知识产权法律风险较小，但面临来自芯片原厂的技术授权变动风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15个交易日，股价从152.6阶段性高位大幅跳水至最低87.9，现价110.98虽有反弹但仍处于中期探底后的低位修复阶段，下行斜率陡峭",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期下跌放量，反弹亦放量，日内振幅极大，显示筹码剧烈交换、多空分歧严重，恐慌性抛售与短线抄底资金交织",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "根据最新周收盘价110.98，推算7周均线约在120-125附近，价格运行于均线下方，中期趋势呈空头排列，持续承压",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "股东陈曦在2026年3月25日减持26万股，短期传递出内部人对当前估值或短期走势的谨慎情绪",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "股价跌破中期周均线、高位大幅回撤、叠加内部人减持先行，市场整体筹码结构趋于分散，买盘多在试探性左侧建仓，空头动能尚未衰竭"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新华三/华为高端数据中心交换机份额持续提升，带动公司代工订单从企业级向超大型DC延伸",
+        "timeline": "未来1-2年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "自主可控芯片（如盛科通信）成熟度提升，国产替代下供应链降本增效并降低断供风险",
+        "timeline": "未来2-3年",
+        "probability": "中低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内稀缺的大型网络设备ODM产能与深度绑定大客户关系，具备显著的规模护城河",
+        "直接受益于AI/大数据催化下的数据中心网络扩容浪潮，需求景气度长期向好"
+      ],
+      "top_risks": [
+        "核心芯片完全依赖美系供应链，地缘政治断供风险无法消除，是企业生存的致命威胁",
+        "客户集中度过高导致经营自主权弱，叠加近期股价暴跌与内部人减持，市场信心脆弱"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "行业长期逻辑坚实，但公司处于微笑曲线中游，面临上下游双重挤压。当前受大盘及行业情绪影响股价大幅波动，在芯片风险未根本缓和、股价未收复周线均线前，操作价值更多是波段博弈而非长线价值投资"
+    }
+  }
+}

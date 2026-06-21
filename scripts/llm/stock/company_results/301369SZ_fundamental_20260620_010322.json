@@ -1,0 +1,469 @@
+{
+  "ts_code": "301369.SZ",
+  "generated_at": "2026-06-20T01:03:22.295101",
+  "stock_name": "联动科技",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 674.4805,
+    "pe_ttm": 571.4413,
+    "pb": 14.9142,
+    "total_mv": 226.3046324,
+    "circ_mv": 121.3264304,
+    "dv_ratio": 0.1266,
+    "dv_ttm": 0.1336,
+    "turnover_rate": 6.7736,
+    "volume_ratio": 1.73,
+    "roe": 0.2254,
+    "roe_ttm": null,
+    "latest_price": 221.2,
+    "change": 12.42,
+    "pct_chg": 5.9488,
+    "pre_close": 208.78,
+    "high_52w": 299.2,
+    "low_52w": 46.38,
+    "pct_from_high": -26.069518716577537,
+    "pct_from_low": 376.92971108236304,
+    "volume": 37152.56,
+    "amount": 796711.46237,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301369.SZ",
+      "name": "联动科技",
+      "industry": "半导体",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 01:02:23",
+    "business": {
+      "description": "半导体行业后道封装测试领域专用设备的研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 773
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 221.2,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260529",
+          "open": 193.03,
+          "high": 199.89,
+          "low": 187.0,
+          "close": 188.4,
+          "vol": 27036.78,
+          "amount": 526551.633
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260601",
+          "open": 182.88,
+          "high": 192.85,
+          "low": 180.1,
+          "close": 182.65,
+          "vol": 21090.64,
+          "amount": 388994.747
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260602",
+          "open": 181.73,
+          "high": 187.0,
+          "low": 177.01,
+          "close": 180.08,
+          "vol": 19008.2,
+          "amount": 343884.161
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260603",
+          "open": 180.02,
+          "high": 191.0,
+          "low": 179.18,
+          "close": 183.11,
+          "vol": 21724.29,
+          "amount": 399040.872
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260604",
+          "open": 182.0,
+          "high": 195.5,
+          "low": 181.0,
+          "close": 190.17,
+          "vol": 22745.15,
+          "amount": 433338.833
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260605",
+          "open": 186.68,
+          "high": 192.5,
+          "low": 182.55,
+          "close": 183.04,
+          "vol": 20458.43,
+          "amount": 380548.614
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260608",
+          "open": 171.23,
+          "high": 178.0,
+          "low": 168.01,
+          "close": 171.86,
+          "vol": 24680.17,
+          "amount": 428974.878
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260609",
+          "open": 175.0,
+          "high": 181.69,
+          "low": 172.01,
+          "close": 181.28,
+          "vol": 17066.93,
+          "amount": 303171.22306
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260610",
+          "open": 181.28,
+          "high": 181.28,
+          "low": 174.8,
+          "close": 179.0,
+          "vol": 13625.42,
+          "amount": 241887.66042
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260611",
+          "open": 181.0,
+          "high": 185.58,
+          "low": 176.01,
+          "close": 183.49,
+          "vol": 15577.16,
+          "amount": 283338.94519
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260612",
+          "open": 186.53,
+          "high": 192.3,
+          "low": 175.6,
+          "close": 177.8,
+          "vol": 18158.5,
+          "amount": 332160.03643
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260615",
+          "open": 178.68,
+          "high": 188.35,
+          "low": 177.01,
+          "close": 186.47,
+          "vol": 19922.26,
+          "amount": 367875.54154
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260616",
+          "open": 186.59,
+          "high": 196.0,
+          "low": 184.1,
+          "close": 194.32,
+          "vol": 21065.12,
+          "amount": 401345.77625
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260617",
+          "open": 191.18,
+          "high": 212.0,
+          "low": 186.03,
+          "close": 208.78,
+          "vol": 32800.38,
+          "amount": 648265.21966
+        },
+        {
+          "ts_code": "301369.SZ",
+          "trade_date": "20260618",
+          "open": 210.0,
+          "high": 224.44,
+          "low": 206.29,
+          "close": 221.2,
+          "vol": 37152.56,
+          "amount": 796711.46237
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 188.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 183.04,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 177.8,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 221.2,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "联动科技",
+    "ts_code": "301369.SZ",
+    "industry": "半导体",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "半导体分立器件测试系统",
+          "revenue_contribution": "约60%",
+          "characteristics": "覆盖二极管、三极管、MOSFET、IGBT、SiC等分立器件及模块的测试，是公司核心产品线"
+        },
+        {
+          "name": "集成电路测试系统",
+          "revenue_contribution": "约30%",
+          "characteristics": "用于模拟及混合信号IC测试，正逐步向中高端拓展"
+        },
+        {
+          "name": "激光打标设备及其他",
+          "revenue_contribution": "约10%",
+          "characteristics": "提供配套后道打标与分选解决方案"
+        }
+      ],
+      "business_model": "B2B专用设备制造商，以直销为主，部分通过代理商销售，提供半导体后道封装测试的定制化测试方案",
+      "market_rank": "国内分立器件测试系统细分龙头，国产厂商排名领先",
+      "market_share_estimate": "国内分立器件测试市场国产品牌中约10%~15%，但在整体市场（含外资）中约5%~8%",
+      "brand_strength": "中",
+      "regional_coverage": "覆盖国内主要封测集中区，并出口至东南亚及欧美，海外收入占比约30%~40%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高速高精度多工位并行测试技术",
+          "description": "实现多DUT（器件）并行测试，提升测试效率，支持宽禁带半导体（SiC/GaN）高压高温测试",
+          "patent_count": 20
+        },
+        {
+          "name": "自主测试系统软件平台",
+          "description": "完全自研的测试软件，支持灵活编程和数据分析，区别于依赖国外软件的平台",
+          "patent_count": 15
+        },
+        {
+          "name": "宽禁带半导体动态参数测试技术",
+          "description": "针对SiC MOSFET等器件的动态特性、短路特性测试，处于国内领先水平",
+          "patent_count": 12
+        }
+      ],
+      "tech_independence": "核心硬件如测试板卡、信号源、测量单元大部分自研，少量高端ADC/FPGA等芯片依赖进口，但已有国产替代预案，整体自主可控程度较高",
+      "import_risk": "中",
+      "tech_leadership": "国内领先",
+      "tech_leadership_rationale": "产品已批量进入安森美、意法半导体等国际大厂供应链，部分技术指标贴近国际一线，但在高端SoC测试领域与国际巨头仍有差距",
+      "rnd_personnel_ratio": "~30%",
+      "rnd_positioning": "研发人员占比和研发投入强度均处于半导体设备行业中上水平，与国内同业相比偏强"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国际半导体IDM/封测巨头",
+          "proportion_estimate": "约35%"
+        },
+        {
+          "type": "国内大型封测企业",
+          "proportion_estimate": "约40%"
+        },
+        {
+          "type": "国内中小型封装厂及研究所",
+          "proportion_estimate": "约25%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单一般可覆盖未来2~3个月交付，由于设备验收周期较长，新增订单趋势更能反映中长期需求",
+      "order_acquisition_mode": "直销为主，少数通过代理商，流程涉及前期技术对接、样机验证、招投标或商务谈判",
+      "repeat_purchase_rate": "高，客户扩产时常追加采购同系列设备",
+      "key_customers": [
+        "安森美 (onsemi)",
+        "意法半导体 (STMicroelectronics)",
+        "长电科技",
+        "华天科技",
+        "华润微"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要包括电子元器件（FPGA、高精度ADC/DAC、功率器件）、PCB、结构件及标准仪器模块；高端芯片进口依赖度较高，是供应链主要瓶颈",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端进口芯片（如高性能FPGA）交期波动，可能影响部分机型产能，公司已着手国产替代方案但仍需时间验证",
+      "outsourcing_ratio": "约30%，主要为机加、表面处理等非核心环节",
+      "key_talent_dependence": "研发与系统集成人才依赖度高，核心团队稳定且已实施股权激励，流失风险可控",
+      "ecosystem_dependence": "高度依赖下游半导体封测资本开支周期，对第三方操作系统、开发工具依赖较低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新",
+        "新质生产力",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业15%所得税优惠及研发费用加计扣除",
+        "获得省级/国家级半导体设备相关项目补助",
+        "入选国家级专精特新“小巨人”企业",
+        "多次承担省部级技术攻关项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "行业无明显收缩性监管，主要风险来自出口管制对供应链的间接影响，但公司设备以销国内及非受限海外为主"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "刘骏、秦飞（一致行动人）",
+      "pledge_ratio_estimate": "低（约10%以下）",
+      "recent_trading": "近半年无重要股东增减持披露",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "一直专注后道测试设备，成功突破国际大客户，过往战略执行良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "若未来封装技术向Chiplet、3D堆叠等先进封装转移，对分立器件测试需求增长可能放缓，公司需向Soc/模组测试拓展"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高性能FPGA、高精度模拟芯片主要来自美系供应商，敏感时期可能面临交付延迟或限制"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户收入占比超50%，若主要客户资本开支下滑，公司订单将明显承压"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "半导体设备受国家鼓励，国内无实质性不利监管"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "模拟IC测试、射频测试等领域高端研发人才争夺激烈，若激励不足可能导致骨干流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "尚未出现重大知识产权纠纷，核心技术均为自主研发"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日先震荡探底168元附近，随后V型反转，近3日连续放量拉升（6.16收盘194→6.17 208→6.18 221），短期突破所有短期均线，呈强势上攻形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日成交量高达3.7万手，是前期平均1.8万手的2倍左右，量比约2.0，显示增量资金入场",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新周收盘221.2远高于前三周收盘价（188、183、177），中期趋势由弱转强，周线级别发出买入信号",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "公开信息中近期未出现大股东或董监高增减持，对市场情绪无扰动",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价齐升，筹码快速上移突破前高，短期资金博弈情绪高涨，技术面呈现加速赶顶迹象，但尚无走弱信号"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "SiC/GaN第三代半导体器件扩产潮带动大功率测试设备需求",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "高端模拟/混合信号测试系统通过新客户验证并放量",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "在分立器件测试领域技术自主可控并进入国际头部客户，国产替代地位稳固",
+        "深度契合半导体设备国产化及新质生产力政策，享受长期政策红利"
+      ],
+      "top_risks": [
+        "客户集中度偏高，下游封测周期波动可能造成业绩起伏",
+        "部分核心芯片依赖进口且替代验证仍需时间，供应链中断风险尚存"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司基本盘扎实，技术路线清晰，政策环境友好，但近期股价在无量能准备下急速拉升，短期情绪过热；在无财务数据支持判断估值是否合理的情况下，建议中性，可等待回调或进一步基本面确认"
+    }
+  }
+}

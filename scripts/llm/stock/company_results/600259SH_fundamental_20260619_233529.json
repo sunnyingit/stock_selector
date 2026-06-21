@@ -1,0 +1,473 @@
+{
+  "ts_code": "600259.SH",
+  "generated_at": "2026-06-19T23:35:29.243013",
+  "stock_name": "中稀有色",
+  "industry": "小金属",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 306.695,
+    "pe_ttm": 155.7399,
+    "pb": 10.6822,
+    "total_mv": 391.20766452000004,
+    "circ_mv": 391.20766452000004,
+    "dv_ratio": null,
+    "dv_ttm": 0.129,
+    "turnover_rate": 9.9363,
+    "volume_ratio": 1.36,
+    "roe": 4.7787,
+    "roe_ttm": null,
+    "latest_price": 116.28,
+    "change": 10.57,
+    "pct_chg": 9.9991,
+    "pre_close": 105.71,
+    "high_52w": 116.28,
+    "low_52w": 40.66,
+    "pct_from_high": 0.0,
+    "pct_from_low": 185.981308411215,
+    "volume": 334292.72,
+    "amount": 3815954.808,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600259.SH",
+      "name": "中稀有色",
+      "industry": "小金属",
+      "market": "主板"
+    },
+    "data_time": "2026-06-19 23:34:52",
+    "business": {
+      "description": "钨矿采选和稀土矿开采,冶炼分离、深加工以及有色金属贸易业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 938
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 116.28,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260528",
+          "open": 83.0,
+          "high": 90.41,
+          "low": 82.37,
+          "close": 89.7,
+          "vol": 163488.97,
+          "amount": 1420246.883
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260529",
+          "open": 88.9,
+          "high": 89.0,
+          "low": 83.05,
+          "close": 83.39,
+          "vol": 123414.27,
+          "amount": 1052233.173
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260601",
+          "open": 82.05,
+          "high": 84.64,
+          "low": 81.16,
+          "close": 81.62,
+          "vol": 83982.14,
+          "amount": 693504.766
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260602",
+          "open": 82.3,
+          "high": 84.49,
+          "low": 79.56,
+          "close": 83.86,
+          "vol": 102514.46,
+          "amount": 842502.09
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260603",
+          "open": 83.05,
+          "high": 89.76,
+          "low": 81.74,
+          "close": 88.22,
+          "vol": 180884.97,
+          "amount": 1579200.653
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260604",
+          "open": 87.0,
+          "high": 96.44,
+          "low": 85.1,
+          "close": 93.78,
+          "vol": 192573.28,
+          "amount": 1766265.405
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260605",
+          "open": 92.49,
+          "high": 97.9,
+          "low": 92.4,
+          "close": 93.92,
+          "vol": 166142.03,
+          "amount": 1590189.367
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260608",
+          "open": 90.0,
+          "high": 93.92,
+          "low": 86.77,
+          "close": 87.75,
+          "vol": 144916.25,
+          "amount": 1303615.32
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260609",
+          "open": 89.5,
+          "high": 92.28,
+          "low": 87.02,
+          "close": 89.97,
+          "vol": 141211.98,
+          "amount": 1266406.257
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260610",
+          "open": 88.83,
+          "high": 95.4,
+          "low": 88.28,
+          "close": 89.95,
+          "vol": 156474.23,
+          "amount": 1435458.428
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260611",
+          "open": 89.0,
+          "high": 93.8,
+          "low": 88.88,
+          "close": 92.09,
+          "vol": 152446.01,
+          "amount": 1400390.391
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260612",
+          "open": 93.99,
+          "high": 98.3,
+          "low": 91.2,
+          "close": 93.94,
+          "vol": 236262.78,
+          "amount": 2255207.699
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260615",
+          "open": 95.5,
+          "high": 99.99,
+          "low": 93.0,
+          "close": 99.9,
+          "vol": 259549.82,
+          "amount": 2503172.154
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260616",
+          "open": 99.68,
+          "high": 109.2,
+          "low": 98.5,
+          "close": 106.14,
+          "vol": 293088.28,
+          "amount": 3088979.763
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260617",
+          "open": 106.0,
+          "high": 111.11,
+          "low": 104.3,
+          "close": 105.71,
+          "vol": 285403.38,
+          "amount": 3063675.699
+        },
+        {
+          "ts_code": "600259.SH",
+          "trade_date": "20260618",
+          "open": 105.71,
+          "high": 116.28,
+          "low": 105.39,
+          "close": 116.28,
+          "vol": 334292.72,
+          "amount": 3815954.808
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 83.39,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 93.92,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 93.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 116.28,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中稀有色",
+    "ts_code": "600259.SH",
+    "industry": "小金属",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "稀土矿开采与冶炼分离",
+          "revenue_contribution": "预计占主营收入50%以上",
+          "characteristics": "拥有南方稀土矿权，具备从矿山开采到冶炼分离的一体化能力，为国家稀土开采总量控制计划内企业"
+        },
+        {
+          "name": "钨矿采选",
+          "revenue_contribution": "预计占主营收入20%-30%",
+          "characteristics": "拥有江西省内优质黑钨矿资源，产品以钨精矿为主，下游面向硬质合金及特钢企业"
+        },
+        {
+          "name": "有色金属贸易",
+          "revenue_contribution": "预计占主营收入10%-20%",
+          "characteristics": "利用渠道与配额优势进行稀土、钨等金属产品贸易，收入体量大但利润较薄"
+        }
+      ],
+      "business_model": "B2B资源型及冶炼加工企业，以获取上游稀缺矿产开采权为核心，向下游延伸至冶炼分离环节，面向工业客户销售标准矿产品及冶炼产品",
+      "market_rank": "国内中重稀土开采前五，省内重要钨企",
+      "market_share_estimate": "在中重稀土开采指标中占比约5%-8%",
+      "brand_strength": "中",
+      "regional_coverage": "矿产资源主要集中在江西省，客户覆盖全国硬质合金、磁性材料及特钢产业聚集区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "离子型稀土原地浸矿工艺",
+          "description": "针对南方离子型稀土矿的绿色环保开采技术，减少植被破坏和水土流失",
+          "patent_count": 0
+        },
+        {
+          "name": "稀土串级萃取分离技术",
+          "description": "用于高纯度单一稀土元素的冶炼分离，提高产品附加值",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "开采与分离技术以国内自主研发为主，核心分离设备国产化率高，但高端稀土功能材料制备技术仍与日美存在差距",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在国内稀土开采及冶炼分离领域工艺成熟，处于行业平均水平，无显著颠覆性技术壁垒",
+      "rnd_personnel_ratio": "未披露，预计低于行业平均",
+      "rnd_positioning": "作为资源型国企，研发强度低于下游深加工企业，重点在于合规开采与稳定生产"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "稀土开采受国家总量指标控制，年度生产计划明确，订单可见度约覆盖一个季度",
+      "order_acquisition_mode": "战略合作与直销为主，稀土产品多与下游磁材、合金企业签订长协框架",
+      "repeat_purchase_rate": "高，稀土和钨作为关键工业原料，下游客户粘性较强",
+      "key_customers": [
+        "国内主要钕铁硼磁材生产商",
+        "大型硬质合金企业"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心资源为自有矿山，对原材料外部采购依赖低，但选矿药剂及分离用化工辅料依赖外部采购",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "稀土开采受工信部及自然资源部总量指标约束，存在政策性产能限制瓶颈，而非物理产能瓶颈",
+      "outsourcing_ratio": "低，采矿与分离核心环节自营，仅部分工程服务外包",
+      "key_talent_dependence": "对地质勘探及分离技术工程师存在一定依赖，但整体可替代性较强",
+      "ecosystem_dependence": "高度依赖国家稀土产业政策生态，包括开采指标、出口配额及国家收储计划"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "享受稀土开采总量控制计划内指标分配，具备合法合规开采的唯一性优势",
+        "历史上曾获得资源枯竭型矿山改造补贴及环保专项补贴",
+        "可能被列入地方重点稀土企业整合名单",
+        "稀土产品属于战略性关键原材料，受益于国家储备及出口管制政策"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "稀土及钨开采面临日趋严格的环保监管与安全生产检查；出口管制政策调整可能影响贸易业务；国家稀土集团整合可能导致控股权变更"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "某稀土集团或地方国资委",
+      "pledge_ratio_estimate": "低，国资主体通常无高比例质押",
+      "recent_trading": "近半年无公开披露增减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定，长期聚焦于上游采矿及冶炼分离，未发生主业大幅变更",
+      "strategic_execution": "作为资源型企业，战略执行较为稳健，主要依赖资源禀赋与政策指标，扩张受限于资源储备"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "稀土及钨采选冶炼技术成熟稳定，短期内无革命性技术替代风险"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心原料为自有矿山，辅料供应来源广泛，不存在被境外卡脖子风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "客户集中于磁材与硬质合金行业头部厂商，若行业景气度下行或客户自建上游产能，订单或受影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "高度受制于国家开采总量指标及环保政策，政策收紧直接限产；稀土行业整合可能影响公司独立性"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "传统矿冶领域人才流动性较低，国企背景提供稳定性"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大知识产权纠纷或未决诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "历史上可能因矿山环保问题被地方环保部门通报，但无重大环境事故"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日价格从83元区间急速拉升至116元，连续长阳突破后在高位强势震荡上行，近期创新高116.28元",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近5日成交量持续放大，最新交易日成交量超33万手，为前期低迷期的2-3倍，表明市场关注度急剧提升，资金大举介入",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "价格已大幅高于估算的7周均线，中期趋势明确转强，股价正加速偏离周线成本区，需注意短线超买后的震荡",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "暂无近期内部人增减持数据，未观察到强烈看多或看空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格呈现突破性上涨，成交量配合放大形成量价齐升态势，价格站稳于7周均线上方，显示中期空翻多格局确立，市场情绪转向积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "稀土行业整合预期升温，公司有望成为被整合或重点支持对象",
+        "timeline": "6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "稀土价格上涨周期启动，驱动矿企价值重估",
+        "timeline": "3-6个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "拥有南方中重稀土及江西钨矿的稀缺上游矿产资源，具备资源护城河",
+        "深度契合国家稀土战略管控与资源安全保障政策，政策护身符效应显著"
+      ],
+      "top_risks": [
+        "业务高度受限于国家开采总量指标，自主增长弹性不足，存在政策性天花板",
+        "稀土行业整合可能改变现有股东结构或公司独立性，战略不确定性较高"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司拥有稀缺资源与战略地位，近期价格受板块情绪催化快速拉升，市场行为短期偏强；但中长期自主成长能力受限，估值受政策与整合预期扰动较大，应等待整合方向明朗化与价格催化事件落地再行决策"
+    }
+  }
+}

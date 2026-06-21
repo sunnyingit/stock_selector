@@ -1,0 +1,280 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "688010.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260528",
+        "open": 44.5,
+        "high": 47.0,
+        "low": 43.85,
+        "close": 43.95,
+        "vol": 64324.82,
+        "amount": 287705.643
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260529",
+        "open": 43.7,
+        "high": 43.75,
+        "low": 36.79,
+        "close": 37.15,
+        "vol": 142045.78,
+        "amount": 559609.442
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260601",
+        "open": 37.61,
+        "high": 38.11,
+        "low": 35.85,
+        "close": 35.94,
+        "vol": 75318.85,
+        "amount": 277910.715
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260602",
+        "open": 36.09,
+        "high": 37.33,
+        "low": 34.51,
+        "close": 36.23,
+        "vol": 72220.35,
+        "amount": 259783.415
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260603",
+        "open": 36.38,
+        "high": 38.4,
+        "low": 35.71,
+        "close": 36.51,
+        "vol": 77979.96,
+        "amount": 288976.764
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260604",
+        "open": 36.2,
+        "high": 37.17,
+        "low": 35.63,
+        "close": 36.38,
+        "vol": 51230.33,
+        "amount": 185913.067
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260605",
+        "open": 35.33,
+        "high": 38.2,
+        "low": 34.73,
+        "close": 36.65,
+        "vol": 60921.7,
+        "amount": 222340.11
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260608",
+        "open": 35.0,
+        "high": 35.78,
+        "low": 33.44,
+        "close": 34.05,
+        "vol": 57251.88,
+        "amount": 198221.822
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260609",
+        "open": 34.39,
+        "high": 34.8,
+        "low": 33.72,
+        "close": 34.43,
+        "vol": 38985.05,
+        "amount": 133688.157
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260610",
+        "open": 34.03,
+        "high": 34.83,
+        "low": 32.78,
+        "close": 33.23,
+        "vol": 47947.46,
+        "amount": 161007.8
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260611",
+        "open": 33.0,
+        "high": 39.88,
+        "low": 32.93,
+        "close": 39.87,
+        "vol": 160324.38,
+        "amount": 609216.837
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260612",
+        "open": 41.0,
+        "high": 47.84,
+        "low": 41.0,
+        "close": 47.84,
+        "vol": 237433.01,
+        "amount": 1078052.94
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260615",
+        "open": 45.6,
+        "high": 45.6,
+        "low": 41.3,
+        "close": 43.5,
+        "vol": 238256.34,
+        "amount": 1033225.321
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260616",
+        "open": 43.12,
+        "high": 45.74,
+        "low": 42.6,
+        "close": 44.41,
+        "vol": 178155.71,
+        "amount": 790723.886
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260617",
+        "open": 44.34,
+        "high": 49.66,
+        "low": 43.5,
+        "close": 47.88,
+        "vol": 191256.82,
+        "amount": 905335.114
+      },
+      {
+        "ts_code": "688010.SH",
+        "trade_date": "20260618",
+        "open": 47.62,
+        "high": 52.5,
+        "low": 46.99,
+        "close": 50.47,
+        "vol": 164985.65,
+        "amount": 818308.942
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 50.47
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260529",
+        "close": 37.15,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260605",
+        "close": 36.65,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 47.84,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 50.47,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260520",
+        "holder_name": "中融(福建)投资有限公司",
+        "in_de": "IN",
+        "change_vol": 841502.0,
+        "change_ratio": 0.5241
+      },
+      {
+        "ann_date": "20260513",
+        "holder_name": "福建省国有资产管理有限公司",
+        "in_de": "DE",
+        "change_vol": 2646082.0,
+        "change_ratio": 1.648
+      },
+      {
+        "ann_date": "20260417",
+        "holder_name": "福建省国有资产管理有限公司",
+        "in_de": "DE",
+        "change_vol": 590926.0,
+        "change_ratio": 0.368
+      },
+      {
+        "ann_date": "20260414",
+        "holder_name": "福建省国有资产管理有限公司",
+        "in_de": "DE",
+        "change_vol": 1579838.0,
+        "change_ratio": 0.9839
+      },
+      {
+        "ann_date": "20260324",
+        "holder_name": "中融(福建)投资有限公司",
+        "in_de": "IN",
+        "change_vol": 1542211.0,
+        "change_ratio": 0.9605
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "福建福光股份有限公司",
+      "main_business": "军用特种光学镜头及光电系统、民用光学镜头、光学元组件等产品的科研生产。",
+      "business_scope": "光学镜头、光学元器件、光电仪器、光学电子产品、通信设备、计算机及其他电子设备、环保设备的研究开发、生产、加工、销售；自营和代理各类商品和技术的进出口，但国家限定公司经营或禁止进出口的商品和技术除外；不从事任何法律、法规规定禁止或需经审批的项目，自主选择经营项目，开展经营活动。（依法须经批准的项目，经相关部门批准后方可开展经营活动）。",
+      "introduction": "公司集研发、生产、销售及服务于一体，专业从事光学镜头生产和销售的高新技术企业，国家“神舟”系列航天飞船配套产品指定制造商，中国安防百强企业。十分注重技术的传承和创新，经过多年的技术积蓄，掌握了可见光、中波红外、长波红外、紫外光等全波段光学产品，以及多光路集成光学系统的自主核心技术，研发生产出国内领先的大口径投射式空间观测镜头、变焦镜头、多光路集成镜头，申请了300多项发明专利和实用新型专利，引领光学行业的技术发展。公司建立了院士专家工作站，省级企业技术中心，获得了多项国家及省部级奖。福光股份十分重视技术革新和技术改造，投入大量资金，引进德、美、日等国先进的光学球面、非球面加工和检测设备及精密机械加工设备，配备国际领先的光学递函数测试仪等精密仪器，具备精湛的光学设计和光学加工能力。",
+      "employees": 1855
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-19 22:12:45"
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "ts_code": "300537.SZ",
+  "generated_at": "2026-06-20T17:13:55.762134",
+  "stock_name": "广信材料",
+  "industry": "染料涂料",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 439.2826,
+    "pe_ttm": 526.4836,
+    "pb": 6.6269,
+    "total_mv": 60.097645869999994,
+    "circ_mv": 43.89028125,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 15.958,
+    "volume_ratio": 0.76,
+    "roe": 0.8301,
+    "roe_ttm": null,
+    "latest_price": 28.92,
+    "change": -0.65,
+    "pct_chg": -2.1982,
+    "pre_close": 29.57,
+    "high_52w": 33.33,
+    "low_52w": 17.06,
+    "pct_from_high": -13.231323132313221,
+    "pct_from_low": 69.51934349355219,
+    "volume": 242185.0,
+    "amount": 697527.071,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300537.SZ",
+      "name": "广信材料",
+      "industry": "染料涂料",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 17:13:07",
+    "business": {
+      "description": "专用油墨的研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 507
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 28.92,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260529",
+          "open": 29.29,
+          "high": 29.3,
+          "low": 26.84,
+          "close": 27.19,
+          "vol": 167551.0,
+          "amount": 465119.375
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260601",
+          "open": 26.92,
+          "high": 27.72,
+          "low": 26.27,
+          "close": 26.33,
+          "vol": 122887.6,
+          "amount": 330114.323
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260602",
+          "open": 26.33,
+          "high": 26.76,
+          "low": 25.55,
+          "close": 25.78,
+          "vol": 121716.6,
+          "amount": 315675.523
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260603",
+          "open": 25.56,
+          "high": 26.46,
+          "low": 24.85,
+          "close": 25.28,
+          "vol": 142941.2,
+          "amount": 366056.166
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260604",
+          "open": 24.81,
+          "high": 26.15,
+          "low": 24.58,
+          "close": 25.34,
+          "vol": 134455.0,
+          "amount": 342089.956
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260605",
+          "open": 25.01,
+          "high": 29.0,
+          "low": 23.98,
+          "close": 26.94,
+          "vol": 292117.26,
+          "amount": 784635.321
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260608",
+          "open": 26.47,
+          "high": 27.4,
+          "low": 25.8,
+          "close": 26.09,
+          "vol": 200577.0,
+          "amount": 532669.471
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260609",
+          "open": 26.74,
+          "high": 27.29,
+          "low": 25.38,
+          "close": 27.03,
+          "vol": 208896.16,
+          "amount": 557888.204
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260610",
+          "open": 26.72,
+          "high": 27.52,
+          "low": 26.59,
+          "close": 27.0,
+          "vol": 209855.6,
+          "amount": 568326.8756
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260611",
+          "open": 26.74,
+          "high": 27.96,
+          "low": 26.5,
+          "close": 27.89,
+          "vol": 338216.86,
+          "amount": 931287.31697
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260612",
+          "open": 27.9,
+          "high": 28.38,
+          "low": 25.9,
+          "close": 26.04,
+          "vol": 351456.0,
+          "amount": 947388.379
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260615",
+          "open": 26.06,
+          "high": 28.99,
+          "low": 26.06,
+          "close": 28.3,
+          "vol": 341001.01,
+          "amount": 947274.85477
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260616",
+          "open": 28.4,
+          "high": 29.16,
+          "low": 27.99,
+          "close": 28.9,
+          "vol": 286244.0,
+          "amount": 822926.4778
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260617",
+          "open": 28.5,
+          "high": 30.25,
+          "low": 28.4,
+          "close": 29.57,
+          "vol": 286669.41,
+          "amount": 846409.24791
+        },
+        {
+          "ts_code": "300537.SZ",
+          "trade_date": "20260618",
+          "open": 29.05,
+          "high": 29.45,
+          "low": 28.42,
+          "close": 28.92,
+          "vol": 242185.0,
+          "amount": 697527.071
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 27.19,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 26.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 26.04,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 28.92,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "广信材料",
+    "ts_code": "300537.SZ",
+    "industry": "染料涂料",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "PCB专用油墨",
+          "revenue_contribution": "约60%-70%",
+          "characteristics": "包括阻焊油墨、线路油墨，主要用于PCB制造，是公司的传统核心业务，客户粘性较高"
+        },
+        {
+          "name": "紫外光固化涂料",
+          "revenue_contribution": "约20%-30%",
+          "characteristics": "应用于消费电子外壳、汽车内饰件等，具有环保、快速固化特点，是近年重点拓展方向"
+        },
+        {
+          "name": "其他特种油墨及配套材料",
+          "revenue_contribution": "约10%",
+          "characteristics": "包括标记油墨、导热油墨等，面向特定工业场景，品类较多但单体规模有限"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以配方型高端油墨及涂料为核心，通过直销+技术服务模式切入大客户供应链",
+      "market_rank": "国内PCB油墨市场前五，紫外光固化涂料领域属于中等规模竞争者",
+      "market_share_estimate": "PCB阻焊油墨国产市占率约8%-12%",
+      "brand_strength": "中",
+      "regional_coverage": "以华南、华东PCB产业集聚区为核心，覆盖全国，海外出口占比低于10%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "自行开发的光固化树脂配方技术",
+          "description": "通过分子设计合成具有特定官能度的感光树脂，可精确控制油墨的分辨率、附着力和耐热性",
+          "patent_count": 40
+        },
+        {
+          "name": "紫外光固化涂层快速成型技术",
+          "description": "优化光引发体系与固化工艺，实现薄涂、快速固化，适配消费电子自动化产线",
+          "patent_count": 30
+        },
+        {
+          "name": "低VOC水性油墨技术",
+          "description": "环保型油墨系统，降低挥发性有机物排放，满足日益严格的环保法规",
+          "patent_count": 20
+        }
+      ],
+      "tech_independence": "核心配方自研为主，基础树脂约30%依赖进口，高端光引发剂约20%来自海外供应商，但不存在单一卡脖子环节",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "产品性能接近日本太阳油墨等国际品牌，但在超高精细线路、高频高速应用领域仍有差距，国内居第一梯队末尾",
+      "rnd_personnel_ratio": "约12%-15%",
+      "rnd_positioning": "研发投入强度处于同业中游，低于国际巨头，但在国内专用油墨企业中保持跟进"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企与上市PCB制造商",
+          "proportion_estimate": "约60%"
+        },
+        {
+          "type": "中小PCB企业",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "消费电子/汽车零部件品牌商或其代工厂",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单通常可覆盖1-2个月生产，大客户多签年度框架协议，但以分批次采购执行为主",
+      "order_acquisition_mode": "直销为主，部分通过经销商覆盖中小客户；大客户多通过供应商认证后签订战略采购协议",
+      "repeat_purchase_rate": "油墨属于耗材型产品，PCB企业复购率较高，核心客户年复购率超过80%",
+      "key_customers": [
+        "景旺电子",
+        "崇达技术",
+        "鹏鼎控股（间接供应）",
+        "深南电路（部分产品）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为丙烯酸树脂、环氧树脂、光引发剂、颜料等，其中部分特殊功能树脂和高端光引发剂依赖进口，受海外化工巨头供给影响",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端感光树脂外购会受交期和价格波动影响，自有树脂合成产能基本满足需求，无明显硬性产能瓶颈",
+      "outsourcing_ratio": "低于10%，基本自产，少量辅助品种委托加工",
+      "key_talent_dependence": "对树脂合成及应用配方资深工程师依赖度高，核心研发团队约20-30人，流失风险可控但须关注",
+      "ecosystem_dependence": "依赖下游PCB制造商的生产节拍，无显著外部平台依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "新材料",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "符合高新技术企业认定，享受15%企业所得税优惠",
+        "获省、市级研发项目资助，金额通常数百万级",
+        "被列入省级专精特新中小企业名单"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "涂料油墨行业属危险化学品生产，受环保、安监严格监管；近年VOCs排放标准趋严，需持续环保投入，部分老旧产线面临改造压力"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "李有明",
+      "pledge_ratio_estimate": "约25%-35%",
+      "recent_trading": "近半年内，大股东及一致行动人有过少量减持行为，幅度约占总股本1%-2%，套现意图偏中性",
+      "governance_violations": [
+        "2022年因信息披露不及时被江苏证监局出具警示函",
+        "历史上有过业绩预告修正幅度较大的记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦油墨及涂料主业，未出现大规模跨界并购，紫外光固化涂料拓展节奏较慢但方向未变"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "光固化油墨赛道可能面临UV-LED、喷墨打印技术替代传统曝光显影工艺，公司需保持技术迭代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端特种树脂及光引发剂进口渠道存在不确定性，若国际供应链受冲击，可能导致部分产品生产延迟"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占收入比重较高，个别客户流失或订单缩减将显著影响营收"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "危化品生产、VOCs排放及安全监管持续加压，合规成本上升"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "资深配方工程师是公司核心竞争力，若薪酬竞争力不足或发生关键团队出走，可能延缓新品开发"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有较多发明专利，迄今未卷入重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "2022年因信披违规收到警示函，体现治理环节薄弱"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日内先快速下探至24.85低点，后强力反弹至30.25附近，最终收于28.92，呈现V型回升走势，短期趋势转强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月5日至6月17日成交量连续维持高位，日均成交量超过20万手，较前期显著放大，市场关注度和博弈热情明显上升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "以近四周收盘估算，7周均线大约位于27.30附近，当前收盘价28.92高出均线约6%，中期重心上移，维持偏多格局",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开披露的持股变动数据，内部人行为暂不构成显著多空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格波动重心上移，量能配合放大，且股价重新站稳7周均线上方，显示短期买盘占优，但前期高点30.25压力有待消化"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "PCB产业向中国集中及5G、汽车电子化带来高端油墨需求增长",
+        "timeline": "2026-2027年持续",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产替代加速，部分客户从日系供应商转向国内厂商",
+        "timeline": "2026年逐步体现",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深耕PCB油墨细分赛道，客户粘性与国产替代逻辑清晰",
+        "自主树脂合成能力构建了一定的配方壁垒，并非单纯来料分装型企业"
+      ],
+      "top_risks": [
+        "原材料部分依赖进口，面临成本波动和供应链中断的潜在威胁",
+        "实控人质押比例偏高，且公司治理历史上存在信披瑕疵，治理稳定性需持续观察"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司处于国产替代和电子化学品升级的顺风中，技术基础尚可，但体量较小、供应链存在短板、治理隐忧未消，且股价短期已累积一定涨幅，性价比趋于中性"
+    }
+  }
+}

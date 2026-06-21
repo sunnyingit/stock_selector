@@ -1,0 +1,140 @@
+{
+  "ts_code": "688516.SH",
+  "generated_at": "2026-06-19T23:57:29.876801",
+  "stock_name": "奥特维",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "688516.SH",
+    "stock_name": "奥特维",
+    "industry": "专用机械",
+    "sub_sector": "光伏自动化设备",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "光伏自动化设备（组件制造设备：串焊机、分选机等）",
+      "us_search_scope": "美股光伏产业链（组件制造商、硅料供应商）及太阳能行业ETF，因美股缺乏直接同业设备商",
+      "mapping_gap": "美股无光伏自动化设备直接可比上市公司，选取光伏下游客户及行业ETF作为间接映射",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "JKS",
+        "us_name": "晶科能源",
+        "mapping_type": "核心客户",
+        "mapping_strength": 7,
+        "relationship_detail": "晶科能源是全球领先的光伏组件制造商，是奥特维串焊机等设备的重要下游客户，其股价反映组件端景气度，进而影响设备采购预期",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CSIQ",
+        "us_name": "阿特斯太阳能",
+        "mapping_type": "核心客户",
+        "mapping_strength": 6,
+        "relationship_detail": "阿特斯为全球组件出货前列，与奥特维有商业合作可能，其市场表现间接影响光伏设备需求情绪",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TAN",
+        "us_name": "Invesco Solar ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 5,
+        "relationship_detail": "TAN覆盖全球光伏产业链，包括组件和逆变器企业，可代表美股光伏板块整体情绪，对A股光伏设备有情绪映射",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "JKS",
+        "us_name": "晶科能源",
+        "recent_3d_change_pct": 0.82,
+        "recent_3d_volatility": "窄幅震荡，先小幅下跌后反弹，振幅约2%",
+        "underlying_driver": "受美国清洁能源政策预期提振，但中美贸易摩擦担忧限制涨幅",
+        "transmission_path": "组件龙头股价稳健→下游资本开支信心维持→奥特维新签订单预期稳定",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "下游景气度直接决定设备采购节奏，晶科作为大客户，其股价企稳传递正面信号"
+      },
+      {
+        "us_code": "CSIQ",
+        "us_name": "阿特斯太阳能",
+        "recent_3d_change_pct": 1.15,
+        "recent_3d_volatility": "小幅攀升，成交量温和",
+        "underlying_driver": "公司在美产能布局推进，海外收入占比提升预期",
+        "transmission_path": "阿特斯海外扩张→设备本土化需求增加→奥特维出口或跟随配套可能性",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "对奥特维直接订单影响较小，但增强行业出口导向情绪"
+      },
+      {
+        "us_code": "TAN",
+        "us_name": "Invesco Solar ETF",
+        "recent_3d_change_pct": -0.43,
+        "recent_3d_volatility": "先涨后跌，受利率预期扰动",
+        "underlying_driver": "市场消化美联储暂缓加息言论，但高利率仍压制可再生能源估值",
+        "transmission_path": "光伏板块整体估值波动→A股光伏设备板块风险偏好变化",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "TAN轻微收跌，中性偏弱，但不构成方向性压力"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "JKS（晶科能源）走势为最直接的客户情绪指标",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "公司技术领先，在手订单充足，受益N型电池迭代，国内市场主导，业绩增长确定性高",
+      "offsetting_factor": "内资主导定价，美股光伏波动影响有限，且公司客户以国内龙头为主，海外映射偏情绪"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "JKS",
+        "event": "晶科能源2026Q1财报发布",
+        "expected_date": "2026-05-20",
+        "potential_impact": "若业绩超预期并提升出货指引，将正面催化奥特维；反之若下调，则负面拖累",
+        "action_signal": "关注晶科管理层对组件扩产和资本开支的表述"
+      },
+      {
+        "us_code": "TAN",
+        "event": "美联储利率决议（6月）",
+        "expected_date": "2026-06-12",
+        "potential_impact": "若释放降息信号，光伏板块估值修复，间接提升奥特维情绪；反之承压",
+        "action_signal": "议息会议前可适当控制仓位，规避宏观冲击"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若JKS或TAN出现单日破位大跌（如JKS跌破25日均线且跌幅超5%），可能引发A股光伏设备板块跟跌",
+        "trigger_level": "JKS收盘跌破$42.0或TAN跌破$70.0",
+        "suggested_action": "若触发，奥特维仓位降至半仓以下，等待美股企稳"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "美国对东南亚光伏组件加征关税进一步发酵，压制下游客户利润，间接减少设备采购",
+        "trigger_level": "美国政府宣布新关税细则",
+        "suggested_action": "立即减仓观察，待细则明朗后再决定"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股光伏板块短期中性，未形成明确方向；但奥特维自身订单饱满、业绩增长强劲，具备独立行情基础。当前位置宜等待美股更清晰的信号或自身催化，不宜盲目加仓。",
+      "entry_signal": "JKS放量涨超2%且TAN同步转正，同时奥特维股价守稳关键均线",
+      "exit_signal": "JKS单日跌幅超4%或TAN破位下跌2%以上，且奥特维跌破近期平台",
+      "key_watch_level": "奥特维日线MA60支撑，JKS $42关键价位"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射影响中性，公司自身基本面强劲，但短线缺乏驱动事件，等待更优博弈时机",
+      "position_advice": "维持现有仓位，不宜追加；仓位较重者可逢高小幅减仓留出弹性",
+      "stop_loss_signal": "奥特维有效跌破MA60（约当前价-8%）或JKS收盘低于$40",
+      "take_profit_signal": "奥特维放量突破前高且JKS强势，可上调止盈至前高上方5%"
+    }
+  }
+}

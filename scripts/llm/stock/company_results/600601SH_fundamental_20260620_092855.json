@@ -1,0 +1,528 @@
+{
+  "ts_code": "600601.SH",
+  "generated_at": "2026-06-20T09:28:55.733225",
+  "stock_name": "方正科技",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 130.3308,
+    "pe_ttm": 98.4113,
+    "pb": 12.6136,
+    "total_mv": 615.4189776,
+    "circ_mv": 600.5222352,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 6.0115,
+    "volume_ratio": 0.8,
+    "roe": 4.8751,
+    "roe_ttm": null,
+    "latest_price": 14.4,
+    "change": 0.05,
+    "pct_chg": 0.3484,
+    "pre_close": 14.35,
+    "high_52w": 15.07,
+    "low_52w": 4.16,
+    "pct_from_high": -4.44591904445919,
+    "pct_from_low": 246.15384615384616,
+    "volume": 2506992.54,
+    "amount": 3608218.701,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "600601.SH",
+      "name": "方正科技",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-20 09:28:18",
+    "business": {
+      "description": "生产和销售PCB产品，互联网接入服务，IT系统集成及解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260618",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 39107669.0,
+          "change_ratio": 0.9378
+        },
+        {
+          "ann_date": "20260527",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 39607000.0,
+          "change_ratio": 0.9497
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 47716461.0,
+          "change_ratio": 1.1442
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 47716461.0,
+          "change_ratio": 1.1442
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 6615
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 14.4,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260529",
+          "open": 13.11,
+          "high": 14.26,
+          "low": 13.1,
+          "close": 13.43,
+          "vol": 4866250.22,
+          "amount": 6673928.903
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260601",
+          "open": 13.25,
+          "high": 13.45,
+          "low": 12.29,
+          "close": 12.43,
+          "vol": 3506024.33,
+          "amount": 4448936.346
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260602",
+          "open": 12.5,
+          "high": 12.97,
+          "low": 12.05,
+          "close": 12.67,
+          "vol": 2675987.53,
+          "amount": 3365850.473
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260603",
+          "open": 12.66,
+          "high": 12.94,
+          "low": 12.17,
+          "close": 12.36,
+          "vol": 2471079.73,
+          "amount": 3118107.121
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260604",
+          "open": 12.13,
+          "high": 12.91,
+          "low": 12.04,
+          "close": 12.62,
+          "vol": 2353332.5,
+          "amount": 2923418.38
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260605",
+          "open": 12.5,
+          "high": 12.92,
+          "low": 12.2,
+          "close": 12.42,
+          "vol": 2097238.4,
+          "amount": 2631007.626
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260608",
+          "open": 11.68,
+          "high": 12.49,
+          "low": 11.52,
+          "close": 12.05,
+          "vol": 2109326.45,
+          "amount": 2536232.764
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260609",
+          "open": 12.27,
+          "high": 12.61,
+          "low": 12.07,
+          "close": 12.38,
+          "vol": 1714877.36,
+          "amount": 2120937.745
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260610",
+          "open": 12.22,
+          "high": 12.38,
+          "low": 11.67,
+          "close": 11.89,
+          "vol": 1677196.84,
+          "amount": 2010753.121
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260611",
+          "open": 11.8,
+          "high": 11.95,
+          "low": 11.52,
+          "close": 11.72,
+          "vol": 1464319.13,
+          "amount": 1713835.597
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260612",
+          "open": 11.96,
+          "high": 12.89,
+          "low": 11.88,
+          "close": 12.89,
+          "vol": 3701537.95,
+          "amount": 4651577.345
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260615",
+          "open": 12.9,
+          "high": 13.46,
+          "low": 12.65,
+          "close": 13.45,
+          "vol": 3405429.36,
+          "amount": 4495580.52
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260616",
+          "open": 13.45,
+          "high": 14.42,
+          "low": 13.28,
+          "close": 14.1,
+          "vol": 3358066.8,
+          "amount": 4675004.377
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260617",
+          "open": 13.82,
+          "high": 15.07,
+          "low": 13.82,
+          "close": 14.35,
+          "vol": 3821602.79,
+          "amount": 5514501.128
+        },
+        {
+          "ts_code": "600601.SH",
+          "trade_date": "20260618",
+          "open": 14.41,
+          "high": 14.61,
+          "low": 14.2,
+          "close": 14.4,
+          "vol": 2506992.54,
+          "amount": 3608218.701
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 13.43,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 12.42,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 12.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 14.4,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260618",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 39107669.0,
+          "change_ratio": 0.9378
+        },
+        {
+          "ann_date": "20260527",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 39607000.0,
+          "change_ratio": 0.9497
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 47716461.0,
+          "change_ratio": 1.1442
+        },
+        {
+          "ann_date": "20260508",
+          "holder_name": "方正信息产业有限责任公司",
+          "in_de": "DE",
+          "change_vol": 47716461.0,
+          "change_ratio": 1.1442
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "方正科技",
+    "ts_code": "600601.SH",
+    "industry": "元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "PCB产品",
+          "revenue_contribution": "约70%-80%",
+          "characteristics": "多层板、HDI板等，应用于通信、消费电子、汽车电子等领域，主要面向企业客户"
+        },
+        {
+          "name": "互联网接入服务",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "提供宽带接入及增值服务，区域性ISP业务"
+        },
+        {
+          "name": "IT系统集成及解决方案",
+          "revenue_contribution": "约5%-10%",
+          "characteristics": "面向政府及企业的信息化系统集成与数据中心服务"
+        }
+      ],
+      "business_model": "B2B工业品供应商（PCB）兼IT服务商，产品型+解决方案型",
+      "market_rank": "国内PCB行业第二梯队，排名约前20",
+      "market_share_estimate": "~2%-3%（国内PCB市场）",
+      "brand_strength": "中",
+      "regional_coverage": "全国性布局，PCB以华南、华东为主，部分出口；互联网服务以区域为主"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高多层板/HDI制造",
+          "description": "16层以上多层板、任意层HDI工艺",
+          "patent_count": 0
+        },
+        {
+          "name": "刚挠结合板/高频板",
+          "description": "应用于高速传输与射频领域的特殊基板",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心生产设备（高端钻孔、电镀、曝光机）依赖进口，原材料国产化程度中等，部分高端板材仍依赖外部",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与深南电路、沪电股份等一线厂商相比，在高端IC载板、超大尺寸板方面存在差距，在多层板及HDI领域基本跟随行业水平",
+      "rnd_personnel_ratio": "~5%左右",
+      "rnd_positioning": "研发强度与PCB同业中等偏下，以工艺改进为主，前沿技术布局较少"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（通信/消费电子制造商）",
+          "proportion_estimate": "50%-60%"
+        },
+        {
+          "type": "国企/央企（通信设备商等）",
+          "proportion_estimate": "15%-25%"
+        },
+        {
+          "type": "政府/G端（集成业务）",
+          "proportion_estimate": "5%-10%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "10%-15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "行业特性为短周期订单，可见度通常在1-2个月左右，大客户有季度框架协议",
+      "order_acquisition_mode": "直销+招投标（通信设备商），部分渠道分销（PCB代理）",
+      "repeat_purchase_rate": "大客户持续下单概率较高，但受终端产品周期影响",
+      "key_customers": [
+        "华为",
+        "中兴通讯",
+        "联想",
+        "H3C",
+        "部分汽车电子Tier1"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "覆铜板（CCL）、铜箔、半固化片、化学药水等，受铜价等大宗商品影响较大，覆铜板供应商议价能力较强",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端产能（HDI、高频混压板）扩充需大量资本开支，若需求骤升可能面临交付周期延长",
+      "outsourcing_ratio": "低（PCB核心制造自产为主，部分低端板可能外协）",
+      "key_talent_dependence": "经验丰富的工艺工程师与熟练操作员存在行业争夺，核心人才流失风险中等",
+      "ecosystem_dependence": "对华为、中兴等大客户生态有一定依赖，IT集成业务依赖部分软硬件原厂"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "可能享受高新技术企业所得税优惠及地方招商补贴",
+        "PCB产业被列入鼓励外商投资产业目录及数字化改造支持方向",
+        "未明确获得小巨人/单项冠军等国家级特定资质"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "PCB行业属高能耗、高排放监管对象，环保合规成本趋严；互联网接入服务面临电信业务开放政策的不确定性"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "方正信息产业有限责任公司（方正集团相关主体）",
+      "pledge_ratio_estimate": "未知，未公开",
+      "recent_trading": "控股股东方正信息产业有限责任公司近3个月内连续公告减持，累计减持超过1.3亿股，占总股本约3%以上",
+      "governance_violations": [
+        "方正集团历史重组及处罚风险，但自身上市公司近年无明显违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "频繁变动",
+      "strategic_execution": "经历过业务多次转型（PC、PCB、IT服务），战略聚焦度欠佳，PCB业务为重点方向但受集团影响较大"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "高端IC载板、第四代半导体封装基板等前沿技术布局薄弱，若行业向高端加速升级可能掉队"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "关键高端设备与部分特种材料（如高端基材、ABF）依赖进口，面临地缘政治供应链扰动可能"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户集中度可能超50%，若核心客户转单或需求收缩，冲击较大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "环保监管加码，新产能审批趋严；互联网接入业务受行业竞争与政策影响"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "珠海、重庆等主要制造基地面临珠三角/长三角人才争夺，高级技术工人留任压力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未有重大技术专利纠纷历史"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "大股东连续减持，可能表明控制方资金压力或战略退出意图"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹，短期转涨",
+      "price_trend_detail": "近15日从13.43急跌至最低11.52后强力反弹至14.4，形成V型反转，短期多头占优",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "下跌末段及反弹阶段成交量明显放大，如6月12日、6月17日较前期均量显著增加，市场筹码换手积极",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前14.4高于前4周收盘均值约13.3，价格向上突破周线级别均线压制，中期趋势转为偏多",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "方正信息产业有限责任公司自5月8日至6月18日累计减持约1.7亿股，占总股本约4%左右，内部人偏空信号显著",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "尽管短期价格放量反弹，但大股东大规模、连续性减持形成沉重筹码压力，量价背离透露卖出意图，综合偏向谨慎"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AI算力及汽车电子化拉动高端PCB需求，公司扩产项目若顺利投产可能获取增量订单",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "方正集团重组后战略聚焦PCB，若引入战略投资者或剥离非核心业务，可提升盈利透明度",
+        "timeline": "2026年下半年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内PCB制造平台及稳定客户基础",
+        "受益于国产替代与数字经济基础设施需求"
+      ],
+      "top_risks": [
+        "控股股东连续性减持，传递内部负面信号",
+        "高端技术滞后，长期竞争力受挑战"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "短期量价修复但内部人坚定减持，存在资金博弈风险；基本面技术与规模尚可，但进攻性不足，在不确定性消除前，建仓/加仓需谨慎"
+    }
+  }
+}

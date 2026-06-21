@@ -1,0 +1,244 @@
+{
+  "ts_code": "600397.SH",
+  "generated_at": "2026-06-20T09:18:54.772484",
+  "stock_name": "江钨装备",
+  "industry": "专用机械",
+  "current_price": 20.2,
+  "raw_analysis_time": "2026-06-20 09:18:11",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 103.5804,
+    "total_mv": 199.9718998,
+    "circ_mv": 199.9718998,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 15.531,
+    "volume_ratio": 1.68,
+    "roe": 0.6934,
+    "roe_ttm": null,
+    "latest_price": 20.2,
+    "change": 1.84,
+    "pct_chg": 10.0218,
+    "pre_close": 18.36,
+    "high_52w": 22.6,
+    "low_52w": 5.1,
+    "pct_from_high": -10.61946902654868,
+    "pct_from_low": 296.07843137254906,
+    "volume": 1537511.55,
+    "amount": 2956050.656,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 0.65,
+      "operate_profit_yi": 0.05,
+      "net_profit_yi": 0.04,
+      "net_profit_parent_yi": 0.01,
+      "basic_eps": 0.0013,
+      "diluted_eps": 0.0013
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-24",
+        "days_from_end": 24
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-20",
+        "days_from_end": 110
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-22",
+        "days_from_end": 53
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "江钨装备",
+    "ts_code": "600397.SH",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-20",
+    "current_price": 20.2,
+    "overall_rating": "强烈回避",
+    "confidence": 0.95,
+    "summary": "公司营收规模极小，归母净利润仅133万元，市值却高达200亿元，PB超103倍，估值完全脱离基本面；少数股东损益占净利润69%，利润归属权弱，盈利质量存疑，股价处于严重泡沫状态，具备极大下行风险。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "盈利极不稳定且现金流数据缺失，无法进行可靠自由现金流预测"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润增速几近于零，PEG指标无意义"
+        },
+        {
+          "method": "股息率",
+          "reason": "无分红记录，股息率为零"
+        }
+      ],
+      "selection_rationale": "专用机械属于重资产行业，通常以PB估值为主、PE辅助；但当前PB高达103倍，ROE仅0.69%，已超出常规估值框架，需结合盈利极度微薄的事实进行极端情景评估。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收零增长，仅基于一季报6456万元简单年化，无历史增长数据，且公司经营规模薄弱，暂未见扩张信号",
+      "net_profit_growth_assumption": "预计2026年归母净利润增速约为零，基于一季报归母133万元年化，缺乏盈利改善催化剂",
+      "forecast_net_profit": 0.0533,
+      "forecast_basis": "2026年一季报归母净利润133.31万元，年化约533.2万元；近两年财报未披露，无法推断趋势，保守假设全年0.0533亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "25~35倍（正常专用机械）",
+        "historical_pe_range": "无法获取，但以年化利润计当前隐含PE约3750倍",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "由于净利润极薄，PE指标完全失真，不具备参考意义，正规估值框架下应予以排除。"
+      },
+      "pb_analysis": {
+        "current_pb": 103.58,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达103.58倍，而ROE仅0.69%，市净率远超合理区间（重资产企业通常PB 1~3倍），表明股价完全由投机驱动，资产端几乎无价值支撑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "净利润增速接近零或为负，PEG指标无意义。"
+      },
+      "dcf_logic": "不适用。公司体量极小，盈利波动大，无稳定现金流数据，DCF估计不具备可靠性。",
+      "target_price_range": {
+        "low": 0.11,
+        "high": 0.16,
+        "basis": "基于预测2026年归母净利润0.0533亿，总股本9.9亿股，给予20~30倍PE（已属乐观假设），对应目标价0.108~0.162元。"
+      },
+      "safety_margin": "当前价格20.2元，较目标价上限0.16元溢价高达12525%，完全无安全边际，属典型泡沫定价。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收6456万元，绝对规模极小，年化约2.58亿元，同比数据缺失，无法判断趋势，但在200亿市值下严重不匹配。",
+        "net_profit": "归母净利润仅133.3万元，年化约533万元，盈利能力极弱；少数股东损益达297.2万元，归母占净利润比例仅31%，归属股东权益被大幅稀释。",
+        "gross_margin": "利润表未披露营业成本，毛利率无法计算，但营业利润541万元，营业利润率约8.4%，无法判断持续性。",
+        "cash_flow_quality": "经营现金流数据缺失，无法评估净利润含金量。",
+        "roe_trend": "ROE仅0.69%，处于非盈利性水平，远低于资金成本，股东回报几近于无，且趋势无法判断。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "季报未披露非经常性损益明细，难以量化，但净利润基数极低，任何一次性项目都将产生重大扭曲。",
+      "cash_profit_ratio": "缺失经营现金流数据，无法计算该比值，但依据一般微利企业经验，该比例可能偏低。",
+      "related_party_ratio": "数据缺失，无法评估关联交易风险。",
+      "revenue_recognition_risk": "缺少应收账款、预收款项等数据，无法判断收入确认激进程度，但营收规模极小，风险相对集中。",
+      "quality_conclusion": "存疑，需关注——归母净利润占比过低，缺少现金流验证，盈利真实性与稳定性均存疑。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "营业利润率8.4%，虽绝对值低但为正，表明经营层面未陷入亏损",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "2026Q1营业利润541万元，营收6456万元"
+      },
+      {
+        "rank": 2,
+        "signal": "暂无其他可辨识的基本面利好信号",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "无"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "少数股东损益占净利润69%，归母净利润占比仅31%，股东回报严重稀释",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "2026Q1净利润430万元，少数股东损益297万元，归母133万元"
+      },
+      {
+        "rank": 2,
+        "signal": "市值200亿元对应年化归母利润533万元，隐含PE约3750倍，PB超103倍，估值极端泡沫化",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "总市值199.97亿元，PB 103.58，ROE 0.69%"
+      },
+      {
+        "rank": 3,
+        "signal": "营收与利润规模极小，抵抗风险能力薄弱，缺乏规模效应",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "Q1营收0.65亿元，归母净利133万元"
+      },
+      {
+        "rank": 4,
+        "signal": "换手率高达15.5%，投机情绪浓重，价格波动风险大",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "最新换手率15.531%"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "营业利润为正，经营层面尚未陷入亏损，但利润归属权弱（归母仅31%）削弱了这一积极因素",
+      "most_important_bear": "估值极端泡沫化：PB超103倍，隐含PE逾3000倍，市值与微薄盈利严重脱节",
+      "decisive_factor": "市场情绪驱动的投机博弈，完全脱离基本面锚定，一旦情绪反转，股价面临崩塌式回归"
+    },
+    "financial_quality_score": {
+      "score": 5,
+      "dimensions": {
+        "profitability": "盈利能力极弱，给0分：ROE 0.69%，归母净利率约2.1%，几乎不创造价值",
+        "growth": "成长性无法评估，但基于微薄基数暂给0分：营收与净利润未见增长迹象，且数据不足",
+        "cash_flow": "现金流数据缺失，无法评分，保守给0分",
+        "balance_sheet": "资产负债表数据缺失，但PB超100倍暗示净资产极低，财务稳健性极差，给5分（满分25），仅因无显性债务违约风险推测"
+      },
+      "earnings_quality_adjustment": "归母利润占比仅31%，现金流验证缺失，综合再下调5分，最终仅剩5分",
+      "conclusion": "财务质量极差，盈利归属弱、规模微小、估值脱离实际，为典型投机标的。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季归母净利润是否持续低于500万元",
+        "current_value": "133万元（2026Q1）",
+        "threshold": "500万元",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率是否出现实质性提升",
+        "current_value": "未知",
+        "threshold": "需>15%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报/年报"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "未知",
+        "threshold": ">0.6",
+        "direction": "需要保持",
+        "verify_timing": "半年报/年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前市值200亿元对应年化归母利润仅533万元，PB超103倍，估值泡沫特征极为明显；少数股东权益占比过高，盈利归属脆弱，缺乏基本面支撑。建议投资者规避此类标的，若持有应立即卖出。",
+      "position_advice": "建议零仓位，完全回避",
+      "stop_loss": "若持有，以20元为止损观察线，一旦跌破应果断卖出；中期若一季报归母净利润未明显改善，任何反弹都应视为离场机会。"
+    },
+    "risk_disclaimer": "本分析基于已披露的2026年一季报及市场数据，公司经营数据严重缺失，存在较大不确定性；市场存在不确定性，本分析不构成投资建议，投资者需自行判断风险。"
+  }
+}

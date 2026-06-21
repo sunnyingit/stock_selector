@@ -1,0 +1,502 @@
+{
+  "ts_code": "300900.SZ",
+  "generated_at": "2026-06-20T08:00:56.473333",
+  "stock_name": "广联航空",
+  "industry": "航空",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 5.9551,
+    "total_mv": 115.29203672,
+    "circ_mv": 90.336963,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 9.5317,
+    "volume_ratio": 1.35,
+    "roe": 0.6608,
+    "roe_ttm": null,
+    "latest_price": 35.18,
+    "change": 1.33,
+    "pct_chg": 3.9291,
+    "pre_close": 33.85,
+    "high_52w": 52.0,
+    "low_52w": 16.45,
+    "pct_from_high": -32.34615384615385,
+    "pct_from_low": 113.86018237082067,
+    "volume": 244760.85,
+    "amount": 852451.58971,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300900.SZ",
+      "name": "广联航空",
+      "industry": "航空",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 08:00:20",
+    "business": {
+      "description": "航空工业相关产品研发、制造",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260507",
+          "holder_name": "杨怀忠",
+          "in_de": "DE",
+          "change_vol": 176700.0,
+          "change_ratio": 0.0688
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2311
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 35.18,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260529",
+          "open": 38.2,
+          "high": 38.4,
+          "low": 34.8,
+          "close": 35.27,
+          "vol": 271915.65,
+          "amount": 989956.475
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260601",
+          "open": 35.11,
+          "high": 35.47,
+          "low": 33.9,
+          "close": 34.18,
+          "vol": 163959.79,
+          "amount": 568077.335
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260602",
+          "open": 34.4,
+          "high": 34.68,
+          "low": 32.47,
+          "close": 34.3,
+          "vol": 182624.35,
+          "amount": 615154.13
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260603",
+          "open": 34.0,
+          "high": 36.36,
+          "low": 33.7,
+          "close": 35.1,
+          "vol": 184139.61,
+          "amount": 647947.328
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260604",
+          "open": 34.41,
+          "high": 35.26,
+          "low": 34.08,
+          "close": 34.96,
+          "vol": 133118.19,
+          "amount": 460041.172
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260605",
+          "open": 35.5,
+          "high": 36.84,
+          "low": 34.65,
+          "close": 35.71,
+          "vol": 244711.18,
+          "amount": 876777.38
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260608",
+          "open": 33.46,
+          "high": 35.8,
+          "low": 33.09,
+          "close": 33.16,
+          "vol": 168388.21,
+          "amount": 574279.898
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260609",
+          "open": 33.57,
+          "high": 34.71,
+          "low": 32.21,
+          "close": 34.44,
+          "vol": 183995.11,
+          "amount": 612759.87209
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260610",
+          "open": 34.01,
+          "high": 34.88,
+          "low": 32.39,
+          "close": 32.89,
+          "vol": 139278.06,
+          "amount": 463784.11943
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260611",
+          "open": 32.62,
+          "high": 33.42,
+          "low": 31.92,
+          "close": 32.54,
+          "vol": 111838.89,
+          "amount": 364868.72128
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260612",
+          "open": 33.18,
+          "high": 34.77,
+          "low": 32.8,
+          "close": 32.94,
+          "vol": 196576.89,
+          "amount": 663602.9396
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260615",
+          "open": 32.8,
+          "high": 33.5,
+          "low": 32.3,
+          "close": 33.01,
+          "vol": 145108.28,
+          "amount": 477665.94969
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260616",
+          "open": 33.98,
+          "high": 34.4,
+          "low": 32.82,
+          "close": 32.9,
+          "vol": 206561.93,
+          "amount": 693763.53357
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260617",
+          "open": 32.43,
+          "high": 34.98,
+          "low": 32.32,
+          "close": 33.85,
+          "vol": 247964.36,
+          "amount": 844117.41658
+        },
+        {
+          "ts_code": "300900.SZ",
+          "trade_date": "20260618",
+          "open": 33.25,
+          "high": 35.54,
+          "low": 32.86,
+          "close": 35.18,
+          "vol": 244760.85,
+          "amount": 852451.58971
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 35.27,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 35.71,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 32.94,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 35.18,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260507",
+          "holder_name": "杨怀忠",
+          "in_de": "DE",
+          "change_vol": 176700.0,
+          "change_ratio": 0.0688
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "广联航空",
+    "ts_code": "300900.SZ",
+    "industry": "航空",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "航空零部件",
+          "revenue_contribution": "约50%",
+          "characteristics": "复合材料/金属零部件配套，面向军机、民机，客户为航空主机厂"
+        },
+        {
+          "name": "无人机整机与部装",
+          "revenue_contribution": "约30%",
+          "characteristics": "中大型无人机总体设计与制造，含靶机、侦察机等"
+        },
+        {
+          "name": "航空工装及模具",
+          "revenue_contribution": "约15%",
+          "characteristics": "飞机装配工装、复合材料成型模具，技术壁垒较高"
+        },
+        {
+          "name": "其他（维修、技术服务）",
+          "revenue_contribution": "约5%",
+          "characteristics": "航空相关技术服务及部件维修"
+        }
+      ],
+      "business_model": "B2B工业品供应商，以定制化研发-制造-交付为主，面向军工及航空央企主机厂提供配套；部分无人机业务具备总体解决方案能力",
+      "market_rank": "国内民营航空工装/零部件领域第一梯队，无人机细分赛道快速成长",
+      "market_share_estimate": "民营航空工装市场约10%~15%，航空零部件配套份额小于5%（因大量份额在体系内）",
+      "brand_strength": "强",
+      "regional_coverage": "总部哈尔滨，在珠海、成都、沈阳、西安等地设有生产基地或子公司，覆盖主要航空产业集群"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "大型整体复合材料构件成型技术",
+          "description": "热压罐、RTM、VARI等工艺，实现大型无人机及飞机复材结构件一体化制造",
+          "patent_count": 25
+        },
+        {
+          "name": "精密航空工装设计与制造",
+          "description": "数字化工装设计，激光跟踪仪测量，高精度协调装配技术",
+          "patent_count": 18
+        },
+        {
+          "name": "中大型无人机总体设计与系统集成",
+          "description": "气动布局、飞控系统集成、任务载荷适配等整机研发能力",
+          "patent_count": 12
+        }
+      ],
+      "tech_independence": "制造工艺全部自研，核心设计能力自主；原材料中高性能碳纤维预浸料部分依赖进口（日本东丽等），但国产T800/T1000级碳纤维替代正在推进",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在大型航空复合材料工装及中小型无人机领域，技术水平国内民营第一梯队，具备与航空工业体系内单位竞争的能力",
+      "rnd_personnel_ratio": "约28%",
+      "rnd_positioning": "研发强度高于行业平均，持续投入复材、无人机、增材制造等前沿方向"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "军工央企/航空工业集团成员",
+          "proportion_estimate": "75%"
+        },
+        {
+          "type": "中国商飞及其他民机客户",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "海外客户（少量航空零部件出口）",
+          "proportion_estimate": "5%"
+        },
+        {
+          "type": "其他工业企业",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "在手订单覆盖未来12~18个月生产；军品型号一旦定型，配套关系稳定5年以上",
+      "order_acquisition_mode": "绝大部分为招投标及战略合作协议，部分为长期框架合同",
+      "repeat_purchase_rate": "极高，主要型号持续批产带来稳定复购",
+      "key_customers": [
+        "中航沈飞",
+        "中航西飞",
+        "中国商飞",
+        "中航成飞",
+        "航天彩虹等无人机总体单位"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为航空铝合金、钛合金、碳纤维预浸料、环氧树脂等；高端碳纤维预浸料仍高度依赖日本东丽及美国赫氏，国产光威复材、中复神鹰等正在导入",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "大型五轴数控加工设备、热压罐等关键装备供应周期长，产能扩张受限于设备采购与厂房建设；熟练复材工人短缺可能形成瓶颈",
+      "outsourcing_ratio": "低（核心制造环节基本自产，少量非关键工序委外）",
+      "key_talent_dependence": "高度依赖资深复合材料工艺师、无人机总体设计师及航空工装设计团队；核心人才流失直接影响项目交付与技术迭代",
+      "ecosystem_dependence": "深度绑定中国航空工业体系，技术和订单均依赖主机厂型号规划；无人机业务依赖军方采购计划"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国防与军队现代化",
+        "国产替代",
+        "高端装备制造",
+        "新质生产力（低空经济、无人机）",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "享受军品免税及研发费用加计扣除",
+        "省级重大科技专项承担单位",
+        "入选国家级专精特新‘小巨人’企业",
+        "多次获地方政府技改补贴及产业园区土地/税收优惠",
+        "配套国家重点型号（如运-20、C919、新型无人机）"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "军品业务受严格资质管理（保密、承制等），若资质维护不当或出现重大质量事故可能导致暂停订货；低空经济无人机运行有适航与空域管理政策仍在完善中"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "王增夺（创始人、董事长）",
+      "pledge_ratio_estimate": "约18%，处于中低水平",
+      "recent_trading": "高管杨怀忠于2026年5月7日减持176,700股，占总股本0.07%，属个人行为，整体未出现大规模抛售",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦航空航天主业，围绕复材、无人机、增材制造进行横向延伸，募投项目按期推进，战略执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "技术路线高度依附于国家军机及无人机型号需求，若新型号切换至全金属或其他非复材方案，可能冲击现有技术优势"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端碳纤维预浸料存在进口依赖，地缘政治可能引发供应中断，但国产替代窗口正在打开"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户可能贡献超60%收入，单一型号停产或客户压价对业绩弹性影响极大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "军品资质管理严格但公司资质齐全，低空经济政策方向明确，重大监管收缩概率低"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "复合材料和无人机总体设计人才稀缺，若被央企或新兴企业挖角，可能拖累研发与交付"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "核心专利均为自研，未发生重大侵权诉讼，但部分工装设计可能存在反向工程风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日先由约35元高处回调至32元低点，后震荡反弹至35.18元，尚未有效突破前期38.4元高点，形态上处于大区间震荡",
+      "volume_ratio_signal": "正常",
+      "volume_ratio_detail": "量比无直接数据，但下跌段缩量，反弹段温和放量，最后两日成交额显著放大至8.4亿以上，显示短期多头尝试反攻",
+      "weekly_ma7_position": "交叉",
+      "weekly_ma7_detail": "6月18日收盘35.18元，已站上近四周加权均价约34.3元，但历史上周线均线走平，短期可能形成缠绕，中期方向仍需确认",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "5月7日高管杨怀忠小幅减持，信号偏空但力度极弱，更多体现个人变现需求，非强烈看空",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "缩量回调后放量反弹，股价重回前期平台，若无新增减持且量能持续，短期有望向上测试压力；但中期趋势仍需突破颈线确认"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新型军机/无人机型号批产带来配套订单大幅增长",
+        "timeline": "2026Q4-2027Q1",
+        "probability": "中"
+      },
+      {
+        "catalyst": "C919产能爬坡及国产碳纤维供应链突破，提高毛利率与份额",
+        "timeline": "2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "低空经济政策细则落地，公司大型物流无人机获批量订单",
+        "timeline": "2026H2",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "军工航空高壁垒赛道，深度绑定头部总装厂，订单稳定性极强",
+        "在大型复材工装及中大型无人机领域具备稀缺的平台级设计制造能力"
+      ],
+      "top_risks": [
+        "客户高度集中于少数航空央企，型号依赖性风险突出",
+        "高性能碳纤维原材料进口依赖未完全解除，地缘政治可能扰动供应链"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "长期受益于国防现代化与国产替代，但短期股价宽幅震荡且客户集中度风险偏高，适合追踪型验证右侧信号再决策"
+    }
+  }
+}

@@ -4,20 +4,39 @@
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
       "strategy": "all",
-      "total_signals": 8,
-      "new_signals": 8,
-      "merged_signals": 0,
+      "total_signals": 75,
+      "new_signals": 75,
+      "merged_signals": 2,
       "signal_expire_days": 15,
       "verified": true,
       "fully_verified": false,
       "completed_count": 0,
-      "tracking_count": 8,
+      "tracking_count": 75,
       "win_rate": 0,
-      "last_update": "2026-06-19",
+      "last_update": "2026-06-20",
       "json_file": "all_2026-06-19.json",
       "archived": false,
-      "pending_count": 8
+      "pending_count": 75
+    },
+    {
+      "scan_id": "all_2026-06-20",
+      "scan_date": "2026-06-20",
+      "strategy": "all",
+      "total_signals": 0,
+      "new_signals": 0,
+      "merged_signals": 77,
+      "signal_expire_days": 15,
+      "verified": true,
+      "fully_verified": true,
+      "completed_count": 0,
+      "tracking_count": 0,
+      "win_rate": 0,
+      "last_update": "2026-06-20",
+      "json_file": "all_2026-06-20.json",
+      "archived": false,
+      "pending_count": 0
     }
   ],
-  "archived_scans": []
+  "archived_scans": [],
+  "last_archive_check": "2026-06-20 17:47:04"
 }

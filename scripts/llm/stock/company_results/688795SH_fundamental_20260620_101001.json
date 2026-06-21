@@ -1,0 +1,473 @@
+{
+  "ts_code": "688795.SH",
+  "generated_at": "2026-06-20T10:10:01.569208",
+  "stock_name": "摩尔线程",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 27.2971,
+    "total_mv": 3144.4886579999998,
+    "circ_mv": 202.208595,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.3166,
+    "volume_ratio": 1.55,
+    "roe": 0.2555,
+    "roe_ttm": null,
+    "latest_price": 669.0,
+    "change": 30.0,
+    "pct_chg": 4.6948,
+    "pre_close": 639.0,
+    "high_52w": 941.08,
+    "low_52w": 503.06,
+    "pct_from_high": -28.911463425001067,
+    "pct_from_low": 32.98612491551703,
+    "volume": 40250.18,
+    "amount": 2661487.575,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "688795.SH",
+      "name": "摩尔线程",
+      "industry": "半导体",
+      "market": "科创板"
+    },
+    "data_time": "2026-06-19 22:15:18",
+    "business": {
+      "description": "GPU及相关产品的研发、设计和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1274
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 669.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260528",
+          "open": 669.93,
+          "high": 689.8,
+          "low": 653.0,
+          "close": 680.38,
+          "vol": 28828.08,
+          "amount": 1937808.752
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260529",
+          "open": 675.0,
+          "high": 677.06,
+          "low": 638.01,
+          "close": 643.0,
+          "vol": 31020.25,
+          "amount": 2015964.019
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260601",
+          "open": 647.33,
+          "high": 661.5,
+          "low": 599.47,
+          "close": 600.03,
+          "vol": 31458.73,
+          "amount": 1979553.354
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260602",
+          "open": 600.03,
+          "high": 627.87,
+          "low": 596.0,
+          "close": 616.4,
+          "vol": 23518.0,
+          "amount": 1444504.918
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260603",
+          "open": 615.0,
+          "high": 688.69,
+          "low": 610.0,
+          "close": 667.85,
+          "vol": 45469.89,
+          "amount": 2989119.821
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260604",
+          "open": 651.5,
+          "high": 676.2,
+          "low": 646.0,
+          "close": 655.99,
+          "vol": 22157.72,
+          "amount": 1462323.72
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260605",
+          "open": 646.0,
+          "high": 678.5,
+          "low": 624.16,
+          "close": 633.97,
+          "vol": 30178.0,
+          "amount": 1969868.285
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260608",
+          "open": 600.0,
+          "high": 635.8,
+          "low": 597.0,
+          "close": 615.98,
+          "vol": 22347.26,
+          "amount": 1375054.27
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260609",
+          "open": 627.68,
+          "high": 632.0,
+          "low": 607.01,
+          "close": 615.89,
+          "vol": 21022.92,
+          "amount": 1294915.223
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260610",
+          "open": 609.99,
+          "high": 639.88,
+          "low": 603.06,
+          "close": 607.7,
+          "vol": 24248.58,
+          "amount": 1502133.658
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260611",
+          "open": 600.07,
+          "high": 625.66,
+          "low": 600.01,
+          "close": 623.87,
+          "vol": 24713.79,
+          "amount": 1522943.87
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260612",
+          "open": 635.09,
+          "high": 653.05,
+          "low": 610.55,
+          "close": 610.55,
+          "vol": 37337.45,
+          "amount": 2364994.038
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260615",
+          "open": 622.0,
+          "high": 632.0,
+          "low": 612.88,
+          "close": 628.1,
+          "vol": 22568.89,
+          "amount": 1409757.119
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260616",
+          "open": 627.8,
+          "high": 642.72,
+          "low": 620.0,
+          "close": 637.0,
+          "vol": 23491.32,
+          "amount": 1481367.635
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260617",
+          "open": 629.0,
+          "high": 642.68,
+          "low": 623.02,
+          "close": 639.0,
+          "vol": 22140.66,
+          "amount": 1396991.566
+        },
+        {
+          "ts_code": "688795.SH",
+          "trade_date": "20260618",
+          "open": 635.0,
+          "high": 675.55,
+          "low": 632.0,
+          "close": 669.0,
+          "vol": 40250.18,
+          "amount": 2661487.575
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 643.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 633.97,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 610.55,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 669.0,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "摩尔线程",
+    "ts_code": "688795.SH",
+    "industry": "半导体",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "GPU产品",
+          "revenue_contribution": ">90%",
+          "characteristics": "全功能GPU芯片、显卡及计算卡，面向数据中心、人工智能、图形渲染与信创领域"
+        },
+        {
+          "name": "软件与解决方案",
+          "revenue_contribution": "<10%",
+          "characteristics": "自研MUSA软件栈及生态适配服务，兼容CUDA，支持主流AI框架"
+        }
+      ],
+      "business_model": "B2B/B2G产品和解决方案型，兼顾信创标杆项目与市场化销售",
+      "market_rank": "国内GPU初创第一梯队，国产全功能GPU领跑者",
+      "market_share_estimate": "~5%（国产GPU市场份额）",
+      "brand_strength": "新兴",
+      "regional_coverage": "以中国大陆为主，逐步向一带一路信创市场延伸"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "自研MUSA统一系统架构",
+          "description": "全功能GPU架构，支持图形渲染、AI训练/推理、物理仿真和科学计算",
+          "patent_count": 0
+        },
+        {
+          "name": "兼容CUDA的软件栈",
+          "description": "通过MUSA软件层实现CUDA代码无缝迁移，降低替代门槛",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心架构自研，但IP与制造环节仍依赖外部代工生态",
+      "import_risk": "高",
+      "tech_leadership": "持平（国内领先，国际追赶）",
+      "tech_leadership_rationale": "已量产全功能GPU，但制程与生态距NVIDIA仍有代差，国内同类中进度最快之一",
+      "rnd_personnel_ratio": "~80%",
+      "rnd_positioning": "研发人员密度极高，以软件定义硬件，高强度投入追赶国际巨头"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "40%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "个人",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "信创框架协议及试点项目锁定，在手订单可覆盖未来12-18个月交付",
+      "order_acquisition_mode": "招投标+战略合作",
+      "repeat_purchase_rate": "信创领域高复购，商业市场仍在拓展",
+      "key_customers": [
+        "国产服务器品牌",
+        "头部云厂商",
+        "金融信创试点机构",
+        "电信运营商"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "先进制程代工、HBM显存、先进封装高度依赖台积电、三星等境外供应商",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "产能严重受制于地缘政治导致的制造封锁，国内替代产能尚不成熟",
+      "outsourcing_ratio": "制造和封装100%外包，设计完全自研",
+      "key_talent_dependence": "GPU架构师与核心驱动团队高度集中，部分人员来自国际巨头，人才争夺激烈",
+      "ecosystem_dependence": "高度依赖CUDA生态兼容及x86/ARM服务器平台的适配"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "信创",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "纳入信创目录，获党政及关键行业采购倾斜",
+        "享受国家重点集成电路企业所得税减免",
+        "承担国家新一代人工智能算力基础设施示范项目",
+        "已获国家级专精特新“小巨人”认定"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "持续面临美国出口管制升级风险，可能进一步限制代工与EDA工具使用"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "创始人张建中（原NVIDIA全球副总裁）",
+      "pledge_ratio_estimate": "极低或无质押",
+      "recent_trading": "未观察到实际控制人及高管减持",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚定全功能GPU路线，连续迭代，生态适配进度符合预期"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "全功能GPU路线非常复杂，若迭代脱节或生态迁移成本过高，可能被ASIC、NPU等替代方案分流"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "先进制程及HBM高度依赖境外，美国制裁升级可能导致流片中断"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "信创大单占比高，若政策节奏变化或预算削减，收入将大幅波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "受益于国产替代政策，但出口管制收紧可能直接阻断生产，形成政策性断崖"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "GPU架构人才稀缺，竞对高薪挖角与海外引才受阻均威胁研发延续性"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "兼容CUDA可能引发法律争议，同时面临国际IP封锁与国内侵权指控的双重可能"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日先抑后扬，从643元下探至600元后强势反弹，最近一日放量收于669元，创短期新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "最近一日成交量40250手，显著高于前15日均量约2.8万手，量比约1.5，资金介入明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价669元高于近4周均值约639元，且突破上周整理平台，中期趋势转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "数据未提供股东增减持记录，假设维持静默",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破近期震荡区间，7周均线拐头向上，量价配合良好，未显示内部人抛售压力"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "信创GPU大规模替换招标",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "下一代7nm级GPU流片成功并发布",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "全功能GPU国产替代卡位最优，政策驱动下需求确定性强",
+        "核心团队NVIDIA基因，技术底座扎实，软件生态兼容性强"
+      ],
+      "top_risks": [
+        "供应链被美国掐断导致无法制造的风险极高",
+        "GPU路线需要持续巨额投入，若融资环境转冷则面临现金流断裂压力"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "赛道战略价值突出，但供应链脆弱性构成实质性生存威胁；当前市场情绪偏多，但仍需观察地缘政治与自建产能进展"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-06-20T11:02:37.870397",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "current_price": 62.3,
+  "raw_analysis_time": "2026-06-20 11:01:34",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 38.958,
+    "pe_ttm": 39.1506,
+    "pb": 4.4032,
+    "total_mv": 1082.6715788000001,
+    "circ_mv": 1082.6715788000001,
+    "dv_ratio": 0.8331,
+    "dv_ttm": 0.7865,
+    "turnover_rate": 2.5261,
+    "volume_ratio": 1.25,
+    "roe": 2.2668,
+    "roe_ttm": null,
+    "latest_price": 62.3,
+    "change": 2.19,
+    "pct_chg": 3.6433,
+    "pre_close": 60.11,
+    "high_52w": 86.88,
+    "low_52w": 43.3,
+    "pct_from_high": -28.291896869244937,
+    "pct_from_low": 43.87990762124711,
+    "volume": 438987.05,
+    "amount": 2705768.016,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 66.28,
+      "operate_profit_yi": 6.83,
+      "net_profit_yi": 5.53,
+      "net_profit_parent_yi": 5.52,
+      "basic_eps": 0.32,
+      "diluted_eps": 0.32
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-24",
+        "days_from_end": 83
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "拓普集团",
+    "ts_code": "601689.SH",
+    "industry": "汽车配件",
+    "analysis_date": "2026-06-20",
+    "current_price": 62.3,
+    "overall_rating": "中性",
+    "confidence": 0.6,
+    "summary": "当前TE估值39倍，基于2026E利润前瞻PE约33倍，处于合理偏高区间；一季报营收规模可观但利润质量因缺少现金流及资产负债表数据无法确认，需等待半年报信号。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技/制造",
+      "primary_method": "PE",
+      "secondary_method": "PEG",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "不适用（无自由现金流数据且资本开支大、周期性强）"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "不适用（数据不足）"
+        }
+      ],
+      "selection_rationale": "汽车零部件行业兼具成长与周期属性，拓普集团作为智能驾驶供应链标的，PE估值是市场主流，PEG辅助评估成长溢价，PB作参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速15%，基于Q1营收66.28亿元、全年保守估算280亿元，行业景气度及公司在特斯拉等客户的份额提升。",
+      "net_profit_growth_assumption": "预计净利润增速20%，毛利率及费用率保持稳定，规模效应持续释放。",
+      "forecast_net_profit": 33.0,
+      "forecast_basis": "2026年Q1归母净利润5.52亿元，TTM净利润约27.64亿元，假设下半年旺季及新订单放量，全年净利润约33亿元，对应EPS 1.90元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 39.15,
+        "industry_avg_pe": "30~40倍",
+        "historical_pe_range": "20~80倍",
+        "pe_conclusion": "合理偏高",
+        "pe_interpretation": "TTM PE 39倍处于历史中位偏高，但前瞻PE（2026E）约32.8倍，在行业合理区间内，反映市场对高增长的预期。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.4,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 4.4倍对应单季ROE 2.24%（年化约9%），估值明显高于传统零部件企业，主要包含技术溢价与成长预期。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 20.0,
+        "estimated_peg": 1.64,
+        "peg_conclusion": "合理偏高",
+        "peg_interpretation": "基于2026E净利润增速20%，前瞻PE 32.8倍，PEG约1.64，略大于1，表明成长性已部分被定价。"
+      },
+      "dcf_logic": "不适用（缺少自由现金流及资本开支数据，且行业周期性强）。",
+      "target_price_range": {
+        "low": 57.0,
+        "high": 66.5,
+        "basis": "基于预测2026年净利润33亿元，给予主导方法PE 30~35倍，对应市值990~1155亿元，总股本17.38亿股，折合目标价57~66.5元。"
+      },
+      "safety_margin": "当前价格62.3元处于目标价区间上沿，距离上限仅约6.7%空间，安全边际有限。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026年Q1营收66.28亿元，规模较大，但同比数据缺失，预计受益于订单增长。",
+        "net_profit": "归母净利润5.52亿元，EPS 0.32元，单季利润稳健，但需关注后续季度释放节奏。",
+        "gross_margin": "未披露成本数据，毛利率无法计算，需待季报补充。",
+        "cash_flow_quality": "无现金流量表，无法评估经营现金流与净利润匹配度，存在利润含金量不确定风险。",
+        "roe_trend": "单季ROE 2.27%，年化约9%，盈利能力处于中等水平，较历史高位有所回落。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，营业利润6.83亿与净利润5.53亿差异较小，推测非经常性损益占比低于10%。",
+      "cash_profit_ratio": "无法计算（无现金流数据），汽车零部件行业普遍应收账款较高，可能存在经营现金流低于净利润的情况。",
+      "related_party_ratio": "无相关数据，推测关联交易占比较低。",
+      "revenue_recognition_risk": "无预收款及应收周转数据，无法评估，需警惕应收账款增速超过营收增速的潜在风险。",
+      "quality_conclusion": "中等质量（数据缺失，基于行业经验推断）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026年Q1营收66.28亿元，表明在手订单充足，市场份额稳固。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "Q1营收66.28亿，绝对规模居同行业前列。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用3.68亿元，占营收5.5%，持续投入轻量化与智能驾驶领域。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3.68亿，高投入支撑技术壁垒。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周低点反弹43.9%，技术形态改善。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周涨幅43.88%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "缺少资产负债表与现金流量表，经营现金流状况不明，利润含金量存疑。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "无现金流数据，行业高资本开支属性可能压制自由现金流。"
+      },
+      {
+        "rank": 2,
+        "signal": "当前PE 39倍、前瞻PE 32.8倍、PEG 1.64，估值已反映较多利好，安全边际不足。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "目标价上限仅66.5元，上涨空间6.7%。"
+      },
+      {
+        "rank": 3,
+        "signal": "关键财务指标（毛利率、应收周转、负债率）未知，隐藏潜在风险。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "季报仅披露简化利润表，信息不完整。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026年Q1营收66.28亿元，反映增长动力持续。",
+      "most_important_bear": "缺乏现金流数据，无法确认利润含金量，在汽车行业高资本开支背景下存在现金流风险。",
+      "decisive_factor": "二季度营收与经营现金流表现将决定估值能否维持。"
+    },
+    "financial_quality_score": {
+      "score": 57,
+      "dimensions": {
+        "profitability": "15/25 - 单季ROE 2.24%（年化9%），盈利水平中等，但较高速增长期有所回落。",
+        "growth": "18/25 - 营收与净利润预计保持20%左右增长，成长性较好，但确定性取决于新订单。",
+        "cash_flow": "10/25 - 无现金流数据，保守估计存在经营现金流弱于净利润的可能性。",
+        "balance_sheet": "12/25 - 无资产负债表数据，高PB隐含较高杠杆风险，资产质量待核实。"
+      },
+      "earnings_quality_adjustment": "数据缺失严重，基于行业普遍风险（应收账款、资本开支）综合下调5分。",
+      "conclusion": "财务质量中等偏下，主要受数据不透明及潜在现金流风险拖累。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "N/A",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款周转天数",
+        "current_value": "N/A",
+        "threshold": "<90天",
+        "direction": "不能上升",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "N/A",
+        "threshold": ">25%",
+        "direction": "需要稳定或提升",
+        "verify_timing": "季报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值合理略偏高，上涨空间有限；同时缺少关键财务数据验证利润含金量，不确定性较大。建议等待2026年半年报，若经营现金流正常且估值回调至55元以下可考虑建仓。",
+      "position_advice": "已持有者可继续持有，不宜加仓；新仓可在55元以下小仓位试探，总配置不超过总仓位的10%。",
+      "stop_loss": "若股价跌破52周均线（约50元）或半年报显示经营现金流为负/应收账款大幅恶化，应执行止损。"
+    },
+    "risk_disclaimer": "本分析基于历史及有限财报数据（仅2026年一季报），且缺失资产负债表与现金流量表，结论具有较大不确定性，不构成投资建议。"
+  }
+}

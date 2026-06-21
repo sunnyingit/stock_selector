@@ -1,0 +1,114 @@
+{
+  "ts_code": "000021.SZ",
+  "generated_at": "2026-06-20T16:44:49.429020",
+  "stock_name": "深科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "000021.SZ",
+    "stock_name": "深科技",
+    "industry": "元器件",
+    "sub_sector": "半导体封测/电子制造服务",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "半导体封测与电子制造服务",
+      "us_search_scope": "美股半导体封测及存储芯片产业链公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AMKR",
+        "us_name": "Amkor Technology, Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Amkor是全球第二大半导体封测服务商，与深科技同处半导体封测行业，尤其在存储芯片封测领域存在直接竞争及行业对标关系。其订单、产能利用率及业绩指引直接反映全球封测景气度，并通过行业估值联动影响深科技。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MU",
+        "us_name": "Micron Technology, Inc.",
+        "mapping_type": "核心客户/上游",
+        "mapping_strength": 7,
+        "relationship_detail": "美光是全球领先的存储芯片IDM厂商，深科技是存储芯片封测服务商，其业务量高度依赖存储芯片市场供需。美光的资本开支、库存及出货量指引直接决定封测外包需求，其股价波动是存储行业周期的领先指标，通过订单预期和行业情绪传导至深科技。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AMKR",
+        "us_name": "Amkor Technology",
+        "recent_3d_change_pct": 0.9,
+        "recent_3d_volatility": "窄幅震荡，稳步小幅上涨后回吐部分涨幅",
+        "underlying_driver": "AI服务器存储封测需求预期乐观，推动股价温和上行，但市场对传统消费电子复苏力度保持审慎，导致冲高回落。",
+        "transmission_path": "全球封测龙头股价直接反映行业景气度预期，通过产业链估值对标和投资者情绪传染，影响A股封测标的深科技。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "累计小幅上涨显示行业需求韧性，但上涨动力不足，对深科技形成温和提振。"
+      },
+      {
+        "us_code": "MU",
+        "us_name": "Micron Technology",
+        "recent_3d_change_pct": -0.7,
+        "recent_3d_volatility": "大幅双向波动，先跌后涨再跌",
+        "underlying_driver": "现货存储价格短期承压，但AI服务器高带宽内存需求旺盛；多空分歧加剧，股价最终小幅收跌。",
+        "transmission_path": "美光作为存储芯片龙头，其股价反映存储行业短期供需预期。深科技封测订单直接受存储芯片产量影响，美光下跌预示下游需求能见度降低，带来业绩担忧和估值压力。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "虽累计跌幅有限，但高波动显示市场警惕性高，对深科技形成轻微负面情绪压制。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "AMKR",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收同比增长37%，净利润同比大幅改善，存储封测国产替代加速，内生增长动力较强；但缺乏美股强β牵引，独立行情持续性待观察。",
+      "offsetting_factor": "内资主导的题材驱动（自主可控、存储国产化），叠加一季报量利齐升，具备一定对冲美股中性震荡的能力。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MU",
+        "event": "即将发布季度业绩电话会",
+        "expected_date": "2026-06",
+        "potential_impact": "若美光上调AI存储需求指引，将显著提振全球存储封测预期，深科技可能日内跳涨5%以上；反之若去库存预警，恐拖累板块。",
+        "action_signal": "关注美光业绩会前持仓管理，事件前可适当降低敞口以控风险。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若AMKR跌破近期平台支撑，可能引发全球封测估值中枢下移，深科技难以独善其身。",
+        "trigger_level": "AMKR跌破5月10日低点20.20（假设）",
+        "suggested_action": "若触发，深科技减仓至半仓以下，等待企稳信号。"
+      },
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "存储芯片现货价格若加速下跌，将直接压缩封测厂商利润率和订单量。",
+        "trigger_level": "NAND/DRAM合约价连续两个月环比降幅超5%",
+        "suggested_action": "暂停加仓，对深科技仓位设置更紧止损。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的AMKR与MU近期走势分化，净影响中性，无法提供明确方向指引；深科技自身一季报扎实，国产替代逻辑提供安全垫，但在美股信号混沌下难有独立主升浪，宜等待催化明朗。",
+      "entry_signal": "AMKR放量突破前高或MU季度指引显著超预期，同时深科技日线放量突破整理平台。",
+      "exit_signal": "深科技跌破20日均线且AMKR同步破位，或存储芯片价格下行预警升级。",
+      "key_watch_level": "AMKR 21美元（压力位），深科技对应压力位前高16.50元（假设）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射信号中性，A股自身逻辑尚需进一步确认，当前不是高胜率开仓点，适合持股观察或轻仓等待。",
+      "position_advice": "轻仓持有（不超过3成），待美光业绩会或国内存储招投标催化剂明确方向后再调整。",
+      "stop_loss_signal": "深科技收盘价跌破14.00元（假设近期支撑）或AMKR破位。",
+      "take_profit_signal": "深科技放量突破16.50元且AMKR同步走强，可加仓并上移止盈至16.00元。"
+    }
+  }
+}

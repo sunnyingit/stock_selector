@@ -3,18 +3,18 @@
     "scan_id": "all_2026-06-19",
     "scan_date": "2026-06-19",
     "strategy": "all",
-    "total_signals": 8,
-    "new_signals": 8,
-    "merged_signals": 0,
+    "total_signals": 75,
+    "new_signals": 75,
+    "merged_signals": 2,
     "signal_expire_days": 15,
     "verified": true,
     "fully_verified": false,
     "completed_count": 0,
-    "tracking_count": 8,
+    "tracking_count": 75,
     "win_count": 0,
     "loss_count": 0,
     "win_rate": 0,
-    "last_update": "2026-06-19",
+    "last_update": "2026-06-20",
     "archived": false,
     "repeat_signal_count": 0
   },
@@ -22,7 +22,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688981.SS",
       "stock_name": "中芯国际",
       "industry": "半导体",
@@ -98,17 +98,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.7511,
           "price": 140.7,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7511,
+          "price": 140.7,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 140.7,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -125,7 +131,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688008.SS",
       "stock_name": "澜起科技",
       "industry": "半导体",
@@ -201,17 +207,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 1.0148,
           "price": 269.9,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0148,
+          "price": 269.9,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 269.9,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -228,7 +240,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688235.SS",
       "stock_name": "百济神州",
       "industry": "生物制药",
@@ -304,17 +316,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.9513,
           "price": 218.22,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9513,
+          "price": 218.22,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 218.22,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -331,7 +349,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688795.SS",
       "stock_name": "摩尔线程",
       "industry": "半导体",
@@ -407,17 +425,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 1.034,
           "price": 669.0,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.034,
+          "price": 669.0,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 669.0,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -434,7 +458,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688521.SS",
       "stock_name": "芯原股份",
       "industry": "半导体",
@@ -510,17 +534,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.9934,
           "price": 274.0,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9934,
+          "price": 274.0,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 274.0,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -537,7 +567,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "600875.SS",
       "stock_name": "东方电气",
       "industry": "电气设备",
@@ -613,17 +643,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.8825,
           "price": 32.56,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8825,
+          "price": 32.56,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 32.56,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -640,7 +676,7 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
       "symbol": "600026.SS",
       "stock_name": "中远海能",
       "industry": "水运",
@@ -716,17 +752,23 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.8136,
           "price": 19.3,
           "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8136,
+          "price": 19.3,
+          "strategy": "V型反转"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 19.3,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],
@@ -743,7 +785,6432 @@
     {
       "scan_id": "all_2026-06-19",
       "scan_date": "2026-06-19",
-      "scan_timestamp": "20260619_182213",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301638.SZ",
+      "stock_name": "南网数字",
+      "industry": "软件服务",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 842.61,
+      "circ_mv_yi": 66.31,
+      "pe_ttm": 120.9329,
+      "pb": 7.5091,
+      "strategy": "V型反转",
+      "entry_price": 26.5,
+      "scan_price": 26.5,
+      "stop_loss": 24.3043,
+      "take_profit": 29.7936,
+      "signal_strength": 0.9959,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.00752355344413944,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 26.5,
+          "均线价格": 25.636666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4530218615304178,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 8523.66,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 18773.399999999998,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 9289.67,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 83.0,
+          "明细": {
+            "trend_slope": 83.6,
+            "stabilization": 100.0,
+            "volume_ratio": 55.9,
+            "money_flow": 100.0,
+            "breakout_strength": 67.4,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9959,
+          "price": 26.5,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9959,
+          "price": 26.5,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 26.5,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603893.SS",
+      "stock_name": "瑞芯微",
+      "industry": "半导体",
+      "market": "主板",
+      "area": "福建",
+      "total_mv_yi": 760.57,
+      "circ_mv_yi": 760.42,
+      "pe_ttm": 65.5851,
+      "pb": 16.1141,
+      "strategy": "V型反转",
+      "entry_price": 180.66,
+      "scan_price": 180.66,
+      "stop_loss": 162.6443,
+      "take_profit": 207.6836,
+      "signal_strength": 0.8276,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.008547916308061926,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 180.66,
+          "均线价格": 176.22
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.35873752678651,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 8432.969999999996,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 16437.609999999997,
+              "一致性": 0.6
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -1759.7099999999937,
+              "一致性": 0.30612244897959184
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 72.0,
+          "明细": {
+            "trend_slope": 95.0,
+            "stabilization": 100.0,
+            "volume_ratio": 52.3,
+            "money_flow": 66.7,
+            "breakout_strength": 50.4,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8276,
+          "price": 180.66,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8276,
+          "price": 180.66,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 180.66,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "601126.SS",
+      "stock_name": "四方股份",
+      "industry": "电气设备",
+      "market": "主板",
+      "area": "北京",
+      "total_mv_yi": 621.75,
+      "circ_mv_yi": 615.76,
+      "pe_ttm": 72.4528,
+      "pb": 12.0252,
+      "strategy": "V型反转",
+      "entry_price": 74.63,
+      "scan_price": 74.63,
+      "stop_loss": 65.7557,
+      "take_profit": 87.9414,
+      "signal_strength": 0.9338,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009158198951591827,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 74.63,
+          "均线价格": 72.52333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5128293403307271,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 42636.08000000001,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 64860.48999999999,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 37794.8,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 75.4,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 58.2,
+            "money_flow": 66.7,
+            "breakout_strength": 58.1,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9338,
+          "price": 74.63,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9338,
+          "price": 74.63,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 74.63,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300782.SZ",
+      "stock_name": "卓胜微",
+      "industry": "半导体",
+      "market": "创业板",
+      "area": "江苏",
+      "total_mv_yi": 610.06,
+      "circ_mv_yi": 475.59,
+      "pe_ttm": 0.0,
+      "pb": 6.2773,
+      "strategy": "V型反转+平台起跳",
+      "entry_price": 106.1,
+      "scan_price": 106.1,
+      "stop_loss": 91.8629,
+      "take_profit": 127.4557,
+      "signal_strength": 0.9797,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.013396881094277793,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 106.1,
+          "均线价格": 101.20333333333332
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6655520999052327,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 48567.24999999999,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 14395.729999999992,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": -37019.689999999995,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 80.3,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 64.1,
+            "money_flow": 66.7,
+            "breakout_strength": 96.8,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        },
+        "条件1_前期拉升": {
+          "是否满足": true,
+          "前期涨幅": 0.17734855136084285,
+          "拉升天数": 45
+        },
+        "条件2_平台形态": {
+          "是否满足": true,
+          "平台天数": 8,
+          "平台高点": 101.73,
+          "平台低点": 87.6,
+          "平台斜率": 0.46928571428571314,
+          "量比": 0.7847386305373598
+        },
+        "条件3_突破信号": {
+          "是否满足": true,
+          "当日涨幅": 0.06376579105674754,
+          "成交量倍数": 1.6142716900410543,
+          "T+1强信号": false
+        },
+        "条件4_T1验证": {
+          "是否满足": true,
+          "验证开启": false
+        },
+        "条件5_均线过滤": {
+          "是否满足": true,
+          "MA60": 104.10466666666666
+        },
+        "条件6_位置过滤": {
+          "是否满足": true,
+          "52周高点": 144.9,
+          "52周低点": 79.7
+        },
+        "条件7_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.6400000000000001
+        },
+        "止损止盈": {
+          "止损价": 84.972,
+          "止盈价": 122.92500000000001,
+          "移动止损激活价": 116.71000000000001,
+          "移动止损回撤比例": 0.05
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 3,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9797,
+          "price": 106.1,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9797,
+          "price": 106.1,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7073,
+          "price": 106.1,
+          "strategy": "平台起跳"
+        }
+      ],
+      "latest_reappear_price": 106.1,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "000066.SZ",
+      "stock_name": "中国长城",
+      "industry": "IT设备",
+      "market": "主板",
+      "area": "深圳",
+      "total_mv_yi": 575.48,
+      "circ_mv_yi": 575.44,
+      "pe_ttm": 2852.6144,
+      "pb": 5.2642,
+      "strategy": "V型反转",
+      "entry_price": 17.84,
+      "scan_price": 17.84,
+      "stop_loss": 15.9057,
+      "take_profit": 20.7414,
+      "signal_strength": 1.0037,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.011157254259345694,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 17.84,
+          "均线价格": 17.416666666666668
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.7457534551196434,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 48967.0,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 48978.610000000015,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 26141.589999999997,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 83.7,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 67.1,
+            "money_flow": 100.0,
+            "breakout_strength": 48.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0037,
+          "price": 17.84,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0037,
+          "price": 17.84,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 17.84,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688385.SS",
+      "stock_name": "复旦微电",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "上海",
+      "total_mv_yi": 494.23,
+      "circ_mv_yi": 323.63,
+      "pe_ttm": 202.1656,
+      "pb": 7.8667,
+      "strategy": "V型反转",
+      "entry_price": 60.0,
+      "scan_price": 60.0,
+      "stop_loss": 54.0771,
+      "take_profit": 68.8843,
+      "signal_strength": 1.006,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.012516730025798478,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 60.0,
+          "均线价格": 58.406666666666666
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.753332737146697,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 20198.670000000002,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 15915.140000000007,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 18522.76999999999,
+              "一致性": 0.48979591836734687
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 86.7,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 67.4,
+            "money_flow": 100.0,
+            "breakout_strength": 54.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.006,
+          "price": 60.0,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.006,
+          "price": 60.0,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 60.0,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603308.SS",
+      "stock_name": "应流股份",
+      "industry": "机械基件",
+      "market": "主板",
+      "area": "安徽",
+      "total_mv_yi": 462.97,
+      "circ_mv_yi": 462.97,
+      "pe_ttm": 122.882,
+      "pb": 9.1064,
+      "strategy": "V型反转",
+      "entry_price": 68.18,
+      "scan_price": 68.18,
+      "stop_loss": 60.0686,
+      "take_profit": 80.3471,
+      "signal_strength": 0.9126,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007935091177742246,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 68.18,
+          "均线价格": 64.49333333333334
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4419934834975854,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 44501.78,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 59795.78000000001,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 8632.660000000007,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 78.7,
+          "明细": {
+            "trend_slope": 88.2,
+            "stabilization": 100.0,
+            "volume_ratio": 55.5,
+            "money_flow": 66.7,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9126,
+          "price": 68.18,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9126,
+          "price": 68.18,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 68.18,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "001267.SZ",
+      "stock_name": "汇绿生态",
+      "industry": "通信设备",
+      "market": "主板",
+      "area": "湖北",
+      "total_mv_yi": 456.18,
+      "circ_mv_yi": 353.57,
+      "pe_ttm": 548.8386,
+      "pb": 27.788,
+      "strategy": "V型反转",
+      "entry_price": 58.1,
+      "scan_price": 58.1,
+      "stop_loss": 50.1429,
+      "take_profit": 70.0357,
+      "signal_strength": 0.9511,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0073826826651881925,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 58.1,
+          "均线价格": 55.35333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.303816326254967,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 56779.04000000001,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 75978.81,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 44288.59,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 86.3,
+          "明细": {
+            "trend_slope": 82.0,
+            "stabilization": 100.0,
+            "volume_ratio": 50.1,
+            "money_flow": 100.0,
+            "breakout_strength": 99.2,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9511,
+          "price": 58.1,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9511,
+          "price": 58.1,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 58.1,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301018.SZ",
+      "stock_name": "申菱环境",
+      "industry": "专用机械",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 435.33,
+      "circ_mv_yi": 328.95,
+      "pe_ttm": 227.982,
+      "pb": 15.7744,
+      "strategy": "V型反转",
+      "entry_price": 116.31,
+      "scan_price": 116.31,
+      "stop_loss": 95.2943,
+      "take_profit": 147.8336,
+      "signal_strength": 1.1196,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.027569182017030937,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 116.31,
+          "均线价格": 113.07666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.398511557721325,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 60462.140000000014,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 83815.0,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 74507.88,
+              "一致性": 0.5102040816326531
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 84.3,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 53.8,
+            "money_flow": 100.0,
+            "breakout_strength": 57.2,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1196,
+          "price": 116.31,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1196,
+          "price": 116.31,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 116.31,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688001.SS",
+      "stock_name": "华兴源创",
+      "industry": "专用机械",
+      "market": "科创板",
+      "area": "江苏",
+      "total_mv_yi": 382.39,
+      "circ_mv_yi": 382.39,
+      "pe_ttm": 337.3214,
+      "pb": 11.261,
+      "strategy": "V型反转",
+      "entry_price": 81.09,
+      "scan_price": 81.09,
+      "stop_loss": 68.9657,
+      "take_profit": 99.2764,
+      "signal_strength": 0.7988,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007067066866097154,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 81.09,
+          "均线价格": 75.14
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4626165010588592,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 33315.45,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 25001.39,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": 9148.18,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 75.0,
+          "明细": {
+            "trend_slope": 78.5,
+            "stabilization": 80.0,
+            "volume_ratio": 56.3,
+            "money_flow": 66.7,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7988,
+          "price": 81.09,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7988,
+          "price": 81.09,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 81.09,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688127.SS",
+      "stock_name": "蓝特光学",
+      "industry": "元器件",
+      "market": "科创板",
+      "area": "浙江",
+      "total_mv_yi": 363.2,
+      "circ_mv_yi": 363.2,
+      "pe_ttm": 76.8155,
+      "pb": 15.5531,
+      "strategy": "V型反转",
+      "entry_price": 89.48,
+      "scan_price": 89.48,
+      "stop_loss": 80.6929,
+      "take_profit": 102.6607,
+      "signal_strength": 0.895,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.006299287098626266,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 89.48,
+          "均线价格": 86.90333333333335
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3167311678690914,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 31501.4,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 34674.44,
+              "一致性": 0.6
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 25382.4,
+              "一致性": 0.36734693877551017
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 68.0,
+          "明细": {
+            "trend_slope": 70.0,
+            "stabilization": 100.0,
+            "volume_ratio": 50.6,
+            "money_flow": 66.7,
+            "breakout_strength": 59.3,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.895,
+          "price": 89.48,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.895,
+          "price": 89.48,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 89.48,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688807.SS",
+      "stock_name": "优迅股份",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "福建",
+      "total_mv_yi": 359.84,
+      "circ_mv_yi": 67.63,
+      "pe_ttm": 388.7552,
+      "pb": 20.0129,
+      "strategy": "V型反转",
+      "entry_price": 449.8,
+      "scan_price": 449.8,
+      "stop_loss": 376.23,
+      "take_profit": 560.155,
+      "signal_strength": 1.0121,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.00985866273149818,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 449.8,
+          "均线价格": 427.99
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3736139684672357,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 580.3400000000001,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 793.1899999999994,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 1.0,
+              "净流入": 1081.4699999999993,
+              "一致性": 0.7142857142857143
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 90.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 52.8,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0121,
+          "price": 449.8,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0121,
+          "price": 449.8,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 449.8,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688301.SS",
+      "stock_name": "奕瑞科技",
+      "industry": "医疗保健",
+      "market": "科创板",
+      "area": "上海",
+      "total_mv_yi": 356.78,
+      "circ_mv_yi": 356.78,
+      "pe_ttm": 52.0352,
+      "pb": 5.7343,
+      "strategy": "V型反转",
+      "entry_price": 120.54,
+      "scan_price": 120.54,
+      "stop_loss": 93.8371,
+      "take_profit": 160.5943,
+      "signal_strength": 0.8114,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.026317349149156052,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 3,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 120.54,
+          "均线价格": 119.39666666666666
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3713411916504863,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 48343.21000000001,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 41378.85,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 32153.590000000004,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 74.4,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 60.0,
+            "volume_ratio": 52.7,
+            "money_flow": 100.0,
+            "breakout_strength": 19.2,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8114,
+          "price": 120.54,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8114,
+          "price": 120.54,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 120.54,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688400.SS",
+      "stock_name": "凌云光",
+      "industry": "专用机械",
+      "market": "科创板",
+      "area": "北京",
+      "total_mv_yi": 331.1,
+      "circ_mv_yi": 318.49,
+      "pe_ttm": 95.6559,
+      "pb": 5.8023,
+      "strategy": "V型反转",
+      "entry_price": 69.09,
+      "scan_price": 69.09,
+      "stop_loss": 60.1043,
+      "take_profit": 82.5686,
+      "signal_strength": 0.7486,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.004365577360606099,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 69.09,
+          "均线价格": 63.21999999999999
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5618426197320385,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 9775.979999999996,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": -2273.529999999995,
+              "一致性": 0.4
+            },
+            "7天": {
+              "流入占比": 0.2857142857142857,
+              "净流入": -31776.58000000001,
+              "一致性": 0.20408163265306123
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 61.7,
+          "明细": {
+            "trend_slope": 48.5,
+            "stabilization": 100.0,
+            "volume_ratio": 60.1,
+            "money_flow": 33.3,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7486,
+          "price": 69.09,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7486,
+          "price": 69.09,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 69.09,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688018.SS",
+      "stock_name": "乐鑫科技",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "上海",
+      "total_mv_yi": 299.92,
+      "circ_mv_yi": 299.92,
+      "pe_ttm": 55.5632,
+      "pb": 6.6712,
+      "strategy": "V型反转",
+      "entry_price": 127.96,
+      "scan_price": 127.96,
+      "stop_loss": 106.8043,
+      "take_profit": 159.6936,
+      "signal_strength": 0.8058,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.03011326172525423,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 127.96,
+          "均线价格": 123.78666666666668
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4859627301948966,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 11562.029999999997,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 1078.220000000003,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -8987.62,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 76.5,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 57.2,
+            "money_flow": 66.7,
+            "breakout_strength": 67.4,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8058,
+          "price": 127.96,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8058,
+          "price": 127.96,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 127.96,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600517.SS",
+      "stock_name": "国网英大",
+      "industry": "多元金融",
+      "market": "主板",
+      "area": "上海",
+      "total_mv_yi": 299.65,
+      "circ_mv_yi": 299.65,
+      "pe_ttm": 12.935,
+      "pb": 1.2504,
+      "strategy": "V型反转",
+      "entry_price": 5.24,
+      "scan_price": 5.24,
+      "stop_loss": 4.9286,
+      "take_profit": 5.7071,
+      "signal_strength": 1.1667,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007010398274630903,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 5.24,
+          "均线价格": 5.083333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.6888939984273477,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 4635.350000000002,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 4108.220000000002,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 3918.7000000000016,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 79.8,
+          "明细": {
+            "trend_slope": 77.9,
+            "stabilization": 100.0,
+            "volume_ratio": 100.0,
+            "money_flow": 66.7,
+            "breakout_strength": 61.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1667,
+          "price": 5.24,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1667,
+          "price": 5.24,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 5.24,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688333.SS",
+      "stock_name": "铂力特",
+      "industry": "机械基件",
+      "market": "科创板",
+      "area": "陕西",
+      "total_mv_yi": 294.29,
+      "circ_mv_yi": 294.29,
+      "pe_ttm": 124.9539,
+      "pb": 5.8845,
+      "strategy": "V型反转",
+      "entry_price": 107.28,
+      "scan_price": 107.28,
+      "stop_loss": 91.4671,
+      "take_profit": 130.9993,
+      "signal_strength": 0.8073,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009620566360096484,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 107.28,
+          "均线价格": 90.39333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.0244604296608366,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 8178.8099999999995,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": -1617.1900000000078,
+              "一致性": 0.24
+            },
+            "7天": {
+              "流入占比": 0.2857142857142857,
+              "净流入": -36495.83,
+              "一致性": 0.12244897959183672
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 75.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 77.9,
+            "money_flow": 33.3,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8073,
+          "price": 107.28,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8073,
+          "price": 107.28,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 107.28,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603127.SS",
+      "stock_name": "昭衍新药",
+      "industry": "医疗保健",
+      "market": "主板",
+      "area": "北京",
+      "total_mv_yi": 267.22,
+      "circ_mv_yi": 224.78,
+      "pe_ttm": 53.9748,
+      "pb": 3.1229,
+      "strategy": "V型反转",
+      "entry_price": 35.66,
+      "scan_price": 35.66,
+      "stop_loss": 32.4957,
+      "take_profit": 40.4064,
+      "signal_strength": 0.8336,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.010674781136312048,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 35.66,
+          "均线价格": 33.48666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5786893037240335,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.3333333333333333,
+              "净流入": 6016.230000000005,
+              "一致性": 0.2222222222222222
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 11258.619999999992,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 13284.880000000012,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 82.1,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 60.7,
+            "money_flow": 66.7,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8336,
+          "price": 35.66,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8336,
+          "price": 35.66,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 35.66,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301338.SZ",
+      "stock_name": "凯格精机",
+      "industry": "专用机械",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 251.74,
+      "circ_mv_yi": 183.42,
+      "pe_ttm": 115.217,
+      "pb": 14.8243,
+      "strategy": "V型反转",
+      "entry_price": 169.0,
+      "scan_price": 169.0,
+      "stop_loss": 123.9843,
+      "take_profit": 236.5236,
+      "signal_strength": 0.6484,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.018790152967745992,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 169.0,
+          "均线价格": 164.43000000000004
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3613196397022336,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 15657.109999999995,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": -2637.9999999999945,
+              "一致性": 0.32000000000000006
+            },
+            "7天": {
+              "流入占比": 0.2857142857142857,
+              "净流入": -17931.630000000012,
+              "一致性": 0.16326530612244897
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 61.8,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 52.4,
+            "money_flow": 33.3,
+            "breakout_strength": 55.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.6484,
+          "price": 169.0,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.6484,
+          "price": 169.0,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 169.0,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301369.SZ",
+      "stock_name": "联动科技",
+      "industry": "半导体",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 226.3,
+      "circ_mv_yi": 121.33,
+      "pe_ttm": 571.4413,
+      "pb": 14.9142,
+      "strategy": "V型反转",
+      "entry_price": 221.2,
+      "scan_price": 221.2,
+      "stop_loss": 194.9171,
+      "take_profit": 260.6243,
+      "signal_strength": 0.7329,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0061681500579406105,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 221.2,
+          "均线价格": 208.1
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6428655716247613,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 14011.510000000002,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": 7800.630000000001,
+              "一致性": 0.32000000000000006
+            },
+            "7天": {
+              "流入占比": 0.2857142857142857,
+              "净流入": 2762.2200000000003,
+              "一致性": 0.20408163265306123
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 66.3,
+          "明细": {
+            "trend_slope": 68.5,
+            "stabilization": 100.0,
+            "volume_ratio": 63.2,
+            "money_flow": 33.3,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7329,
+          "price": 221.2,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7329,
+          "price": 221.2,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 221.2,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002044.SZ",
+      "stock_name": "美年健康",
+      "industry": "医疗保健",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 219.2,
+      "circ_mv_yi": 216.96,
+      "pe_ttm": 71.7211,
+      "pb": 2.7773,
+      "strategy": "V型反转",
+      "entry_price": 5.6,
+      "scan_price": 5.6,
+      "stop_loss": 5.0986,
+      "take_profit": 6.3521,
+      "signal_strength": 1.1424,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0075327310121114524,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 5.6,
+          "均线价格": 5.293333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.4079120589681775,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 25225.850000000002,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 23155.55000000002,
+              "一致性": 0.6
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": 11165.020000000002,
+              "一致性": 0.30612244897959184
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 85.3,
+          "明细": {
+            "trend_slope": 83.7,
+            "stabilization": 100.0,
+            "volume_ratio": 92.6,
+            "money_flow": 66.7,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1424,
+          "price": 5.6,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1424,
+          "price": 5.6,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 5.6,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603950.SS",
+      "stock_name": "长源东谷",
+      "industry": "汽车配件",
+      "market": "主板",
+      "area": "湖北",
+      "total_mv_yi": 213.28,
+      "circ_mv_yi": 213.11,
+      "pe_ttm": 54.1105,
+      "pb": 6.8888,
+      "strategy": "V型反转+平台起跳",
+      "entry_price": 65.8,
+      "scan_price": 65.8,
+      "stop_loss": 56.357,
+      "take_profit": 80.7743,
+      "signal_strength": 0.9227,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007998962555344194,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 65.8,
+          "均线价格": 63.633333333333326
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.8757163744185072,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 1947.6000000000026,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 3559.4900000000052,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -3383.9300000000003,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 75.4,
+          "明细": {
+            "trend_slope": 88.9,
+            "stabilization": 80.0,
+            "volume_ratio": 72.1,
+            "money_flow": 66.7,
+            "breakout_strength": 68.1,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        },
+        "条件1_前期拉升": {
+          "是否满足": true,
+          "前期涨幅": 0.43893395133256097,
+          "拉升天数": 45
+        },
+        "条件2_平台形态": {
+          "是否满足": true,
+          "平台天数": 8,
+          "平台高点": 65.68,
+          "平台低点": 58.1,
+          "平台斜率": 0.16630952380952355,
+          "量比": 0.5895388275199192
+        },
+        "条件3_突破信号": {
+          "是否满足": true,
+          "当日涨幅": 0.044942035890106376,
+          "成交量倍数": 1.9205003158983365,
+          "T+1强信号": false
+        },
+        "条件4_T1验证": {
+          "是否满足": true,
+          "验证开启": false
+        },
+        "条件5_均线过滤": {
+          "是否满足": true,
+          "MA60": 60.266666666666666
+        },
+        "条件6_位置过滤": {
+          "是否满足": true,
+          "52周高点": 77.92,
+          "52周低点": 36.58
+        },
+        "条件7_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.48
+        },
+        "止损止盈": {
+          "止损价": 56.357,
+          "止盈价": 77.05000000000001,
+          "移动止损激活价": 72.38000000000001,
+          "移动止损回撤比例": 0.05
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 3,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9227,
+          "price": 65.8,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9227,
+          "price": 65.8,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7338,
+          "price": 65.8,
+          "strategy": "平台起跳"
+        }
+      ],
+      "latest_reappear_price": 65.8,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301392.SZ",
+      "stock_name": "汇成真空",
+      "industry": "专用机械",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 210.61,
+      "circ_mv_yi": 85.92,
+      "pe_ttm": 508.4166,
+      "pb": 27.8123,
+      "strategy": "V型反转",
+      "entry_price": 210.61,
+      "scan_price": 210.61,
+      "stop_loss": 182.5086,
+      "take_profit": 252.7621,
+      "signal_strength": 1.1166,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.004335086052109226,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 210.61,
+          "均线价格": 195.74
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3888324060218027,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 25564.96,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 36021.34,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 32113.819999999996,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 80.3,
+          "明细": {
+            "trend_slope": 48.2,
+            "stabilization": 100.0,
+            "volume_ratio": 53.4,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1166,
+          "price": 210.61,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1166,
+          "price": 210.61,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 210.61,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301150.SZ",
+      "stock_name": "中一科技",
+      "industry": "电气设备",
+      "market": "创业板",
+      "area": "湖北",
+      "total_mv_yi": 207.23,
+      "circ_mv_yi": 194.4,
+      "pe_ttm": 148.6745,
+      "pb": 5.6487,
+      "strategy": "V型反转",
+      "entry_price": 63.98,
+      "scan_price": 63.98,
+      "stop_loss": 52.7543,
+      "take_profit": 80.8186,
+      "signal_strength": 0.8843,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009050436507208775,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 63.98,
+          "均线价格": 59.833333333333336
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3475221601440186,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 12212.140000000003,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 26320.57,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 31185.66,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 88.4,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 51.8,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8843,
+          "price": 63.98,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8843,
+          "price": 63.98,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 63.98,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688516.SS",
+      "stock_name": "奥特维",
+      "industry": "专用机械",
+      "market": "科创板",
+      "area": "江苏",
+      "total_mv_yi": 194.62,
+      "circ_mv_yi": 194.27,
+      "pe_ttm": 48.9203,
+      "pb": 5.2938,
+      "strategy": "V型反转",
+      "entry_price": 61.72,
+      "scan_price": 61.72,
+      "stop_loss": 54.0886,
+      "take_profit": 73.1671,
+      "signal_strength": 1.2096,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.016346951950567186,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 61.72,
+          "均线价格": 60.79333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6987138062325073,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 37549.329999999994,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 39147.37,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 32124.079999999994,
+              "一致性": 0.5102040816326531
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 82.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 65.3,
+            "money_flow": 100.0,
+            "breakout_strength": 30.5,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.2096,
+          "price": 61.72,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.2096,
+          "price": 61.72,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 61.72,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301489.SZ",
+      "stock_name": "思泉新材",
+      "industry": "元器件",
+      "market": "创业板",
+      "area": "广东",
+      "total_mv_yi": 193.9,
+      "circ_mv_yi": 119.34,
+      "pe_ttm": 280.7635,
+      "pb": 17.7194,
+      "strategy": "V型反转",
+      "entry_price": 171.51,
+      "scan_price": 171.51,
+      "stop_loss": 136.61,
+      "take_profit": 223.86,
+      "signal_strength": 1.1623,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.03560976734974719,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 171.51,
+          "均线价格": 161.1833333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5408976815314286,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 42684.530000000006,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 72259.20000000001,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 69762.62,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 91.9,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 59.3,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1623,
+          "price": 171.51,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1623,
+          "price": 171.51,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 171.51,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002158.SZ",
+      "stock_name": "汉钟精机",
+      "industry": "工程机械",
+      "market": "主板",
+      "area": "上海",
+      "total_mv_yi": 183.68,
+      "circ_mv_yi": 183.28,
+      "pe_ttm": 38.8635,
+      "pb": 4.1175,
+      "strategy": "V型反转",
+      "entry_price": 34.35,
+      "scan_price": 34.35,
+      "stop_loss": 31.1029,
+      "take_profit": 39.2207,
+      "signal_strength": 1.1857,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.005622327517909233,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 34.35,
+          "均线价格": 32.03666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6191296562055504,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 18016.8,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 21536.969999999994,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 20598.96,
+              "一致性": 0.5102040816326531
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 84.9,
+          "明细": {
+            "trend_slope": 62.5,
+            "stabilization": 100.0,
+            "volume_ratio": 62.3,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1857,
+          "price": 34.35,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1857,
+          "price": 34.35,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 34.35,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603052.SS",
+      "stock_name": "可川科技",
+      "industry": "元器件",
+      "market": "主板",
+      "area": "江苏",
+      "total_mv_yi": 179.78,
+      "circ_mv_yi": 179.78,
+      "pe_ttm": 0.0,
+      "pb": 16.8773,
+      "strategy": "V型反转",
+      "entry_price": 95.68,
+      "scan_price": 95.68,
+      "stop_loss": 83.59,
+      "take_profit": 113.815,
+      "signal_strength": 0.8437,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.004555157855725413,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 3,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 95.68,
+          "均线价格": 93.01666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.612449091153281,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 5116.840000000005,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 1675.3200000000024,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -5532.720000000001,
+              "一致性": 0.30612244897959184
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 62.1,
+          "明细": {
+            "trend_slope": 50.6,
+            "stabilization": 60.0,
+            "volume_ratio": 62.0,
+            "money_flow": 66.7,
+            "breakout_strength": 57.3,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8437,
+          "price": 95.68,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8437,
+          "price": 95.68,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 95.68,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002929.SZ",
+      "stock_name": "润建股份",
+      "industry": "通信设备",
+      "market": "主板",
+      "area": "广西",
+      "total_mv_yi": 177.97,
+      "circ_mv_yi": 134.63,
+      "pe_ttm": 0.0,
+      "pb": 2.8073,
+      "strategy": "V型反转",
+      "entry_price": 62.18,
+      "scan_price": 62.18,
+      "stop_loss": 54.9429,
+      "take_profit": 73.0357,
+      "signal_strength": 0.8803,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.02093390539159944,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 62.18,
+          "均线价格": 61.626666666666665
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3344684946418577,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 13197.430000000004,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 21192.43,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 3406.4499999999935,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 78.0,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 51.3,
+            "money_flow": 100.0,
+            "breakout_strength": 18.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8803,
+          "price": 62.18,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8803,
+          "price": 62.18,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 62.18,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688158.SS",
+      "stock_name": "优刻得",
+      "industry": "软件服务",
+      "market": "科创板",
+      "area": "上海",
+      "total_mv_yi": 177.97,
+      "circ_mv_yi": 158.33,
+      "pe_ttm": 0.0,
+      "pb": 7.3491,
+      "strategy": "V型反转",
+      "entry_price": 38.63,
+      "scan_price": 38.63,
+      "stop_loss": 35.0557,
+      "take_profit": 43.9914,
+      "signal_strength": 0.6602,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.010172150482390993,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 38.63,
+          "均线价格": 37.22
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4006094921978471,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 27186.510000000002,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": 25918.79,
+              "一致性": 0.32000000000000006
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": 13447.350000000015,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 67.1,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 53.9,
+            "money_flow": 33.3,
+            "breakout_strength": 75.8,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.6602,
+          "price": 38.63,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.6602,
+          "price": 38.63,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 38.63,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603698.SS",
+      "stock_name": "航天工程",
+      "industry": "专用机械",
+      "market": "主板",
+      "area": "北京",
+      "total_mv_yi": 177.04,
+      "circ_mv_yi": 177.04,
+      "pe_ttm": 79.173,
+      "pb": 5.0298,
+      "strategy": "V型反转",
+      "entry_price": 33.03,
+      "scan_price": 33.03,
+      "stop_loss": 29.8671,
+      "take_profit": 37.7743,
+      "signal_strength": 0.9319,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009506719186149747,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 33.03,
+          "均线价格": 31.963333333333335
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.506381944897432,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 17314.50999999999,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 17772.800000000003,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 8753.17,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 76.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 57.9,
+            "money_flow": 66.7,
+            "breakout_strength": 66.7,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9319,
+          "price": 33.03,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9319,
+          "price": 33.03,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 33.03,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301316.SZ",
+      "stock_name": "慧博云通",
+      "industry": "软件服务",
+      "market": "创业板",
+      "area": "浙江",
+      "total_mv_yi": 172.83,
+      "circ_mv_yi": 167.38,
+      "pe_ttm": 170.6242,
+      "pb": 15.5914,
+      "strategy": "V型反转",
+      "entry_price": 42.78,
+      "scan_price": 42.78,
+      "stop_loss": 37.65,
+      "take_profit": 50.475,
+      "signal_strength": 0.9775,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0157552332622058,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 42.78,
+          "均线价格": 40.56333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3915190846424144,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 16130.779999999992,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 18657.55,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 10889.619999999999,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 90.7,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 53.5,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9775,
+          "price": 42.78,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9775,
+          "price": 42.78,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 42.78,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "605389.SS",
+      "stock_name": "长龄液压",
+      "industry": "机械基件",
+      "market": "主板",
+      "area": "江苏",
+      "total_mv_yi": 171.24,
+      "circ_mv_yi": 161.95,
+      "pe_ttm": 128.6564,
+      "pb": 7.9389,
+      "strategy": "V型反转",
+      "entry_price": 91.42,
+      "scan_price": 91.42,
+      "stop_loss": 82.86,
+      "take_profit": 104.26,
+      "signal_strength": 0.6929,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.012089841198259078,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 91.42,
+          "均线价格": 89.33666666666666
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3097520234143227,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 4564.31,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 5195.320000000001,
+              "一致性": 0.36
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 7024.4400000000005,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 72.1,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 50.4,
+            "money_flow": 66.7,
+            "breakout_strength": 46.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.6929,
+          "price": 91.42,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.6929,
+          "price": 91.42,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 91.42,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "000697.SZ",
+      "stock_name": "炼石航空",
+      "industry": "航空",
+      "market": "主板",
+      "area": "陕西",
+      "total_mv_yi": 160.55,
+      "circ_mv_yi": 75.11,
+      "pe_ttm": 0.0,
+      "pb": 4.7641,
+      "strategy": "V型反转",
+      "entry_price": 11.5,
+      "scan_price": 11.5,
+      "stop_loss": 10.0529,
+      "take_profit": 13.6707,
+      "signal_strength": 0.8481,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007232564886866763,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 11.5,
+          "均线价格": 11.709999999999999
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4936864058140817,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 2198.4999999999995,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 2598.599999999999,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 4600.329999999999,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 67.2,
+          "明细": {
+            "trend_slope": 80.4,
+            "stabilization": 100.0,
+            "volume_ratio": 57.4,
+            "money_flow": 100.0,
+            "breakout_strength": -35.9,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8481,
+          "price": 11.5,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8481,
+          "price": 11.5,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 11.5,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301363.SZ",
+      "stock_name": "美好医疗",
+      "industry": "医疗保健",
+      "market": "创业板",
+      "area": "深圳",
+      "total_mv_yi": 157.68,
+      "circ_mv_yi": 103.41,
+      "pe_ttm": 54.7714,
+      "pb": 4.1665,
+      "strategy": "V型反转",
+      "entry_price": 19.81,
+      "scan_price": 19.81,
+      "stop_loss": 15.6929,
+      "take_profit": 25.9857,
+      "signal_strength": 0.9234,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0200308199994333,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 3,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 19.81,
+          "均线价格": 18.933333333333334
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.0780309333039186,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 4799.199999999999,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 5578.060000000002,
+              "一致性": 0.36
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 7131.079999999996,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 70.9,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 60.0,
+            "volume_ratio": 79.9,
+            "money_flow": 33.3,
+            "breakout_strength": 92.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9234,
+          "price": 19.81,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9234,
+          "price": 19.81,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 19.81,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002906.SZ",
+      "stock_name": "华阳集团",
+      "industry": "汽车配件",
+      "market": "主板",
+      "area": "广东",
+      "total_mv_yi": 153.22,
+      "circ_mv_yi": 153.13,
+      "pe_ttm": 19.3493,
+      "pb": 2.141,
+      "strategy": "V型反转",
+      "entry_price": 29.19,
+      "scan_price": 29.19,
+      "stop_loss": 26.3971,
+      "take_profit": 33.3793,
+      "signal_strength": 0.9223,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.01043164463808985,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 29.19,
+          "均线价格": 28.12
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.1410296569082563,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 3787.5400000000004,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": 3345.899999999999,
+              "一致性": 0.4
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": 3140.72,
+              "一致性": 0.30612244897959184
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 82.9,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 82.3,
+            "money_flow": 66.7,
+            "breakout_strength": 76.1,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9223,
+          "price": 29.19,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9223,
+          "price": 29.19,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 29.19,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002208.SZ",
+      "stock_name": "合肥城建",
+      "industry": "区域地产",
+      "market": "主板",
+      "area": "安徽",
+      "total_mv_yi": 150.78,
+      "circ_mv_yi": 150.74,
+      "pe_ttm": 0.0,
+      "pb": 2.5458,
+      "strategy": "V型反转",
+      "entry_price": 18.77,
+      "scan_price": 18.77,
+      "stop_loss": 16.4186,
+      "take_profit": 22.2971,
+      "signal_strength": 0.9265,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009313045482416281,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 18.77,
+          "均线价格": 17.669999999999998
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.488213776019284,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 20130.31,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 23256.730000000003,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 39941.34,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 91.4,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 57.2,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9265,
+          "price": 18.77,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9265,
+          "price": 18.77,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 18.77,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603868.SS",
+      "stock_name": "飞科电器",
+      "industry": "家用电器",
+      "market": "主板",
+      "area": "上海",
+      "total_mv_yi": 150.02,
+      "circ_mv_yi": 150.02,
+      "pe_ttm": 28.8658,
+      "pb": 4.2677,
+      "strategy": "V型反转",
+      "entry_price": 34.44,
+      "scan_price": 34.44,
+      "stop_loss": 30.8614,
+      "take_profit": 39.8079,
+      "signal_strength": 0.7688,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.008212139766957489,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 3,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 34.44,
+          "均线价格": 33.25333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4958384581947441,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 1189.6099999999997,
+              "一致性": 0.3333333333333333
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 751.6200000000006,
+              "一致性": 0.32000000000000006
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 722.4200000000001,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 61.5,
+          "明细": {
+            "trend_slope": 91.2,
+            "stabilization": 60.0,
+            "volume_ratio": 57.5,
+            "money_flow": 33.3,
+            "breakout_strength": 71.4,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7688,
+          "price": 34.44,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7688,
+          "price": 34.44,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 34.44,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301232.SZ",
+      "stock_name": "飞沃科技",
+      "industry": "机械基件",
+      "market": "创业板",
+      "area": "湖南",
+      "total_mv_yi": 148.82,
+      "circ_mv_yi": 88.39,
+      "pe_ttm": 330.9697,
+      "pb": 10.5156,
+      "strategy": "V型反转",
+      "entry_price": 141.56,
+      "scan_price": 141.56,
+      "stop_loss": 123.9486,
+      "take_profit": 167.9771,
+      "signal_strength": 1.1109,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007658526513683916,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 141.56,
+          "均线价格": 131.02
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.8364506857748424,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 21828.190000000006,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 18063.629999999994,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 9095.330000000004,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 91.1,
+          "明细": {
+            "trend_slope": 85.1,
+            "stabilization": 100.0,
+            "volume_ratio": 70.6,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1109,
+          "price": 141.56,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1109,
+          "price": 141.56,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 141.56,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002990.SZ",
+      "stock_name": "盛视科技",
+      "industry": "软件服务",
+      "market": "主板",
+      "area": "深圳",
+      "total_mv_yi": 146.06,
+      "circ_mv_yi": 76.99,
+      "pe_ttm": 248.1156,
+      "pb": 5.8532,
+      "strategy": "V型反转",
+      "entry_price": 55.78,
+      "scan_price": 55.78,
+      "stop_loss": 50.1657,
+      "take_profit": 64.2014,
+      "signal_strength": 1.0323,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007117383393989392,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 55.78,
+          "均线价格": 54.676666666666655
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.840993790676524,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 4264.559999999997,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 13882.84,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 11361.009999999998,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 71.0,
+          "明细": {
+            "trend_slope": 79.1,
+            "stabilization": 100.0,
+            "volume_ratio": 70.8,
+            "money_flow": 66.7,
+            "breakout_strength": 40.4,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0323,
+          "price": 55.78,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0323,
+          "price": 55.78,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 55.78,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301589.SZ",
+      "stock_name": "诺瓦星云",
+      "industry": "IT设备",
+      "market": "创业板",
+      "area": "陕西",
+      "total_mv_yi": 144.89,
+      "circ_mv_yi": 54.02,
+      "pe_ttm": 24.944,
+      "pb": 3.7841,
+      "strategy": "V型反转",
+      "entry_price": 156.73,
+      "scan_price": 156.73,
+      "stop_loss": 145.44,
+      "take_profit": 173.665,
+      "signal_strength": 1.103,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.01041436075867396,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 156.73,
+          "均线价格": 151.99666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.8101078541743594,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 2560.7700000000004,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 3087.670000000001,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 3069.9600000000005,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 88.3,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 69.6,
+            "money_flow": 100.0,
+            "breakout_strength": 62.3,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.103,
+          "price": 156.73,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.103,
+          "price": 156.73,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 156.73,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300739.SZ",
+      "stock_name": "明阳电路",
+      "industry": "元器件",
+      "market": "创业板",
+      "area": "深圳",
+      "total_mv_yi": 126.94,
+      "circ_mv_yi": 116.64,
+      "pe_ttm": 148.3757,
+      "pb": 4.5782,
+      "strategy": "V型反转",
+      "entry_price": 33.99,
+      "scan_price": 33.99,
+      "stop_loss": 29.4171,
+      "take_profit": 40.8493,
+      "signal_strength": 1.0926,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.008959118794108956,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 33.99,
+          "均线价格": 32.29
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3085252412747252,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 15467.210000000001,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 22222.309999999998,
+              "一致性": 1.0
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 11280.350000000002,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 90.0,
+          "明细": {
+            "trend_slope": 99.5,
+            "stabilization": 100.0,
+            "volume_ratio": 50.3,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0926,
+          "price": 33.99,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0926,
+          "price": 33.99,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 33.99,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "605060.SS",
+      "stock_name": "联德股份",
+      "industry": "机械基件",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 126.86,
+      "circ_mv_yi": 125.99,
+      "pe_ttm": 52.0185,
+      "pb": 5.0192,
+      "strategy": "V型反转",
+      "entry_price": 52.73,
+      "scan_price": 52.73,
+      "stop_loss": 46.6271,
+      "take_profit": 61.8843,
+      "signal_strength": 0.9058,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.004168642131180558,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 52.73,
+          "均线价格": 51.61333333333332
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4192570590803737,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 2355.79,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 5950.330000000001,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 4001.0300000000016,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 61.7,
+          "明细": {
+            "trend_slope": 46.3,
+            "stabilization": 100.0,
+            "volume_ratio": 54.6,
+            "money_flow": 66.7,
+            "breakout_strength": 43.3,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9058,
+          "price": 52.73,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9058,
+          "price": 52.73,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 52.73,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002373.SZ",
+      "stock_name": "千方科技",
+      "industry": "软件服务",
+      "market": "主板",
+      "area": "北京",
+      "total_mv_yi": 122.62,
+      "circ_mv_yi": 106.9,
+      "pe_ttm": 239.5211,
+      "pb": 1.0648,
+      "strategy": "V型反转",
+      "entry_price": 7.76,
+      "scan_price": 7.76,
+      "stop_loss": 7.2257,
+      "take_profit": 8.5614,
+      "signal_strength": 1.0,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.007674701318874086,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 7.76,
+          "均线价格": 7.673333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.7332649356376715,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 4425.540000000001,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 3940.620000000001,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 3063.19,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 68.8,
+          "明细": {
+            "trend_slope": 85.3,
+            "stabilization": 100.0,
+            "volume_ratio": 66.7,
+            "money_flow": 66.7,
+            "breakout_strength": 22.6,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0,
+          "price": 7.76,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0,
+          "price": 7.76,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 7.76,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002885.SZ",
+      "stock_name": "京泉华",
+      "industry": "元器件",
+      "market": "主板",
+      "area": "深圳",
+      "total_mv_yi": 115.44,
+      "circ_mv_yi": 101.09,
+      "pe_ttm": 119.2512,
+      "pb": 7.4825,
+      "strategy": "V型反转",
+      "entry_price": 42.61,
+      "scan_price": 42.61,
+      "stop_loss": 37.4343,
+      "take_profit": 50.3736,
+      "signal_strength": 0.8166,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.01282314074232444,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 42.61,
+          "均线价格": 42.74000000000001
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3886526877567409,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 29301.759999999995,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 26983.739999999998,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 13222.319999999992,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 62.8,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 53.4,
+            "money_flow": 66.7,
+            "breakout_strength": -6.1,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8166,
+          "price": 42.61,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8166,
+          "price": 42.61,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 42.61,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300900.SZ",
+      "stock_name": "广联航空",
+      "industry": "航空",
+      "market": "创业板",
+      "area": "黑龙江",
+      "total_mv_yi": 115.29,
+      "circ_mv_yi": 90.34,
+      "pe_ttm": 0.0,
+      "pb": 5.9551,
+      "strategy": "V型反转",
+      "entry_price": 35.18,
+      "scan_price": 35.18,
+      "stop_loss": 30.9857,
+      "take_profit": 41.4714,
+      "signal_strength": 0.8778,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.008518214079442052,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 35.18,
+          "均线价格": 33.97666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3260120666895723,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 2588.049999999994,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 967.9899999999852,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": -5628.159999999989,
+              "一致性": 0.32653061224489793
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 74.8,
+          "明细": {
+            "trend_slope": 94.6,
+            "stabilization": 100.0,
+            "volume_ratio": 51.0,
+            "money_flow": 66.7,
+            "breakout_strength": 70.8,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8778,
+          "price": 35.18,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8778,
+          "price": 35.18,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 35.18,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "605168.SS",
+      "stock_name": "三人行",
+      "industry": "互联网",
+      "market": "主板",
+      "area": "陕西",
+      "total_mv_yi": 114.18,
+      "circ_mv_yi": 114.18,
+      "pe_ttm": 89.5707,
+      "pb": 4.1754,
+      "strategy": "V型反转",
+      "entry_price": 54.16,
+      "scan_price": 54.16,
+      "stop_loss": 48.32,
+      "take_profit": 62.92,
+      "signal_strength": 1.0455,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.010115488769554275,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 54.16,
+          "均线价格": 51.32666666666666
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.484872400616897,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 17393.98,
+              "一致性": 1.0
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 18616.079999999998,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 20935.29,
+              "一致性": 0.6122448979591837
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 91.4,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 57.1,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0455,
+          "price": 54.16,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0455,
+          "price": 54.16,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 54.16,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "603556.SS",
+      "stock_name": "海兴电力",
+      "industry": "电器仪表",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 112.42,
+      "circ_mv_yi": 112.42,
+      "pe_ttm": 16.5562,
+      "pb": 1.5071,
+      "strategy": "V型反转",
+      "entry_price": 23.12,
+      "scan_price": 23.12,
+      "stop_loss": 21.1757,
+      "take_profit": 26.0364,
+      "signal_strength": 0.9206,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.010679208132155277,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 23.12,
+          "均线价格": 23.316666666666666
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.7353277570994086,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 1977.1399999999992,
+              "一致性": 0.3333333333333333
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 1189.13,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.8571428571428571,
+              "净流入": 4900.94,
+              "一致性": 0.48979591836734687
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 63.8,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 66.7,
+            "money_flow": 66.7,
+            "breakout_strength": -16.9,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9206,
+          "price": 23.12,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9206,
+          "price": 23.12,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 23.12,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300731.SZ",
+      "stock_name": "科创新源",
+      "industry": "橡胶",
+      "market": "创业板",
+      "area": "深圳",
+      "total_mv_yi": 112.4,
+      "circ_mv_yi": 106.67,
+      "pe_ttm": 498.7805,
+      "pb": 18.1777,
+      "strategy": "V型反转",
+      "entry_price": 63.4,
+      "scan_price": 63.4,
+      "stop_loss": 52.6157,
+      "take_profit": 79.5764,
+      "signal_strength": 0.8029,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.03097614796866184,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 63.4,
+          "均线价格": 61.22666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3431100859663605,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 8028.66,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 13736.989999999998,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 15202.960000000003,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 86.0,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 51.7,
+            "money_flow": 100.0,
+            "breakout_strength": 71.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8029,
+          "price": 63.4,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8029,
+          "price": 63.4,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 63.4,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301015.SZ",
+      "stock_name": "百洋医药",
+      "industry": "医药商业",
+      "market": "创业板",
+      "area": "山东",
+      "total_mv_yi": 111.85,
+      "circ_mv_yi": 111.84,
+      "pe_ttm": 21.7776,
+      "pb": 4.4937,
+      "strategy": "V型反转",
+      "entry_price": 21.28,
+      "scan_price": 21.28,
+      "stop_loss": 19.6171,
+      "take_profit": 23.7743,
+      "signal_strength": 1.1094,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.006982154935549273,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 21.28,
+          "均线价格": 20.956666666666667
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.0980263619189072,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 4356.23,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 3682.7000000000016,
+              "一致性": 0.6400000000000001
+            },
+            "7天": {
+              "流入占比": 0.5714285714285714,
+              "净流入": 2729.1499999999974,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 81.3,
+          "明细": {
+            "trend_slope": 77.6,
+            "stabilization": 100.0,
+            "volume_ratio": 80.7,
+            "money_flow": 100.0,
+            "breakout_strength": 30.9,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1094,
+          "price": 21.28,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1094,
+          "price": 21.28,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 21.28,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "301191.SZ",
+      "stock_name": "菲菱科思",
+      "industry": "通信设备",
+      "market": "创业板",
+      "area": "深圳",
+      "total_mv_yi": 107.54,
+      "circ_mv_yi": 81.08,
+      "pe_ttm": 146.5319,
+      "pb": 6.3163,
+      "strategy": "V型反转",
+      "entry_price": 110.98,
+      "scan_price": 110.98,
+      "stop_loss": 88.6,
+      "take_profit": 144.55,
+      "signal_strength": 0.7682,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.035672973881623875,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 110.98,
+          "均线价格": 107.00333333333333
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.3607056856121456,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 5208.010000000002,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": -6948.200000000003,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 1421.3199999999988,
+              "一致性": 0.5102040816326531
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 76.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 52.3,
+            "money_flow": 66.7,
+            "breakout_strength": 74.3,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7682,
+          "price": 110.98,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7682,
+          "price": 110.98,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 110.98,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688486.SS",
+      "stock_name": "龙迅股份",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "安徽",
+      "total_mv_yi": 106.12,
+      "circ_mv_yi": 106.12,
+      "pe_ttm": 58.4751,
+      "pb": 6.6428,
+      "strategy": "V型反转",
+      "entry_price": 56.79,
+      "scan_price": 56.79,
+      "stop_loss": 46.1671,
+      "take_profit": 72.7243,
+      "signal_strength": 0.8597,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.022277296922747172,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 4,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 56.79,
+          "均线价格": 54.63999999999999
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5321846943552946,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 2767.9100000000003,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.8,
+              "净流入": 5243.520000000002,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 3590.8499999999995,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 86.6,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 80.0,
+            "volume_ratio": 58.9,
+            "money_flow": 100.0,
+            "breakout_strength": 78.7,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8597,
+          "price": 56.79,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8597,
+          "price": 56.79,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 56.79,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300337.SZ",
+      "stock_name": "银邦股份",
+      "industry": "铝",
+      "market": "创业板",
+      "area": "江苏",
+      "total_mv_yi": 105.7,
+      "circ_mv_yi": 91.49,
+      "pe_ttm": 122.4672,
+      "pb": 5.9773,
+      "strategy": "V型反转",
+      "entry_price": 12.86,
+      "scan_price": 12.86,
+      "stop_loss": 11.7071,
+      "take_profit": 14.5893,
+      "signal_strength": 0.7567,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.00421817922024533,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 12.86,
+          "均线价格": 12.503333333333332
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.5891015389082477,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 5214.129999999997,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 0.4,
+              "净流入": 1666.4600000000078,
+              "一致性": 0.4
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -933.1900000000014,
+              "一致性": 0.36734693877551017
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 65.2,
+          "明细": {
+            "trend_slope": 46.9,
+            "stabilization": 100.0,
+            "volume_ratio": 61.1,
+            "money_flow": 66.7,
+            "breakout_strength": 57.1,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7567,
+          "price": 12.86,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7567,
+          "price": 12.86,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 12.86,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002392.SZ",
+      "stock_name": "北京利尔",
+      "industry": "其他建材",
+      "market": "主板",
+      "area": "北京",
+      "total_mv_yi": 104.88,
+      "circ_mv_yi": 101.98,
+      "pe_ttm": 25.9028,
+      "pb": 1.7611,
+      "strategy": "V型反转",
+      "entry_price": 8.81,
+      "scan_price": 8.81,
+      "stop_loss": 8.0743,
+      "take_profit": 9.9136,
+      "signal_strength": 1.0353,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.0059311920641038855,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 8.81,
+          "均线价格": 8.303333333333335
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4511266376296752,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 1.0,
+              "净流入": 9588.15,
+              "一致性": 0.6666666666666666
+            },
+            "5天": {
+              "流入占比": 1.0,
+              "净流入": 14197.33,
+              "一致性": 0.8
+            },
+            "7天": {
+              "流入占比": 0.7142857142857143,
+              "净流入": 10956.91,
+              "一致性": 0.40816326530612246
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 84.3,
+          "明细": {
+            "trend_slope": 65.9,
+            "stabilization": 100.0,
+            "volume_ratio": 55.8,
+            "money_flow": 100.0,
+            "breakout_strength": 100.0,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0353,
+          "price": 8.81,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0353,
+          "price": 8.81,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 8.81,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "000917.SZ",
+      "stock_name": "电广传媒",
+      "industry": "广告包装",
+      "market": "主板",
+      "area": "湖南",
+      "total_mv_yi": 100.08,
+      "circ_mv_yi": 100.07,
+      "pe_ttm": 238.1927,
+      "pb": 0.9725,
+      "strategy": "V型反转",
+      "entry_price": 7.06,
+      "scan_price": 7.06,
+      "stop_loss": 6.3571,
+      "take_profit": 8.1143,
+      "signal_strength": 0.7904,
+      "conditions_detail": {
+        "条件1_趋势": {
+          "是否满足": true,
+          "趋势斜率": -0.009925817889204614,
+          "要求阈值": -0.003
+        },
+        "条件2_止跌": {
+          "是否满足": true,
+          "不创新低天数": 5,
+          "要求天数": 3
+        },
+        "条件3_突破均线": {
+          "是否满足": true,
+          "当前价格": 7.06,
+          "均线价格": 7.03
+        },
+        "条件4_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.4346706740387574,
+          "要求倍数": 1.3
+        },
+        "条件5_资金流": {
+          "是否满足": true,
+          "子条件": {
+            "3天": {
+              "流入占比": 0.6666666666666666,
+              "净流入": 2263.230000000003,
+              "一致性": 0.4444444444444444
+            },
+            "5天": {
+              "流入占比": 0.6,
+              "净流入": 1402.7399999999934,
+              "一致性": 0.48
+            },
+            "7天": {
+              "流入占比": 0.42857142857142855,
+              "净流入": -4593.059999999999,
+              "一致性": 0.24489795918367344
+            }
+          }
+        },
+        "条件6_市场资金": {
+          "是否满足": true,
+          "详情": "已跳过市场资金流判断"
+        },
+        "综合评分": {
+          "总分": 67.3,
+          "明细": {
+            "trend_slope": 100.0,
+            "stabilization": 100.0,
+            "volume_ratio": 55.2,
+            "money_flow": 66.7,
+            "breakout_strength": 8.5,
+            "market_env": 100.0
+          },
+          "门槛": 60,
+          "是否达标": true
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.7904,
+          "price": 7.06,
+          "strategy": "V型反转"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.7904,
+          "price": 7.06,
+          "strategy": "V型反转"
+        }
+      ],
+      "latest_reappear_price": 7.06,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600110.SS",
+      "stock_name": "诺德股份",
+      "industry": "电气设备",
+      "market": "主板",
+      "area": "吉林",
+      "total_mv_yi": 304.87,
+      "circ_mv_yi": 304.87,
+      "pe_ttm": 0.0,
+      "pb": 5.4062,
+      "strategy": "强势突破",
+      "entry_price": 17.57,
+      "scan_price": 17.57,
+      "stop_loss": 14.8539,
+      "take_profit": 23.0021,
+      "signal_strength": 1.1697,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.17460511679644045,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.04614549402823026,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.598689455011339,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.8
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 11,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.4877222692633361,
+          "7日最大涨幅": 0.5596951735817105,
+          "价格位置": 0.9538545059717698
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1697,
+          "price": 17.57,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1697,
+          "price": 17.57,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 17.57,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "000032.SZ",
+      "stock_name": "深桑达A",
+      "industry": "建筑工程",
+      "market": "主板",
+      "area": "深圳",
+      "total_mv_yi": 298.93,
+      "circ_mv_yi": 279.94,
+      "pe_ttm": 0.0,
+      "pb": 4.047,
+      "strategy": "强势突破",
+      "entry_price": 24.6,
+      "scan_price": 24.6,
+      "stop_loss": 21.1643,
+      "take_profit": 31.4714,
+      "signal_strength": 1.1406,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.03219577308120135,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.03680501174628026,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.953187523584775,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.6
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 7,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.5830115830115832,
+          "7日最大涨幅": 0.6435006435006435,
+          "价格位置": 0.9631949882537197
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1406,
+          "price": 24.6,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1406,
+          "price": 24.6,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 24.6,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002171.SZ",
+      "stock_name": "楚江新材",
+      "industry": "铜",
+      "market": "主板",
+      "area": "安徽",
+      "total_mv_yi": 249.61,
+      "circ_mv_yi": 248.19,
+      "pe_ttm": 63.738,
+      "pb": 2.8025,
+      "strategy": "强势突破",
+      "entry_price": 15.38,
+      "scan_price": 15.38,
+      "stop_loss": 13.2371,
+      "take_profit": 19.6657,
+      "signal_strength": 0.9051,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.09930812013348164,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.03634085213032582,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.7252544612192853,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.6
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 8,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.1443452380952382,
+          "7日最大涨幅": 0.1875000000000001,
+          "价格位置": 0.9636591478696742
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9051,
+          "price": 15.38,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9051,
+          "price": 15.38,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 15.38,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "001696.SZ",
+      "stock_name": "宗申动力",
+      "industry": "摩托车",
+      "market": "主板",
+      "area": "重庆",
+      "total_mv_yi": 278.36,
+      "circ_mv_yi": 216.7,
+      "pe_ttm": 45.5703,
+      "pb": 5.0083,
+      "strategy": "强势突破",
+      "entry_price": 24.31,
+      "scan_price": 24.31,
+      "stop_loss": 20.8904,
+      "take_profit": 31.1493,
+      "signal_strength": 1.0413,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.19677419354838702,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.03378378378378384,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.806688109200553,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 1.0,
+          "价量一致性": 1.0
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 8,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.3851851851851851,
+          "7日最大涨幅": 0.4336182336182336,
+          "价格位置": 0.9662162162162161
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0413,
+          "price": 24.31,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0413,
+          "price": 24.31,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 24.31,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
       "symbol": "688256.SS",
       "stock_name": "寒武纪",
       "industry": "半导体",
@@ -793,17 +7260,687 @@
         }
       },
       "first_seen": "2026-06-19",
-      "repeat_count": 1,
+      "repeat_count": 2,
       "appearances": [
         {
           "date": "2026-06-19",
           "strength": 0.9074,
           "price": 1507.46,
           "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9074,
+          "price": 1507.46,
+          "strategy": "强势突破"
         }
       ],
-      "latest_reappear_price": null,
-      "latest_reappear_date": null,
+      "latest_reappear_price": 1507.46,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "300024.SZ",
+      "stock_name": "机器人",
+      "industry": "专用机械",
+      "market": "创业板",
+      "area": "辽宁",
+      "total_mv_yi": 279.46,
+      "circ_mv_yi": 279.39,
+      "pe_ttm": 0.0,
+      "pb": 6.9069,
+      "strategy": "强势突破",
+      "entry_price": 17.85,
+      "scan_price": 17.85,
+      "stop_loss": 15.2268,
+      "take_profit": 23.0964,
+      "signal_strength": 0.8357,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.027083426028921057,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.019230769230769114,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.6086214349495807,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.48
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 7,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.12264150943396233,
+          "7日最大涨幅": 0.1446540880503144,
+          "价格位置": 0.9807692307692308
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.8357,
+          "price": 17.85,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.8357,
+          "price": 17.85,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 17.85,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "002741.SZ",
+      "stock_name": "光华科技",
+      "industry": "化工原料",
+      "market": "主板",
+      "area": "广东",
+      "total_mv_yi": 192.05,
+      "circ_mv_yi": 176.09,
+      "pe_ttm": 160.2621,
+      "pb": 9.6913,
+      "strategy": "强势突破",
+      "entry_price": 41.3,
+      "scan_price": 41.3,
+      "stop_loss": 35.3732,
+      "take_profit": 53.1536,
+      "signal_strength": 1.0819,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.4522803114571746,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.004339440694310505,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.059364854423257,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.8
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 13,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.45884846344048036,
+          "7日最大涨幅": 0.46520664076298124,
+          "价格位置": 0.9956605593056895
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0819,
+          "price": 41.3,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0819,
+          "price": 41.3,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 41.3,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688729.SS",
+      "stock_name": "屹唐股份",
+      "industry": "半导体",
+      "market": "科创板",
+      "area": "北京",
+      "total_mv_yi": 977.4,
+      "circ_mv_yi": 71.1,
+      "pe_ttm": 159.5603,
+      "pb": 10.8334,
+      "strategy": "强势突破",
+      "entry_price": 33.07,
+      "scan_price": 33.07,
+      "stop_loss": 28.6075,
+      "take_profit": 41.995,
+      "signal_strength": 1.2019,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.02022246941045605,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.0,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 3.489657393122998,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.48
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 6,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.3531096563011456,
+          "7日最大涨幅": 0.3531096563011456,
+          "价格位置": 1.0
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.2019,
+          "price": 33.07,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.2019,
+          "price": 33.07,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 33.07,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600392.SS",
+      "stock_name": "盛和资源",
+      "industry": "小金属",
+      "market": "主板",
+      "area": "四川",
+      "total_mv_yi": 554.94,
+      "circ_mv_yi": 554.94,
+      "pe_ttm": 55.6047,
+      "pb": 4.3122,
+      "strategy": "强势突破",
+      "entry_price": 31.66,
+      "scan_price": 31.66,
+      "stop_loss": 27.5975,
+      "take_profit": 39.785,
+      "signal_strength": 1.0572,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.0531879866518354,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.0,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.616144897563149,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.48
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 9,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.35183603757472237,
+          "7日最大涨幅": 0.35183603757472237,
+          "价格位置": 1.0
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.0572,
+          "price": 31.66,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.0572,
+          "price": 31.66,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 31.66,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600259.SS",
+      "stock_name": "中稀有色",
+      "industry": "小金属",
+      "market": "主板",
+      "area": "海南",
+      "total_mv_yi": 391.21,
+      "circ_mv_yi": 391.21,
+      "pe_ttm": 155.7399,
+      "pb": 10.6822,
+      "strategy": "强势突破",
+      "entry_price": 116.28,
+      "scan_price": 116.28,
+      "stop_loss": 98.3854,
+      "take_profit": 152.0693,
+      "signal_strength": 0.902,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.022295884315906615,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.0,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.9401080815789742,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.6,
+          "价量一致性": 0.48
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 7,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.29243081027009005,
+          "7日最大涨幅": 0.29243081027009005,
+          "价格位置": 1.0
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.902,
+          "price": 116.28,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.902,
+          "price": 116.28,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 116.28,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600397.SS",
+      "stock_name": "江钨装备",
+      "industry": "专用机械",
+      "market": "主板",
+      "area": "江西",
+      "total_mv_yi": 199.97,
+      "circ_mv_yi": 199.97,
+      "pe_ttm": 0.0,
+      "pb": 103.5804,
+      "strategy": "强势突破",
+      "entry_price": 20.2,
+      "scan_price": 20.2,
+      "stop_loss": 17.4304,
+      "take_profit": 25.7393,
+      "signal_strength": 1.1092,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.06992436040044495,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.0,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.546171036892569,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.8
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 6,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.43567874911158483,
+          "7日最大涨幅": 0.43567874911158483,
+          "价格位置": 1.0
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.1092,
+          "price": 20.2,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.1092,
+          "price": 20.2,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 20.2,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "688598.SS",
+      "stock_name": "金博股份",
+      "industry": "矿物制品",
+      "market": "科创板",
+      "area": "湖南",
+      "total_mv_yi": 124.02,
+      "circ_mv_yi": 121.64,
+      "pe_ttm": 0.0,
+      "pb": 3.2135,
+      "strategy": "强势突破",
+      "entry_price": 59.75,
+      "scan_price": 59.75,
+      "stop_loss": 49.7429,
+      "take_profit": 79.7643,
+      "signal_strength": 0.9253,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.44594215795328135,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.0,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 1.8163897361177908,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.6400000000000001
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 7,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.7693218833283978,
+          "7日最大涨幅": 0.7693218833283978,
+          "价格位置": 1.0
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 0.9253,
+          "price": 59.75,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 0.9253,
+          "price": 59.75,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 59.75,
+      "latest_reappear_date": "2026-06-20",
+      "daily_returns": {},
+      "cumulative_pnl": null,
+      "daily_track": [],
+      "latest_price": null,
+      "latest_pnl": null,
+      "latest_trading_day": 0,
+      "latest_date": null,
+      "completed": false,
+      "verdict": null,
+      "last_update": null,
+      "verified": false,
+      "archived": false
+    },
+    {
+      "scan_id": "all_2026-06-19",
+      "scan_date": "2026-06-19",
+      "scan_timestamp": "20260619_193305",
+      "symbol": "600366.SS",
+      "stock_name": "宁波韵升",
+      "industry": "矿物制品",
+      "market": "主板",
+      "area": "浙江",
+      "total_mv_yi": 163.87,
+      "circ_mv_yi": 163.87,
+      "pe_ttm": 39.9538,
+      "pb": 2.5787,
+      "strategy": "强势突破",
+      "entry_price": 14.91,
+      "scan_price": 14.91,
+      "stop_loss": 13.1064,
+      "take_profit": 18.5171,
+      "signal_strength": 1.009,
+      "conditions_detail": {
+        "条件1_长期趋势": {
+          "是否满足": true,
+          "趋势斜率": 0.008289210233592874,
+          "要求斜率": 0.003
+        },
+        "条件2_短期回调": {
+          "是否满足": true,
+          "回调幅度": 0.009960159362549825,
+          "要求范围": "0% - 8%"
+        },
+        "条件3_成交量": {
+          "是否满足": true,
+          "实际倍数": 2.2850904005811015,
+          "要求倍数": 1.6
+        },
+        "条件4_个股资金流": {
+          "是否满足": true,
+          "5天流入占比": 0.8,
+          "价量一致性": 0.6400000000000001
+        },
+        "条件5_创新高": {
+          "是否满足": true,
+          "20天创新高次数": 6,
+          "要求次数": 3
+        },
+        "条件6_拉升强度": {
+          "是否满足": true,
+          "7天涨幅": 0.14780600461893764,
+          "7日最大涨幅": 0.15935334872979218,
+          "价格位置": 0.9900398406374502
+        }
+      },
+      "first_seen": "2026-06-19",
+      "repeat_count": 2,
+      "appearances": [
+        {
+          "date": "2026-06-19",
+          "strength": 1.009,
+          "price": 14.91,
+          "strategy": "强势突破"
+        },
+        {
+          "date": "2026-06-20",
+          "strength": 1.009,
+          "price": 14.91,
+          "strategy": "强势突破"
+        }
+      ],
+      "latest_reappear_price": 14.91,
+      "latest_reappear_date": "2026-06-20",
       "daily_returns": {},
       "cumulative_pnl": null,
       "daily_track": [],

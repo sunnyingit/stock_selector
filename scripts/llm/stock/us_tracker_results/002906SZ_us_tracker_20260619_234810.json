@@ -1,0 +1,158 @@
+{
+  "ts_code": "002906.SZ",
+  "generated_at": "2026-06-19T23:48:10.008807",
+  "stock_name": "华阳集团",
+  "industry": "汽车配件",
+  "ai_analysis": {
+    "stock_code": "002906.SZ",
+    "stock_name": "华阳集团",
+    "industry": "汽车配件",
+    "sub_sector": "汽车电子/精密压铸",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "汽车电子与精密压铸",
+      "us_search_scope": "美股汽车电子、座舱系统、汽车零部件龙头，以及核心整车客户",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "APTV",
+        "us_name": "Aptiv PLC",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Aptiv是全球汽车电子与电气架构龙头，产品覆盖域控制器、连接器、主动安全等，与华阳集团在座舱电子、车载通信模块等领域直接竞争且共享供应链趋势，其订单景气度反映汽车电子行业整体需求。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VC",
+        "us_name": "Visteon Corp",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Visteon专注于数字化座舱电子、仪表盘、抬头显示等，是华阳集团在座舱电子赛道的直接对标企业，其业绩和股价对华阳的估值有较强参照作用。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MGA",
+        "us_name": "Magna International",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Magna是北美最大汽车零部件供应商之一，业务涵盖车身、底盘、电子，虽然规模更大，但其压铸和电子业务单元与华阳的重合度高，可作为产业景气度风向标。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 5,
+        "relationship_detail": "华阳集团已进入特斯拉供应链，为Tesla提供精密压铸零部件。特斯拉的产销预期直接影响供应链订单量，但整车企业波动杂音较大，映射强度中等。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "APTV",
+        "us_name": "Aptiv PLC",
+        "recent_3d_change_pct": 0.91,
+        "recent_3d_volatility": "窄幅震荡，成交量平稳",
+        "underlying_driver": "市场对汽车电子长期渗透率维持乐观，但短期受北美车市销量预期下调影响，股价缺乏突破动力。",
+        "transmission_path": "Aptiv作为汽车电子龙头，其订单趋势直接体现全球主机厂对智能座舱、域控的资本开支意愿，影响市场对华阳集团汽车电子业务的业绩预期和估值倍数。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "Aptiv企稳表明行业基本盘稳固，华阳汽车电子业务有望跟随复苏情绪获得支撑。"
+      },
+      {
+        "us_code": "VC",
+        "us_name": "Visteon Corp",
+        "recent_3d_change_pct": 2.15,
+        "recent_3d_volatility": "两阳一阴，后半段冲高回落",
+        "underlying_driver": "公司发布新一代SmartCore座舱域控平台获得北美电动车企定点，推动股价走强，但受宏观流动性预期回调。",
+        "transmission_path": "Visteon的定点消息直接反映座舱电子赛道需求景气，华阳集团作为国内HUD和座舱域控主要供应商，竞争格局趋同，估值溢价有望传导。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "Visteon新定点强化智能座舱成长确定性，对华阳形成正面情绪催化。"
+      },
+      {
+        "us_code": "MGA",
+        "us_name": "Magna International",
+        "recent_3d_change_pct": -0.47,
+        "recent_3d_volatility": "先跌后稳，整体偏弱",
+        "underlying_driver": "市场担忧北美罢工风险和原材料成本上升，抑制传统零部件估值。",
+        "transmission_path": "Magna偏传统业务，其弱势可能提示压铸业务成本端压力，但对华阳电子业务影响有限，形成轻微负面拖拽。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "成本压力情绪传导有限，华阳精密压铸业务国内为主，且议价能力较强。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先涨后跌，振幅较大",
+        "underlying_driver": "特斯拉中国5月前半月批发销量环比下滑，叠加Robotaxi发布推迟传闻，股价承压。",
+        "transmission_path": "特斯拉是华阳压铸件客户，产销波动直接影响零部件订单数量，但华阳特斯拉业务占比尚有限，情绪影响大于实际业绩。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "特斯拉调整可能引发对汽车零部件板块的谨慎情绪，压制华阳短期风险偏好。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "VC (Visteon)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "华阳集团一季度营收同比增长30.96%，净利润增长强劲，业务主航道汽车电子订单饱满，具备一定的独立成长逻辑；但历史跟风美股的贝塔值较高，完全摆脱外部情绪难度较大。",
+      "offsetting_factor": "国内自主品牌及新势力客户比重上升，收入结构本土化程度高，受北美宏观直接影响有限；国内智能驾驶政策加码支撑板块估值。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VC",
+        "event": "Visteon新量产车型交付数据或二季度指引更新",
+        "expected_date": "2026-06",
+        "potential_impact": "若座舱电子渗透率超预期，将强化市场对华阳增长信心，股价可能突破近期箱体。",
+        "action_signal": "关注VC财报前预增公告，可提前做多华阳。"
+      },
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年度 Q2 交付报告",
+        "expected_date": "2026-07-01",
+        "potential_impact": "若交付量环比回升，供应商股价修复，否则可能二次探底。",
+        "action_signal": "若TSLA回落至380美元附近企稳，可视为华阳低吸信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "竞争加剧",
+        "description": "Visteon、大陆集团等加速在华座舱本土化，可能挤压华阳市占率。",
+        "trigger_level": "Visteon获取两家以上国内头部车企新定点",
+        "suggested_action": "若竞争格局恶化，华阳份额下降预期升温，考虑减仓。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "中美科技摩擦升级可能影响关键芯片供应，华阳域控所需SoC依赖于高通等美企。",
+        "trigger_level": "美国商务部新增MCU或车载算力芯片出口管制",
+        "suggested_action": "一旦管制落地，暂时清仓观望。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望偏进攻",
+      "rating_basis": "美股映射核心标的Visteon走势积极，释放座舱电子景气上行信号，但特斯拉短期走弱压制供应链情绪。华阳一季度基本面强劲，可部分对冲负面影响，整体处于可择机加仓区间，但立刻重仓时机未至。",
+      "entry_signal": "TSLA止跌企稳或Visteon再度放量冲高后，华阳缩量回踩均线时可介入。",
+      "exit_signal": "若Visteon连续两日跌幅超4%且跌破关键支撑，华阳同步破位需减仓。",
+      "key_watch_level": "华阳集团股价观察35元附近（假设位置）支撑，Visteon关注120美元。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射信号多空交织，座舱电子正向预期未完全消灭特斯拉负向拖拽，加仓安全边际不足。等待Visteon进一步确认强势或特斯拉风险释放完毕。",
+      "position_advice": "维持原有仓位3-4成，保持灵活度。",
+      "stop_loss_signal": "特斯拉跌破380美元，同时华阳放量跌破支撑位，止损离场。",
+      "take_profit_signal": "Visteon突破135美元且华阳同步创反弹新高，可分批止盈。"
+    }
+  }
+}

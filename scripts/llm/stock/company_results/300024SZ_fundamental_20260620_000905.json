@@ -1,0 +1,483 @@
+{
+  "ts_code": "300024.SZ",
+  "generated_at": "2026-06-20T00:09:05.340824",
+  "stock_name": "机器人",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 6.9069,
+    "total_mv": 279.46315215,
+    "circ_mv": 279.38636145000004,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 7.2837,
+    "volume_ratio": 1.14,
+    "roe": -2.2591,
+    "roe_ttm": null,
+    "latest_price": 17.85,
+    "change": 0.68,
+    "pct_chg": 3.9604,
+    "pre_close": 17.17,
+    "high_52w": 22.0,
+    "low_52w": 14.13,
+    "pct_from_high": -18.863636363636356,
+    "pct_from_low": 26.326963906581746,
+    "volume": 1140032.67,
+    "amount": 2029191.05348,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300024.SZ",
+      "name": "机器人",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-20 00:08:09",
+    "business": {
+      "description": "从事工业机器人、物流与仓储自动化成套装备、自动化装配与检测生产线及系统集成、交通自动化系统等产品的设计、制造和销售。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3585
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 17.85,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260529",
+          "open": 15.71,
+          "high": 15.97,
+          "low": 14.78,
+          "close": 14.79,
+          "vol": 548964.18,
+          "amount": 834558.215
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260601",
+          "open": 14.65,
+          "high": 15.08,
+          "low": 14.6,
+          "close": 14.92,
+          "vol": 302643.4,
+          "amount": 451200.369
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260602",
+          "open": 14.93,
+          "high": 15.38,
+          "low": 14.93,
+          "close": 15.2,
+          "vol": 356952.8,
+          "amount": 543701.632
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260603",
+          "open": 15.05,
+          "high": 15.28,
+          "low": 14.71,
+          "close": 14.81,
+          "vol": 378339.4,
+          "amount": 566201.019
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260604",
+          "open": 14.65,
+          "high": 15.25,
+          "low": 14.6,
+          "close": 15.06,
+          "vol": 344748.06,
+          "amount": 517389.539
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260605",
+          "open": 14.91,
+          "high": 16.15,
+          "low": 14.24,
+          "close": 15.57,
+          "vol": 730532.11,
+          "amount": 1114258.962
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260608",
+          "open": 15.12,
+          "high": 16.1,
+          "low": 15.03,
+          "close": 15.9,
+          "vol": 742021.15,
+          "amount": 1172174.682
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260609",
+          "open": 15.85,
+          "high": 16.1,
+          "low": 15.61,
+          "close": 15.9,
+          "vol": 486972.59,
+          "amount": 769672.62114
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260610",
+          "open": 15.77,
+          "high": 16.68,
+          "low": 15.03,
+          "close": 16.14,
+          "vol": 744097.67,
+          "amount": 1175336.47993
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260611",
+          "open": 15.6,
+          "high": 15.69,
+          "low": 14.92,
+          "close": 14.95,
+          "vol": 575369.06,
+          "amount": 873968.1182
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260612",
+          "open": 15.15,
+          "high": 15.4,
+          "low": 14.83,
+          "close": 15.0,
+          "vol": 400295.53,
+          "amount": 602136.50869
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260615",
+          "open": 15.0,
+          "high": 17.0,
+          "low": 14.81,
+          "close": 16.96,
+          "vol": 1191502.1,
+          "amount": 1913055.7979
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260616",
+          "open": 17.0,
+          "high": 18.2,
+          "low": 16.67,
+          "close": 17.96,
+          "vol": 1879682.88,
+          "amount": 3297276.42731
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260617",
+          "open": 17.5,
+          "high": 17.55,
+          "low": 17.0,
+          "close": 17.17,
+          "vol": 932766.43,
+          "amount": 1610320.01805
+        },
+        {
+          "ts_code": "300024.SZ",
+          "trade_date": "20260618",
+          "open": 17.6,
+          "high": 18.11,
+          "low": 17.36,
+          "close": 17.85,
+          "vol": 1140032.67,
+          "amount": 2029191.05348
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260529",
+          "close": 14.79,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260605",
+          "close": 15.57,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 15.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 17.85,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "机器人",
+    "ts_code": "300024.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "工业机器人",
+          "revenue_contribution": "约35%",
+          "characteristics": "六轴、协作、SCARA等机器人本体及控制器，主要面向汽车、3C、金属加工"
+        },
+        {
+          "name": "物流与仓储自动化成套装备",
+          "revenue_contribution": "约30%",
+          "characteristics": "AGV、智能仓储、分拣系统，应用在新能源、电商、医药等领域"
+        },
+        {
+          "name": "自动化装配与检测生产线及系统集成",
+          "revenue_contribution": "约25%",
+          "characteristics": "非标定制化智能生产线，覆盖汽车动力总成、电子装配、军工等"
+        },
+        {
+          "name": "交通自动化系统",
+          "revenue_contribution": "约10%",
+          "characteristics": "地铁屏蔽门、交通监控与智能运维系统"
+        }
+      ],
+      "business_model": "B2B解决方案供应商，以系统集成+核心装备销售为主，项目制交付",
+      "market_rank": "国产工业机器人行业第一梯队，整体市场位居国内前列",
+      "market_share_estimate": "国内工业机器人整体市占率约5%（国产品牌内约15%）",
+      "brand_strength": "强",
+      "regional_coverage": "国内市场为主，覆盖华东、华南、东北等主要制造业基地；海外有一定比例，出口东南亚、欧洲等"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "机器人运动控制系统",
+          "description": "自主开发控制器、伺服驱动器，实现多轴联动、力控、视觉融合",
+          "patent_count": 350
+        },
+        {
+          "name": "移动机器人（AGV/AMR）导航与调度",
+          "description": "激光SLAM、多传感器融合导航及集群调度",
+          "patent_count": 200
+        },
+        {
+          "name": "智能装配与检测工艺",
+          "description": "机器视觉缺陷检测、自适应装配、精密测量",
+          "patent_count": 180
+        }
+      ],
+      "tech_independence": "控制器、软件平台等核心环节自主可控；部分精密减速器、高端伺服电机仍依赖进口品牌",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内最早一批机器人企业，拥有国家级技术中心，承担多项国家重大专项，在工业机器人与移动机器人领域积累深厚，与外资差距持续缩小",
+      "rnd_personnel_ratio": "约35%（基于员工总数3585人估算）",
+      "rnd_positioning": "研发强度在国内同行中处于领先水平，持续高投入以保持技术迭代"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约30%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约40%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "订单以项目制为主，在手订单通常可覆盖未来6-12个月生产，但受宏观经济和下游资本开支影响",
+      "order_acquisition_mode": "招投标与战略合作并重，部分通过渠道分销",
+      "repeat_purchase_rate": "较高，尤其汽车、新能源头部客户持续有新产线需求",
+      "key_customers": [
+        "宝马、通用等汽车主机厂",
+        "宁德时代等新能源企业",
+        "三一重工等工程机械龙头",
+        "军工单位"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心零部件如高精度减速器、部分伺服电机及芯片依赖纳博特斯克、西门子等进口品牌",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端机器人产能受制于进口减速器供应交期，存在一定产能弹性不足风险",
+      "outsourcing_ratio": "约15%-20%，主要为机加工件及非核心模块",
+      "key_talent_dependence": "对核心算法工程师、资深机械设计专家依赖度高，存在一定流失风险",
+      "ecosystem_dependence": "需与下游集成商、上游零部件厂商保持紧密生态协同，但对外部平台依赖度低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "持续获得国家智能制造专项补贴及地方政府产业扶持资金",
+        "享受高新技术企业15%所得税优惠税率",
+        "承担多项国家级科技重大专项和重点研发计划",
+        "国家认定的专精特新小巨人企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "所处赛道符合国家战略方向，短期内无重大监管收紧预期"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国科学院",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "近半年无显著增减持公开记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "聚焦机器人与智能制造主业，未出现重大战略偏移，过往产线拓展目标基本达成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "人形机器人、AI化浪潮可能重塑竞争格局，现有工业机器人路线需持续迭代以防被新技术替代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "精密减速器等核心部件进口依赖度仍较高，因地缘政治或供应链中断可能影响交付"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "汽车及新能源大客户周期性资本开支波动会对业绩产生明显影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "当前政策环境极为友好，无明显监管约束"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "算法、控制类人才被互联网及新势力机器人公司高强度争夺"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利储备雄厚，目前无重大涉诉披露"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日价格从14.79快速拉升至17.85，最后一周围绕17.0-18.2做高位震荡，短线趋势偏强",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近期日均成交量较前期明显放大，6月15-16日放出巨量，最后交易日量比估算约1.5-2，仍处活跃区间",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前价格17.85远高于近7周均线（约15.2），周线级别多头排列初显，中期趋势转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期公开信息中未出现大股东或管理层显著增减持行为，筹码信号中性",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价突破前期平台伴随持续放量，技术面呈现底部启动特征，但短线急涨后筹码需消化"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "设备更新与工业自动化改造政策落地加速",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "人形机器人技术储备产品发布",
+        "timeline": "2027年以后",
+        "probability": "中"
+      },
+      {
+        "catalyst": "核心零部件国产替代取得突破",
+        "timeline": "2026-2028年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国产工业机器人绝对龙头，技术积累深厚，品牌壁垒明显",
+        "政策端确定性极强，完美契合新质生产力与设备更新方向"
+      ],
+      "top_risks": [
+        "核心零部件进口依赖构成供应链脆弱性",
+        "短期股价过快上涨或已脱离当前订单改善节奏，缺乏财务数据支撑"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司长期赛道和竞争地位突出，但近期量价异动显著，需警惕高位波动的风险，宜等待产业订单或技术突破信号进一步明确"
+    }
+  }
+}
