@@ -756,6 +756,49 @@ def _group_leaders_by_industry(leaders: List[Dict]) -> Dict[str, List[str]]:
     return dict(sorted(grouped.items(), key=lambda x: len(x[1]), reverse=True))
 
 
+def _group_limits_by_industry(df: pd.DataFrame, date: str, with_boards: bool = True) -> Dict[str, List[str]]:
+    """
+    把某日全部涨停/跌停股按行业分组。
+    返回：{行业: ["股票名(N板)", ...]}，行业内按连板数降序，行业间按家数降序。
+    """
+    if df is None or df.empty or "trade_date" not in df.columns:
+        return {}
+    day = df[df["trade_date"].astype(str) == str(date)].copy()
+    if day.empty:
+        return {}
+
+    df_basic = _read_data(RAW_FILES["stock_basic"])
+    industry_map = (df_basic.set_index("ts_code")["industry"].to_dict()
+                    if not df_basic.empty and "industry" in df_basic.columns else {})
+
+    def _boards(row):
+        try:
+            return int(float(row.get("limit_times", 1) or 1))
+        except (ValueError, TypeError):
+            return 1
+
+    rows = []
+    for _, r in day.iterrows():
+        code = r.get("ts_code", "")
+        rows.append({
+            "name":     r.get("name", code),
+            "industry": industry_map.get(code, "未知"),
+            "boards":   _boards(r),
+        })
+
+    grouped: Dict[str, List[tuple]] = {}
+    for it in rows:
+        grouped.setdefault(it["industry"], []).append((it["name"], it["boards"]))
+
+    out: Dict[str, List[str]] = {}
+    for ind, items in grouped.items():
+        items.sort(key=lambda x: x[1], reverse=True)  # 行业内按板数降序
+        out[ind] = [f"{n}({b}板)" if with_boards and b > 1 else n for n, b in items]
+
+    # 行业间按家数降序
+    return dict(sorted(out.items(), key=lambda x: len(x[1]), reverse=True))
+
+
 # ─────────────────────────────────────────────────────────────
 #  数 据 导 出 层 （供AI分析使用）
 # ─────────────────────────────────────────────────────────────
@@ -997,6 +1040,10 @@ def export_context(trade_date: str, lookback_days: int = 60) -> Dict:
         # 附加行业信息到连板龙头
         sentiment["leaders"] = _enrich_leaders_with_industry(sentiment["leaders"])
         sentiment["theme_map"] = _group_leaders_by_industry(sentiment["leaders"])
+
+        # 全部涨停/跌停按行业分组（供前端展示个股+板块）
+        sentiment["up_by_industry"]   = _group_limits_by_industry(df_up,   s_date, with_boards=True)
+        sentiment["down_by_industry"] = _group_limits_by_industry(df_down, s_date, with_boards=False)
 
         # 近5日情绪趋势
         sentiment["trend_5d"] = _calc_sentiment_trend(df_up, df_down, df_break, s_date, days=5)
