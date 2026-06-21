@@ -3752,23 +3752,54 @@ async function chatAsk() {
   _chatAppend('user', _chatEsc(q));
   const aiRow = _chatAppend('ai', '<div class="chat-loading"><span></span><span></span><span></span></div>');
   const bubble = aiRow.querySelector('.chat-bubble');
+  const wrap = sel('chat-msgs');
 
   const base = location.protocol === 'file:' ? 'http://localhost:8080' : '';
+  let acc = '';
   try {
-    const r = await fetch(base + '/api/chat', {
+    const r = await fetch(base + '/api/chat/stream', {
       method: 'POST',
       headers: {'Content-Type':'application/json'},
       body: JSON.stringify({ q }),
     });
-    const resp = await r.json();
-    if (resp.status === 'error') throw new Error(resp.error || '接口返回错误');
-    bubble.innerHTML = _chatFmt(resp.answer || '（无返回）');
+    if (!r.ok || !r.body) throw new Error('HTTP ' + r.status);
+
+    const reader = r.body.getReader();
+    const decoder = new TextDecoder();
+    let buf = '';
+    let done = false;
+    while (!done) {
+      const { value, done: rdDone } = await reader.read();
+      if (rdDone) break;
+      buf += decoder.decode(value, { stream: true });
+      // 按 SSE 事件（\n\n）切分
+      const events = buf.split('\n\n');
+      buf = events.pop();  // 末尾不完整的留到下一轮
+      for (const ev of events) {
+        const line = ev.replace(/^data:\s?/, '').trim();
+        if (!line) continue;
+        if (line === '[DONE]') { done = true; break; }
+        try {
+          const obj = JSON.parse(line);
+          if (obj.error) throw new Error(obj.error);
+          if (obj.delta) {
+            acc += obj.delta;
+            bubble.innerHTML = _chatFmt(acc);
+            wrap.scrollTop = wrap.scrollHeight;
+          }
+        } catch(parseErr) {
+          if (parseErr.message && !parseErr.message.includes('JSON')) throw parseErr;
+        }
+      }
+    }
+    if (!acc) bubble.innerHTML = '（无返回）';
   } catch(e) {
-    bubble.innerHTML = `<span style="color:var(--red)">请求失败：${_chatEsc(e.message)}</span>`;
+    bubble.innerHTML = (acc ? _chatFmt(acc) + '<br>' : '') +
+      `<span style="color:var(--red)">请求中断：${_chatEsc(e.message)}</span>`;
   } finally {
     _chatBusy = false;
     sel('chat-send').disabled = false;
-    sel('chat-msgs').scrollTop = sel('chat-msgs').scrollHeight;
+    wrap.scrollTop = wrap.scrollHeight;
   }
 }
 

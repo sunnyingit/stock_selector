@@ -839,6 +839,34 @@ def chat_api():
         return jsonify({"status": "error", "error": str(exc)}), 500
 
 
+@app.route("/api/chat/stream", methods=["GET", "POST"])
+def chat_stream_api():
+    """流式 AI 投顾对话（SSE）。前端用 EventSource / fetch reader 消费。"""
+    from llm.model.deepseek import chat_stream_iter  # noqa: E402
+    from flask import Response
+
+    if request.method == "POST":
+        body   = request.get_json(silent=True) or {}
+        prompt = body.get("q") or body.get("prompt") or body.get("message", "")
+    else:
+        prompt = request.args.get("q") or request.args.get("prompt") or request.args.get("message", "")
+
+    prompt = (prompt or "").strip()
+    if not prompt:
+        return jsonify({"status": "error", "error": "请输入咨询内容"}), 400
+
+    def _gen():
+        try:
+            for piece in chat_stream_iter(prompt, system=_CHAT_SYSTEM):
+                yield f"data: {json.dumps({'delta': piece}, ensure_ascii=False)}\n\n"
+            yield "data: [DONE]\n\n"
+        except Exception as exc:
+            yield f"data: {json.dumps({'error': str(exc)}, ensure_ascii=False)}\n\n"
+
+    return Response(_gen(), mimetype="text/event-stream",
+                    headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+
 if __name__ == "__main__":
     print("✅ 股票看板服务启动中...")
     print(f"   看板页面:   http://localhost:8080/")
