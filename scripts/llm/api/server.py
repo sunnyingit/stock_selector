@@ -640,7 +640,14 @@ def _latest_dapan_cache(trade_date: str | None) -> tuple[dict, str, float] | Non
     if not files:
         return None
     filepath = files[0]
-    age = time.time() - os.path.getmtime(filepath)
+    cache_mtime = os.path.getmtime(filepath)
+    age = time.time() - cache_mtime
+
+    # 源数据 context_*.json 比分析缓存更新时，让缓存失效，强制重新分析
+    ctx_files = sorted(glob.glob(os.path.join(CONTEXT_DIR, "context_*.json")), reverse=True)
+    if ctx_files and os.path.getmtime(ctx_files[0]) > cache_mtime:
+        return None
+
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
     return data, os.path.basename(filepath), age
