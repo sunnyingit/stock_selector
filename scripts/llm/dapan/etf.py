@@ -142,6 +142,17 @@ def _vol_ratio_at(data: list, idx: int) -> Optional[float]:
     return round(today_vol / mv, 3) if mv > 0 else None
 
 
+def _ret_over(data: list, n: int) -> Optional[float]:
+    """近 n 个交易日累计收益率（%）：(最新收盘 - n日前收盘) / n日前收盘"""
+    if len(data) < n + 1:
+        return None
+    close_now = _safe_float(data[-1].get("close"))
+    close_ago = _safe_float(data[-1 - n].get("close"))
+    if close_ago <= 0:
+        return None
+    return round((close_now - close_ago) / close_ago * 100, 2)
+
+
 def _compute_signals(plates_data: dict) -> dict:
     """
     从 plates_data.json 的原始 OHLCV 数据计算三因子信号。
@@ -189,11 +200,13 @@ def _compute_signals(plates_data: dict) -> dict:
 
         # 近N日量比趋势：每日量比取均值，看量能是放大还是萎缩
         n = len(data)
-        daily_vr = [_vol_ratio_at(data, i) for i in range(max(1, n - 5), n)]
-        daily_vr_valid = [v for v in daily_vr if v is not None]
-        vr_3d = round(statistics.mean([v for v in daily_vr[-3:] if v is not None]), 3) \
-            if any(v is not None for v in daily_vr[-3:]) else None
-        vr_5d = round(statistics.mean(daily_vr_valid), 3) if daily_vr_valid else None
+        daily_vr = [_vol_ratio_at(data, i) for i in range(max(1, n - 15), n)]
+        def _avg_last(lst, k):
+            vals = [v for v in lst[-k:] if v is not None]
+            return round(statistics.mean(vals), 3) if vals else None
+        vr_3d  = _avg_last(daily_vr, 3)
+        vr_5d  = _avg_last(daily_vr, 5)
+        vr_15d = _avg_last(daily_vr, 15)
 
         # 量比趋势：今日 vs 近5日均
         if vol_ratio is not None and vr_5d is not None:
@@ -211,9 +224,11 @@ def _compute_signals(plates_data: dict) -> dict:
         elif vol_ratio >= 0.8: vol_signal = "量能正常"
         else:                  vol_signal = "明显缩量"
 
-        # ── 趋势因子 ──
-        close_5ago = _safe_float(data[-6].get("close")) if len(data) >= 6 else 0.0
-        ret_5d = round((close_now - close_5ago) / close_5ago * 100, 2) if close_5ago > 0 else None
+        # ── 趋势因子（多周期收益）──
+        ret_1d  = _safe_float(latest.get("pct_chg"))   # 今日涨跌
+        ret_3d  = _ret_over(data, 3)
+        ret_5d  = _ret_over(data, 5)
+        ret_15d = _ret_over(data, 15)
 
         closes = [_safe_float(r.get("close")) for r in data]
         ma5  = round(statistics.mean(closes[-5:]),  3) if len(closes) >= 5  else None
@@ -244,15 +259,19 @@ def _compute_signals(plates_data: dict) -> dict:
             "latest_close":   round(close_now, 3),
             "latest_pct_chg": _safe_float(latest.get("pct_chg")),
             "volume_factor": {
-                "vol_ratio":    vol_ratio,   # 今日量比
-                "vol_ratio_3d": vr_3d,       # 近3日均量比
-                "vol_ratio_5d": vr_5d,       # 近5日均量比
-                "vol_trend":    vol_trend,   # 放大 / 平稳 / 萎缩
-                "mean_20d_vol": round(mean_vol, 0),
-                "signal":       vol_signal,
+                "vol_ratio":     vol_ratio,   # 今日量比
+                "vol_ratio_3d":  vr_3d,       # 近3日均量比
+                "vol_ratio_5d":  vr_5d,       # 近5日均量比
+                "vol_ratio_15d": vr_15d,      # 近15日均量比
+                "vol_trend":     vol_trend,   # 放大 / 平稳 / 萎缩
+                "mean_20d_vol":  round(mean_vol, 0),
+                "signal":        vol_signal,
             },
             "trend_factor": {
-                "ret_5d":    ret_5d,
+                "ret_1d":    ret_1d,          # 今日涨跌
+                "ret_3d":    ret_3d,          # 近3日收益
+                "ret_5d":    ret_5d,          # 近5日收益
+                "ret_15d":   ret_15d,         # 近15日收益
                 "ma5":       ma5,
                 "ma20":      ma20,
                 "ma_signal": ma_signal,
