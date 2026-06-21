@@ -636,8 +636,24 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
 .chat-avatar.ai{background:var(--accent-dim);color:var(--accent)}
 .chat-avatar.user{background:var(--bg4);color:var(--text2)}
 .chat-bubble{padding:11px 14px;border-radius:10px;font-size:14px;line-height:1.75;max-width:76%;white-space:pre-wrap;word-break:break-word}
-.chat-bubble.ai{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-top-left-radius:3px}
+.chat-bubble.ai{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-top-left-radius:3px;white-space:normal}
 .chat-bubble.user{background:var(--accent-dim);border:1px solid rgba(79,124,255,.2);color:var(--text);border-top-right-radius:3px}
+/* markdown 元素 */
+.chat-bubble .md-p{margin:0 0 8px}
+.chat-bubble .md-p:last-child{margin-bottom:0}
+.chat-bubble .md-h{font-weight:600;color:var(--text);margin:12px 0 6px;line-height:1.4}
+.chat-bubble .md-h1{font-size:18px}.chat-bubble .md-h2{font-size:16px}.chat-bubble .md-h3{font-size:15px}
+.chat-bubble .md-h4,.chat-bubble .md-h5,.chat-bubble .md-h6{font-size:14px}
+.chat-bubble .md-list{margin:4px 0 8px;padding-left:22px}
+.chat-bubble .md-list li{margin:2px 0;line-height:1.7}
+.chat-bubble .md-ic{background:var(--bg4);border-radius:4px;padding:1px 5px;font-family:var(--mono);font-size:12px;color:var(--accent)}
+.chat-bubble .md-cb{background:var(--bg4);border:1px solid var(--border);border-radius:7px;padding:10px 12px;margin:8px 0;font-family:var(--mono);font-size:12px;line-height:1.6;overflow-x:auto;white-space:pre}
+.chat-bubble .md-bq{border-left:3px solid var(--border2);padding:2px 0 2px 12px;margin:6px 0;color:var(--text3)}
+.chat-bubble .md-hr{border:none;border-top:1px solid var(--border);margin:10px 0}
+.chat-bubble .md-tbl{border-collapse:collapse;margin:8px 0;font-size:13px;width:100%}
+.chat-bubble .md-tbl th,.chat-bubble .md-tbl td{border:1px solid var(--border);padding:5px 9px;text-align:left}
+.chat-bubble .md-tbl th{background:var(--bg3);color:var(--text3);font-weight:500}
+.chat-bubble .md-tbl tr:nth-child(even) td{background:var(--bg3)}
 .chat-bubble b{color:var(--text);font-weight:600}
 .chat-loading{display:flex;gap:5px;padding:4px 0}
 .chat-loading span{width:7px;height:7px;border-radius:50%;background:var(--text3);animation:chatdot 1.2s infinite ease-in-out}
@@ -704,7 +720,7 @@ tr.data-row.expanded .exp-btn svg{transform:rotate(180deg)}
           <path d="M14 7.5c0 3-2.7 5.5-6 5.5-.9 0-1.8-.2-2.6-.5L2 13.5l1.1-2.8C2.4 9.8 2 8.7 2 7.5 2 4.5 4.7 2 8 2s6 2.5 6 5.5z"/>
         </svg>
       </div>
-      <span class="sb-nav-label">AI 咨询</span>
+      <span class="sb-nav-label">随便问问</span>
     </div>
   </nav>
 
@@ -3720,9 +3736,63 @@ function chatClear() {
 function _chatEsc(s) {
   return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
-function _chatFmt(s) {
-  // 轻量 markdown：**加粗** + 保留换行（白底 pre-wrap）
-  return _chatEsc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+
+// 轻量 markdown 渲染：标题/粗斜体/行内代码/代码块/列表/引用/分割线/表格/链接
+function _mdRender(src) {
+  if (!src) return '';
+  let s = _chatEsc(src);
+
+  // 代码块 ``` 先抽出占位，避免内部被其它规则破坏
+  const cb = [];
+  s = s.replace(/```([\s\S]*?)```/g, (m, c) => {
+    cb.push(c.replace(/^[a-zA-Z0-9]*\n/, ''));
+    return ` CB${cb.length - 1} `;
+  });
+
+  const inline = t => t
+    .replace(/`([^`]+)`/g, '<code class="md-ic">$1</code>')
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/\*(?!\s)([^*\n]+?)\*/g, '<i>$1</i>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" style="color:var(--accent)">$1</a>');
+
+  const lines = s.split('\n');
+  let html = '', listType = null, para = [];
+  const flushPara = () => { if (para.length) { html += '<p class="md-p">' + para.map(inline).join('<br>') + '</p>'; para = []; } };
+  const closeList = () => { if (listType) { html += `</${listType}>`; listType = null; } };
+  const isSep = l => /^\s*\|?[\s:|-]+\|[\s:|-]*$/.test(l) && l.includes('-');
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].replace(/\s+$/, '');
+    const t = line.trim();
+    let m;
+
+    if (/^ CB\d+ $/.test(t)) { flushPara(); closeList(); html += `<pre class="md-cb">${cb[+t.slice(2, -1)]}</pre>`; continue; }
+    if (!t) { flushPara(); closeList(); continue; }
+
+    // 表格：当前行含 | 且下一行是分隔行
+    if (t.includes('|') && i + 1 < lines.length && isSep(lines[i + 1])) {
+      flushPara(); closeList();
+      const cells = r => r.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map(c => c.trim());
+      const head = cells(line);
+      let body = '';
+      i += 2;
+      for (; i < lines.length && lines[i].includes('|'); i++) {
+        const row = cells(lines[i]);
+        body += '<tr>' + head.map((_, k) => `<td>${inline(row[k] || '')}</td>`).join('') + '</tr>';
+      }
+      i--;
+      html += `<table class="md-tbl"><thead><tr>${head.map(h => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table>`;
+      continue;
+    }
+    if (m = line.match(/^(#{1,6})\s*(.+)$/)) { flushPara(); closeList(); const lv = m[1].length; html += `<div class="md-h md-h${lv}">${inline(m[2])}</div>`; continue; }
+    if (/^([-*_])\1{2,}$/.test(t)) { flushPara(); closeList(); html += '<hr class="md-hr">'; continue; }
+    if (m = line.match(/^&gt;\s*(.+)$/)) { flushPara(); closeList(); html += `<blockquote class="md-bq">${inline(m[1])}</blockquote>`; continue; }
+    if (m = line.match(/^\s*[-*+]\s+(.+)$/)) { flushPara(); if (listType !== 'ul') { closeList(); html += '<ul class="md-list">'; listType = 'ul'; } html += `<li>${inline(m[1])}</li>`; continue; }
+    if (m = line.match(/^\s*\d+\.\s+(.+)$/)) { flushPara(); if (listType !== 'ol') { closeList(); html += '<ol class="md-list">'; listType = 'ol'; } html += `<li>${inline(m[1])}</li>`; continue; }
+    para.push(line);
+  }
+  flushPara(); closeList();
+  return html;
 }
 
 function _chatAppend(role, html) {
@@ -3784,7 +3854,7 @@ async function chatAsk() {
           if (obj.error) throw new Error(obj.error);
           if (obj.delta) {
             acc += obj.delta;
-            bubble.innerHTML = _chatFmt(acc);
+            bubble.innerHTML = _mdRender(acc);
             wrap.scrollTop = wrap.scrollHeight;
           }
         } catch(parseErr) {
@@ -3794,7 +3864,7 @@ async function chatAsk() {
     }
     if (!acc) bubble.innerHTML = '（无返回）';
   } catch(e) {
-    bubble.innerHTML = (acc ? _chatFmt(acc) + '<br>' : '') +
+    bubble.innerHTML = (acc ? _mdRender(acc) + '<br>' : '') +
       `<span style="color:var(--red)">请求中断：${_chatEsc(e.message)}</span>`;
   } finally {
     _chatBusy = false;
