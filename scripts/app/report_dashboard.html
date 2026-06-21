@@ -1585,7 +1585,24 @@ function _mktFmt(v, dec=2) { return v == null ? '—' : Number(v).toFixed(dec); 
 function _mktSign(v, dec=2) { return v == null ? '—' : (v >= 0 ? '+' : '') + Number(v).toFixed(dec); }
 function _mktColor(v) { return v == null ? '' : v >= 0 ? 'color:var(--red)' : 'color:var(--green)'; }
 
+// 解析 LLM 返回的 JSON（兼容 markdown 代码块包裹）
+function _parseDapanJson(text) {
+  if (!text) return null;
+  let s = String(text).trim();
+  const m = s.match(/```(?:json)?\s*([\s\S]+?)```/);
+  if (m) s = m[1].trim();
+  if (!s.startsWith('{')) return null;
+  try { return JSON.parse(s); } catch(_) { return null; }
+}
+
+// 分发：JSON schema 优先，旧文本格式兜底
 function _buildDapan(resp) {
+  const data = resp.data || {};
+  const j = _parseDapanJson(data.analysis);
+  return j ? _buildDapanJson(j, resp) : _buildDapanText(resp);
+}
+
+function _buildDapanText(resp) {
   const data = resp.data || {};
   const text = data.analysis || '';
   const ctx  = (data.raw_context || {}).data || {};
@@ -1818,6 +1835,208 @@ ${kpiHtml}
 ${dimCardsHtml}
 ${scoreHtml}
 ${rawDataHtml}
+${bottomHtml}`;
+}
+
+// ── 新版：渲染结构化 JSON 大盘日报 ──────────────────
+function _buildDapanJson(j, resp) {
+  const meta = j.meta || {}, sum = j.summary || {}, dim = j.dimensions || {}, scoring = j.scoring || {};
+  const dateStr  = meta.report_date || resp.trade_date || '';
+  const srcLabel = resp.source === 'cached' ? `缓存数据 · ${resp.cache_file || ''}` : `实时分析 · ${dateStr}`;
+  const tendency = sum.tendency || scoring.tendency || '—';
+  const score    = sum.weighted_score != null ? sum.weighted_score : scoring.total_weighted_score;
+  const confidence = sum.confidence || '—';
+
+  const f = (v, d=2) => v == null ? '—' : Number(v).toFixed(d);
+  const sgn = (v, d=2) => v == null ? '—' : (v >= 0 ? '+' : '') + Number(v).toFixed(d);
+  const col = v => v == null ? '' : v >= 0 ? 'color:var(--red)' : 'color:var(--green)';
+
+  // ── 六维度信号卡 ────────────────────────────────
+  const nb = dim.northbound || {}, mg = dim.margin || {}, vo = dim.volume || {},
+        se = dim.sentiment || {}, br = dim.market_breadth || {}, ix = dim.index || {};
+
+  const dimCard = (name, sig, lines) => `<div class="mkt-dim-card">
+    <div class="mkt-dim-hd"><span class="mkt-dim-name">${name}</span><span class="mkt-tag ${_mktTagCls(sig)}">${sig||'—'}</span></div>
+    <div class="mkt-dim-body">${lines.filter(Boolean).join('<br>')}</div>
+  </div>`;
+
+  const dimCardsHtml = `<div class="mkt-dim-grid fadein">
+    ${dimCard('北向资金', nb.signal, [
+      `净流入 <b style="${col(nb.net_inflow_yi)}">${sgn(nb.net_inflow_yi)}</b> 亿`,
+      `沪 ${f(nb.hgt_yi)} · 深 ${f(nb.sgt_yi)} 亿`,
+      `近20日流入 ${nb.positive_days_20d ?? '—'}/20天 · ${nb.trend_dir||''}`,
+    ])}
+    ${dimCard('市场情绪', se.signal, [
+      `涨停 <b style="color:var(--red)">${se.up_count ?? '—'}</b> · 跌停 <b style="color:var(--green)">${se.down_count ?? '—'}</b>`,
+      `炸板率 ${f(se.bomb_rate,1)}% (${se.bomb_stability||'—'})`,
+      `级别：${se.sentiment_level||'—'} · ${se.trend_summary||''}`,
+    ])}
+    ${dimCard('量能', vo.signal, [
+      `成交 <b>${f(vo.amount_total_yi,0)}</b> 亿 (${vo.vol_level||'—'})`,
+      `量比 ${f(vo.vol_ratio)}`,
+      `${vo.vol_price_match||''}`,
+    ])}
+    ${dimCard('两融余额', mg.signal, [
+      `融资 <b>${f(mg.rzye_wan_yi)}</b> 万亿`,
+      `当日净${(mg.net_position_yi??0)>=0?'加':'减'}仓 ${f(Math.abs(mg.net_position_yi??0),0)} 亿`,
+      `趋势：${mg.trend_dir||'—'}`,
+    ])}
+    ${dimCard('市场宽度', br.signal, [
+      `A/D <b>${f(br.ad_ratio)}</b> (${br.ad_structure||'—'})`,
+      `涨 ${br.up ?? '—'} / 跌 ${br.down ?? '—'}`,
+      `赚钱效应：${br.earn_level||'—'} (${sgn(br.earn_score,1)})`,
+    ])}
+    ${dimCard('指数位置', ix.signal, [
+      `上证 <b>${f(ix.close)}</b>`,
+      `5日 <span style="${col(ix.change_5d)}">${sgn(ix.change_5d)}%</span> · 20日 <span style="${col(ix.change_20d)}">${sgn(ix.change_20d)}%</span>`,
+      `${ix.above_ma5?'站上':'跌破'}MA5 · ${ix.above_ma20?'站上':'跌破'}MA20`,
+    ])}
+  </div>`;
+
+  // ── 综合评分表 ──────────────────────────────────
+  const bd = scoring.breakdown || [];
+  const scoreTbl = bd.length ? `<div style="overflow-x:auto;margin-bottom:12px">
+  <table class="ai-fint">
+    <thead><tr><th style="text-align:left">维度</th><th>信号</th><th style="text-align:right">分数</th><th style="text-align:right">权重</th><th style="text-align:right">加权分</th></tr></thead>
+    <tbody>
+      ${bd.map(r => `<tr>
+        <td style="color:var(--text2)">${r.dimension||''}</td>
+        <td>${r.signal?`<span class="mkt-tag ${_mktTagCls(r.signal)}">${r.signal}</span>`:''}</td>
+        <td style="text-align:right;font-family:var(--mono)">${r.score ?? '—'}</td>
+        <td style="text-align:right;font-family:var(--mono)">${r.weight!=null?(r.weight*100).toFixed(0)+'%':'—'}</td>
+        <td style="text-align:right;font-family:var(--mono);font-weight:500;${col(r.weighted_score)}">${sgn(r.weighted_score)}</td>
+      </tr>`).join('')}
+      <tr style="font-weight:600;border-top:1px solid var(--border2)">
+        <td colspan="4" style="color:var(--text2)">合计加权总分</td>
+        <td style="text-align:right;font-family:var(--mono);${col(score)}">${sgn(score)}</td>
+      </tr>
+    </tbody>
+  </table></div>` : '';
+  const missing = (scoring.missing_dimensions||[]);
+  const scoreHtml = `<div class="mkt-section fadein">
+    <div class="mkt-section-ttl">综合评分</div>
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap">
+      <span class="mkt-tag mkt-tag-lg ${_mktTagCls(tendency)}">${tendency}</span>
+      ${score!=null?`<span style="font-size:30px;font-weight:500;font-family:var(--mono);${col(score)}">${sgn(score)}</span>`:''}
+      <div><div style="font-size:12px;color:var(--text3)">置信度</div><span style="font-size:15px;font-weight:500;color:var(--text2)">${confidence}</span></div>
+      ${scoring.effective_dimensions!=null?`<div><div style="font-size:12px;color:var(--text3)">有效维度</div><span style="font-size:15px;font-weight:500;color:var(--text2)">${scoring.effective_dimensions}</span></div>`:''}
+    </div>
+    ${scoreTbl}
+    ${sum.confidence_reason?`<div style="font-size:13px;color:var(--text3);line-height:1.7;padding:10px 12px;background:var(--bg3);border-radius:6px;border:1px solid var(--border)">${sum.confidence_reason}</div>`:''}
+    ${missing.length?`<div style="font-size:12px;color:var(--text3);margin-top:8px">⚠ 数据缺失维度（已剔除）：${missing.join('、')}</div>`:''}
+  </div>`;
+
+  // ── 情绪 & 连板梯队 & 主线题材 ────────────────────
+  const tiers = se.limit_board_tiers || {};
+  const tierHtml = (se.up_count != null) ? `
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+      ${[['1板',tiers['1']],['2板',tiers['2']],['3板',tiers['3']],['4板+',tiers['4plus']]].map(([l,v])=>
+        `<div style="background:var(--bg4);border-radius:6px;padding:7px 12px;text-align:center">
+          <div style="font-size:18px;font-weight:600;font-family:var(--mono);color:var(--text)">${v ?? '—'}</div>
+          <div style="font-size:11px;color:var(--text3)">${l}</div></div>`).join('')}
+      <div style="background:var(--bg4);border-radius:6px;padding:7px 12px;text-align:center">
+        <div style="font-size:18px;font-weight:600;font-family:var(--mono);color:var(--red)">${se.strong_limit_count ?? '—'}</div>
+        <div style="font-size:11px;color:var(--text3)">强封</div></div>
+    </div>` : '';
+  const themeMap = se.theme_map || {};
+  const themeKeys = Object.keys(themeMap);
+  const themeHtml = themeKeys.length ? `
+    <div style="font-size:12px;color:var(--text3);margin-bottom:6px">主线题材</div>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      ${themeKeys.map(k=>`<div style="display:flex;gap:8px;align-items:baseline;flex-wrap:wrap">
+        <span class="mkt-tag mkt-tag-bull" style="flex-shrink:0">${k}</span>
+        <span style="font-size:13px;color:var(--text2)">${(themeMap[k]||[]).join('、')}</span></div>`).join('')}
+    </div>` : '<div style="font-size:13px;color:var(--text3)">无明确主线题材</div>';
+  const t5 = se.trend_5d || [];
+  const trendHtml = t5.length ? `
+    <div style="font-size:12px;color:var(--text3);margin:12px 0 6px">近5日情绪</div>
+    <div style="overflow-x:auto"><table class="ai-fint" style="font-size:12px">
+      <thead><tr><th style="text-align:left">日期</th><th style="text-align:right">涨停</th><th style="text-align:right">跌停</th><th style="text-align:right">炸板</th><th style="text-align:right">炸板率</th></tr></thead>
+      <tbody>${t5.map(d=>`<tr>
+        <td style="font-family:var(--mono)">${(d.trade_date||'').replace(/(\d{4})(\d{2})(\d{2})/,'$2-$3')}</td>
+        <td style="text-align:right;font-family:var(--mono);color:var(--red)">${d.up ?? '—'}</td>
+        <td style="text-align:right;font-family:var(--mono);color:var(--green)">${d.down ?? '—'}</td>
+        <td style="text-align:right;font-family:var(--mono);color:var(--text3)">${d.break ?? '—'}</td>
+        <td style="text-align:right;font-family:var(--mono)">${f(d.bomb_rate,1)}%</td>
+      </tr>`).join('')}</tbody></table></div>` : '';
+  const sentimentHtml = (se.up_count != null) ? `<div class="mkt-section fadein">
+    <div class="mkt-section-ttl">市场情绪 · 连板梯队</div>
+    ${tierHtml}${themeHtml}${trendHtml}
+  </div>` : '';
+
+  // ── 市场宽度详情 ────────────────────────────────
+  const breadthHtml = (br.ad_ratio != null) ? `<div class="mkt-section fadein">
+    <div class="mkt-section-ttl">市场宽度</div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;align-items:center">
+      <span class="mkt-tag mkt-tag-lg ${_mktTagCls(br.signal)}">${br.ad_structure||br.signal||'—'}</span>
+      <div><div style="font-size:12px;color:var(--text3)">A/D Ratio</div><span style="font-size:22px;font-weight:600;font-family:var(--mono)">${f(br.ad_ratio)}</span></div>
+      <div style="font-size:13px;color:var(--text2)">涨 <b style="color:var(--red)">${br.up??'—'}</b> · 平 ${br.flat??'—'} · 跌 <b style="color:var(--green)">${br.down??'—'}</b></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+      <div style="background:var(--red-dim);border-radius:6px;padding:8px 10px">
+        <div style="font-size:11px;color:var(--text3);margin-bottom:4px">上涨家数</div>
+        <div style="font-size:13px;color:var(--red);font-family:var(--mono)">3%+ ${br.up3??'—'} · 5%+ ${br.up5??'—'} · 9%+ ${br.up9??'—'}</div>
+      </div>
+      <div style="background:var(--green-dim);border-radius:6px;padding:8px 10px">
+        <div style="font-size:11px;color:var(--text3);margin-bottom:4px">下跌家数</div>
+        <div style="font-size:13px;color:var(--green);font-family:var(--mono)">3%+ ${br.dn3??'—'} · 5%+ ${br.dn5??'—'} · 9%+ ${br.dn9??'—'}</div>
+      </div>
+      <div style="background:var(--bg4);border-radius:6px;padding:8px 10px">
+        <div style="font-size:11px;color:var(--text3);margin-bottom:4px">赚钱效应</div>
+        <div style="font-size:13px;color:var(--text2);font-family:var(--mono)">${sgn(br.earn_score,1)} · ${br.earn_level||'—'}</div>
+      </div>
+    </div>
+  </div>` : '';
+
+  // ── 冲突 ────────────────────────────────────────
+  const conflicts = j.conflicts || [];
+  const sevColor = {'高':'var(--red)','中':'var(--amber)','低':'var(--text3)'};
+  const conflictHtml = conflicts.length ? `<div class="mkt-section fadein">
+    <div class="mkt-section-ttl">信号冲突</div>
+    ${conflicts.map(c=>`<div style="margin-bottom:8px">
+      <span style="font-weight:600;color:${sevColor[c.severity]||'var(--text2)'}">⚡ ${c.type||''}</span>
+      <span style="font-size:11px;color:var(--text3);margin-left:6px">${c.severity||''}</span>
+      <div style="font-size:13px;color:var(--text3);line-height:1.6;margin-top:3px">${c.desc||''}</div>
+    </div>`).join('')}
+  </div>` : '';
+
+  // ── 风险 + 操作 ─────────────────────────────────
+  const risks = j.risks || [];
+  const act   = j.action || {};
+  const riskHtml = risks.length
+    ? risks.sort((a,b)=>(a.rank||9)-(b.rank||9)).map(r=>`<div class="mkt-risk-item"><b style="color:var(--text2)">${r.title||''}</b>${r.desc?`<div style="margin-top:2px">${r.desc}</div>`:''}</div>`).join('')
+    : '<div class="mkt-dim-body">无突出风险</div>';
+  const watch = act.watch_indicators || [];
+  const bottomHtml = `<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px" class="fadein">
+    <div class="mkt-section">
+      <div class="mkt-section-ttl">⚠ 风险提示</div>
+      ${riskHtml}
+    </div>
+    <div class="mkt-section">
+      <div class="mkt-section-ttl">操作参考</div>
+      ${act.position?`<div style="margin-bottom:10px"><span class="mkt-tag mkt-tag-lg ${_mktTagCls(tendency)}" style="font-size:13px">${act.position}${act.position_range?` (${act.position_range})`:''}</span></div>`:''}
+      ${watch.length?`<div style="font-size:12px;color:var(--text3);margin-bottom:4px">关键观察指标</div>${watch.map(w=>`<div class="mkt-risk-item">${w}</div>`).join('')}`:''}
+    </div>
+  </div>`;
+
+  return `
+<div class="page-header fadein">
+  <div>
+    <div class="page-title">大盘资金日报</div>
+    <div class="page-meta">${dateStr} · ${srcLabel}</div>
+  </div>
+  <div class="header-right">
+    <span class="mkt-tag mkt-tag-lg ${_mktTagCls(tendency)}">${tendency}</span>
+    <span style="font-size:13px;color:var(--text3)">置信度 ${confidence}</span>
+    <button class="mkt-reload" onclick="loadMarketData(true)">↻ 重新分析</button>
+  </div>
+</div>
+${sum.headline?`<div class="mkt-conclusion fadein">${sum.headline}</div>`:''}
+${dimCardsHtml}
+${scoreHtml}
+${sentimentHtml}
+${breadthHtml}
+${conflictHtml}
 ${bottomHtml}`;
 }
 
