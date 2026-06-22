@@ -33,7 +33,9 @@ from typing import Optional, List, Dict
 import pandas as pd
 import tushare as ts
 
-ts.set_token('your_token_here')   # ← 替换为你的 token
+# token 优先取环境变量 TUSHARE_TOKEN，否则用项目默认 token
+_TUSHARE_TOKEN = os.environ.get("TUSHARE_TOKEN", "474912a1549b5d7e04acd729ba06cb5880a9e3624e1eaea0f301ecee")
+ts.set_token(_TUSHARE_TOKEN)
 _pro = ts.pro_api()
 
 SIGNALS_DIR = "signal_lists"
