@@ -63,7 +63,9 @@ def fetch_ohlcv(symbol: str, signal_date_str: str) -> Optional[pd.DataFrame]:
     """
     try:
         ts_code    = symbol.replace(".SS", ".SH")
-        start_date = datetime.strptime(signal_date_str, "%Y-%m-%d").strftime("%Y%m%d")
+        # 往前多取 15 个日历日缓冲：当 signal_date 落在节假日时，
+        # 仍能取到信号日之前最近的交易日（真正的"观察日"），避免漏算次日入场
+        start_date = (datetime.strptime(signal_date_str, "%Y-%m-%d") - timedelta(days=15)).strftime("%Y%m%d")
         end_date   = (datetime.now() + timedelta(days=1)).strftime("%Y%m%d")
 
         df = _pro.daily(
@@ -94,28 +96,42 @@ def fetch_ohlcv(symbol: str, signal_date_str: str) -> Optional[pd.DataFrame]:
 # 构建每日跟踪记录
 # ============================================================
 
+def signal_pos(df: pd.DataFrame, signal_date_str: str) -> int:
+    """
+    返回"信号观察日"在 df 中的位置索引：≤ signal_date 的最后一个交易日。
+    若 signal_date 早于所有数据（异常），返回 0。
+    """
+    try:
+        sd = pd.to_datetime(signal_date_str)
+    except Exception:
+        return 0
+    le = df.index[df.index <= sd]
+    if len(le) == 0:
+        return 0
+    return df.index.get_loc(le[-1])
+
+
 def build_daily_track(df: pd.DataFrame,
+                      signal_date_str: str,
                       entry_price: float,
                       stop_loss: float,
                       take_profit: float) -> List[Dict]:
     """
     把 OHLCV 数据转成每日盈亏跟踪列表。
 
-    规则：
-      df.iloc[0]  = 信号当天（观察日），不计入 trading_day
-      df.iloc[1]  = 第1个交易日（实际买入日） → trading_day=1
-      df.iloc[n]  = 第n个交易日              → trading_day=n
+    规则（按日期定位，兼容信号日为节假日的情况）：
+      signal_pos = ≤signal_date 的最后一个交易日（观察日），不计入 trading_day
+      其后第1个交易日（实际买入日） → trading_day=1
+      其后第n个交易日              → trading_day=n
       最多取 TRACK_DAYS 个交易日
 
     pnl = (当天收盘 - entry_price) / entry_price，即相对买入价的累计盈亏。
-
-    hit_stop / hit_tp 用当天最低/最高价判断（盘中触及即算），
-    同天双触时，在 decide_verdict 里用收盘价区分。
     """
     track = []
 
-    # iloc[0] 是信号日（观察日），从 iloc[1] 开始是持仓日
-    trading_rows = df.iloc[1: TRACK_DAYS + 1]
+    sidx = signal_pos(df, signal_date_str)
+    # 观察日之后才是持仓日
+    trading_rows = df.iloc[sidx + 1: sidx + 1 + TRACK_DAYS]
 
     for trading_day, (date_idx, row) in enumerate(trading_rows.iterrows(), start=1):
         close = float(row["Close"])
@@ -238,15 +254,20 @@ def update_signal(sig: Dict) -> str:
         return "too_new"
 
     df = fetch_ohlcv(symbol, scan_date)
-    if df is None or len(df) < 2:
+    if df is None or df.empty:
         return "no_data"
+
+    # 定位信号观察日（兼容节假日），其后第一个交易日才是入场日
+    sidx = signal_pos(df, scan_date)
+    if len(df) <= sidx + 1:
+        return "too_new"   # 信号日之后还没有交易日数据（如刚扫描完、次日未开盘）
 
     # [Fix-1] 用次日开盘价作为 entry_price，贴近实际买入
     if entry_price <= 0:
-        sig["entry_price"] = round(float(df.iloc[1]["Open"]), 4)
+        sig["entry_price"] = round(float(df.iloc[sidx + 1]["Open"]), 4)
         entry_price = sig["entry_price"]
 
-    new_track = build_daily_track(df, entry_price, stop_loss, take_profit)
+    new_track = build_daily_track(df, scan_date, entry_price, stop_loss, take_profit)
 
     old_track     = sig.get("daily_track", [])
     old_last_date = old_track[-1]["date"] if old_track else ""
