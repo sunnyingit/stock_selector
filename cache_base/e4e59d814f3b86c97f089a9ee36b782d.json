@@ -8,16 +8,6 @@
     "data": [
       {
         "ts_code": "000021.SZ",
-        "trade_date": "20260529",
-        "open": 42.37,
-        "high": 43.85,
-        "low": 38.59,
-        "close": 39.79,
-        "vol": 2284569.06,
-        "amount": 9409421.638
-      },
-      {
-        "ts_code": "000021.SZ",
         "trade_date": "20260601",
         "open": 39.01,
         "high": 39.7,
@@ -180,11 +170,6 @@
     "type": "dataframe",
     "data": [
       {
-        "trade_date": "20260529",
-        "close": 39.79,
-        "MA7": NaN
-      },
-      {
         "trade_date": "20260605",
         "close": 38.13,
         "MA7": NaN
@@ -222,6 +207,6 @@
   },
   "update_time": {
     "type": "other",
-    "data": "2026-06-20 16:43:53"
+    "data": "2026-06-21 23:46:47"
   }
 }

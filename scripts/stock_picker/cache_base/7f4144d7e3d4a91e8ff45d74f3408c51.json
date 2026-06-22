@@ -1,0 +1,246 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "000831.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260601",
+        "open": 48.8,
+        "high": 49.58,
+        "low": 48.13,
+        "close": 48.85,
+        "vol": 198099.15,
+        "amount": 969607.965
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260602",
+        "open": 48.8,
+        "high": 50.5,
+        "low": 47.43,
+        "close": 49.93,
+        "vol": 296254.34,
+        "amount": 1447354.723
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260603",
+        "open": 49.8,
+        "high": 53.37,
+        "low": 49.2,
+        "close": 52.97,
+        "vol": 591565.07,
+        "amount": 3098328.536
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260604",
+        "open": 52.48,
+        "high": 55.0,
+        "low": 51.63,
+        "close": 53.64,
+        "vol": 507326.21,
+        "amount": 2704892.252
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260605",
+        "open": 53.0,
+        "high": 56.0,
+        "low": 52.51,
+        "close": 54.32,
+        "vol": 487646.58,
+        "amount": 2678297.994
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260608",
+        "open": 52.0,
+        "high": 54.97,
+        "low": 51.36,
+        "close": 51.73,
+        "vol": 483190.9,
+        "amount": 2550067.347
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260609",
+        "open": 52.5,
+        "high": 55.98,
+        "low": 51.91,
+        "close": 55.52,
+        "vol": 661806.77,
+        "amount": 3596717.67251
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260610",
+        "open": 54.8,
+        "high": 56.68,
+        "low": 53.7,
+        "close": 54.08,
+        "vol": 423151.83,
+        "amount": 2318615.39258
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260611",
+        "open": 54.39,
+        "high": 54.96,
+        "low": 53.1,
+        "close": 53.79,
+        "vol": 337388.11,
+        "amount": 1815945.38246
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260612",
+        "open": 54.48,
+        "high": 59.17,
+        "low": 53.88,
+        "close": 56.04,
+        "vol": 876580.26,
+        "amount": 4961215.40593
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260615",
+        "open": 56.05,
+        "high": 58.87,
+        "low": 55.0,
+        "close": 58.4,
+        "vol": 826516.19,
+        "amount": 4679176.7807
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260616",
+        "open": 57.3,
+        "high": 62.96,
+        "low": 56.74,
+        "close": 60.97,
+        "vol": 1021918.33,
+        "amount": 6200414.21045
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260617",
+        "open": 59.9,
+        "high": 61.68,
+        "low": 57.93,
+        "close": 59.09,
+        "vol": 714262.39,
+        "amount": 4250289.34343
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260618",
+        "open": 58.6,
+        "high": 63.4,
+        "low": 58.52,
+        "close": 61.9,
+        "vol": 780916.3,
+        "amount": 4813388.3239
+      },
+      {
+        "ts_code": "000831.SZ",
+        "trade_date": "20260622",
+        "open": 62.9,
+        "high": 66.88,
+        "low": 61.5,
+        "close": 66.3,
+        "vol": 1001076.75,
+        "amount": 6368713.9959
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 66.3
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": 1.19
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 54.32,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 56.04,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 61.9,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "中国稀土集团资源科技股份有限公司",
+      "main_business": "稀土冶炼分离及稀土技术研发及服务。",
+      "business_scope": "主营：稀土氧化物、稀土金属、稀土深加工产品经营及贸易；稀土技术研发及咨询服务；新材料的研发及生产销售；矿业投资；矿产品加工、综合利用及贸易。",
+      "introduction": "中国稀土集团资源科技股份有限公司主要从事稀土氧化物、稀土金属、稀土深加工产品经营及贸易，以及稀土技术研发、咨询服务。公司主导产品包括高纯的单一稀土氧化物及稀土共沉物产品，其中80%以上的产品纯度大于99.99%，高纯氧化镧、高纯氧化钇等部分稀土氧化物纯度可达99.9999%以上。公司建立有完整的质量管理运行体系，所属分离企业均已通过了ISO9000/ISO14000/OHSAS18000三体系认证，分离工艺、环保技术、产品质量控制水平等处于国际领先水平。所属稀土研究院为稀土行业领先的研究机构，含酸和多组份体系萃取分离理论和工艺设计方面处于国际领先地位，近年来所开发的联动萃取工艺设计和控制及钙皂化等多项技术在国内多家企业中成功应用。",
+      "employees": 538
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-22 21:39:40"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 7035893.904
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 7035893.904
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 294.9908
+  },
+  "pb": {
+    "type": "other",
+    "data": 14.2221
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
+  }
+}

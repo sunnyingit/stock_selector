@@ -1,0 +1,80 @@
+{
+  "ts_code": "000519.SZ",
+  "generated_at": "2026-06-22T20:36:58.887041",
+  "stock_name": "中兵红箭",
+  "industry": "专用机械",
+  "raw_analysis_time": "2026-06-22 20:36:23",
+  "ai_analysis": {
+    "stock_name": "中兵红箭",
+    "ts_code": "000519.SZ",
+    "analysis_date": "2026-06-22",
+    "overall_rating": "强势买入",
+    "confidence": 0.95,
+    "summary": "拉升期加速，主力资金大幅净流入，散户持续卖出，形成强趋势共振，短期看涨。",
+    "period_analysis": {
+      "1d": {
+        "trend": "净流入",
+        "amount_yi": 4.82,
+        "interpretation": "单日涨停且超大单净流入4.57亿，远超7日均值，视为异常强势信号，增强看多结论。"
+      },
+      "3d": {
+        "trend": "净流入",
+        "amount_yi": 4.03,
+        "interpretation": "3日仅一天小幅净流出，整体动量向上，与7日趋势一致，确认短期加速。"
+      },
+      "7d": {
+        "trend": "净流入",
+        "amount_yi": 7.56,
+        "interpretation": "7日6天净流入，超大单+大单合计流入7.56亿，散户中单和小单流出，典型拉升阶段，是当前结论的锚点。"
+      },
+      "15d": {
+        "trend": "净流入",
+        "amount_yi": 4.21,
+        "interpretation": "前8天震荡吸筹，近7天加速拉升，中期主力持续买入，验证7日拉升定性。"
+      }
+    },
+    "capital_structure": {
+      "smart_money": "超大单与大单7日净流入7.56亿，1日超大单4.57亿，机构集体强力做多，无分歧。",
+      "retail_money": "中单与小单全面净流出，7日小单流出4.48亿，散户在上涨中交出筹码，符合拉升初期特征。",
+      "divergence": "主力接盘-散户出货形成健康背离，无派发信号，背离强度定性为拉升中的正向对手盘。"
+    },
+    "key_signals": [
+      {
+        "signal": "1日超大单净流入4.57亿，为7日日均值的6.5倍，极端异常强势",
+        "period": "1d",
+        "direction": "利好",
+        "weight": "高"
+      },
+      {
+        "signal": "7日主力净流入7.56亿，仅一天流出，净流入天数占比6/7",
+        "period": "7d",
+        "direction": "利好",
+        "weight": "高"
+      },
+      {
+        "signal": "价格连续上涨而小单持续流出，表明散户不跟风，筹码锁定良好",
+        "period": "7d",
+        "direction": "利好",
+        "weight": "中"
+      },
+      {
+        "signal": "3日动量确认，无背离",
+        "period": "3d",
+        "direction": "利好",
+        "weight": "中"
+      }
+    ],
+    "risk_assessment": {
+      "level": "低",
+      "factors": [
+        "短期涨幅较大，存在技术回调可能",
+        "若主力突然转向，需警惕"
+      ]
+    },
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "7日主力净流入7.56亿，趋势共振，当前处于拉升加速期；1日涨停确立突破，可顺势做多。",
+      "watch_signal": "若连续2个交易日主力净流出且收盘跌破5日线（约20.8元）则止盈/减仓。"
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "ts_code": "002885.SZ",
+  "stock_name": "京泉华",
+  "generated_at": "2026-06-22T21:41:44.194812",
+  "raw_news_count": 26,
+  "ai_analysis": {
+    "stock_name": "京泉华",
+    "ts_code": "002885.SZ",
+    "analysis_date": "2026-06-22",
+    "analysis_time": "22:00:00",
+    "total_news_count": 26,
+    "analyzed_news_count": 20,
+    "valid_news_count": 7,
+    "expired_news_count": 19,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "基于有效新闻（T1~T3）的综合判断。当前7条有效新闻中，T1即时有效新闻主要为股东减持预披露公告（★★★★重大利空）及涨停异动分析。大量重复性减持报道（约10条）已合并为单一事件，不重复计算。T1/T2层无对冲性利好，市场面临大股东套现压力测试。虽然今日涨停，但减持公告与涨停并存，显示多空分歧剧烈，整体信号偏空。",
+    "confidence": 0.8,
+    "bullish_count": 1,
+    "bearish_count": 5,
+    "neutral_count": 1,
+    "sentiment_score": {
+      "bullish_weighted_score": 0.0,
+      "bearish_weighted_score": 3.4,
+      "net_score": -3.4,
+      "bull_bear_ratio": "0:3.4",
+      "score_note": "利空方计分依据：T1时效内股东远致高新拟减持不超3%公告（原始★★★★，T1权重1.0，时效降级后不变）；6月16日董事减持72.94万股（原始★★，T2时效衰减至★，权重0.7，贡献0.7★）；无有效利好对冲。涨停分析新闻因发布在涨停后且属于技术面解释，视为中性。"
+    },
+    "price_impact_forecast": {
+      "direction": "下跌",
+      "signal_strength": "偏空",
+      "signal_description": "偏空信号。当前核心驱动为T1发布的股东大规模减持计划，市场今日虽以涨停收盘，但盘后全面发酵的减持公告若引发次日资金出逃，面临抛压测试。T2层高管减持已部分被市场消化，但叠加新的大股东减持计划，上方筹码压力增强。",
+      "upside_condition": "若大盘强势且资金对AI算力主题持续追捧，且减持方后续宣布通过大宗交易而非竞价减持以减少冲击，股价或维持强势震荡。",
+      "downside_condition": "若明日开盘后获利盘集中涌出，叠加减持公告在社交媒体及交易软件中强推送，引发散户跟随抛售，短期或面临剧烈回调。",
+      "time_window": "T+1~T+3",
+      "limit_up_signal": "弱，尾盘触及涨停但基本面存在重大利空，次日继续涨停需极强增量资金硬顶抛压，触发条件苛刻。",
+      "limit_down_signal": "中等，若减持恐慌发酵且大盘配合调整，次日存在快速杀跌至跌停的可能，但今日涨停人气余温或提供一定缓冲。",
+      "key_uncertainty_factors": [
+        "今日涨停已充分反映AI算力与业绩增长预期，存在利好兑现风险",
+        "减持公告发布后首个交易日的资金博弈及承接力度",
+        "大盘环境（若大盘走弱，会放大减持利空效应）",
+        "股东是否真的如期减持（此前曾有一期满一股未减的先例）"
+      ]
+    },
+    "summary": "偏空（中等信号）：T1时效内大股东抛出3%减持计划为核心驱动，与今日涨停形成多空极端对撞。6月16日T2时效高管减持已显筹码松动，综合来看抛压信号强于买入信号，需警惕明日获利盘出逃引发的剧烈波动，关注减持实施方式及大盘承接力。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "6月22日京泉华（002885）涨停分析：业绩高增长、AI算力与海外布局驱动_短线策略",
+        "source": "证券之星",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-22 07:46:30",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布时间为今日（6月22日）盘前，距分析时间不足24小时，市场反应尚在发酵中。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。此新闻为盘前对涨停逻辑的事后归纳，包含业绩增长、AI算力及海外布局等积极因素。但涨停已在今日盘中实现，股价已充分甚至过度反映该预期。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "此为第三方财经媒体对涨停原因的分析解读，而非一手驱动新闻。其对股价的原始影响力已完全体现在今日涨停中。鉴于其盘前发布且随后触发涨停，表明市场已接收该逻辑，此时作为分析素材主要提供背景认知，不再具备新增看涨动能。"
+      },
+      {
+        "rank": 2,
+        "title": "京泉华股东拟套现3.46亿 实控人等已累计套现8.19亿",
+        "source": "同花顺财经",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-22 07:28:41",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "盘前发布，距分析时间不足24小时。该新闻整合了最新减持计划与历史套现数据，强化了利空情绪。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": "虽有众多减持公告重复新闻，但此条增加了历史套现统计（8.19亿），属于深度加工，具有独立增量信息。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "强烈看空",
+        "price_impact_signal": "强烈看空信号。股东拟减持超总股本3%，属于重大筹码供给冲击，且叠加实控人历史巨额套现记录，对市场信心打击较大。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "可能触发跌停（前提：明日开盘后获利盘与恐慌盘共振下杀，买盘承接不足时，存在快速跌停风险）。",
+        "reason": "事件性质为持股5%以上股东的大额减持预披露，直接增加二级市场抛压。新闻进一步统计了实控人历史套现规模，强化了‘股东出逃’的负面印象。在T1时效内，市场或因今日涨停而暂未反映此重大利空，明日存在强烈的补跌或资金踩踏风险。"
+      },
+      {
+        "rank": 3,
+        "title": "异动快报：京泉华（002885）6月22日14点31分触及涨停板",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 75,
+        "published_at": "2026-06-22 06:40:55",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "盘中实时快报，记录了今日股价强势触及涨停的过程。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号。仅为对已发生价格现象的客观描述，不具备预测能力，但证实了市场今日的极端强势。",
+        "impact_time_window": "T+0当日",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "这是一条异动监测新闻，属于结果而非原因。它在T1时点确认了股价的强势，无新增多空逻辑。"
+      },
+      {
+        "rank": 4,
+        "title": "上轮期满一股未减，京泉华第一大股东再抛3%减持计划，股价近一年涨超两倍",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 75,
+        "published_at": "2026-06-22 00:54:00",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "6月22日凌晨发布，属于T1。对减持公告进行了背景深挖。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": "对同一减持事件的深度分析，增加了‘股价涨超两倍’和‘前次未减’背景，不视为简单重复。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号。在减持利空基础上，指出了股价在高位区间（涨超两倍）进行减持的警示信号。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无独立触发涨跌停风险，但会放大减持公告的下跌弹性。",
+        "reason": "该新闻提供了两个额外利空视角：一是股价经过爆炒已处于高位，减持意愿强烈；二是警示‘上次没减这次可能真减’。在T1时点，此深度分析会加剧市场对减持公告的恐慌程度。"
+      },
+      {
+        "rank": 5,
+        "title": "京泉华股东深圳远致富海高新投资企业(有限合伙)拟减持812.75万股套现3.46亿元...",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-21 14:35:13",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布在休盘日，距分析日不足48小时，属于核心利空公告的早期传播版本。",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "核心减持公告的首批传播报道之一，后续大量新闻均为此信息的重复（首次有效发布时间为6月21日）。此为原始冲击源。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "强烈看空",
+        "price_impact_signal": "强烈看空信号。作为此次利空事件的一手信源，明确了减持数量（逾800万股）和金额（3.46亿元），对公司股价构成巨大的潜在抛售压力。",
+        "impact_time_window": "T+1~T+3短线及T+5~T+20中线",
+        "limit_up_down_risk": "可能触发跌停（前提：明日该公告作为新增信息被市场集中消化，遭遇获利盘兑现）。",
+        "reason": "此为官方公告的直接新闻传导，T1即时有效。大比例减持计划（占总股本3%）在任何技术面上的涨停面前都是硬核利空。今日涨停可能基于业绩或AI逻辑，但大量股份供给预期将对中线走势形成持续压制。"
+      },
+      {
+        "rank": 6,
+        "title": "京泉华：北京市康达律师事务所关于深圳市京泉华科技股份有限公司2025年年度股东会的法律意见书",
+        "source": "Moomoo",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-21 12:54:01",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "6月21日发布，属于T1。常规法律文件。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "微弱中性信号，常规治理文件，无价格影响。",
+        "impact_time_window": "无",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "股东会法律意见书为常规程序性文件，不含战略、经营或财务增量信息，股价影响可以忽略不计。"
+      },
+      {
+        "rank": 7,
+        "title": "京泉华：关于股东减持股份预披露的公告",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-21 12:21:31",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "6月21日发布的官方公告原文，时效性T1。",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "与第5条新闻（6月21日14:35）为同一减持公告，此为更早的官方披露时间点。冲击力不叠加。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "强烈看空",
+        "price_impact_signal": "强烈看空信号。官方公告具有最高可信度，确认了减持事实。",
+        "impact_time_window": "T+1~T+3短线及T+5~T+20中线",
+        "limit_up_down_risk": "可能触发跌停（作为今日涨停行情的直接对冲力量，明天抛压显著）。",
+        "reason": "官方二手信源，证实了大额减持的确定性。虽然内容与同主题新闻重复，但其高可信度强化了该利空事件的真实分量。在T1有效期内，这是压制股价的最核心负面因素。"
+      },
+      {
+        "rank": 8,
+        "title": "京泉华：6月15日董事张立品、鞠万金、李战功减持股份合计72.94万股",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 75,
+        "published_at": "2026-06-16 13:01:31",
+        "fetched_at": "2026-06-22 21:40",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布时间为6月16日，距今约6天，市场已有一定消化，冲击力降级处理。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号。董事减持幅度较小，且时效已衰减，利空动能减弱，但与大股东减持形成共振，加强‘内部人出逃’的负面观感。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该事件属于高管层面的一定规模减持，虽涉及多名董事，但总金额相对有限。因发布日久，市场情绪已部分消化。但放在当下大股东减持的背景下，其信号意义被重新激活——从‘孤立的高管套现’变成‘连续的产业资本离场’。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [],
+      "negative_factors": [
+        "（T1）股东远致高新拟减持不超3%股份，套现逾3.4亿元，构成重大筹码冲击【★★★★】",
+        "（T1）该公司股价近一年涨超两倍，大股东历史套现规模巨大（累计8.19亿），加剧高位减持恐慌【★★★】",
+        "（T2）6月15日多名董事合计减持近73万股，与大股东减持形成产业资本连续离场信号【★】"
+      ],
+      "neutral_factors": [
+        "（T1）今日涨停源于业绩高增长和AI算力概念驱动，但该逻辑已完全反映在股价中，不具备后续推动力",
+        "（T1）常规法律意见书及券商核查意见的发布，无实质影响"
+      ],
+      "expired_factors": [
+        "（T4）6月21-22日大量关于同一减持公告的重复报道（超10条），不计入有效冲击力",
+        "（T3）部分中长线机构研报及更早期的业绩说明"
+      ],
+      "geopolitical_factors": []
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "（T1，强烈看空）大股东远致高新3%减持公告发酵，考验涨停次日的资金承接力",
+          "（T1，中性偏空）盘前涨停分析逻辑已兑现，无新增利好动力"
+        ],
+        "signal": "偏空信号，多空剧烈博弈，减持利空与涨停惯性对冲，大概率宽幅震荡或高开低走。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "（T2，已衰减）前期高管减持的股权松动信号",
+          "（T1延续）大股东减持窗口开启（预披露后15个交易日），持续压制股价上行空间"
+        ],
+        "signal": "偏空至强烈看空。一旦市场炒作情绪降温，持续性的卖盘将主导股价走势。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "（T1延续）3%减持计划的实施进度，若在牛市氛围中或通过大宗交易完成，冲击或减轻",
+          "（T2已过期，背景参考）公司仍处AI赛道，若后续有持续大单落地，可能对冲减持影响"
+        ],
+        "signal": "方向性偏空，但需视具体业务进展及大盘风格切换。产业资本离场通常为中长线的不利信号。"
+      }
+    },
+    "risk_assessment": {
+      "level": "高",
+      "main_risks": [
+        {
+          "risk": "大股东大规模减持计划引发资金出逃",
+          "signal": "强烈看空",
+          "potential_impact_signal": "强烈看空，若无强力题材或大盘支撑，可能触发短线急跌甚至连续下跌，抹去近期涨幅。",
+          "trigger_condition": "明日开盘后无增量资金硬顶抛压，获利盘与恐慌盘形成共振。"
+        },
+        {
+          "risk": "AI算力概念炒作退潮",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，若市场风格切换或AI板块集体回调，缺乏业绩兑现的个股将首当其冲。",
+          "trigger_condition": "大盘AI/算力概念整体降温，或公司后续缺乏实质性订单落地。"
+        },
+        {
+          "risk": "今日涨停为诱多陷阱",
+          "signal": "偏空",
+          "potential_impact_signal": "强烈看空，若涨停为游资利用盘前分析故意拉高，随后利用减持公告利空砸盘出货，则形态将急剧恶化。",
+          "trigger_condition": "明日出现巨量换手且股价无法守住涨停价附近，随后快速跳水。"
+        }
+      ],
+      "tail_risk": "极端情景：若明日开盘市场无视所有题材直接反馈减持利空，引发恐慌性踩踏，存在从涨停板到跌停板的‘天地板’理论可能性，虽然概率较低。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前T1有效新闻呈现强烈的多空对立：一面是已兑现的涨停，一面是未反映的大额减持。由于减持公告的实际冲击力尚未经市场验证，且今日涨停或已全数反映正面预期，此时追高面临巨大的‘接盘’风险。建议等待多空博弈明朗化，观察减持公告对股价的实际影响后再做决策。",
+      "entry_strategy": "建议不追高。若明日出现恐慌性下跌，需等待充分换手和缩量企稳信号。届时若减持方宣布采用大宗交易等低冲击方式，且市场承接证明强劲，方可考虑轻仓试探。任何基于利好消息的买入决定，都应推迟至本轮减持利空被完全消化后。",
+      "position_size": "当前建议空仓观望。若已在车上的投资者应严控仓位，设置较紧的止盈止损线，警惕由减持触发的多杀多。",
+      "key_watch_points": [
+        "明日集合竞价及开盘30分钟内的成交量和价格走势，判断抛压级别",
+        "减持股东是否公告具体的减持方式（竞价交易/大宗交易/协议转让）",
+        "公司是否会因股价异动发布补充澄清公告",
+        "盘后龙虎榜数据是否显示机构席位或知名游资出逃"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-22 21:40:21",
+      "news_time_range": "Fri, 15 De 至 Tue, 23 Ja"
+    }
+  }
+}

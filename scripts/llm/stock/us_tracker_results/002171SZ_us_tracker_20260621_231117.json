@@ -1,0 +1,108 @@
+{
+  "ts_code": "002171.SZ",
+  "generated_at": "2026-06-21T23:11:17.075724",
+  "stock_name": "楚江新材",
+  "industry": "铜",
+  "ai_analysis": {
+    "stock_code": "002171.SZ",
+    "stock_name": "楚江新材",
+    "industry": "铜",
+    "sub_sector": "铜加工/铜基新材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "铜加工（精密铜带、铜导体、铜合金线材）",
+      "us_search_scope": "美股中铜产业链相关公司：铜矿巨头（上游）及铜加工/铜材制造企业（同行），以及全球铜期货指标",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "FCX",
+        "us_name": "Freeport-McMoRan",
+        "mapping_type": "行业龙头（铜矿上游）",
+        "mapping_strength": 8,
+        "relationship_detail": "FCX是全球最大的铜矿企业之一，铜价是楚江新材原材料成本的核心变量。FCX股价与铜期货高度正相关，其走势反映全球铜需求预期，进而影响国内铜加工企业的存货收益与加工费谈判地位。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MLI",
+        "us_name": "Mueller Industries",
+        "mapping_type": "行业龙头（铜加工同行）",
+        "mapping_strength": 9,
+        "relationship_detail": "MLI是北美领先的铜管、铜配件及铜合金制造商，与楚江新材同属铜材精密加工赛道。MLI的业绩与估值变化直接反映全球铜加工行业景气度，其股价走势可作为楚江新材的对标参考。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "FCX",
+        "us_name": "Freeport-McMoRan",
+        "recent_3d_change_pct": 0.71,
+        "recent_3d_volatility": "小幅震荡，先扬后抑，振幅约3%",
+        "underlying_driver": "全球铜供需平衡预期摇摆：市场对经济复苏力度与铜矿供应中断的担忧交替出现，美元指数波动也对美元计价的铜价产生干扰。",
+        "transmission_path": "FCX代表的铜矿股价格变动会经LME铜期货传导至国内长江有色铜价，楚江新材作为铜加工企业，原材料（电解铜）成本跟随波动，同时库存品价值变动影响其当期利润。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "中",
+        "impact_reasoning": "铜价微幅上涨，对加工企业的成本压力有限，但温和上涨有利于下游接受度，中性略偏正面。"
+      },
+      {
+        "us_code": "MLI",
+        "us_name": "Mueller Industries",
+        "recent_3d_change_pct": 0.11,
+        "recent_3d_volatility": "窄幅整理，日波动小于2%",
+        "underlying_driver": "铜加工行业淡季需求平稳，北美建筑业及空调制冷管材订单稳定，市场缺乏新的方向性催化。",
+        "transmission_path": "MLI作为铜加工企业，其走势直接定价加工费水平及终端需求，对楚江新材有高度可比性。MLI横盘整理意味着市场认为全球铜加工行业短期无重大风险，亦无强劲上行驱动。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "MLI股价几乎走平，表明海外铜加工市场情绪中性，不会对楚江新材估值产生明显拉动或压制。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "FCX",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "楚江新材营收规模大但利润率极薄（净利润1.4亿对应178亿营收），显示其加工附加值偏低，业绩对铜价波动和加工费非常敏感，难以完全独立于大宗商品周期。",
+      "offsetting_factor": "国内铜加工费及下游光伏、新能源汽车铜材需求受国内政策主导，与美股铜矿股的关联可能被人民币汇率及国内升贴水部分对冲，且内资定价特征较强。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "FCX",
+        "event": "美国CPI数据发布及美联储利率决议预期",
+        "expected_date": "2026-05-13",
+        "potential_impact": "若通胀超预期回落，美元走弱将提振铜价，对楚江新材形成正面情绪和铜价支撑，幅度约1-2%；反之则可能承压。",
+        "action_signal": "关注数据公布前后沪铜主力合约及楚江新材量能变化，作为短期加减仓参考。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜价若因全球衰退预期急跌，楚江新材将面临库存减值损失和下游观望双重打击。",
+        "trigger_level": "LME铜价跌破9500美元/吨或FCX股价跌破40美元关键支撑位",
+        "suggested_action": "若跌破触发阈值，应减仓至低配，规避顺周期下调风险。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股铜产业链相关标的近期无方向性驱动，铜价窄幅震荡。楚江新材自身盈利微薄，缺乏独立走强的基本面催化剂，预计股价将跟随铜价窄幅波动，暂无明显交易窗口。",
+      "entry_signal": "铜价放量突破近期震荡区间上沿（如LME铜站稳10200美元）且楚江新材同步放量站上20日均线，可视为右侧介入信号。",
+      "exit_signal": "FCX单日跌幅超过3%或铜价跌破9500美元关键支撑，同时楚江新材出现带头向下跳空缺口，应执行止损。",
+      "key_watch_level": "LME铜价10000美元整数关口及FCX股价42美元支撑。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股铜矿和铜加工映射标的走势中性，铜价缺乏持续上攻动力，且楚江新材自身利润偏薄，尚无独立行情基础，当前入场盈亏比不高，建议等待明确催化剂。",
+      "position_advice": "维持原有仓位，总仓位不宜超过10%，若成本较低可继续持有，但不建议追高加仓。",
+      "stop_loss_signal": "K线实体跌破过去两周低点且伴随铜价同步下行，或出现放量阴线吞噬前期涨幅。",
+      "take_profit_signal": "铜价急涨导致楚江新材单日涨幅超5%且偏离短期均线过远时，可部分止盈锁定利润。"
+    }
+  }
+}

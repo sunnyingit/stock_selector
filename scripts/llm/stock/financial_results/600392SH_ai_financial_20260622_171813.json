@@ -1,0 +1,251 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-22T17:18:13.226500",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "current_price": 34.48,
+  "raw_analysis_time": "2026-06-22 17:16:55",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 72.0339,
+    "pe_ttm": 60.5575,
+    "pb": 4.6963,
+    "total_mv": 604.37461168,
+    "circ_mv": 604.37461168,
+    "dv_ratio": 0.435,
+    "dv_ttm": 0.435,
+    "turnover_rate": 16.8219,
+    "volume_ratio": 1.39,
+    "roe": 2.5621,
+    "roe_ttm": null,
+    "latest_price": 34.48,
+    "change": 2.82,
+    "pct_chg": 8.9071,
+    "pre_close": 31.66,
+    "high_52w": 34.6,
+    "low_52w": 11.49,
+    "pct_from_high": -0.34682080924856806,
+    "pct_from_low": 200.08703220191464,
+    "volume": 2948589.76,
+    "amount": 9900510.846,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 33.83,
+      "operate_profit_yi": 3.91,
+      "net_profit_yi": 3.33,
+      "net_profit_parent_yi": 3.27,
+      "basic_eps": 0.1867,
+      "diluted_eps": 0.1867
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 120
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "盛和资源",
+    "ts_code": "600392.SH",
+    "industry": "小金属（稀土等）",
+    "analysis_date": "2026-06-22",
+    "current_price": 34.48,
+    "overall_rating": "强烈回避",
+    "confidence": 0.62,
+    "summary": "周期股估值严重脱离基本面：PB 4.7倍对应ROE仅2.56%，PE(TTM)逾60倍，而盈利改善乏力；利润质量因数据缺失存疑，当前股价处于历史高位且换手率异常，蕴含较大回调风险。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "强周期行业现金流波动大，折现假设不可靠"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "缺失资产负债表数据，无法计算"
+        },
+        {
+          "method": "PEG",
+          "reason": "净利润增速无法可靠估计，且周期股适用性差"
+        }
+      ],
+      "selection_rationale": "小金属属于典型重资产周期行业，盈利能力随资源价格大幅波动，重置成本与净资产是更稳定的估值锚，PE在周期低谷或高峰时容易失真，故以PB为主导。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收约130-140亿元，同比基本持平；假设依据：2026年一季报营收33.8亿元，若后续季度保持去年二至四季度节奏（约单季22-25亿元），全年料在135亿元附近。",
+      "net_profit_growth_assumption": "预计2026年归母净利润10.5-11.5亿元，同比轻微增长5%-10%；假设依据：2026Q1净利润3.27亿，已显著高于2025年季度均值（2.24亿），但稀土价格并未大幅走强，高利润持续性存疑。",
+      "forecast_net_profit": 11.0,
+      "forecast_basis": "基于仅有的一季报数据及2025年隐含季度分布。TTM净利润约10亿元，2026Q1年化13.1亿元，谨慎给予11亿全年预测，对应EPS约0.63元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 60.56,
+        "industry_avg_pe": "小金属周期股合理PE中位数15-30倍（资源股低迷时PE可更高或负值，但强周期阶段60倍明显偏高）",
+        "historical_pe_range": "历史PE波动极大，从亏损时的负值到上百倍均有，参考性有限",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE(TTM)60倍，即使按预测2026年净利润11亿计算PE仍达55倍，远高于资源股常见10-25倍区间。周期股高PE往往对应盈利低谷，但此时PB和ROE更应关注。高PE不构成买入理由。"
+      },
+      "pb_analysis": {
+        "current_pb": 4.7,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB 4.7倍，而公司ROE仅2.56%，意味着内生净资产回报极低，需约184年才能通过盈利收回市价。即便给予行业景气上行溢价，超过3倍PB已缺乏安全边际。与可比资源股1-3倍PB相比，当前估值泡沫明显。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "因缺少可靠的历史增速及未来可持续增长判断，PEG不适用于周期属性极强的资源股。"
+      },
+      "dcf_logic": "不适用。资源品价格高度不确定，自由现金流波动剧烈，DCF假设不稳。",
+      "target_price_range": {
+        "low": 14.7,
+        "high": 22.0,
+        "basis": "基于净资产估值：最新归母净资产约128.7亿元（市值/PB），给予行业合理PB 2.0-3.0倍，对应市值257-386亿元，按总股本17.53亿股计算，对应股价14.7-22.0元。"
+      },
+      "safety_margin": "当前价格34.48元高于目标价上限22.0元约56.7%，安全边际严重不足，处于明显溢价状态。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收33.8亿元，单季规模较大，但同比/环比趋势因数据缺失无法判断。",
+        "net_profit": "归母净利润3.27亿元，年化约13.1亿，较TTM利润明显跳升，但单一季度无法确认改善可持续性。",
+        "gross_margin": "未披露毛利率，无法点评；操作利润3.9亿，测算税前利润率约11.6%，尚可。",
+        "cash_flow_quality": "未提供现金流量表，无法评价经营现金流与利润匹配度。",
+        "roe_trend": "ROE仅2.56%，处于极低水平，反映资产周转或净利率存在严重短板。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算，财报附注未提供，暂假定非经常性损益占比低于10%。",
+      "cash_profit_ratio": "无法计算，缺少经营现金流数据。",
+      "related_party_ratio": "未知，缺少关联交易披露。",
+      "revenue_recognition_risk": "无法评估，缺少应收账款、预收款项等周转指标。",
+      "quality_conclusion": "利润质量：存疑，需关注。因缺失现金流量表及资产负债表，无法验证利润含金量，仅从高换手率和低ROE看，盈利稳定性存重大不确定性。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1单季归母净利润3.27亿，环比2025年季度均值明显提升，显示利润弹性或有所恢复。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "2026Q1净利润3.27亿，高于TTM隐含的过去三季均值（约2.24亿）。"
+      },
+      {
+        "rank": 2,
+        "signal": "股价接近52周新高，显示市场情绪强烈，短期动能可能延续。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "最新价34.48元接近52周最高34.6元，涨幅200%从低点11.49元。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PB 4.7倍对应ROE仅2.56%，估值泡沫严重，净资产回报率极低。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "PB=4.70，ROE=2.56%。"
+      },
+      {
+        "rank": 2,
+        "signal": "PE(TTM)逾60倍，即使全年盈利改善至11亿仍超55倍，远超周期股合理区间。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE TTM 60.56，预测PE 55倍。"
+      },
+      {
+        "rank": 3,
+        "signal": "换手率高达16.82%，伴随股价一年涨2倍，投机氛围浓厚，波动风险极大。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "最新换手率16.82%，52周涨幅达200%。"
+      },
+      {
+        "rank": 4,
+        "signal": "缺失资产负债表和现金流量表，无法确认负债水平、现金流和资产质量，潜在风险不可忽视。",
+        "category": "利润质量",
+        "impact": "中",
+        "data_support": "本分析仅基于单季度利润表。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1单季利润环比改善，年化净利润回升至13亿左右，但尚需后续季度验证。",
+      "most_important_bear": "PB 4.7倍对应ROE仅2.56%，估值与资产回报能力严重脱节，安全边际极低。",
+      "decisive_factor": "稀土价格趋势及公司ROE能否实质性回升至8%以上，是估值能否维持的关键；当前估值已充分透支乐观预期。"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "得分：3/25。ROE仅2.56%，净利率约9.7%但资产周转或权益乘数拖累，盈利能力极弱。",
+        "growth": "得分：8/25。Q1利润环比改善，但缺乏长期成长性证据，周期股增长不可测。",
+        "cash_flow": "得分：2/25。未提供现金流量表，无法验证利润含金量；扣分假定现金流弱。",
+        "balance_sheet": "得分：5/25。未提供资产负债表，无法判断杠杆和资产质量，但有商誉等潜在风险不确定性。"
+      },
+      "earnings_quality_adjustment": "因缺少现金流及资产数据，利润真实性存疑，从基础预估35分再下调7分。",
+      "conclusion": "财务质量低下，盈利能力薄弱，信息完整性严重不足，投资风险极高。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度ROE（年化）",
+        "current_value": "2.56%",
+        "threshold": ">8%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "经营活动现金流净额",
+        "current_value": "未披露",
+        "threshold": ">净利润的80%",
+        "direction": "需要保持正向",
+        "verify_timing": "半年报、年报"
+      },
+      {
+        "metric": "资产负债率",
+        "current_value": "未知",
+        "threshold": "<60%",
+        "direction": "不能突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "稀土氧化物价格指数",
+        "current_value": "未提供",
+        "threshold": "稳定或上涨",
+        "direction": "需跟踪",
+        "verify_timing": "月度数据"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前股价34.48元远超基于净资产测算的合理价值上限22元，溢价超50%；公司ROE仅2.56%，且盈利可持续性高度不确定，基本面无法支撑高估值。建议及时止盈或规避。",
+      "position_advice": "零仓位，若已持有应尽快减仓。",
+      "stop_loss": "若股价跌破30元可视为趋势转弱信号；若ROE连续两个季度仍低于5%，坚决离场。"
+    },
+    "risk_disclaimer": "本分析基于历史财报（仅2026Q1利润表数据），缺乏资产负债表与现金流数据，分析结论有较大局限性；市场存在不确定性，不构成投资建议。"
+  }
+}

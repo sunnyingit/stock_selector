@@ -1,0 +1,114 @@
+{
+  "ts_code": "000519.SZ",
+  "generated_at": "2026-06-22T20:37:01.778169",
+  "stock_name": "中兵红箭",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "000519.SZ",
+    "stock_name": "中兵红箭",
+    "industry": "专用机械",
+    "sub_sector": "军工特种装备/超硬材料（培育钻石）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "超硬材料（培育钻石+工业金刚石）与军工特种装备",
+      "us_search_scope": "培育钻石珠宝品牌（如Signet Jewelers）、工业金刚石/磨料巨头（如3M、圣戈班）、军工精密制造技术对标",
+      "mapping_gap": "美股无完全对标的军工超硬材料公司；使用培育钻石消费端（SIG）和工业磨料端（MMM）作为映射。VRT为数据中心电力硬件，与中兵红箭的超硬材料/军工业务无产业链直接关联，列入排除名单。",
+      "excluded_stocks": [
+        "TSLA（特斯拉，电动车）",
+        "NVDA（英伟达，AI芯片）",
+        "VRT（Vertiv，数据中心电力硬件，与超硬材料/军工无直接产业关联）"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "SIG",
+        "us_name": "Signet Jewelers",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Signet是全球最大钻石珠宝零售商，其培育钻石（Lab-Grown Diamond）首饰销售趋势直接影响中游毛坯钻定价及需求预期。中兵红箭作为全球领先的培育钻石毛坯生产商，其业绩与下游零售消费景气度高度相关。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MMM",
+        "us_name": "3M",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 6,
+        "relationship_detail": "3M的研磨与工业部门是全球精密磨料龙头，与中兵红箭的工业金刚石（用于切割/磨削/钻探）处于同一产业链。3M工业部门业绩及对全球制造业资本开支的指引，映射工业金刚石的宏观需求。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "SIG",
+        "us_name": "Signet Jewelers",
+        "recent_3d_change_pct": -1.5,
+        "recent_3d_volatility": "窄幅震荡，消费防御属性显现",
+        "underlying_driver": "美国消费者信心数据波动以及培育钻石价格在零售端竞争加剧的担忧",
+        "transmission_path": "下游珠宝零售需求→经销商补库意愿→中游印度切割商开工率→中兵红箭毛坯培育钻石销售价格与出货量→超硬材料业务营收",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "零售端股价承压反映市场对可选消费及非婚庆钻石饰品的短期谨慎情绪，可能抑制对培育钻石毛坯的采购价格和量。"
+      },
+      {
+        "us_code": "MMM",
+        "us_name": "3M",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "温和上涨，逆市走强",
+        "underlying_driver": "3M近期业务重组及工业自动化需求复苏预期推动股价跑赢大盘",
+        "transmission_path": "3M工业研磨/磨料业务景气度→全球工业金刚石工具需求→中兵红箭工业金刚石（单晶/微粉）出口及内销订单→传统金刚石业务营收",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "3M走强代表传统工业端需求稳健，但中兵红箭目前核心估值弹性在培育钻石而非传统工业磨料，故正向传导力度有限。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "negative",
+      "net_direction_score": -0.3,
+      "confidence": "中",
+      "key_driver_us": "SIG（Signet Jewelers）反映的消费端培育钻石需求景气度",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "公司军品业务提供稳定基本盘，不受消费周期影响；培育钻石价格已脱离前期暴跌区间出现企稳迹象，具备一定的自主修复逻辑。",
+      "offsetting_factor": "军品订单的内需刚性与民品钻石价格触底反弹的内生动力，可能对冲美股映射的消费疲软情绪。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SIG",
+        "event": "Signet Jewelers 2026Q1 财报发布",
+        "expected_date": "2026-06-05",
+        "potential_impact": "若财报显示培育钻石饰品同店销售增长回暖，将对中兵红箭形成强正向催化（高弹性）；若不及预期则可能引发短期杀估值。",
+        "action_signal": "关注Q1财报前超硬材料板块的潜伏性布局机会，财报超预期可视为中兵红箭的追加重仓信号。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "竞争加剧",
+        "description": "印度CVD（化学气相沉积）产能大量释放导致毛坯培育钻石供给过剩，印度切割商压价，抑制中兵红箭毛坯出厂价修复。",
+        "trigger_level": "培育钻石裸钻批发价指数单月跌幅超过5%",
+        "suggested_action": "若批发价指数破位下行，建议减仓以回避周期性杀估值。"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "地缘政治风险导致欧美客户减少对中国产超硬材料（尤其是军工关联企业）的采购，转向印度或美国本土供应商。",
+        "trigger_level": "出现美国对特定超硬材料加征关税或制裁实体清单扩容的新闻",
+        "suggested_action": "若出现包含超硬材料企业的制裁新闻，立即清仓规避黑天鹅风险。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏空",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射端，SIG走势偏弱显示消费级培育钻石终端情绪尚未反转；但中兵红箭具备军品刚需及超硬材料价格触底的独立逻辑，能够缓冲部分负面联动。目前向上缺乏强催化，向下有基本面托底，应以等待右侧信号为主。",
+      "entry_signal": "SIG（Signet Jewelers）股价放量突破60日均线，且印度培育钻石毛坯进口数据连续2月环比回升。",
+      "exit_signal": "SIG股价跌破近期平台支撑，同步伴随培育钻石零售均价听证会或负面舆论发酵。",
+      "key_watch_level": "SIG 买入价美银美林 60 日均线（约 70 美元）；中兵红箭 60 日均线争夺情况。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股消费映射目前给出负向反馈，净利润Q1同比基数较低（注：用户提供的利润数据单位疑为万元，体量较小），基本面反转信号不明确；且缺乏美股同类军工标的的直接联动，建议等待下游消费数据回暖或地缘事件催化。",
+      "position_advice": "轻仓持有底仓（不超过总仓位的15%），不急于加仓。",
+      "stop_loss_signal": "中兵红箭股价跌破2026年一季度低点，或SIG单日暴跌超5%且无实质利好对冲。",
+      "take_profit_signal": "短线暂不设定止盈；中线若SIG业绩超预期带动上涨，可在中兵红箭放量涨停次日分批止盈。"
+    }
+  }
+}

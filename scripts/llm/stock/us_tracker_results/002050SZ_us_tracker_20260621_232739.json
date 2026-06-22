@@ -1,0 +1,138 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-06-21T23:27:39.042506",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "ai_analysis": {
+    "stock_code": "002050.SZ",
+    "stock_name": "三花智控",
+    "industry": "家用电器",
+    "sub_sector": "汽车热管理/制冷控制元器件",
+    "analysis_date": "2026-05-10",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "汽车热管理/制冷控制元器件",
+      "us_search_scope": "美股中专注于汽车热管理系统、HVAC零部件、以及核心新能源汽车客户（特斯拉）和制冷设备客户（开利等）",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "三花智控是特斯拉热管理核心供应商，配套供应电子膨胀阀、水阀、热泵组件等，特斯拉汽车销量及新车型规划直接影响三花智控汽零业务订单预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MOD",
+        "us_name": "Modine Manufacturing Co.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Modine为全球汽车与商用车热管理组件及系统制造商，与三花智控同属汽车热管理赛道，其估值和业绩指引反映该细分行业景气度，对三花智控有估值锚定效应。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CARR",
+        "us_name": "Carrier Global Corp.",
+        "mapping_type": "下游客户",
+        "mapping_strength": 6,
+        "relationship_detail": "开利是全球暖通空调龙头，也是三花智控制冷业务的重要客户，开利的出货量及资本开支计划间接影响三花智控制冷零部件的需求。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅超5%，资金博弈激烈",
+        "underlying_driver": "市场对新车交付数据及FSD进展预期波动，叠加宏观利率预期摇摆",
+        "transmission_path": "特斯拉股价波动通过估值联动和供应链预期传导至三花智控，若TSLA走弱可能引发对国内汽零订单增速的担忧，压制三花智控的估值弹性。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "TSLA近3日微跌0.65%，但过程剧烈震荡，对A股汽零板块情绪有一定拖累，三花作为核心供应商无法完全免疫。"
+      },
+      {
+        "us_code": "MOD",
+        "us_name": "Modine Manufacturing Co.",
+        "recent_3d_change_pct": 1.8,
+        "recent_3d_volatility": "稳步走高后小幅回落，整体偏强",
+        "underlying_driver": "公司可能受益于北美商用车及数据中心热管理需求，工业端订单强劲",
+        "transmission_path": "MOD作为热管理同行走势偏强，表明行业景气度未恶化，为三花智控提供正向行业情绪支撑，但国内与北美市场供需周期存在时滞。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "MOD小幅上涨反映热管理行业需求韧性，可部分对冲TSLA波动，但因市场分割，直接传导有限。"
+      },
+      {
+        "us_code": "CARR",
+        "us_name": "Carrier Global Corp.",
+        "recent_3d_change_pct": 0.5,
+        "recent_3d_volatility": "窄幅震荡，交投清淡",
+        "underlying_driver": "美国建筑及更新需求平稳，缺乏明显催化",
+        "transmission_path": "开利股价平稳预示着海外暖通空调终端需求无恶化，对三花智控制冷零部件出口预期形成中性支撑。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "CARR波澜不惊，未能提供增量积极信号，维持中性基调。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": -0.2,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "三花智控2026Q1营收同比增长77.74%，净利增长9.28%，显示份额扩张与收入端高弹性；汽零业务在手订单充沛，制冷业务受益于能效升级，基本面支撑强，具备独立行情潜力。",
+      "offsetting_factor": "国内新能源车渗透率仍在提升，政策端对热管理高效化支持明确，内资主导定价下美股波动传导可被自身成长性吸收。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉2026年二季度交付数据前瞻或新车型信息",
+        "expected_date": "2026-07-01",
+        "potential_impact": "若交付量超预期走强，将直接提升三花智控汽零订单确定性，有望推动A股股价上行5-8%",
+        "action_signal": "关注特斯拉官方或第三方交付预估数据，作为加仓信号"
+      },
+      {
+        "us_code": "MOD",
+        "event": "Modine 2026年Q1财报（截至5月季）",
+        "expected_date": "2026-07-20",
+        "potential_impact": "若指引上调反映全球热管理景气，将强化三花智控估值中枢",
+        "action_signal": "财报超预期时可视为板块催化剂，适当提高仓位"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "铜、铝等核心原材料价格持续上涨将压缩三花智控毛利率，当前净利增速显著低于收入增速已现端倪",
+        "trigger_level": "LME铜价突破11,000美元/吨或沪铜指数单周涨超5%",
+        "suggested_action": "若原材料价格急升且三花股价未充分反映，需减仓应对利润预期下修"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "若TSLA因宏观因素跌破关键支撑，可能引发A股汽零板块系统性回调",
+        "trigger_level": "TSLA跌破370美元（5月10日收盘402美元附近）",
+        "suggested_action": "若TSLA有效跌破370美元，三花智控仓位应降至半仓以下，等待情绪企稳"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射中核心客户TSLA走势震荡，但同行MOD偏强，整体美股情绪中性，未形成明确方向；三花自身营收高增、基本面强劲，可有效对冲外部波动，故以观望为主，等待更优时机",
+      "entry_signal": "TSLA站稳420美元并伴随成交量放大，或三花股价因A股独立逻辑放量突破近期平台",
+      "exit_signal": "TSLA跌破370美元或三花智控营收增速连续两季低于30%",
+      "key_watch_level": "三花智控股价20日均线及TSLA 400美元整数关"
+    },
+    "trading_suggestion": {
+      "action": "持有",
+      "reason": "美股传导影响中性偏弱，三花智控自身成长性突出，持仓者可继续持有；但美股震荡期缺乏向上合力，新仓宜等待明确催化剂",
+      "position_advice": "维持现有仓位，占比不超过总组合的15%",
+      "stop_loss_signal": "TSLA隔夜跌幅超过5%且三花次日开盘跌幅超3%时减仓",
+      "take_profit_signal": "三花智控短期急涨超15%且换手率异常时部分止盈"
+    }
+  }
+}

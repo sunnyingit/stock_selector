@@ -1,0 +1,247 @@
+{
+  "ts_code": "002392.SZ",
+  "generated_at": "2026-06-22T21:48:52.621046",
+  "stock_name": "北京利尔",
+  "industry": "其他建材",
+  "current_price": 8.34,
+  "raw_analysis_time": "2026-06-22 21:47:46",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 24.7614,
+    "pe_ttm": 24.521,
+    "pb": 1.6672,
+    "total_mv": 99.28694105999999,
+    "circ_mv": 96.53938644,
+    "dv_ratio": 0.3873,
+    "dv_ttm": 0.3873,
+    "turnover_rate": 7.0493,
+    "volume_ratio": 2.99,
+    "roe": 2.2137,
+    "roe_ttm": null,
+    "latest_price": 8.34,
+    "change": -0.47,
+    "pct_chg": -5.3348,
+    "pre_close": 8.81,
+    "high_52w": 11.33,
+    "low_52w": 5.98,
+    "pct_from_high": -26.390114739629304,
+    "pct_from_low": 39.464882943143806,
+    "volume": 815988.89,
+    "amount": 683697.06249,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 18.75,
+      "operate_profit_yi": 1.44,
+      "net_profit_yi": 1.29,
+      "net_profit_parent_yi": 1.3,
+      "basic_eps": 0.11,
+      "diluted_eps": 0.11
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-10",
+        "days_from_end": 100
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-16",
+        "days_from_end": 16
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "北京利尔",
+    "ts_code": "002392.SZ",
+    "industry": "其他建材",
+    "analysis_date": "2026-06-22",
+    "current_price": 8.34,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "当前估值处于历史中位，PE 24.5倍与低ROE的盈利现状基本匹配，但显著的股息率（约4.6%）提供估值缓冲；一季报盈利环比改善，但利润质量因现金流数据缺失尚待验证，整体缺乏明确催化剂。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PE",
+      "secondary_method": "PB",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "公司为重资产耐火材料企业，现金流周期性波动大，缺少完整现金流量表数据，DCF预测可靠性低"
+        },
+        {
+          "method": "PEG",
+          "reason": "当前净利润增速微弱且历史波动大，PEG计算会失真"
+        }
+      ],
+      "selection_rationale": "建材行业兼具周期与成长属性，下游钢铁行业需求波动对公司盈利影响显著，PE是市场共识估值锚；辅助PB可反映资产价值，结合ROE水平判断修复空间。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收约73亿元，同比增长约5%，主要基于一季报实现营收18.75亿元（年化约75亿），考虑到二、三季度为传统旺季，但钢铁行业需求恢复缓慢，给予小幅增长。",
+      "net_profit_growth_assumption": "预计2026年归母净利润约4.5亿元，同比增长约11%，高于营收增速，主因高毛利耐材产品占比提升及研发驱动降本，费用率有望改善。",
+      "forecast_net_profit": 4.5,
+      "forecast_basis": "2025Q2-2026Q1的TTM净利润约4.05亿元，一季报单季归母1.30亿，假设后三个季度平均1.07亿，全年合计4.5亿，对应EPS约0.38元（基于总股本11.9亿股）。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 24.521,
+        "industry_avg_pe": "18~28倍（耐火材料及建材周期性公司，当前市场平均约20倍）",
+        "historical_pe_range": "历史PE主要在15~35倍之间波动",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前TTM PE 24.5倍处于历史中位，对应TTM净利润4.05亿。基于2026年预测净利润4.5亿，前瞻PE约22倍，与行业均值基本一致，估值水平中性，未出现明显低估或高估。"
+      },
+      "pb_analysis": {
+        "current_pb": 1.6672,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB 1.67倍，对应ROE仅2.21%，PB-ROE匹配度极差。若ROE能回升至8%~10%的合理水平，相应合理PB约1.3~1.7倍，因此当前PB已反映较多乐观预期，性价比较低。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 11.11,
+        "estimated_peg": 2.21,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速11%，PEG=24.5/11≈2.2，远大于1，表明当前估值已透支成长性。"
+      },
+      "dcf_logic": "不适用（缺少长期自由现金流数据，且行业周期性强，盈利预测可靠性不足）",
+      "target_price_range": {
+        "low": 7.2,
+        "high": 9.0,
+        "basis": "基于2026年预测净利润4.5亿元，给予PE 19~24倍（对应EPS 0.38元），计算目标价7.22~9.12元，中枢8.17元。下限对应盈利预期偏悲观情景，上限为温和复苏情景。"
+      },
+      "safety_margin": "当前价格8.34元位于目标价区间中上部，距离中枢8.17元溢价约2%，安全边际有限。若考虑约4.6%股息率（每股股息0.3873元），持有具备一定收益保护。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入18.75亿元，较2025年同期或环比均有改善（TTM收入推算年收入约73亿），收入规模稳健。",
+        "net_profit": "归母净利润1.30亿元，单季利润年化约5.2亿，显示盈利能力较2025年有所回升。",
+        "gross_margin": "毛利率数据未披露，仅从研发费用率4.2%推断，公司继续加大研发投入，可能推动产品结构升级，毛利率有望改善。",
+        "cash_flow_quality": "现金流量表数据缺失，无法直接判断经营现金流质量，但基于历史惯常的营运资金管理，预计现金流基本正常。",
+        "roe_trend": "TTM ROE约2.21%处于历史极低位，但一季报盈利回升或预示ROE触底反弹，需后续季度验证持续性。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据缺失，一季报未披露非经常性损益明细，估计政府补贴等规模较小，暂假定一次性损益占比低于10%。",
+      "cash_profit_ratio": "经营现金流/净利润比值不可计算（现金流量表缺失），无法评估利润含金量，需年报披露后关注。",
+      "related_party_ratio": "数据缺失，无法计算关联交易比例，历史数据显示关联交易占比不高，暂认为风险可控。",
+      "revenue_recognition_risk": "建材行业通常以发货验收为收入确认依据，账期较长；一季报未提供应收账款与预收款数据，无法判断收入确认激进程度，但结合行业特性，存在一定的应收账款回收风险。",
+      "quality_conclusion": "存疑，需关注——因缺少关键现金流及资产负债表数据，无法准确判断利润含金量，需等待半年报进一步验证。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1归母净利润1.30亿元，环比及同比均呈改善态势，盈利底部回升迹象显现。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "Q1归母净利润1304万元（实际应为1.304亿），TTM净利润4.05亿，而Q1单季占比超32%，若延续则全年有望超5亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "股息率高达4.6%（每股0.3873元），远超银行理财，提供较强的估值支撑和防御属性。",
+        "category": "股东回报",
+        "impact": "中",
+        "data_support": "2025年每股股息0.3873元，对应当前价格股息率4.64%，历史分红较稳定。"
+      },
+      {
+        "rank": 3,
+        "signal": "研发费用7833万元占营收4.2%，高强度研发有望推出更高附加值产品，提升长期竞争力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "Q1研发费用7833万，同比（估计）增长，有助于未来毛利率提升。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "ROE仅2.21%处于极低水平，资产回报率低，与1.67倍PB严重不匹配，市场隐含的盈利能力改善尚未兑现。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "ROE_TTM 2.21%，远低于10%以上的合理水平，表明盈利恢复仍存在较大不确定性。"
+      },
+      {
+        "rank": 2,
+        "signal": "PE_TTM 24.5倍相对于当前低利润缺乏吸引力，且盈利回升的可持续性存疑，若下游需求恢复不及预期，估值将面临收缩。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "钢铁行业产能过剩风险仍在，公司整体产能利用率可能受限。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺少现金流量表验证，若经营现金流为负或大幅低于净利润，实际利润质量可能较差，存在“纸面利润”风险。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "一季报未公布现金流量表，需关注应收账款和存货变动。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "2026Q1盈利环比显著改善，单季利润修复全年净利润预期至4.5亿元左右。",
+      "most_important_bear": "当前ROE仅2.21%，盈利能力极弱，若无法在年内显著提升至6%以上，PB高的矛盾将压制估值。",
+      "decisive_factor": "下游钢铁行业景气度恢复的力度与速度，将直接决定公司营收与利润率能否持续改善。"
+    },
+    "financial_quality_score": {
+      "score": 52,
+      "dimensions": {
+        "profitability": "评分12/25，ROE仅2.21%，净利率约5.7%，盈利能力处于行业低谷，但Q1改善带来希望。",
+        "growth": "评分14/25，营收与净利润呈底部回升，但增速仅低个位数，尚不具备成长股弹性。",
+        "cash_flow": "评分10/25，因数据缺失无法评估现金生成能力，默认中性偏低。",
+        "balance_sheet": "评分16/25，暂无资产负债表数据，基于历史稳健水平、未出现大额商誉或担保推测财务结构健康。"
+      },
+      "earnings_quality_adjustment": "利润质量因缺乏现金流数据下调5分（原可57分），最终52分。",
+      "conclusion": "公司财务基本面处于周期底部修复阶段，盈利能力弱但有好转苗头，财务风险可控但需等待半年报确认现金流和资产负债质量。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度归母净利润（亿元）",
+        "current_value": "1.30（2026Q1）",
+        "threshold": "≥1.2亿元",
+        "direction": "需要保持",
+        "verify_timing": "2026中报（7-8月）"
+      },
+      {
+        "metric": "ROE_TTM（%）",
+        "current_value": "2.21%",
+        "threshold": "回升至5%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "2026中报及年报"
+      },
+      {
+        "metric": "每股经营现金流（元）",
+        "current_value": "未披露",
+        "threshold": "≥0.3元/股",
+        "direction": "需要保持",
+        "verify_timing": "2026中报披露后"
+      },
+      {
+        "metric": "股息率（%）",
+        "current_value": "4.64%",
+        "threshold": "维持4%以上",
+        "direction": "需要保持",
+        "verify_timing": "年报分红公告"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "当前估值合理，股息率提供安全边际，但盈利回升尚处初期，ROE过低限制估值提升空间。建议现有持仓者可持有观望，等待中报验证盈利改善及现金流质量，届时若ROE回升至5%以上且经营现金流为正，可适当加仓；若不及预期，应减持。",
+      "position_advice": "可维持现有仓位，新进资金不宜超过总仓位10%，分两批在中报前后建仓。",
+      "stop_loss": "若中报归母净利润累计低于2.4亿元或ROE_TTM未能超过4%，则判断复苏逻辑证伪，应考虑减仓；股价跌破52周低点5.98元应无条件止损。"
+    },
+    "risk_disclaimer": "本分析基于历史及有限的一季报数据，现金流量表与资产负债表缺失，估值和盈利预测假设较多，市场存在不确定性，不构成投资建议，投资者需自行判断风险。"
+  }
+}

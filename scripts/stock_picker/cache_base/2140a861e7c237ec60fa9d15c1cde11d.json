@@ -1,0 +1,261 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "301358.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260601",
+        "open": 87.0,
+        "high": 88.84,
+        "low": 84.96,
+        "close": 85.07,
+        "vol": 242083.47,
+        "amount": 2102143.638
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260602",
+        "open": 86.0,
+        "high": 86.07,
+        "low": 81.56,
+        "close": 83.98,
+        "vol": 215083.31,
+        "amount": 1793239.585
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260603",
+        "open": 83.01,
+        "high": 83.85,
+        "low": 81.6,
+        "close": 82.72,
+        "vol": 168141.92,
+        "amount": 1393861.42
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260604",
+        "open": 74.45,
+        "high": 76.49,
+        "low": 74.0,
+        "close": 74.35,
+        "vol": 415823.94,
+        "amount": 3120017.214
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260605",
+        "open": 74.35,
+        "high": 75.09,
+        "low": 71.11,
+        "close": 72.32,
+        "vol": 293148.48,
+        "amount": 2140319.882
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260608",
+        "open": 71.55,
+        "high": 72.94,
+        "low": 67.37,
+        "close": 68.65,
+        "vol": 236892.18,
+        "amount": 1645402.764
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260609",
+        "open": 69.3,
+        "high": 70.28,
+        "low": 66.87,
+        "close": 69.64,
+        "vol": 215011.61,
+        "amount": 1469030.3164
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260610",
+        "open": 69.3,
+        "high": 70.98,
+        "low": 67.31,
+        "close": 68.05,
+        "vol": 154742.95,
+        "amount": 1063440.28213
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260611",
+        "open": 68.28,
+        "high": 71.41,
+        "low": 66.86,
+        "close": 68.87,
+        "vol": 226161.27,
+        "amount": 1556997.80806
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260612",
+        "open": 70.17,
+        "high": 73.64,
+        "low": 68.6,
+        "close": 72.66,
+        "vol": 315805.16,
+        "amount": 2266271.11138
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260615",
+        "open": 73.15,
+        "high": 74.36,
+        "low": 70.71,
+        "close": 72.64,
+        "vol": 276729.07,
+        "amount": 1991667.81811
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260616",
+        "open": 74.1,
+        "high": 77.17,
+        "low": 73.02,
+        "close": 75.1,
+        "vol": 334984.92,
+        "amount": 2520327.34594
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260617",
+        "open": 75.99,
+        "high": 76.2,
+        "low": 74.3,
+        "close": 75.65,
+        "vol": 210200.34,
+        "amount": 1582614.48668
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260618",
+        "open": 74.65,
+        "high": 77.95,
+        "low": 74.18,
+        "close": 76.08,
+        "vol": 242710.37,
+        "amount": 1845424.69293
+      },
+      {
+        "ts_code": "301358.SZ",
+        "trade_date": "20260622",
+        "open": 78.6,
+        "high": 86.66,
+        "low": 76.5,
+        "close": 85.86,
+        "vol": 427988.52,
+        "amount": 3528014.4725
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 85.86
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": 1.55
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 72.32,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 72.66,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 76.08,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260529",
+        "holder_name": "湖南裕富创业投资管理合伙企业(有限合伙)",
+        "in_de": "DE",
+        "change_vol": 2723600.0,
+        "change_ratio": 0.3584
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "湖南裕能新能源电池材料股份有限公司",
+      "main_business": "锂离子电池正极材料研发、生产和销售",
+      "business_scope": "一般项目：电子专用材料研发；电子专用材料制造；电子专用材料销售；货物进出口（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）。",
+      "introduction": "湖南裕能新能源电池材料股份有限公司是国内主要的锂离子电池正极材料供应商，专注于锂离子电池正极材料研发、生产和销售。公司的主要产品包括磷酸铁锂、三元材料等锂离子电池正极材料，目前以磷酸铁锂为主，主要应用于动力电池、储能电池等锂离子电池的制造，最终应用于新能源汽车、储能等领域。目前，公司在湖南省湘潭市、广西壮族自治区靖西市、四川省遂宁市、贵州省福泉市、云南省安宁市设有五个生产基地。",
+      "employees": 8726
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-22 21:33:58"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 7240918.9572
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 6524828.5266
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 28.5196
+  },
+  "pb": {
+    "type": "other",
+    "data": 3.8034
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
+  }
+}

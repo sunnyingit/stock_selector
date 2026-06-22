@@ -1,0 +1,114 @@
+{
+  "ts_code": "002392.SZ",
+  "generated_at": "2026-06-22T21:48:42.762171",
+  "stock_name": "北京利尔",
+  "industry": "其他建材",
+  "ai_analysis": {
+    "stock_code": "002392.SZ",
+    "stock_name": "北京利尔",
+    "industry": "其他建材",
+    "sub_sector": "耐火材料",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "耐火材料",
+      "us_search_scope": "美股中与耐火材料直接竞争或产业链相关的上市公司，包括特种材料、高温工业耗材、钢铁制造商（下游核心客户）。因美股无直接耐火材料上市公司，转向下游钢铁行业作为替代映射。",
+      "mapping_gap": "美股无直接耐火材料可比公司（美国主要耐火材料企业如HarbisonWalker、RHI Magnesita均未在美上市或已私有化），无法进行直接映射。以钢铁制造龙头作为间接产业链下游映射标的。",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "NUE",
+        "us_name": "Nucor Corporation",
+        "mapping_type": "核心客户（间接）",
+        "mapping_strength": 6,
+        "relationship_detail": "Nucor是美国最大的钢铁制造商之一，电炉炼钢过程中大量消耗耐火材料（如炉衬、滑板、水口等）。北京利尔耐火材料80%以上收入来自钢铁行业客户。全球钢铁需求及产能变化通过粗钢产量影响耐火材料采购量，NUE财报和股价反映行业景气预期，可间接传导至对中国耐火材料企业的估值情绪和定价预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "STLD",
+        "us_name": "Steel Dynamics, Inc.",
+        "mapping_type": "核心客户（间接）",
+        "mapping_strength": 5,
+        "relationship_detail": "Steel Dynamics同为美国大型电炉钢厂，与北京利尔下游结构相似。其盈利动态反映北美废钢价格、钢材价差及终端（建筑、汽车）需求，进而影响全球钢铁生产积极性及对耐火材料等耗材的补库意愿。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "NUE",
+        "us_name": "Nucor",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "窄幅震荡，累计微涨0.8%，日均振幅约2%",
+        "underlying_driver": "美国热轧卷钢价格在750美元/吨附近企稳，市场等待6月建筑旺季需求验证；NUE季度指引略高于预期但无重大超预期。",
+        "transmission_path": "钢价企稳→美国钢厂盈利预期稳定→全球粗钢产量预期平稳→钢厂对耐火材料正常采购，无补库或砍单信号→北京利尔出口及定价预期稳定。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "NUE稳定走势反映全球钢铁行业未出现突发供需失衡，对国内耐火材料行业缺乏方向性指引，影响几乎为零。北京利尔主要受国内钢铁产量政策驱动。"
+      },
+      {
+        "us_code": "STLD",
+        "us_name": "Steel Dynamics",
+        "recent_3d_change_pct": -0.2,
+        "recent_3d_volatility": "微跌0.2%，沿5日均线小幅回整，成交量萎缩",
+        "underlying_driver": "北美扁平材库存小幅上升引发短期谨慎，但长材需求平稳，公司多元金属回收平台贡献稳定利润。",
+        "transmission_path": "短期库存波动→美国钢厂边际增产速度放缓→对中国耐火材料出口订单无直接影响；耐火材料国内钢厂高炉开工率更关键。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "STLD的回调仅为技术性修正，未改变钢铁需求趋势，对北京利尔无实质影响。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "Nucor钢铁价格和产量指引",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "北京利尔以国内大型钢铁集团为主要客户，订单受中国粗钢产量调整政策（如平控）影响更大，海外传导弱；2025年报显示营收和利润稳步增长，产品向高效连铸功能耐火材料升级，具备内循环属性。",
+      "offsetting_factor": "中国钢铁行业平控政策、国内基建投资节奏决定耐火材料需求，与美股钢铁股关联度低；公司出口占比不高，汇率和海外钢厂波动冲击有限。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "NUE",
+        "event": "Nucor发布月度/季度销售指引或美国钢协周度产量数据",
+        "expected_date": "2026-05-20前后",
+        "potential_impact": "若NUE指引显著上调且钢价冲破800美元，将强化全球钢铁增产预期，对北京利尔形成短期情绪提振（幅度约1-3%）；若大幅下调，则情绪偏空。",
+        "action_signal": "关注NUE财报或行业数据，若超预期可视为短暂正面信号，但不作为核心买卖依据，更多参考国内钢价和钢厂开工率。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "国内铁矿石、废钢或焦炭价格大幅波动影响钢厂利润，进而挤压耐火材料回款和采购单价。",
+        "trigger_level": "普氏62%铁矿石指数跌破90美元/吨或涨超130美元/吨",
+        "suggested_action": "若铁矿石成本极端波动导致钢厂亏损主动减产，应减仓北京利尔，待钢铁利润修复再介入。"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "中国钢铁产量平控政策趋严，要求粗钢产量同比不增或下降，直接减少耐火材料消耗。",
+        "trigger_level": "工信部正式发布粗钢产量压减文件，或北方取暖季限产扩大",
+        "suggested_action": "政策出台后评估对耐材用量比例影响，若限制电炉或转炉，可能阶段性利空，适当减仓规避。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股钢铁股走势平稳，未提供额外驱动力；北京利尔自身业务以内销和国内钢铁生产周期为主，美股联动极弱。当前国内粗钢政策不明，观望等待明确需求或政策信号为上策。",
+      "entry_signal": "国内高炉开工率连续两周回升且钢价反弹，或北京利尔公告新型耐材订单大幅增长（如与大型钢企签订长协）时，可积极介入。",
+      "exit_signal": "美股钢铁股无直接指导意义；若国内钢铁社会库存超预期累积导致钢价阴跌，或公司应收账款坏账风险上升，应考虑退出。",
+      "key_watch_level": "国内螺纹钢期货主力合约价格及铁矿石价格趋势；北京利尔股价若回落至2025年平台低点附近可关注支撑。"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射路径弱，基本面对冲能力强，当前缺乏外部情绪驱动和内部业绩催化剂，等待国内钢铁行业需求复苏信号。",
+      "position_advice": "维持现有仓位，不加仓；如已有持仓可持有，止损设为近期均价下方5%。",
+      "stop_loss_signal": "北京利尔股价放量跌破2025年报发布后的阶段性低点，或国内日均粗钢产量同比降幅超5%。",
+      "take_profit_signal": "暂无基于美股的短期止盈位，若因国内基建刺激政策股价快速拉升10%以上且换手率异常放大，可部分止盈。"
+    }
+  }
+}

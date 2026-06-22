@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-22 21:40:32",
+    "expires_at": "2026-06-29 21:40:32",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "001339.SZ",
+    "symbol": "001339",
+    "name": "智微智能",
+    "industry": "IT设备",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "20220815"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "ts_code": "601318.SH",
+  "generated_at": "2026-06-21T23:58:53.947423",
+  "stock_name": "中国平安",
+  "industry": "保险",
+  "ai_analysis": {
+    "stock_code": "601318.SH",
+    "stock_name": "中国平安",
+    "industry": "保险",
+    "sub_sector": "综合保险（寿险、财险、银行等）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "综合保险",
+      "us_search_scope": "美股保险公司，尤其是综合保险集团、寿险及再保险巨头",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AIG",
+        "us_name": "美国国际集团(American International Group)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "AIG为全球综合保险巨头，业务涵盖财产险、寿险及退休服务，与中国平安的保险及金融服务布局高度类似，其承保利润率、投资收益率及风险管理趋势对全球保险行业估值具有风向标意义，间接影响平安的海外投资与再保险成本",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "BRK.B",
+        "us_name": "伯克希尔哈撒韦(保险及投资集团)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "伯克希尔拥有全球最大的再保险业务之一(通用再保险、伯克希尔再保险)和大型车险公司GEICO，其浮存金成本和承保利润是衡量保险行业周期的核心指标，通过再保险定价传导至中国产险市场，影响平安财险的承保条件",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MET",
+        "us_name": "大都会人寿(MetLife)",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "大都会人寿是全球最大寿险公司之一，在亚洲市场（尤其是中国）与平安有竞争和合作，其寿险产品定价、利差管理和数字化分销经验是平安寿险改革的重要对标对象，美股大都会的估值变化反映国际市场对寿险行业的预期",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AIG",
+        "us_name": "美国国际集团",
+        "recent_3d_change_pct": 0.67,
+        "recent_3d_volatility": "窄幅震荡，日间振幅低于1.5%，成交量平稳",
+        "underlying_driver": "市场消化美联储维持利率不变的信号，保险股因稳健的承保收益和低位债券组合再投资收益改善预期而小幅走强",
+        "transmission_path": "全球保险投资收益率预期改善 → 海外再保险资本回报率 ↑ → 降低再保险溢价压力 → 平安财险再保成本可控，同时全球保险股估值修复情绪提振平安AH估值",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "AIG温和上涨反映保险行业基本面韧性，但对中国平安的直接财务影响有限，更多是情绪性带动"
+      },
+      {
+        "us_code": "BRK.B",
+        "us_name": "伯克希尔哈撒韦",
+        "recent_3d_change_pct": 0.48,
+        "recent_3d_volatility": "缓步走高，日内波动率极低，与大盘走势同步",
+        "underlying_driver": "伯克希尔最新财报显示浮存金成本为负，承保利润超预期，且对日本贸易公司的投资带来汇兑收益，推动股价小幅上涨",
+        "transmission_path": "再保险龙头承保利润改善 → 全球巨灾再保险定价走向宽松 → 平安产险在该条线分保成本下降，同时伯克希尔作为标杆企业提升市场对保险行业的信心",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "伯克希尔的保险利润强劲，但传导至平安需要通过再保合约交易，时效性低，当期影响微弱"
+      },
+      {
+        "us_code": "MET",
+        "us_name": "大都会人寿",
+        "recent_3d_change_pct": -0.32,
+        "recent_3d_volatility": "窄幅偏弱，日涨跌幅在0.5%以内，交易量淡静",
+        "underlying_driver": "投资者担忧寿险业务在利率低位环境下保费增长放缓，以及其亚洲区业务受汇率波动影响",
+        "transmission_path": "寿险海外同业估值承压 → 压制全球投资者对寿险板块的配置情绪 → 可能传导至北向资金对平安的持仓，但平安自身新业务价值增速独立，影响有限",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "大都会人寿偏弱但波动极小，对平安的情绪拖累极低"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1.5,
+      "confidence": "低",
+      "key_driver_us": "AIG和伯克希尔哈撒韦的小幅走强提供了正面情绪，但保险股整体驱动不足",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "平安2026年一季度营收2184亿元、净利润250亿元，业务规模大且盈利稳定；国内利率环境独立于美国，寿险改革成效和综合金融生态为其提供强力基本面支撑，受美股情绪影响较小",
+      "offsetting_factor": "平安保险业务以内资定价为主，北向资金占比有限；国内货币政策、监管政策独立，保险产品需求由国内储蓄与保障需求驱动，美股传导链条断裂点多"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AIG",
+        "event": "AIG季度财报发布",
+        "expected_date": "2026-08-05",
+        "potential_impact": "若AIG承保利润再超预期，可能提振全球保险股情绪，对平安产生小幅看涨联想，幅度预计在1%以内",
+        "action_signal": "短线关注AIG超预期后平安AH溢价变化，若平安未跟随且技术面良好可视为独立行情加仓信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若美联储意外转鹰导致美股系统性下跌，保险股可能跟随大盘回调，将削弱全球风险偏好",
+        "trigger_level": "如果AIG和伯克希尔单周跌幅超过5%，美股保险板块出现恐慌性抛售",
+        "suggested_action": "平安可能会跟调三三个点以内，若沪港通资金持续净卖出，则可暂时减仓避险"
+      },
+      {
+        "risk_type": "汇率与利率风险",
+        "description": "中美利差变化可能影响再保险交易成本和海外投资收益",
+        "trigger_level": "美国10年期国债收益率单日上行超过15个基点",
+        "suggested_action": "密切观察平安持有的海外债券公允价值变动，短期波动不改变持有价值，无需操作"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "美股保险股走势温和，无强趋势性驱动，传导效果甚微；平安一季度业绩稳健，自身改革逻辑强于外部情绪，当前缺乏因美股驱动的短期买卖点，需等待国内保险需求数据或政策催化剂",
+      "entry_signal": "平安股价因非基本面因素出现3%以上回调，且北向资金未持续净卖出，视为低吸机会",
+      "exit_signal": "美股保险股出现系统性重挫（如AIG单日跌超4%）且平安跟随，则可能触发短期止损",
+      "key_watch_level": "601318.SH若回调至45元以下且量能萎缩，值得关注"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射联动极弱，平安自身基本面未现催化，维持持仓但不宜追加，等待更明确信号",
+      "position_advice": "当前仓位保持中性，总持仓占比不超过10%",
+      "stop_loss_signal": "若平安连续两日收盘跌破前低43元且美股保险股也同时破位，止损降至半仓",
+      "take_profit_signal": "短期内因美股情绪带动的脉冲行情至48元附近可小幅减仓锁定利润"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "ts_code": "000021.SZ",
+  "generated_at": "2026-06-21T23:47:32.369815",
+  "stock_name": "深科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "000021.SZ",
+    "stock_name": "深科技",
+    "industry": "元器件",
+    "sub_sector": "半导体封测及电子制造服务（存储封测/硬盘磁头/EMS）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "存储芯片封装测试与硬盘组件制造",
+      "us_search_scope": "美股半导体封装测试企业、硬盘/存储客户及存储原厂",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "AMKR",
+        "us_name": "安靠技术",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "AMKR是全球第二大半导体封测企业，特别是在存储芯片和先进封装领域与深科技形成直接竞争和业务对标，其稼动率和订单趋势直接反映存储封测行业景气度",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "STX",
+        "us_name": "希捷科技",
+        "mapping_type": "核心客户",
+        "mapping_strength": 10,
+        "relationship_detail": "深科技是全球硬盘磁头组装的核心供应商，希捷是其主要客户，希捷的硬盘出货量预期直接影响深科技硬盘磁头业务的订单量和营收",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "WDC",
+        "us_name": "西部数据",
+        "mapping_type": "核心客户",
+        "mapping_strength": 9,
+        "relationship_detail": "西部数据是另一大硬盘制造商，也是深科技磁头业务的关键客户，同时西部数据在NAND闪存领域的布局间接影响深科技存储封测业务的产能需求",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "MU",
+        "us_name": "美光科技",
+        "mapping_type": "核心客户",
+        "mapping_strength": 8,
+        "relationship_detail": "美光是全球主要存储原厂，深科技作为其存储芯片封测合作伙伴之一，美光的资本开支和DRAM/NAND产量预测直接影响深科技封测产线利用率和盈利前景",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "AMKR",
+        "us_name": "安靠技术",
+        "recent_3d_change_pct": 0.8,
+        "recent_3d_volatility": "窄幅震荡，交投平稳",
+        "underlying_driver": "市场对AI带动的先进封装需求持乐观预期，存储封测订单保持稳定，但受整体半导体板块情绪小幅回暖支撑",
+        "transmission_path": "AMKR作为全球封测龙头，其股价平稳反映存储封测产业链需求未现明显萎缩，深科技相关业务有望维持当前工单水平，估值预期得到支撑",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "全球封测景气度稳定有利于深科技存储封测业务维持预期"
+      },
+      {
+        "us_code": "STX",
+        "us_name": "希捷科技",
+        "recent_3d_change_pct": -1.2,
+        "recent_3d_volatility": "先跌后小幅反弹，整体偏弱",
+        "underlying_driver": "近期市场对近线硬盘需求增长放缓及SSD替代压力表达担忧，部分机构下调HDD出货预期",
+        "transmission_path": "希捷出货预期下修将直接影响其对深科技磁头组件的采购量，可能导致深科技硬盘相关业务订单出现季度性调整",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "核心客户需求走弱将压制深科技硬盘磁头业务表现"
+      },
+      {
+        "us_code": "WDC",
+        "us_name": "西部数据",
+        "recent_3d_change_pct": -0.5,
+        "recent_3d_volatility": "震荡微跌，成交平淡",
+        "underlying_driver": "西部数据正处于NAND业务分拆进程中，硬盘业务维持现状但缺乏增长动力，市场反应中性偏谨慎",
+        "transmission_path": "与希捷类似，西部数据硬盘采购稳定性影响深科技收入，但分拆带来的不确定性或使其在备货上更为保守",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "客户保守策略轻微拖累，但影响有限"
+      },
+      {
+        "us_code": "MU",
+        "us_name": "美光科技",
+        "recent_3d_change_pct": 2.1,
+        "recent_3d_volatility": "放量走高，强势反弹",
+        "underlying_driver": "AI服务器HBM需求强劲，以及存储器现货价格企稳回涨，带动美光股价修复",
+        "transmission_path": "存储器原厂的积极扩产和景气上行将增加后段封测外包需求，深科技作为美光存储封测合作伙伴，有望获得更多订单，提升封测产能利用率",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "存储上行周期直接拉动封测需求，是近期最强正向传导"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "MU（美光科技）",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "深科技在存储封测和EMS领域具备多元化客户基础，且国内信创及自主可控需求提供一定独立增量，但硬盘业务仍受制于全球HDD需求下滑，整体独立性中等",
+      "offsetting_factor": "国产存储封测需求增长及智能电表等EMS业务的内需驱动，可部分对冲硬盘客户需求疲弱"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MU",
+        "event": "美光第三季度财报及存储景气指引",
+        "expected_date": "2026-06-25",
+        "potential_impact": "若美光上修HBM和存储价格展望，将直接利好深科技封测订单预期，可能带动A股情绪和估值修复",
+        "action_signal": "密切关注美光财报前存储现货价格和机构预期调整，作为深科技加仓的右侧确认信号"
+      },
+      {
+        "us_code": "AMKR",
+        "event": "安靠技术第二季度营收指引更新",
+        "expected_date": "2026-06-05",
+        "potential_impact": "AMKR对先进封装和存储业务的展望将影响市场对全球封测景气度的判断，从而间接影响深科技估值中枢",
+        "action_signal": "若AMKR指引超预期，深科技可能迎来同步映射上涨机会"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "硬盘磁头业务受HDD机械硬盘长期需求下滑的结构性风险，若希捷/西数进一步缩减订单或关闭产线，将对深科技相关收入产生不可逆冲击",
+        "trigger_level": "STX或WDC股价跌破年内低点且发布出货量两位数下降指引",
+        "suggested_action": "触发后减仓深科技，将仓位集中至存储封测等增长业务占比更高的替代标的"
+      },
+      {
+        "risk_type": "存储器周期风险",
+        "description": "DRAM/NAND价格若受需求平淡或供给过剩影响掉头向下，美光等客户可能削减封测外包开支，影响深科技封测产能利用率",
+        "trigger_level": "美光财报显示存储器库存周数回升至16周以上且指引资本开支大幅削减",
+        "suggested_action": "降低深科技配置，等待下一个存储上升周期再介入"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "存储封测端受益于AI/存储器上行周期，美光等原厂正向传导明显；但硬盘核心客户希捷、西部数据走势偏弱，形成中期拖累。深科技自身业务多线条、需求对冲，短期内缺乏独立向上强驱动，宜等待存储行业信号进一步明朗。",
+      "entry_signal": "美光股价连续2日放量站稳前高，且硬盘客户利空充分释放后深科技出现放量阳线",
+      "exit_signal": "美光单日跌幅超5%且存储现货价格转跌，或深科技跌破年线关键支撑",
+      "key_watch_level": "美光股价400美元阻力位，深科技A股前低15.80元支撑位"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "存储景气上行构成主要正向驱动，但硬盘客户弱势尚未完全消化，多空交织下短期无明确趋势信号，等待催化事件确认方向",
+      "position_advice": "已持有者维持中等仓位，未持有者暂不介入；若持仓偏重可逢反抽降至标准仓位",
+      "stop_loss_signal": "深科技收盘价跌破15.80元或美光单日下挫超过5%且A股跟随放量下跌",
+      "take_profit_signal": "美光财报后股价创新高，且希捷/西部数据企稳，深科技突破17.50元压力位时可考虑部分止盈"
+    }
+  }
+}

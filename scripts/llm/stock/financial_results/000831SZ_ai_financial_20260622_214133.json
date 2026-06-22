@@ -1,0 +1,240 @@
+{
+  "ts_code": "000831.SZ",
+  "generated_at": "2026-06-22T21:41:33.475887",
+  "stock_name": "中国稀土",
+  "industry": "小金属",
+  "current_price": 66.3,
+  "raw_analysis_time": "2026-06-22 21:40:25",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 407.6975,
+    "pe_ttm": 294.9908,
+    "pb": 14.2221,
+    "total_mv": 703.5893904,
+    "circ_mv": 703.5893904,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 9.4333,
+    "volume_ratio": 1.19,
+    "roe": 2.8411,
+    "roe_ttm": null,
+    "latest_price": 66.3,
+    "change": 4.4,
+    "pct_chg": 7.1082,
+    "pre_close": 61.9,
+    "high_52w": 66.88,
+    "low_52w": 32.15,
+    "pct_from_high": -0.8672248803827727,
+    "pct_from_low": 106.2208398133748,
+    "volume": 1001076.75,
+    "amount": 6368713.9959,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 8.21,
+      "operate_profit_yi": 1.44,
+      "net_profit_yi": 1.41,
+      "net_profit_parent_yi": 1.39,
+      "basic_eps": 0.1306,
+      "diluted_eps": 0.1306
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 118
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-30",
+        "days_from_end": 61
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "中国稀土",
+    "ts_code": "000831.SZ",
+    "industry": "小金属",
+    "analysis_date": "2026-06-22",
+    "current_price": 66.3,
+    "overall_rating": "强烈回避",
+    "confidence": 0.95,
+    "summary": "当前PE_TTM高达295倍、PB14.2倍，ROE仅2.84%，估值严重脱离基本面；一季度业绩虽有改善，但年化净利润仍难以支撑当前700亿市值，安全边际缺失，切勿追高。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "重资产周期股盈利波动剧烈，自由现金流难以稳定预测，不适用"
+        },
+        {
+          "method": "PEG",
+          "reason": "周期股利润受价格驱动，高增长不可持续，PEG易产生误导"
+        }
+      ],
+      "selection_rationale": "中国稀土属于小金属行业，资产重、盈利与稀土价格高度相关，适用PB为核心估值锚，PE作为辅助观察景气度水位。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "基于一季度营收8.21亿元，假设稀土价格维持当前水平、销量平稳，预计2026年全年营收约35亿元，同比增长约30%（2025年基数较低，TTM营收估计约27亿元）。",
+      "net_profit_growth_assumption": "一季度归母净利润1.39亿元，已超上年TTM的一半，受益于价格回升与成本控制，预计全年净利润6亿元，同比增长约150%（2025年TTM净利润仅2.38亿元）。",
+      "forecast_net_profit": 6.0,
+      "forecast_basis": "2026Q1营业利润1.44亿元、营业利润率17.6%，年化利润约5.54亿元；考虑稀土行业季节性及二季度价格维持高位，给予6亿元预期。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 294.99,
+        "industry_avg_pe": "历史景气阶段15~30倍，当前周期底部区域市场情绪极热",
+        "historical_pe_range": "15~300倍（周期高点PE可低至10倍以下，低谷因微利PE极高）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "基于预测净利润6亿元，前瞻PE仍高达117倍，远超行业历史峰值，反映市场对稀土价格持续暴涨的非理性预期。"
+      },
+      "pb_analysis": {
+        "current_pb": 14.22,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "ROE仅2.84%，合理PB约0.5-1倍，当前14.2倍PB对应高达14%以上的隐含ROE，与真实盈利能力严重背离，典型泡沫估值。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 152.1,
+        "estimated_peg": 0.77,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "PEG基于预测增速152%与前瞻PE117倍估算为0.77，看似偏低，但周期股增速不可线性外推，PEG指标无效，不纳入估值判断。"
+      },
+      "dcf_logic": "不适用（周期股自由现金流波动极大，且无可用现金流数据）",
+      "target_price_range": {
+        "low": 11.3,
+        "high": 17.0,
+        "basis": "基于2026年预测净利润6亿元，给予周期股合理PE 20~30倍，对应市值120~180亿元；以总股本10.61亿股计算，目标价11.3~17.0元。"
+      },
+      "safety_margin": "当前价格66.3元较目标价上限仍有74%的下行空间，完全无安全边际，属典型泡沫定价。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收8.21亿元，较TTM季度均值（约6.7亿）增长22%，显示需求或价格回暖。",
+        "net_profit": "Q1归母净利润1.39亿元，已占到全年TTM利润（约2.38亿）的58%，业绩加速释放。",
+        "gross_margin": "一季度营业利润1.44亿元，对应营业利润率17.6%（利润表未单独披露毛利率），盈利能力显著回升。",
+        "cash_flow_quality": "经营性现金流数据缺失，无法评估利润现金含量，需年报确认。",
+        "roe_trend": "年化ROE约11.2%（净利润5.54亿/净资产49.5亿），较TTM的2.84%大幅改善，但仍处历史中等水平，持续性存疑。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "利润表未披露非经常性损益明细，但营业利润与净利润非常接近（1.44亿vs1.41亿），推测一次性损益占比低于5%。",
+      "cash_profit_ratio": "现金流量表缺失，无法计算经营现金流/净利润比值，利润含金量待验证。",
+      "related_party_ratio": "未披露关联交易数据，难以评估。",
+      "revenue_recognition_risk": "无应收账款与预收款数据，无法判断收入确认激进程度，需继续跟踪。",
+      "quality_conclusion": "存疑，需关注——一季度利润大幅改善但缺乏现金流佐证，且缺少资产负债匹配信息，利润质量需年报披露后重估。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1净利润环比大幅跳升，占TTM利润的58%，暗示稀土行业景气反转。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "Q1归母净利润1.39亿元 vs TTM净利润2.38亿元"
+      },
+      {
+        "rank": 2,
+        "signal": "营业利润率提升至17.6%，表明成本端控制较好或产品价格上涨。",
+        "category": "毛利提升",
+        "impact": "中",
+        "data_support": "营业利润1.44亿/营收8.21亿 = 17.6%，较TTM约9%大幅提高（TTM营业利润约0.2亿/季度？）"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值极度高估：PE_TTM 295倍，PB 14.2倍，ROE仅2.84%，市值已透支多年业绩，任何业绩不及预期都会引发剧烈回调。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "最新市值703.59亿，TTM净利润2.38亿，净资产49.48亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "缺少现金流验证，利润高速增长是否真实转化为现金存疑；若经营现金流持续为负，将确认利润虚增。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "现金流量表缺失，仅凭利润表无法判断。"
+      },
+      {
+        "rank": 3,
+        "signal": "资产负债与商誉风险未知，但公司市值是净资产的14倍，一旦计提减值或负债问题暴露，PB将瞬间崩塌。",
+        "category": "负债攀升",
+        "impact": "中",
+        "data_support": "资产负债表数据缺失，但高PB隐含净资产极端脆弱。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1业绩大幅改善，净利润几乎达到TTM的60%，可能开启新周期。",
+      "most_important_bear": "PE/PB双高、ROE极低，估值泡沫特征显著，安全边际为零。",
+      "decisive_factor": "稀土价格能否持续上涨并在后续财报中体现为真实现金流，是估值能否维持的唯一变量。"
+    },
+    "financial_quality_score": {
+      "score": 56,
+      "dimensions": {
+        "profitability": "18/25：Q1营业利润率17.6%，年化ROE 11.2%，盈利能力从底部回升，但绝对值仍属中等。",
+        "growth": "20/25：营收与利润均大幅增长，低基数效应明显，增长动量暂时强劲。",
+        "cash_flow": "8/25：无现金流数据，利润含金量无法判断，基础得分低。",
+        "balance_sheet": "10/25：负债率、商誉等未知，但PB极高暗示净资产可信度或资产质量风险。"
+      },
+      "earnings_quality_adjustment": "因严重缺乏现金流及资产负债表数据，利润质量存疑，综合下调2分。",
+      "conclusion": "财务数据不完整，当前报表揭示盈利能力修复但估值脱离现实，存在巨大泡沫风险。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度经营现金流/净利润",
+        "current_value": "无数据",
+        "threshold": "> 0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年半年报"
+      },
+      {
+        "metric": "稀土价格指数（如氧化镨钕）",
+        "current_value": "未知",
+        "threshold": "维持一季度均价以上",
+        "direction": "不能跌破",
+        "verify_timing": "月度数据"
+      },
+      {
+        "metric": "单季度营收（亿元）",
+        "current_value": "8.21",
+        "threshold": "≥8.0",
+        "direction": "需要保持",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "ROE（年化）",
+        "current_value": "11.2%（年化估计）",
+        "threshold": "≥10%",
+        "direction": "不能跌破",
+        "verify_timing": "2026年半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前股价66.3元对应295倍TTM PE和14.2倍PB，已严重透支未来多年的盈利增长，即使2026年净利润达到6亿元前瞻PE仍超110倍，毫无安全边际。对于尚未持仓者建议坚决回避，已有持仓者应利用流动性高位逐步减仓。",
+      "position_advice": "若已持有，建议在换手率高企时减仓至零；未持有者不建议任何仓位，等待估值回归至20倍PE以下再考虑。",
+      "stop_loss": "若稀土价格指数月环比下跌10%且股价跌破60元，需执行止损；若中报经营现金流/净利润低于0.5，确认利润虚假，应立刻离场。"
+    },
+    "risk_disclaimer": "本分析基于有限的历史财务数据（仅2026一季报及市场估值），缺少资产负债表与现金流量表，存在重大信息盲区。稀土价格波动剧烈，公司估值已包含极度乐观预期，任何基本面反转都可能导致股价腰斩。分析结论仅供参考，不构成投资建议。"
+  }
+}

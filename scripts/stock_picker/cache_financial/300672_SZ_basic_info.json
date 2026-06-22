@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-22 21:30:02",
+    "expires_at": "2026-06-29 21:30:02",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "300672.SZ",
+    "symbol": "300672",
+    "name": "国科微",
+    "industry": "半导体",
+    "market": "创业板",
+    "exchange": "SZSE",
+    "list_date": "20170712"
+  }
+}

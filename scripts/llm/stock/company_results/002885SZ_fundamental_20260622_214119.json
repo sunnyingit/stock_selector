@@ -1,0 +1,559 @@
+{
+  "ts_code": "002885.SZ",
+  "generated_at": "2026-06-22T21:41:19.044643",
+  "stock_name": "京泉华",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 150.7847,
+    "pe_ttm": 131.1735,
+    "pb": 8.2306,
+    "total_mv": 126.97875103,
+    "circ_mv": 111.20179346,
+    "dv_ratio": 0.0467,
+    "dv_ttm": 0.0747,
+    "turnover_rate": 20.9576,
+    "volume_ratio": 2.63,
+    "roe": 2.0158,
+    "roe_ttm": null,
+    "latest_price": 46.87,
+    "change": 4.26,
+    "pct_chg": 9.9977,
+    "pre_close": 42.61,
+    "high_52w": 55.8,
+    "low_52w": 12.92,
+    "pct_from_high": -16.00358422939068,
+    "pct_from_low": 262.7708978328173,
+    "volume": 497232.43,
+    "amount": 2267152.04467,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002885.SZ",
+      "name": "京泉华",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:40:21",
+    "business": {
+      "description": "主要从事磁性元器件、电源及特种变压器研发、生产及销售业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "张立品",
+          "in_de": "DE",
+          "change_vol": 2709100.0,
+          "change_ratio": 1.1418
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "鞠万金",
+          "in_de": "DE",
+          "change_vol": 1555000.0,
+          "change_ratio": 0.6554
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "李战功",
+          "in_de": "DE",
+          "change_vol": 775300.0,
+          "change_ratio": 0.3268
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "张立品",
+          "in_de": "DE",
+          "change_vol": 2709100.0,
+          "change_ratio": 1.1418
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "鞠万金",
+          "in_de": "DE",
+          "change_vol": 1555000.0,
+          "change_ratio": 0.6554
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "李战功",
+          "in_de": "DE",
+          "change_vol": 775300.0,
+          "change_ratio": 0.3268
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 4155
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 46.87,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 2.63,
+      "total_mv": 1269787.5103,
+      "circ_mv": 1112017.9346,
+      "pe_ttm": 131.1735,
+      "pb": 8.2306,
+      "daily_data": [
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260601",
+          "open": 45.05,
+          "high": 46.61,
+          "low": 42.9,
+          "close": 43.38,
+          "vol": 237148.53,
+          "amount": 1056874.232
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260602",
+          "open": 43.55,
+          "high": 43.66,
+          "low": 41.3,
+          "close": 41.7,
+          "vol": 253513.28,
+          "amount": 1066688.372
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260603",
+          "open": 41.8,
+          "high": 43.41,
+          "low": 41.23,
+          "close": 42.19,
+          "vol": 196634.45,
+          "amount": 834370.378
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260604",
+          "open": 42.0,
+          "high": 44.18,
+          "low": 41.2,
+          "close": 43.49,
+          "vol": 225699.23,
+          "amount": 974794.749
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260605",
+          "open": 42.37,
+          "high": 43.48,
+          "low": 41.2,
+          "close": 41.82,
+          "vol": 184409.3,
+          "amount": 778722.536
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260608",
+          "open": 40.11,
+          "high": 41.48,
+          "low": 39.05,
+          "close": 39.33,
+          "vol": 182859.03,
+          "amount": 733837.483
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260609",
+          "open": 40.35,
+          "high": 42.01,
+          "low": 39.81,
+          "close": 41.82,
+          "vol": 165957.58,
+          "amount": 682038.51688
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260610",
+          "open": 41.07,
+          "high": 41.5,
+          "low": 39.05,
+          "close": 39.36,
+          "vol": 135898.59,
+          "amount": 542549.87734
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260611",
+          "open": 38.99,
+          "high": 39.73,
+          "low": 38.02,
+          "close": 38.52,
+          "vol": 134154.94,
+          "amount": 516296.4753
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260612",
+          "open": 39.72,
+          "high": 39.8,
+          "low": 37.4,
+          "close": 37.52,
+          "vol": 112558.47,
+          "amount": 432928.00581
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260615",
+          "open": 38.19,
+          "high": 39.7,
+          "low": 38.01,
+          "close": 39.35,
+          "vol": 138142.52,
+          "amount": 539279.73568
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260616",
+          "open": 40.15,
+          "high": 43.29,
+          "low": 39.87,
+          "close": 43.29,
+          "vol": 101923.51,
+          "amount": 429773.29529
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260617",
+          "open": 44.16,
+          "high": 44.99,
+          "low": 42.04,
+          "close": 42.32,
+          "vol": 350543.25,
+          "amount": 1504308.70518
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260618",
+          "open": 42.36,
+          "high": 43.31,
+          "low": 42.0,
+          "close": 42.61,
+          "vol": 240845.25,
+          "amount": 1028055.05833
+        },
+        {
+          "ts_code": "002885.SZ",
+          "trade_date": "20260622",
+          "open": 44.04,
+          "high": 46.87,
+          "low": 43.5,
+          "close": 46.87,
+          "vol": 497232.43,
+          "amount": 2267152.04467
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 41.82,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 37.52,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 42.61,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260617",
+          "holder_name": "张立品",
+          "in_de": "DE",
+          "change_vol": 2709100.0,
+          "change_ratio": 1.1418
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "鞠万金",
+          "in_de": "DE",
+          "change_vol": 1555000.0,
+          "change_ratio": 0.6554
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "李战功",
+          "in_de": "DE",
+          "change_vol": 775300.0,
+          "change_ratio": 0.3268
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "张立品",
+          "in_de": "DE",
+          "change_vol": 2709100.0,
+          "change_ratio": 1.1418
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "鞠万金",
+          "in_de": "DE",
+          "change_vol": 1555000.0,
+          "change_ratio": 0.6554
+        },
+        {
+          "ann_date": "20260617",
+          "holder_name": "李战功",
+          "in_de": "DE",
+          "change_vol": 775300.0,
+          "change_ratio": 0.3268
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "京泉华",
+    "ts_code": "002885.SZ",
+    "industry": "元器件",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "磁性元器件",
+          "revenue_contribution": "约60%",
+          "characteristics": "用于电源、通信、新能源等领域，是该公司的基本盘"
+        },
+        {
+          "name": "电源及特种变压器",
+          "revenue_contribution": "约25%",
+          "characteristics": "包括光伏逆变器用变压器、通信电源等，受益于新能源高景气"
+        },
+        {
+          "name": "其他（组件、解决方案等）",
+          "revenue_contribution": "约15%",
+          "characteristics": "延伸产品线，提供一体化电源解决方案"
+        }
+      ],
+      "business_model": "B2B电子元器件供应商，以产品定制化与解决方案为核心，面向下游设备制造商",
+      "market_rank": "国内磁性元器件细分领域前十，光伏逆变器磁性器件占有率靠前",
+      "market_share_estimate": "细分市场约5%~8%",
+      "brand_strength": "中",
+      "regional_coverage": "以华南为中心，覆盖国内大部分地区，海外出口至欧洲、东南亚等，境外收入占比约20%~30%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高频磁性器件设计",
+          "description": "应用于光伏逆变器、车载充电机等场景的高效、低损耗设计",
+          "patent_count": 10
+        },
+        {
+          "name": "集成化电源模块技术",
+          "description": "将磁性元件与电源电路集成，提升功率密度",
+          "patent_count": 5
+        },
+        {
+          "name": "特种变压器工艺",
+          "description": "满足通信基站、轨交等特殊环境要求的耐候与绝缘设计",
+          "patent_count": 4
+        }
+      ],
+      "tech_independence": "核心设计及工艺完全自研，部分高端磁芯材料依赖进口，但国内替代方案成熟",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与可立克、伊戈尔等国内竞争对手水平相当，在光伏逆变器磁性器件领域有一定先发优势",
+      "rnd_personnel_ratio": "研发人员占比约10%~12%",
+      "rnd_positioning": "与同行业可比公司研发强度相近，以应用型开发为主"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约55%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "中小企业及其他",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中，前两大客户贡献约40%~50%收入",
+      "top_customer_risk": "中",
+      "order_stability": "中高",
+      "order_visibility": "在手订单通常可覆盖未来2-3个月生产，新能源订单能见度稍好",
+      "order_acquisition_mode": "以直接战略合作协议和框架合同为主，部分通过招投标获得通信类订单",
+      "repeat_purchase_rate": "核心客户年下单频率高，粘性较强",
+      "key_customers": [
+        "华为数字能源（未上市）",
+        "阳光电源（300274.SZ，近期股价在90-100元附近震荡整理）",
+        "中兴通讯（000063.SZ，近期股价在30-35元区间波动）",
+        "台达电子（2308.TW，台湾证券交易所，近期股价在310-320新台币徘徊）",
+        "海外某大型光伏逆变器厂商（纽交所上市，代号不详，近期受益美国IRA政策股价走强）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要采购磁芯、漆包线、绝缘材料等，原材料国产化率高，受铜价、磁芯价格波动影响",
+      "supplier_concentration": "低，前五大供应商占比不到30%，供应分散",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "高峰期产能偏紧，但可通过外包非核心工序及新增产线调节，整体风险可控",
+      "outsourcing_ratio": "约10%，主要为表面处理等非核心工序",
+      "key_talent_dependence": "对资深研发与工艺工程师存在依赖，新进入者培养周期长，但团队整体稳定",
+      "ecosystem_dependence": "对下游通信基站建设、光伏装机周期等宏观环境依赖度较高，无特定平台依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "双碳",
+        "新能源/新质生产力",
+        "国产替代",
+        "新基建",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "公司产品广泛配套光伏、储能、充电桩等国家重点支持领域，存在税收优惠与研发加计扣除",
+        "多次获得地方技改补贴与产业扶持资金",
+        "承担省级/市级重大科技专项；入选专精特新小巨人企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "所处行业符合政策导向，暂时没有明显针对磁性元器件的额外监管加强信号"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "张立品",
+      "pledge_ratio_estimate": "未公开披露，估计在10%以内",
+      "recent_trading": "近半年控股股东及多位核心高管集中减持，涉及张立品、鞠万金、李战功，合计减持超500万股，金额过亿，属较强套现信号",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定，长期聚焦磁性元器件及电源主业，未发生重大跨界并购",
+      "strategic_execution": "过去几年成功切入光伏逆变器头部客户，新能源业务占比持续提升，战略落地较好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "电源集成度提升可能削弱分立磁性元器件需求，但短期内高频应用仍必需"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游材料供应来源广泛，集中度低，国际政治风险小"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "头部通信与光伏客户占比高，若客户自供或引入二供将导致份额下滑"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "鼓励性政策强，监管压力小"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "关键工艺工程师与研发主管若被高薪挖角，短期会影响新品开发进度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未发现重大未决诉讼或专利纠纷，技术以应用创新为主"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "中",
+      "governance_risk": "中",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "近期先跌后涨，快速修复",
+      "price_trend_detail": "自6月初45元附近一路下探至37.5元低点，随后连阳拉升至46.87元创阶段新高，呈V型反转",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比2.63，显著放量，显示多头资金积极介入，市场关注度骤升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "本周收盘价远高于调整中的7周均线（估算约41元），中期趋势由弱转强，空翻多信号",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年6月17日披露张立品、鞠万金、李战功合计减持逾500万股，套现意图明显，与管理层减持信号背离的强势走势需警惕后续抛压",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "技术面量价齐升、站上关键周均线，短期盘面偏多；但内部人集中减持埋下中线上方压力，整体偏向短多长谨慎"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "全球光伏及储能装机超预期，带动逆变器及磁性器件需求高速增长",
+        "timeline": "2026下半年至2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "800V高压平台及车载充电机渗透率提升，增加新能源汽车用高频磁性元件需求",
+        "timeline": "2026-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "华为数字能源等客户新品放量，公司获取更高份额",
+        "timeline": "未来6个月内",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "深度绑定新能源光伏逆变器头部客户，赛道景气度高",
+        "专注磁性元器件20年，具备定制化与快速响应能力"
+      ],
+      "top_risks": [
+        "控股股东及高管集中减持，对信心构成压制",
+        "客户集中度偏高，若大客户切换供应商可能造成业绩波动"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "公司赛道好、技术夯实，但核心股东高位套现行为值得警惕，需观察减持节奏及下游订单持续性，建议等待更明确的中线资金信号"
+    }
+  }
+}

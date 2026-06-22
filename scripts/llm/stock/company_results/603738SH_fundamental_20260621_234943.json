@@ -1,0 +1,471 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-06-21T23:49:43.315325",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 435.8789,
+    "pe_ttm": 341.8974,
+    "pb": 12.5183,
+    "total_mv": 227.63503624999998,
+    "circ_mv": 227.63503624999998,
+    "dv_ratio": 0.1351,
+    "dv_ttm": 0.1351,
+    "turnover_rate": 15.0609,
+    "volume_ratio": 0.94,
+    "roe": 1.283,
+    "roe_ttm": null,
+    "latest_price": 58.99,
+    "change": -0.01,
+    "pct_chg": -0.0169,
+    "pre_close": 59.0,
+    "high_52w": 61.88,
+    "low_52w": 13.27,
+    "pct_from_high": -4.6703296703296715,
+    "pct_from_low": 344.5365486058779,
+    "volume": 581181.75,
+    "amount": 3441719.0,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603738.SH",
+      "name": "泰晶科技",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 12:40:46",
+    "business": {
+      "description": "石英晶体谐振器的研发、生产、销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2120
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 58.99,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260601",
+          "open": 43.33,
+          "high": 44.76,
+          "low": 42.25,
+          "close": 42.4,
+          "vol": 407361.75,
+          "amount": 1767720.703
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260602",
+          "open": 42.9,
+          "high": 44.3,
+          "low": 41.28,
+          "close": 43.64,
+          "vol": 357439.26,
+          "amount": 1538349.217
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260603",
+          "open": 44.21,
+          "high": 48.0,
+          "low": 43.72,
+          "close": 45.8,
+          "vol": 597088.3,
+          "amount": 2756607.396
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260604",
+          "open": 44.55,
+          "high": 46.85,
+          "low": 44.55,
+          "close": 45.35,
+          "vol": 412945.42,
+          "amount": 1878580.92
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260605",
+          "open": 44.6,
+          "high": 46.15,
+          "low": 43.98,
+          "close": 44.49,
+          "vol": 351381.0,
+          "amount": 1580518.686
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260608",
+          "open": 41.75,
+          "high": 43.76,
+          "low": 41.75,
+          "close": 43.02,
+          "vol": 318058.08,
+          "amount": 1363660.673
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260609",
+          "open": 43.88,
+          "high": 45.96,
+          "low": 42.83,
+          "close": 45.19,
+          "vol": 368381.74,
+          "amount": 1627056.145
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260610",
+          "open": 44.08,
+          "high": 45.63,
+          "low": 43.02,
+          "close": 43.76,
+          "vol": 306860.82,
+          "amount": 1357031.224
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260611",
+          "open": 43.11,
+          "high": 48.14,
+          "low": 43.11,
+          "close": 47.04,
+          "vol": 643005.09,
+          "amount": 3003286.005
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260612",
+          "open": 50.0,
+          "high": 51.74,
+          "low": 49.04,
+          "close": 51.74,
+          "vol": 173431.04,
+          "amount": 888127.053
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260615",
+          "open": 56.91,
+          "high": 56.91,
+          "low": 51.74,
+          "close": 56.91,
+          "vol": 867506.27,
+          "amount": 4750247.556
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260616",
+          "open": 57.0,
+          "high": 58.6,
+          "low": 53.31,
+          "close": 55.51,
+          "vol": 775317.33,
+          "amount": 4311779.816
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260617",
+          "open": 54.77,
+          "high": 60.99,
+          "low": 54.77,
+          "close": 59.0,
+          "vol": 636771.51,
+          "amount": 3745066.409
+        },
+        {
+          "ts_code": "603738.SH",
+          "trade_date": "20260618",
+          "open": 59.0,
+          "high": 61.88,
+          "low": 57.28,
+          "close": 58.99,
+          "vol": 581181.75,
+          "amount": 3441719.0
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 44.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 51.74,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 58.99,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "泰晶科技",
+    "ts_code": "603738.SH",
+    "industry": "电子元器件",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "石英晶体谐振器",
+          "revenue_contribution": "约80%",
+          "characteristics": "公司核心产品，含kHz、MHz谐振器，覆盖DIP、SMD封装，广泛应用于消费电子、通信、汽车、物联网等"
+        },
+        {
+          "name": "石英晶体振荡器",
+          "revenue_contribution": "约15%",
+          "characteristics": "有源晶振，包含普通SPXO、温补TCXO等，公司正在推广高频差分振荡器等高附加值品种"
+        },
+        {
+          "name": "其他（热敏等）",
+          "revenue_contribution": "约5%",
+          "characteristics": "热敏电阻等组件"
+        }
+      ],
+      "business_model": "B2B电子元器件供应商，以产品直销与代理商分销相结合，下游面向终端设备制造商、模块厂",
+      "market_rank": "国内石英晶体龙头之一",
+      "market_share_estimate": "国内前五，全球约5%",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，海外约占30%~40%，客户涵盖小米、华为、传音、海康等，出口日本、韩国、中国台湾、欧美"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "光刻晶体技术",
+          "description": "采用半导体光刻工艺加工石英晶片，实现高频、小型化、高精度谐振器",
+          "patent_count": 70
+        },
+        {
+          "name": "温度补偿振荡器（TCXO）设计",
+          "description": "自研补偿算法与ASIC，实现宽温高稳定度",
+          "patent_count": 25
+        },
+        {
+          "name": "晶片自产工艺",
+          "description": "自主生产高品质石英晶棒、晶片，降低对外部晶片供应商依赖",
+          "patent_count": 40
+        }
+      ],
+      "tech_independence": "大部分自研，部分高端设备（如光刻机、离子刻蚀机）依赖日本、德国进口，但晶片材料及产线集成自主可控",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "国内少数掌握光刻高频晶振量产的企业，产品参数接近日本京瓷、NDK，但在超高频（>200MHz）及车规高可靠性产品上仍有差距",
+      "rnd_personnel_ratio": "约15%",
+      "rnd_positioning": "研发投入强度处于行业中等偏上，维持工艺迭代与小型化新品开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（模块/终端厂）",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "25%"
+        },
+        {
+          "type": "国企/央企（中兴、海康等）",
+          "proportion_estimate": "10%"
+        },
+        {
+          "type": "政府/军工",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对分散",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "消费电子类订单可见度约1-2个月；车规/工控类订单可见度3-6个月，部分以年框锁定",
+      "order_acquisition_mode": "直销（大客户）+ 签约代理商（中小客户），配合框架协议和竞标",
+      "repeat_purchase_rate": "较高，大客户通常在验证后保持长期采购",
+      "key_customers": [
+        "小米集团（01810.HK）",
+        "中兴通讯（000063.SZ）",
+        "海康威视（002415.SZ）",
+        "传音控股（688036.SH）",
+        "TCL科技（000100.SZ）",
+        "华为",
+        "三星电子（005930.KS）",
+        "广达、和硕等台系代工厂"
+      ],
+      "customer_detail_supplement": "近期A股主要客户股价走势：中兴通讯近15日震荡上行；海康威视窄幅整理；传音控股从高位回落调整。下游消费电子采购景气有所回升。"
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心原材料为石英晶棒、晶片（部分自产）、基座、封装材料及IC（用于振荡器）；高端光刻设备、点胶机、检测设备部分依赖进口",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "产能瓶颈主要在高端光刻产线，受制于光刻机产能及昂贵，扩产周期长",
+      "outsourcing_ratio": "约10%（少量封装工序外包）",
+      "key_talent_dependence": "晶振设计、光刻工艺工程师稀缺，存在一定依赖；公司有股权激励绑定",
+      "ecosystem_dependence": "对5G、物联网终端产品方案生态依赖较大，需跟随高通、海思等平台认证节奏"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "数字经济",
+        "信创",
+        "设备更新",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "入选国家专精特新“小巨人”企业",
+        "承担湖北省重点研发计划项目",
+        "获得高新技术企业及集成电路相关税收优惠",
+        "部分地区对晶振国产化有补贴鼓励"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "电子产品出口可能受贸易摩擦关税影响，但直接监管风险低"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "喻信东",
+      "pledge_ratio_estimate": "约15%",
+      "recent_trading": "近半年无重要股东增减持公告",
+      "governance_violations": [
+        "无重大违规记录，曾因信息披露收到交易所问询函（次要）"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续扩产光刻晶振，推进车规认证，符合既定战略"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "MEMS振荡器在部分低频场景有替代石英晶体趋势，但在精密时钟领域石英仍占主导"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "光刻设备及部分特种基座依赖进口，地缘政治可能影响供应"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "客户相对分散，但受消费电子周期影响大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "国内政策大力支持，暂无重大监管压力"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "光刻工艺人才稀缺，若股权激励效果减弱可能导致流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未涉及重大专利诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从42.4元快速拉升至58.99元，累计涨幅39%，期间出现多次跳空高开，呈放量突破走势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月12日后成交量急剧放大，6月15日成交额达475亿元量级，换手率超高，市场关注度极高，有游资/机构参与迹象",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新收盘价58.99远高于此前数周均价，强势上穿周均线，中期趋势偏多",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的股东增减持记录，内部人未出现套现信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破、连续逼空，且无重要股东减持，短期资金主导，市场情绪亢奋，但需注意高位换手风险"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "光刻晶振产能释放，进入高毛利车规、工控市场",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国产替代加速，终端大客户切换国产晶振",
+        "timeline": "2026年起",
+        "probability": "高"
+      },
+      {
+        "catalyst": "AI服务器与5.5G基站对高频时钟需求爆发",
+        "timeline": "2026-2028年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内少数具备光刻晶振量产能力的企业，受益于高端晶振国产替代",
+        "技术自主性较高，自产晶片缓解上游风险"
+      ],
+      "top_risks": [
+        "高端设备进口依赖度，地缘政治下或有供应中断风险",
+        "消费电子需求波动影响订单稳定性，股价短期已大幅上涨，追高风险"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面受益国产替代和高端化趋势，但当前股价短期急涨偏离合理估值，市场情绪过热，且缺乏内部人增持的确认信号，等待回调消化后更安全"
+    }
+  }
+}

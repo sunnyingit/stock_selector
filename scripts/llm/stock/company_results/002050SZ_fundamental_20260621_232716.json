@@ -1,0 +1,539 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-06-21T23:27:16.498019",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 47.3738,
+    "pe_ttm": 47.0932,
+    "pb": 5.8991,
+    "total_mv": 1924.74555786,
+    "circ_mv": 1685.1519365,
+    "dv_ratio": 0.5463,
+    "dv_ttm": 0.2618,
+    "turnover_rate": 3.389,
+    "volume_ratio": 1.26,
+    "roe": 2.8819,
+    "roe_ttm": null,
+    "latest_price": 45.74,
+    "change": 1.14,
+    "pct_chg": 2.5561,
+    "pre_close": 44.6,
+    "high_52w": 60.77,
+    "low_52w": 23.8,
+    "pct_from_high": -24.732598321540234,
+    "pct_from_low": 92.18487394957984,
+    "volume": 1248589.34,
+    "amount": 5678369.60955,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002050.SZ",
+      "name": "三花智控",
+      "industry": "家用电器",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 23:26:41",
+    "business": {
+      "description": "制冷空调电器零部件和汽车零部件业务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "张亚波",
+          "in_de": "DE",
+          "change_vol": 9756000.0,
+          "change_ratio": 0.2648
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "王大勇",
+          "in_de": "DE",
+          "change_vol": 88100.0,
+          "change_ratio": 0.0024
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "倪晓明",
+          "in_de": "DE",
+          "change_vol": 81200.0,
+          "change_ratio": 0.0022
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "胡凯程",
+          "in_de": "DE",
+          "change_vol": 83100.0,
+          "change_ratio": 0.0023
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "俞蓥奎",
+          "in_de": "DE",
+          "change_vol": 90927.0,
+          "change_ratio": 0.0025
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "张亚波",
+          "in_de": "DE",
+          "change_vol": 9756000.0,
+          "change_ratio": 0.2648
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 19090
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 45.74,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260601",
+          "open": 46.34,
+          "high": 47.0,
+          "low": 44.54,
+          "close": 44.57,
+          "vol": 1411432.37,
+          "amount": 6433059.087
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260602",
+          "open": 45.22,
+          "high": 45.88,
+          "low": 44.5,
+          "close": 45.17,
+          "vol": 1138316.81,
+          "amount": 5147205.754
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260603",
+          "open": 44.54,
+          "high": 46.5,
+          "low": 44.24,
+          "close": 45.08,
+          "vol": 1202121.97,
+          "amount": 5491193.589
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260604",
+          "open": 44.6,
+          "high": 48.0,
+          "low": 44.48,
+          "close": 47.01,
+          "vol": 1670492.65,
+          "amount": 7837805.836
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260605",
+          "open": 46.61,
+          "high": 49.36,
+          "low": 45.17,
+          "close": 47.51,
+          "vol": 2016417.61,
+          "amount": 9503739.218
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260608",
+          "open": 45.5,
+          "high": 48.63,
+          "low": 45.5,
+          "close": 47.38,
+          "vol": 1599773.94,
+          "amount": 7617251.45
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260609",
+          "open": 47.37,
+          "high": 47.85,
+          "low": 45.7,
+          "close": 47.49,
+          "vol": 1351384.25,
+          "amount": 6277778.65883
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260610",
+          "open": 46.98,
+          "high": 47.31,
+          "low": 45.18,
+          "close": 45.36,
+          "vol": 1113482.91,
+          "amount": 5117904.88342
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260611",
+          "open": 44.5,
+          "high": 46.17,
+          "low": 43.5,
+          "close": 45.69,
+          "vol": 1047378.14,
+          "amount": 4725497.66673
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260612",
+          "open": 46.15,
+          "high": 47.3,
+          "low": 44.81,
+          "close": 44.81,
+          "vol": 1237364.33,
+          "amount": 5721472.44725
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260615",
+          "open": 45.31,
+          "high": 45.81,
+          "low": 44.73,
+          "close": 45.75,
+          "vol": 772222.84,
+          "amount": 3511047.25281
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260616",
+          "open": 45.76,
+          "high": 45.94,
+          "low": 44.9,
+          "close": 45.12,
+          "vol": 960810.96,
+          "amount": 4350049.7804
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260617",
+          "open": 44.7,
+          "high": 45.15,
+          "low": 44.11,
+          "close": 44.6,
+          "vol": 930614.57,
+          "amount": 4142558.0796
+        },
+        {
+          "ts_code": "002050.SZ",
+          "trade_date": "20260618",
+          "open": 44.3,
+          "high": 46.23,
+          "low": 44.18,
+          "close": 45.74,
+          "vol": 1248589.34,
+          "amount": 5678369.60955
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 47.51,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 44.81,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 45.74,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "张亚波",
+          "in_de": "DE",
+          "change_vol": 9756000.0,
+          "change_ratio": 0.2648
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "王大勇",
+          "in_de": "DE",
+          "change_vol": 88100.0,
+          "change_ratio": 0.0024
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "倪晓明",
+          "in_de": "DE",
+          "change_vol": 81200.0,
+          "change_ratio": 0.0022
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "胡凯程",
+          "in_de": "DE",
+          "change_vol": 83100.0,
+          "change_ratio": 0.0023
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "俞蓥奎",
+          "in_de": "DE",
+          "change_vol": 90927.0,
+          "change_ratio": 0.0025
+        },
+        {
+          "ann_date": "20260331",
+          "holder_name": "张亚波",
+          "in_de": "DE",
+          "change_vol": 9756000.0,
+          "change_ratio": 0.2648
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器（实际为制冷控制元器件及汽车热管理）",
+    "analysis_date": "2026-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "制冷空调电器零部件",
+          "revenue_contribution": "约60%-65%",
+          "characteristics": "四通阀、电子膨胀阀、微通道换热器等，全球领先，受益于空调能效升级与变频化趋势"
+        },
+        {
+          "name": "汽车热管理零部件",
+          "revenue_contribution": "约35%-40%",
+          "characteristics": "热泵系统、电子膨胀阀、水冷板等，深度绑定新能源车企，受益于电动车热管理需求爆发"
+        }
+      ],
+      "business_model": "B2B工业品供应商，全球平台型布局，产品+解决方案",
+      "market_rank": "全球制冷控制元器件龙头，汽车热管理第一梯队",
+      "market_share_estimate": "四通阀、电子膨胀阀全球市占率超30%，车用电子膨胀阀国内市占率约40%",
+      "brand_strength": "强",
+      "regional_coverage": "中国、欧洲、北美、日本等多地设有生产基地和研发中心，国内外均衡"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "电子膨胀阀控制技术",
+          "description": "精密流量控制，应用于变频空调与热泵系统，技术壁垒高",
+          "patent_count": 3000
+        },
+        {
+          "name": "热泵集成组件技术",
+          "description": "将阀、泵、换热器集成，提升系统能效，是新能源车热管理核心",
+          "patent_count": 1500
+        }
+      ],
+      "tech_independence": "完全自主可控，核心部件、芯片控制算法均为自研，不依赖进口",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "全球最早实现电子膨胀阀大批量应用，主导制定多项国际标准，竞争对手主要为日系企业，公司已在份额上超越",
+      "rnd_personnel_ratio": "~17%",
+      "rnd_positioning": "研发投入占比营收超6%，在同业中处于较高水平，持续开发新冷媒、集成模块等前沿技术"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（家电龙头）",
+          "proportion_estimate": "制冷业务约70%"
+        },
+        {
+          "type": "海外大型车企/Tier1",
+          "proportion_estimate": "汽零业务约60%"
+        },
+        {
+          "type": "国内新能源车企",
+          "proportion_estimate": "汽零业务约30%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "与下游客户开发周期长（1-3年），项目定点后生命周期5-7年，在手订单可覆盖未来12-18个月生产",
+      "order_acquisition_mode": "战略合作+同步研发，长期框架协议",
+      "repeat_purchase_rate": "极高，产品一旦定型切换成本高",
+      "key_customers": [
+        "格力电器",
+        "美的集团",
+        "特斯拉",
+        "大众汽车",
+        "比亚迪"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "铜、铝等大宗金属及精密电子元器件，原材料占比高但供应商充足",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "暂无显著产能瓶颈，公司全球化布局，产能弹性较好",
+      "outsourcing_ratio": "不足15%，核心工序自制",
+      "key_talent_dependence": "对核心研发工程师及热管理集成团队依赖度高，但已建立多层激励机制，风险可控",
+      "ecosystem_dependence": "对下游整车厂平台依赖性中等，但通过模块化供应增强粘性"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "双碳",
+        "国产替代",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "作为制造业单项冠军示范企业，享受高新技术企业15%所得税优惠",
+        "汽车热管理产品受益于新能源汽车购置税减免、双积分等政策",
+        "承担多项国家节能环保课题，获政府补贴",
+        "入选工信部‘制造业单项冠军’"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "主要风险来自环保法规对制冷剂使用的要求，但公司已布局R290等环保冷媒配套产品，应对充分"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "张氏家族（张亚波等）",
+      "pledge_ratio_estimate": "极低（估计不足5%）",
+      "recent_trading": "2026年3月31日，董事长张亚波及高管王大勇、倪晓明等合计减持约1067万股，占总股本约0.29%",
+      "governance_violations": [
+        "无明显违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定，长期聚焦制冷控制与热管理，无跨界冲动",
+      "strategic_execution": "强，过去十年战略目标（如汽零突破、全球份额提升）均按计划实现"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "热泵技术趋势明确，电子膨胀阀为确定路线，被颠覆可能性小"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "铜、铝价格波动与芯片供应偶有扰动，但备货充足且供应商多元化"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比约40%，单一客户依赖度可控，但主要客户需求波动仍有影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "行业本身受鼓励，无重大监管收紧迹象"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "技术壁垒高，核心研发团队稳定，但新进入者挖角风险存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局深厚，未发现重大纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大负面"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡",
+      "price_trend_detail": "近15日先冲高至49.36后回落，在44-46区间反复整理，未能有效突破前高，显示多空均衡",
+      "volume_ratio_signal": "缩量",
+      "volume_ratio_detail": "未提供量比，但从日均成交量看，后期日成交量萎缩至100万手左右，较前期160万手缩减，交投趋于清淡",
+      "weekly_ma7_position": "无法准确判断（数据未提供MA7值）",
+      "weekly_ma7_detail": "周线收盘价从47.51回落至44.81再反弹至45.74，推测7周均线走平或轻微下压，价格围绕均线震荡",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年3月底，董事长张亚波及多名高管集中减持约0.29%股份，虽规模不大，但对市场情绪产生边际负向影响，显示内部资金需求或估值认知",
+      "overall_market_sentiment": "中性偏空",
+      "market_sentiment_basis": "价格反弹无力，成交量萎缩，叠加内部人减持信号，短期缺乏向上突破动能，筹码趋于分散"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "特斯拉Optimus机器人热管理定点预期",
+        "timeline": "2026H2-2027",
+        "probability": "中"
+      },
+      {
+        "catalyst": "欧盟新冷媒法规推动热泵渗透率提升",
+        "timeline": "持续",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国内空调能效新标准实施，电子膨胀阀替代加速",
+        "timeline": "2026-2027",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球制冷控制绝对龙头，技术壁垒与规模优势极深",
+        "新能源车热管理赛道卡位优秀，长期增长确定性高"
+      ],
+      "top_risks": [
+        "近期内部人集中减持，可能反映短期估值偏高或资金需求，破坏市场信心",
+        "铜等原材料价格若持续上涨，可能侵蚀毛利率，带来成本端压力"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "基本面优质、行业前景明朗，但近期量价行为偏弱且伴随内部人减持信号，短期缺乏催化剂，等待缩量企稳或新订单催化后更优"
+    }
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "ts_code": "301358.SZ",
+  "generated_at": "2026-06-22T21:35:05.904089",
+  "stock_name": "湖南裕能",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 56.6944,
+    "pe_ttm": 28.5196,
+    "pb": 3.8034,
+    "total_mv": 724.09189572,
+    "circ_mv": 652.48285266,
+    "dv_ratio": 0.1642,
+    "dv_ttm": 0.4146,
+    "turnover_rate": 5.6319,
+    "volume_ratio": 1.55,
+    "roe": 8.4964,
+    "roe_ttm": null,
+    "latest_price": 85.86,
+    "change": 9.78,
+    "pct_chg": 12.8549,
+    "pre_close": 76.08,
+    "high_52w": 110.0,
+    "low_52w": 27.18,
+    "pct_from_high": -21.945454545454545,
+    "pct_from_low": 215.89403973509934,
+    "volume": 427988.52,
+    "amount": 3528014.4725,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301358.SZ",
+      "name": "湖南裕能",
+      "industry": "电气设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-22 21:33:58",
+    "business": {
+      "description": "锂离子电池正极材料研发、生产和销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260529",
+          "holder_name": "湖南裕富创业投资管理合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2723600.0,
+          "change_ratio": 0.3584
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 8726
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 85.86,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.55,
+      "total_mv": 7240918.9572,
+      "circ_mv": 6524828.5266,
+      "pe_ttm": 28.5196,
+      "pb": 3.8034,
+      "daily_data": [
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260601",
+          "open": 87.0,
+          "high": 88.84,
+          "low": 84.96,
+          "close": 85.07,
+          "vol": 242083.47,
+          "amount": 2102143.638
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260602",
+          "open": 86.0,
+          "high": 86.07,
+          "low": 81.56,
+          "close": 83.98,
+          "vol": 215083.31,
+          "amount": 1793239.585
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260603",
+          "open": 83.01,
+          "high": 83.85,
+          "low": 81.6,
+          "close": 82.72,
+          "vol": 168141.92,
+          "amount": 1393861.42
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260604",
+          "open": 74.45,
+          "high": 76.49,
+          "low": 74.0,
+          "close": 74.35,
+          "vol": 415823.94,
+          "amount": 3120017.214
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260605",
+          "open": 74.35,
+          "high": 75.09,
+          "low": 71.11,
+          "close": 72.32,
+          "vol": 293148.48,
+          "amount": 2140319.882
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260608",
+          "open": 71.55,
+          "high": 72.94,
+          "low": 67.37,
+          "close": 68.65,
+          "vol": 236892.18,
+          "amount": 1645402.764
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260609",
+          "open": 69.3,
+          "high": 70.28,
+          "low": 66.87,
+          "close": 69.64,
+          "vol": 215011.61,
+          "amount": 1469030.3164
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260610",
+          "open": 69.3,
+          "high": 70.98,
+          "low": 67.31,
+          "close": 68.05,
+          "vol": 154742.95,
+          "amount": 1063440.28213
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260611",
+          "open": 68.28,
+          "high": 71.41,
+          "low": 66.86,
+          "close": 68.87,
+          "vol": 226161.27,
+          "amount": 1556997.80806
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260612",
+          "open": 70.17,
+          "high": 73.64,
+          "low": 68.6,
+          "close": 72.66,
+          "vol": 315805.16,
+          "amount": 2266271.11138
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260615",
+          "open": 73.15,
+          "high": 74.36,
+          "low": 70.71,
+          "close": 72.64,
+          "vol": 276729.07,
+          "amount": 1991667.81811
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260616",
+          "open": 74.1,
+          "high": 77.17,
+          "low": 73.02,
+          "close": 75.1,
+          "vol": 334984.92,
+          "amount": 2520327.34594
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260617",
+          "open": 75.99,
+          "high": 76.2,
+          "low": 74.3,
+          "close": 75.65,
+          "vol": 210200.34,
+          "amount": 1582614.48668
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260618",
+          "open": 74.65,
+          "high": 77.95,
+          "low": 74.18,
+          "close": 76.08,
+          "vol": 242710.37,
+          "amount": 1845424.69293
+        },
+        {
+          "ts_code": "301358.SZ",
+          "trade_date": "20260622",
+          "open": 78.6,
+          "high": 86.66,
+          "low": 76.5,
+          "close": 85.86,
+          "vol": 427988.52,
+          "amount": 3528014.4725
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 72.32,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 72.66,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 76.08,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260529",
+          "holder_name": "湖南裕富创业投资管理合伙企业(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2723600.0,
+          "change_ratio": 0.3584
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "湖南裕能",
+    "ts_code": "301358.SZ",
+    "industry": "电气设备（锂电池正极材料）",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "磷酸铁锂",
+          "revenue_contribution": "约95%",
+          "characteristics": "锂离子电池正极材料，主要应用于动力电池和储能电池，成本优势突出，循环寿命长"
+        },
+        {
+          "name": "三元正极材料",
+          "revenue_contribution": "约5%",
+          "characteristics": "高能量密度方向配套产品，部分客户需求"
+        }
+      ],
+      "business_model": "B2B工业品供应商，产品直销下游电池制造商，以规模成本和长期合作为核心竞争壁垒",
+      "market_rank": "国内磷酸铁锂正极材料市占率第一",
+      "market_share_estimate": "~25%-30%（2024-2025年数据）",
+      "brand_strength": "强",
+      "regional_coverage": "中国为主，覆盖华东、西南等新能源产业集聚区，海外出口处于起步阶段"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "固相法磷酸铁锂生产工艺",
+          "description": "采用自主优化的高温固相合成工艺，实现低成本、高一致性的磷酸铁锂量产",
+          "patent_count": 30
+        },
+        {
+          "name": "前驱体及掺杂改性技术",
+          "description": "通过离子掺杂、碳包覆等提升材料导电性和压实密度，改善电池性能",
+          "patent_count": 15
+        }
+      ],
+      "tech_independence": "全部自研，核心设备和工艺自主可控，不依赖进口",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "凭借规模效应和成本控制能力处于行业头部，磷酸铁锂技术路线成熟，公司市占率持续领先",
+      "rnd_personnel_ratio": "~10%",
+      "rnd_positioning": "研发投入绝对值行业领先，注重工艺改进和降本增效，而非颠覆性创新"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企（动力电池制造商）",
+          "proportion_estimate": "约80%"
+        },
+        {
+          "type": "国企/央企（储能领域）",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "高度集中",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "在手订单可覆盖未来6~12个月生产，已签长协覆盖主要客户",
+      "order_acquisition_mode": "战略合作协议+框架合同+直销，少数通过招投标",
+      "repeat_purchase_rate": "核心客户年度复购率接近100%，深度绑定",
+      "key_customers": [
+        "宁德时代 (300750.SZ)",
+        "比亚迪 (002594.SZ)",
+        "中创新航 (03931.HK)",
+        "亿纬锂能 (300014.SZ)",
+        "蜂巢能源"
+      ],
+      "customer_stock_performance": [
+        {
+          "name": "宁德时代 (300750.SZ)",
+          "recent_trend": "近一个月股价在280-310元区间震荡，电池龙头估值修复中",
+          "source": "A股"
+        },
+        {
+          "name": "比亚迪 (002594.SZ)",
+          "recent_trend": "股价维持在310-335元，新能源车销量支撑，走势强于大盘",
+          "source": "A股"
+        },
+        {
+          "name": "中创新航 (03931.HK)",
+          "recent_trend": "港股价格在25-30港元波动，受产业链去库存影响相对弱势",
+          "source": "港股"
+        }
+      ],
+      "business_segment_clients": [
+        {
+          "segment": "磷酸铁锂动力电池材料",
+          "direct_buyers": [
+            "宁德时代",
+            "比亚迪",
+            "中创新航",
+            "亿纬锂能",
+            "蜂巢能源"
+          ],
+          "application": "新能源乘用车/商用车动力电池",
+          "representative_client_ticker": "300750.SZ (宁德时代)",
+          "client_stock_trend": "近期股价280-310元，底部企稳，市场对锂电需求预期改善",
+          "revenue_contribution": "约80%",
+          "conduction_logic": "下游整车销量和电池企业排产直接影响磷酸铁锂订单量，宁德/比亚迪排产提升会迅速传导至裕能出货量"
+        },
+        {
+          "segment": "磷酸铁锂储能电池材料",
+          "direct_buyers": [
+            "宁德时代",
+            "亿纬锂能",
+            "海辰储能",
+            "鹏辉能源"
+          ],
+          "application": "电网储能、工商业储能系统",
+          "representative_client_ticker": "300438.SZ (鹏辉能源)",
+          "client_stock_trend": "近期股价45-55元，受储能政策刺激有所反弹",
+          "revenue_contribution": "约15%",
+          "conduction_logic": "国内储能招标量及装机量提升→储能电池厂采购增加→裕能直接受益"
+        },
+        {
+          "segment": "三元正极材料及海外业务",
+          "direct_buyers": [
+            "部分合资电池企业",
+            "海外客户（如特斯拉、LG新能源）"
+          ],
+          "application": "高镍/三元电池出口",
+          "representative_client_ticker": "LG Energy Solution (373220.KS)",
+          "client_stock_trend": "韩国KOSPI上市，近期股价在450,000-500,000韩元，海外电池增长放缓",
+          "revenue_contribution": "约5%",
+          "conduction_logic": "海外客户认证周期长，订单稳定但规模较小，短期弹性有限"
+        }
+      ],
+      "order_stability_detail": {
+        "long_term_ratio": "超过70%的收入来自框架协议或长协，锁量锁价或公式定价",
+        "pricing_mechanism": "主要采用‘碳酸锂价格+加工费’模式，成本联动",
+        "customer_stickiness": "基于产品一致性、稳定的供应能力、成本优势，叠加3-6个月认证和产线磨合期，替换成本高"
+      },
+      "core_risks_and_catalysts": [
+        {
+          "risk": "客户集中度过高，宁德时代+比亚迪合计占比可能超过65%，议价能力受限",
+          "level": "高"
+        },
+        {
+          "risk": "下游电池厂自建正极材料产线，面临自供替代威胁",
+          "level": "中"
+        },
+        {
+          "catalyst": "海外储能及动力客户认证突破，打开新增量",
+          "timeline": "2026H2-2027",
+          "probability": "中"
+        },
+        {
+          "catalyst": "磷酸锰铁锂新产品放量，提升单吨毛利",
+          "timeline": "2026H2",
+          "probability": "中"
+        }
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为碳酸锂、磷酸铁，碳酸锂价格波动对公司成本影响大；供应商以国内大型锂盐厂为主",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "短期产能充裕，但新基地建设进度可能受环评和设备交期影响",
+      "outsourcing_ratio": "少量前驱体工序外包，核心烧结工艺全部自产",
+      "key_talent_dependence": "对核心研发和工艺管理团队依赖度较高，行业人才争夺激烈",
+      "ecosystem_dependence": "依赖电池厂集中的国内新能源产业集群（湖南、四川、云南等）"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "享受高新技术企业税收优惠（15%所得税率）",
+        "获评国家级‘专精特新’小巨人企业",
+        "多次承担湖南省重大科技专项，获地方政府产业资金支持",
+        "符合锂电池材料产业目录，享受西部产业转移税收优惠（四川、云南基地）"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "磷酸铁锂生产工艺成熟，环保要求达标，当前无重大合规隐患"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "无单一实际控制人，主要股东为湘潭电化集团、宁德时代、比亚迪等",
+      "pledge_ratio_estimate": "低于10%",
+      "recent_trading": "湖南裕富创业投资管理合伙企业于2026年5月29日减持约2,723,600股，占股本0.36%，套现可能，短期偏空",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续扩产并绑定大客户，战略目标达成度高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "钠离子电池、固态电池等下一代电池技术可能对磷酸铁锂形成替代，长期存在不确定性"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "碳酸锂价格大幅波动或上游矿端供给中断可能影响成本与供应稳定性"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户宁德时代、比亚迪合计占比极高，一旦丢单或降价将剧烈冲击业绩"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "新能源产业扶持力度稳定，暂无重大监管收紧迹象"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "行业扩张导致核心技术和管理人才缺口，股权激励覆盖度不足可能加大流失"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "工艺路线成熟，主要专利自主，未涉及重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "无重大公开ESG负面事件，生产环节需持续关注废水废气排放合规"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡反弹",
+      "price_trend_detail": "近15日先抑后扬：6月初从85元急跌至68.65元低点，随后持续放量反弹，最新收盘85.86元，V形修复，但未突破前高88.84元",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比1.55，温和放量，反弹过程中成交活跃，市场资金关注度上升",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近两周反弹强劲，股价已站上7周均线（估算约75-76元），中期趋势由空转多，但需确认有效站稳",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "2026年5月29日湖南裕富创业投资合伙企业减持0.36%股份，套现信号，但规模较小，后续需跟踪",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "急跌后放量反弹，量价配合较好，技术面修复；股东小幅减持未明显冲击股价，市场情绪偏乐观，但高度集中客户仍是隐忧"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "海外磷酸铁锂渗透率提升，公司获得海外头部客户认证",
+        "timeline": "2026年底-2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "磷酸锰铁锂（LMFP）新产线量产，配套高端动力车型",
+        "timeline": "2026年下半年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "国内储能市场爆发性增长，带动磷酸铁锂二次需求",
+        "timeline": "持续",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "磷酸铁锂行业绝对龙头，规模与成本优势护城河深厚",
+        "与宁德时代、比亚迪等头部客户深度绑定，订单稳定性强"
+      ],
+      "top_risks": [
+        "下游客户集中度过高，议价能力受限，且面临电池厂自供威胁",
+        "碳酸锂价格大幅波动及新电池技术路线替代的中长期不确定性"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "短期量价修复吸引资金，但股东减持与客户高度集中风险尚存；龙头地位提供防御性，但超额收益需等待新产品放量或海外突破信号"
+    }
+  }
+}

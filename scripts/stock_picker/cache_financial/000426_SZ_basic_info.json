@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-22 21:30:40",
+    "expires_at": "2026-06-29 21:30:40",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "000426.SZ",
+    "symbol": "000426",
+    "name": "兴业银锡",
+    "industry": "铅锌",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "19960828"
+  }
+}

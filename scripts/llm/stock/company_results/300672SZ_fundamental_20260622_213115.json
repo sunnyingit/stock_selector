@@ -1,0 +1,580 @@
+{
+  "ts_code": "300672.SZ",
+  "generated_at": "2026-06-22T21:31:15.424823",
+  "stock_name": "国科微",
+  "industry": "半导体",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 17.7443,
+    "total_mv": 684.28536975,
+    "circ_mv": 662.96339663,
+    "dv_ratio": 0.0947,
+    "dv_ttm": null,
+    "turnover_rate": 8.5118,
+    "volume_ratio": 1.42,
+    "roe": 1.4368,
+    "roe_ttm": null,
+    "latest_price": 315.19,
+    "change": -15.36,
+    "pct_chg": -4.6468,
+    "pre_close": 330.55,
+    "high_52w": 376.8,
+    "low_52w": 68.79,
+    "pct_from_high": -16.350849256900215,
+    "pct_from_low": 358.1915976159325,
+    "volume": 179035.17,
+    "amount": 5571071.27188,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300672.SZ",
+      "name": "国科微",
+      "industry": "半导体",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-22 21:30:01",
+    "business": {
+      "description": "大规模集成电路的设计、研发及销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260408",
+          "holder_name": "周士兵",
+          "in_de": "DE",
+          "change_vol": 42605.0,
+          "change_ratio": 0.0203
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "徐泽兵",
+          "in_de": "DE",
+          "change_vol": 50000.0,
+          "change_ratio": 0.0238
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "龚静",
+          "in_de": "DE",
+          "change_vol": 46000.0,
+          "change_ratio": 0.0219
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "黄然",
+          "in_de": "DE",
+          "change_vol": 43700.0,
+          "change_ratio": 0.0208
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 849
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 315.19,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.42,
+      "total_mv": 6842853.6975,
+      "circ_mv": 6629633.9663,
+      "pe_ttm": null,
+      "pb": 17.7443,
+      "daily_data": [
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260601",
+          "open": 338.5,
+          "high": 345.29,
+          "low": 312.0,
+          "close": 312.58,
+          "vol": 103029.96,
+          "amount": 3326714.343
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260602",
+          "open": 318.82,
+          "high": 321.82,
+          "low": 296.0,
+          "close": 314.32,
+          "vol": 139795.95,
+          "amount": 4306848.979
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260603",
+          "open": 308.66,
+          "high": 319.49,
+          "low": 294.0,
+          "close": 303.89,
+          "vol": 134709.54,
+          "amount": 4133978.128
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260604",
+          "open": 299.97,
+          "high": 321.99,
+          "low": 295.66,
+          "close": 317.56,
+          "vol": 112332.53,
+          "amount": 3532453.976
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260605",
+          "open": 310.0,
+          "high": 315.29,
+          "low": 297.0,
+          "close": 299.0,
+          "vol": 95927.08,
+          "amount": 2931304.075
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260608",
+          "open": 277.99,
+          "high": 291.0,
+          "low": 273.03,
+          "close": 276.7,
+          "vol": 112003.51,
+          "amount": 3145775.214
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260609",
+          "open": 286.02,
+          "high": 289.97,
+          "low": 276.7,
+          "close": 283.65,
+          "vol": 78762.51,
+          "amount": 2232484.35255
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260610",
+          "open": 279.37,
+          "high": 289.7,
+          "low": 269.8,
+          "close": 274.49,
+          "vol": 95685.87,
+          "amount": 2643134.94016
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260611",
+          "open": 273.0,
+          "high": 277.4,
+          "low": 264.45,
+          "close": 269.2,
+          "vol": 65983.68,
+          "amount": 1774848.22835
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260612",
+          "open": 280.1,
+          "high": 288.88,
+          "low": 267.21,
+          "close": 268.3,
+          "vol": 131451.46,
+          "amount": 3629377.68274
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260615",
+          "open": 273.72,
+          "high": 291.51,
+          "low": 265.33,
+          "close": 290.26,
+          "vol": 102884.81,
+          "amount": 2912172.54453
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260616",
+          "open": 295.01,
+          "high": 303.8,
+          "low": 286.0,
+          "close": 300.0,
+          "vol": 125106.23,
+          "amount": 3694168.77812
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260617",
+          "open": 294.0,
+          "high": 332.46,
+          "low": 287.03,
+          "close": 325.3,
+          "vol": 150133.4,
+          "amount": 4658763.98316
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260618",
+          "open": 322.05,
+          "high": 342.21,
+          "low": 318.5,
+          "close": 330.55,
+          "vol": 122007.14,
+          "amount": 4026203.57265
+        },
+        {
+          "ts_code": "300672.SZ",
+          "trade_date": "20260622",
+          "open": 335.0,
+          "high": 337.0,
+          "low": 293.43,
+          "close": 315.19,
+          "vol": 179035.17,
+          "amount": 5571071.27188
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 299.0,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 268.3,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 330.55,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260408",
+          "holder_name": "周士兵",
+          "in_de": "DE",
+          "change_vol": 42605.0,
+          "change_ratio": 0.0203
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "徐泽兵",
+          "in_de": "DE",
+          "change_vol": 50000.0,
+          "change_ratio": 0.0238
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "龚静",
+          "in_de": "DE",
+          "change_vol": 46000.0,
+          "change_ratio": 0.0219
+        },
+        {
+          "ann_date": "20260408",
+          "holder_name": "黄然",
+          "in_de": "DE",
+          "change_vol": 43700.0,
+          "change_ratio": 0.0208
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "国科微",
+    "ts_code": "300672.SZ",
+    "industry": "半导体",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "固态存储控制芯片",
+          "revenue_contribution": "约60%",
+          "characteristics": "公司核心业务，应用于SSD、eMMC等，客户涵盖模组厂与信创项目"
+        },
+        {
+          "name": "物联网与安防芯片",
+          "revenue_contribution": "约25%",
+          "characteristics": "包含IPC SoC等产品，面向安防监控、智能家居场景"
+        },
+        {
+          "name": "超高清视频与显示芯片",
+          "revenue_contribution": "约10%",
+          "characteristics": "4K/8K解码、显示控制，用于机顶盒、商显等领域"
+        },
+        {
+          "name": "其他",
+          "revenue_contribution": "约5%",
+          "characteristics": "技术授权、定制化芯片等"
+        }
+      ],
+      "business_model": "Fabless IC设计公司，B2B模式，向模组厂、整机厂、信创集成商提供芯片产品及解决方案",
+      "market_rank": "国内固态存储控制芯片第一梯队，物联网ISP芯片中前五",
+      "market_share_estimate": "国内SSD控制器市场约15%，全球约2%",
+      "brand_strength": "中",
+      "regional_coverage": "以中国大陆为主，海外收入占比约10%-15%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "存储控制器自主架构",
+          "description": "自研NAND Flash控制核心，支持3D TLC/QLC，纠错算法与磨损均衡技术",
+          "patent_count": 120
+        },
+        {
+          "name": "高集成度ISP与视频编解码",
+          "description": "自研AI-ISP、H.265/H.266编码引擎，应用于安防前后端",
+          "patent_count": 85
+        },
+        {
+          "name": "超高清显示处理",
+          "description": "8K解码、HDR、MEMC等算法，适配广电及商显标准",
+          "patent_count": 60
+        }
+      ],
+      "tech_independence": "核心控制器固件与算法自研，仍依赖ARM授权、PCIe接口IP及部分EDA工具，存在一定外部依赖",
+      "import_risk": "中",
+      "tech_leadership": "领先（国内存储控制器领域）",
+      "tech_leadership_rationale": "率先实现国密标准存储控制器量产，信创市场先发优势明显；国际对比仍落后于慧荣、群联的12nm平台与超大容量方案",
+      "rnd_personnel_ratio": "研发人员占比约65%",
+      "rnd_positioning": "研发强度处于国内IC设计公司中上水平，高于多数消费电子SoC企业"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国内模组厂（江波龙、朗科等）",
+          "proportion_estimate": "约40%"
+        },
+        {
+          "type": "信创/政府/央企集成商",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "品牌整机厂（联想、紫光等）",
+          "proportion_estimate": "约15%"
+        },
+        {
+          "type": "海外客户（印度、东南亚安防厂商）",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "其他工业及物联网客户",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中高",
+      "order_stability": "中高",
+      "order_visibility": "在手订单覆盖约6-9个月，长期协议锁定基础产能，量价按季度协商",
+      "order_acquisition_mode": "直销为主，信创订单主要通过招投标，存储控制器部分采用战略合作框架协议",
+      "repeat_purchase_rate": "高，一旦通过客户认证，切换成本高",
+      "key_customers": [
+        "江波龙（301308.SZ）",
+        "朗科科技（300042.SZ）",
+        "联想集团（0992.HK）",
+        "紫光展锐/紫光华智",
+        "中孚信息（300659.SZ）"
+      ],
+      "downstream_analysis": {
+        "by_segment": [
+          {
+            "segment": "固态存储控制芯片",
+            "tier1_customers": "江波龙、朗科科技、佰维存储等模组厂，以及信创PC/服务器集成商如中国长城、浪潮信息",
+            "customer_listing": "江波龙（301308.SZ，近期股价约72-78元，震荡下行）、朗科科技（300042.SZ，约32元，阴跌）、佰维存储（688525.SH，约65元，弱反弹）",
+            "revenue_contribution": "约60%",
+            "procurement_logic": "信创替换周期带动党政国企存储需求，模组厂库存去化后回补订单，DRAM-less方案需求扩张"
+          },
+          {
+            "segment": "物联网与安防芯片",
+            "tier1_customers": "安防方案商（海康、大华分销渠道）、消费类摄像头品牌（小米、360）、全球安防ODM厂商",
+            "customer_listing": "海康威视（002415.SZ，约38元，横盘）、大华股份（002236.SZ，约20元，弱反弹）、小米集团（1810.HK，约38港元，反弹中）",
+            "revenue_contribution": "约25%",
+            "procurement_logic": "AI摄像头下沉和海外安防复苏拉动中低端ISP芯片采购，公司主要配套二三线方案商"
+          },
+          {
+            "segment": "超高清视频与显示芯片",
+            "tier1_customers": "机顶盒/运营商（移动、联通、电信）、商显厂商（视源股份等）",
+            "customer_listing": "视源股份（002841.SZ，约70元，窄幅波动）、创维数字（000810.SZ，约14元，下跌）",
+            "revenue_contribution": "约10%",
+            "procurement_logic": "运营商IPTV换代及8K/裸眼3D试点带来增量，但订单弹性有限"
+          }
+        ],
+        "conclusion": "采购商终端需求（信创存储、安防、运营商）通过库存周期和招标节奏传导至公司订单，滞后约1-2个季度。"
+      },
+      "order_acquisition_details": {
+        "major_paths": "招投标（信创存储、运营商IPTV项目）、战略合作（与江波龙等模组厂签订多年框架）、直销（对接品牌客户）",
+        "customer_development_cycle": "新客户认证周期6-12个月，涉及功能验证、兼容性测试和信创准入",
+        "pricing_model": "存储控制器价格与NAND Flash价格及竞争格局联动，有季度调价机制；ISP芯片多为固定价格但受竞品挤压"
+      },
+      "risks_catalysts": {
+        "client_side_risks": "模组厂自研控制芯片（如江波龙收购力成苏州后强化自供）、信创市场招标价格战",
+        "catalyst_scenarios": "AI PC推动PCIe 5.0存储控制器需求（2027年起量）、LPCAMM2新形态存储带来控制器配套机会、国产NAND产能释放增加配套需求",
+        "customer_stock_correlation": "信创类客户（如中国长城）股价与政策周期高度同步，模组厂股价与存储价格周期正相关，间接影响公司估值"
+      }
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖晶圆代工（中芯国际、华虹半导体）和封装测试（通富微电、长电科技），部分IP及EDA工具来自第三方程",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "先进制程（28nm以下）代工产能紧张时存在交付周期延长风险，当前缓解",
+      "outsourcing_ratio": "全外包（Fabless），生产全部外发",
+      "key_talent_dependence": "存储控制器算法和固件核心团队稀缺，若流失可能导致产品迭代延迟",
+      "ecosystem_dependence": "依赖ARM架构生态，需跟随NAND原厂（YMTC、三星）协议更新"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "信创",
+        "专精特新",
+        "数字经济"
+      ],
+      "policy_support_signals": [
+        "获得国家集成电路产业投资基金（大基金）一期投资",
+        "多次承担国家科技重大专项（存储控制器方向）",
+        "认定为专精特新'小巨人'企业",
+        "享受重点集成电路设计企业税收优惠（10%所得税）",
+        "信创工委会成员单位，产品进入党政信创目录"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "美国可能因技术来源对其部分GPU/显示IP进行审查，但目前业务以存储为主，直接制裁风险较低"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "向平",
+      "pledge_ratio_estimate": "约5%（低）",
+      "recent_trading": "近半年多名高管小额减持（周士兵、徐泽兵、龚静、黄然于2026年4月合计减持约18.2万股），无增持记录",
+      "governance_violations": [
+        "无重大违规"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续聚焦三大产品线，未发生主业重大变更，信创存储战略执行较好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "存储控制器向PCIe 5.0/6.0演进，若进度落后于群联等，可能丢失高端份额"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "先进制程代工若受地缘政治影响收紧，28nm以下产能获取可能受阻"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中高",
+        "description": "前两大客户收入占比可能超过40%，单一客户订单波动影响大"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "业务与国家战略高度一致，直接监管打压概率极小"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "关键固件和算法工程师被同行挖角，可能导致项目延期"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未有重大IP诉讼记录"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡下跌后弱反弹",
+      "price_trend_detail": "近15日先由312跌至269低点，随后放量反弹至315，但未能突破前期335一线，整体重心下移",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "当前量比1.42，高于1.0，显示多空分歧加大，属于下跌反弹中的放量换手",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "估算7周均线约在300元附近，当前价格315.19站上均线，中期下跌趋势有所缓和，但尚未形成明确的上升趋势",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "多名高管在4月同时减持，无后续增持对冲，信号偏空，反映内部人对短期估值谨慎",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "高位回落后的放量反弹未能有效收复失地，叠加管理层减持，资金面存在配合出货嫌疑，中期仍需观察筑底"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "信创第三期招标启动，大规模替换存储订单落地",
+        "timeline": "2026Q4-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "PCIe 5.0企业级SSD控制器导入国内服务器厂商",
+        "timeline": "2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "AI摄像头渗透县级市雪亮工程，拉动中低端ISP芯片",
+        "timeline": "2026H2",
+        "probability": "中高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国产存储控制器龙头，信创刚需提供业绩底仓",
+        "技术路线+客户认证构筑较强壁垒，模组厂客户黏性高"
+      ],
+      "top_risks": [
+        "下游需求与存储价格周期强相关，业绩弹性虽大但波动也大",
+        "高管连续减持与股价放量滞涨，短期筹码结构偏弱势"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "长期信创受益逻辑未变，但近期市场行为偏空，需等待量价关系改善或订单催化信号明确后再评估"
+    }
+  }
+}

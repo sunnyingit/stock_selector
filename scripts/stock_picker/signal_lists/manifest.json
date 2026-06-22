@@ -13,7 +13,7 @@
       "completed_count": 0,
       "tracking_count": 75,
       "win_rate": 0,
-      "last_update": "2026-06-20",
+      "last_update": "2026-06-22",
       "json_file": "all_2026-06-19.json",
       "archived": false,
       "pending_count": 75
@@ -31,12 +31,48 @@
       "completed_count": 0,
       "tracking_count": 0,
       "win_rate": 0,
-      "last_update": "2026-06-20",
+      "last_update": "2026-06-22",
       "json_file": "all_2026-06-20.json",
       "archived": false,
       "pending_count": 0
+    },
+    {
+      "scan_id": "all_2026-06-21",
+      "scan_date": "2026-06-21",
+      "strategy": "all",
+      "total_signals": 0,
+      "new_signals": 0,
+      "merged_signals": 77,
+      "signal_expire_days": 15,
+      "verified": true,
+      "fully_verified": true,
+      "completed_count": 0,
+      "tracking_count": 0,
+      "win_rate": 0,
+      "last_update": "2026-06-22",
+      "json_file": "all_2026-06-21.json",
+      "archived": false,
+      "pending_count": 0
+    },
+    {
+      "scan_id": "all_2026-06-22",
+      "scan_date": "2026-06-22",
+      "strategy": "all",
+      "total_signals": 14,
+      "new_signals": 14,
+      "merged_signals": 8,
+      "signal_expire_days": 15,
+      "verified": true,
+      "fully_verified": false,
+      "completed_count": 0,
+      "tracking_count": 14,
+      "win_rate": 0,
+      "last_update": "2026-06-22",
+      "json_file": "all_2026-06-22.json",
+      "archived": false,
+      "pending_count": 14
     }
   ],
   "archived_scans": [],
-  "last_archive_check": "2026-06-20 17:47:04"
+  "last_archive_check": "2026-06-22 17:54:08"
 }

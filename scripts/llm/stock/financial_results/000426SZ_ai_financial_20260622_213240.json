@@ -1,0 +1,247 @@
+{
+  "ts_code": "000426.SZ",
+  "generated_at": "2026-06-22T21:32:40.117241",
+  "stock_name": "兴业银锡",
+  "industry": "铅锌",
+  "current_price": 43.01,
+  "raw_analysis_time": "2026-06-22 21:31:33",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 44.8118,
+    "pe_ttm": 28.6293,
+    "pb": 7.0547,
+    "total_mv": 763.70095758,
+    "circ_mv": 763.51588555,
+    "dv_ratio": 0.1628,
+    "dv_ttm": 0.1628,
+    "turnover_rate": 6.3264,
+    "volume_ratio": 1.45,
+    "roe": 13.1693,
+    "roe_ttm": null,
+    "latest_price": 43.01,
+    "change": 3.44,
+    "pct_chg": 8.6935,
+    "pre_close": 39.57,
+    "high_52w": 74.8,
+    "low_52w": 13.14,
+    "pct_from_high": -42.5,
+    "pct_from_low": 227.32115677321156,
+    "volume": 1123059.15,
+    "amount": 4659768.45339,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 21.3,
+      "operate_profit_yi": 14.69,
+      "net_profit_yi": 13.77,
+      "net_profit_parent_yi": 13.38,
+      "basic_eps": 0.7533,
+      "diluted_eps": 0.7533
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-22",
+        "days_from_end": 112
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "兴业银锡",
+    "ts_code": "000426.SZ",
+    "industry": "铅锌",
+    "analysis_date": "2026-06-22",
+    "current_price": 43.01,
+    "overall_rating": "中性",
+    "confidence": 0.7,
+    "summary": "周期高盈利阶段，Q1净利13.4亿推动全年预测至50亿，当前PE(TTM)28.6倍，基于2026E动态PE约15倍处于行业周期顶部合理上沿，安全边际有限；利润质量有待现金流验证。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "EV_EBITDA",
+      "excluded_methods": [
+        {
+          "method": "PE",
+          "reason": "周期顶部PE失真，盈利高点低PE可能形成估值陷阱"
+        },
+        {
+          "method": "DCF",
+          "reason": "资源品价格波动大，远期现金流可预测性差"
+        }
+      ],
+      "selection_rationale": "铅锌属于强周期重资产行业，资产价值（PB）和息税折旧前盈利（EV/EBITDA）更能反映周期性底部与顶部的真实估值水位。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收85~90亿，同比大幅增长，基于Q1营收21.3亿接近2025年单季均值两倍、金属价格高位运行且产量稳定。",
+      "net_profit_growth_assumption": "预计2026年归母净利润50亿左右，同比增长约80%+，Q1净利13.4亿奠定高基数，下半年若价格不出现暴跌，全年利润将创历史新高。",
+      "forecast_net_profit": 50.0,
+      "forecast_basis": "2026Q1归母净利润13.38亿，年化53.5亿，保守给予50亿预测；参考行业景气度和铅锌价格处于强势周期。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 28.63,
+        "industry_avg_pe": "铅锌行业周期顶部通常压缩至10~15倍",
+        "historical_pe_range": "历史PE区间约10~50倍（盈利低谷PE极高，高峰PE极低）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前TTM PE 28.6倍反映的是过去四个季度利润尚未完全体现Q1爆发；基于2026E利润，动态PE约15.3倍，处于周期顶部合理上沿，但若以PB主导法则看，PE参考价值有限。"
+      },
+      "pb_analysis": {
+        "current_pb": 7.05,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "当前PB 7.05倍，对应ROE 13.17%（TTM），PB-ROE匹配度较差；即使假设2026年ROE提升至30%+，仍属于周期高点高PB状态，历史中枢通常在2~4倍，当前已大幅溢价。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": null,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "周期股利润增速波动剧烈，PEG指标失去连续性，不适用。"
+      },
+      "dcf_logic": "不适用（强周期资源品，远期自由现金流高度依赖商品价格，预测可靠性低）。",
+      "target_price_range": {
+        "low": 28.2,
+        "high": 42.3,
+        "basis": "基于预测2026年净利润50亿，给予周期性顶部合理PE 10~15倍，对应市值500~750亿，总股本17.76亿，目标价28.2~42.3元。当前股价43.01元略高于区间上沿。"
+      },
+      "safety_margin": "当前价格高出目标价上限约1.7%，安全边际极薄；若盈利不及预期或金属价格回调，下行压力较大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收21.30亿，推算同比大幅增长（2025年报未披露，但Q1占全年比重通常较低，强劲开局）。",
+        "net_profit": "归母净利润13.38亿，单季已接近历史年度峰值水平，盈利爆发力极强。",
+        "gross_margin": "营业利润率达68.9%（营业利润14.69亿/营收21.30亿），反映铅锌采选极高毛利，成本优势显著。",
+        "cash_flow_quality": "尚未披露现金流量表，利润含金量无法直接验证，需关注后续经营现金流是否匹配净利润。",
+        "roe_trend": "Q1年化ROE超过40%（净利润13.38亿，期初净资产约108亿），盈利能力处于历史最佳水平，但持续性取决于金属价格。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露具体明细，从采矿运营特征推断一次性损益占比低，但需中报确认有无大额资产处置或补贴。",
+      "cash_profit_ratio": null,
+      "related_party_ratio": "数据不足，未披露关联交易金额。",
+      "revenue_recognition_risk": "矿产品销售通常以发货或结算确认收入，无预收款模式，收入确认风险较低；但应收账款周转率未知。",
+      "quality_conclusion": "存疑，需关注（因缺乏现金流及资产负债表数据，无法排除利润虚增或营运资金占用的风险）。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "单季归母净利润13.38亿，年化超过50亿，远高于历史水平，业绩进入爆发期。",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "2026Q1净利13.38亿，营业利润率68.9%"
+      },
+      {
+        "rank": 2,
+        "signal": "营业利润率69%，显示公司拥有极强的资源禀赋和成本控制力，定价权突出。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "营业利润14.69亿，营收21.30亿"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周低点已反弹227%，市场关注度和成交量大幅放大，资金认可度高。",
+        "category": "估值修复",
+        "impact": "中",
+        "data_support": "52周低点13.14元，最新43.01元，换手率6.33%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "当前股价较52周高点74.8元下跌42.5%，高位套牢盘压力大，技术面存在回调需求。",
+        "category": "其他",
+        "impact": "高",
+        "data_support": "52周高点74.8元，跌幅42.5%"
+      },
+      {
+        "rank": 2,
+        "signal": "缺乏现金流数据，无法确认净利润是否转化为真金白银，存在利润调节或应收账款激增风险。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "未披露现金流量表，经营现金流/净利润比值未知"
+      },
+      {
+        "rank": 3,
+        "signal": "铅锌价格若出现反转，高盈利将迅速收窄，周期下行时PB和PE可能双杀。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "行业属性强周期，历史上价格波动剧烈"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "单季净利13.38亿、营业利润率69%，盈利爆发力历史罕见。",
+      "most_important_bear": "股价距52周高点跌幅达42.5%，且利润含金量未经现金流验证，高位风险不容忽视。",
+      "decisive_factor": "未来两个季度铅锌价格走势及经营现金流能否匹配净利润，将决定估值能否维持。"
+    },
+    "financial_quality_score": {
+      "score": 63,
+      "dimensions": {
+        "profitability": "25分（营业利润率69%、ROE年化超40%，盈利能力行业顶尖）",
+        "growth": "20分（Q1营收和利润同比爆发，成长性突出）",
+        "cash_flow": "10分（财报未披露现金流，无法评估质量，给予基础分）",
+        "balance_sheet": "10分（资产负债表数据缺失，无法评估杠杆和资产质量，给予基础分）"
+      },
+      "earnings_quality_adjustment": "因现金流和资产负债表缺失，综合下调4分，利润质量处于验证期。",
+      "conclusion": "财务质量中等偏上，盈利能力极强，但现金转化和资产稳健性待中报确认。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季归母净利润（环比）",
+        "current_value": "13.38亿",
+        "threshold": "若Q2净利润低于10亿则警示",
+        "direction": "需要保持",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "经营活动现金流/净利润比值",
+        "current_value": "未知",
+        "threshold": "≥0.8",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "铅锌现货价格（SHFE）",
+        "current_value": "需实时查询",
+        "threshold": "自高位回落15%以上",
+        "direction": "不能跌破",
+        "verify_timing": "月度数据"
+      },
+      {
+        "metric": "毛利率（营业利润率）",
+        "current_value": "68.9%",
+        "threshold": "低于55%则成本或售价压力显现",
+        "direction": "需要保持",
+        "verify_timing": "下季度财报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "当前股价43.01元，略高于基于2026E净利润50亿给予15倍PE的目标价上沿42.3元，估值修复已完成；盈利爆发但安全边际不足，且现金流未验证，不宜追高。若已持仓可继续持有观察Q2表现，未持仓等待回调至35元（对应PE 12.5倍）以下考虑介入。",
+      "position_advice": "可保留现有仓位的50%~70%，总仓位不宜超过20%；新增仓位需等待价格调整或现金流数据确认后分批建仓。",
+      "stop_loss": "若Q2单季净利润环比下滑超30%或铅锌价格跌破成本支撑位（参照沪锌20000元/吨），需减仓或止损。"
+    },
+    "risk_disclaimer": "本分析基于公开的2026年一季报及有限市场数据，缺少资产负债表和现金流量表，估值与利润质量判断存在局限性；市场风险、商品价格波动及信息披露变化可能导致实际结果显著偏离，本内容不构成投资建议。"
+  }
+}

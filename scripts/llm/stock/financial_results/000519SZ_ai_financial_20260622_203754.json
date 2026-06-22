@@ -1,0 +1,233 @@
+{
+  "ts_code": "000519.SZ",
+  "generated_at": "2026-06-22T20:37:54.317964",
+  "stock_name": "中兵红箭",
+  "industry": "专用机械",
+  "current_price": 22.37,
+  "raw_analysis_time": "2026-06-22 20:36:27",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 747.1103,
+    "pe_ttm": 138.275,
+    "pb": 2.9933,
+    "total_mv": 311.5154483,
+    "circ_mv": 311.5154483,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.2832,
+    "volume_ratio": 2.14,
+    "roe": 0.5266,
+    "roe_ttm": null,
+    "latest_price": 22.37,
+    "change": 2.03,
+    "pct_chg": 9.9803,
+    "pre_close": 20.34,
+    "high_52w": 24.32,
+    "low_52w": 15.58,
+    "pct_from_high": -8.018092105263156,
+    "pct_from_low": 43.58151476251605,
+    "volume": 1849767.6,
+    "amount": 4074580.4459,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 17.43,
+      "operate_profit_yi": 0.64,
+      "net_profit_yi": 0.47,
+      "net_profit_parent_yi": 0.55,
+      "basic_eps": 0.0392,
+      "diluted_eps": 0.0392
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-24",
+        "days_from_end": 114
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-22",
+        "days_from_end": 53
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "中兵红箭",
+    "ts_code": "000519.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2026-06-22",
+    "current_price": 22.37,
+    "overall_rating": "回避",
+    "confidence": 0.82,
+    "summary": "PE 138倍，PB 2.99倍但ROE仅0.53%，估值泡沫明显；2026Q1净利率仅3.1%，缺乏现金流支撑，利润质量待验证；题材支撑下股价高企，但基本面疲弱，安全边际极低。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "盈利波动大且自由现金流不稳定，无法可靠预测"
+        },
+        {
+          "method": "PEG",
+          "reason": "当前静态PE失真，盈利基数极低，PEG失去参考意义"
+        }
+      ],
+      "selection_rationale": "专用机械属重资产行业，资产价值决定安全边际，PB为主导；PE辅助观察盈利回归，但当前TTM PE高达138倍，已脱离基本面。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增长10%，军工装备订单缓慢恢复，但专用机械行业景气度一般。",
+      "net_profit_growth_assumption": "预计净利润增长33%，2026Q1归母净利润5463万，假设全年占比较低，且成本端改善与研发费用率稳定。",
+      "forecast_net_profit": 3.0,
+      "forecast_basis": "2026Q1归母净利润0.55亿，假定后三季度盈利逐季改善，全年实现3亿（历史TTM净利润约2.26亿）。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 138.275,
+        "industry_avg_pe": "25~40倍",
+        "historical_pe_range": "20~100倍（估算）",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "TTM PE 138倍，远超行业中枢，即便按预测2026年净利润3亿计算，前瞻PE仍高达104倍，安全边际不足。"
+      },
+      "pb_analysis": {
+        "current_pb": 2.9933,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB近3倍，但ROE仅0.53%，资产盈利能力极弱；理性看PB应远低于1倍，当前严重高估。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 33.0,
+        "estimated_peg": 4.18,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速33%，PEG=4.18，远大于1。"
+      },
+      "dcf_logic": "不适用（盈利极不稳定，自由现金流难以预测，且公司周期性明显）。",
+      "target_price_range": {
+        "low": 6.5,
+        "high": 11.5,
+        "basis": "主导估值PB：预测2026年末净资产约107亿，给予PB 1.5~2.0倍，对应市值160~214亿，股价11.5~15.4元；参考PE，3亿净利润给30倍PE仅90亿市值，6.5元。综合取保守区间6.5~11.5元。"
+      },
+      "safety_margin": "当前股价22.37元，远高于目标价上限，安全边际为负，溢价幅度大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营收17.43亿，规模较大，但同比数据缺失，无法判断趋势。",
+        "net_profit": "归母净利润5463万，净利率仅3.1%，盈利能力微弱。",
+        "gross_margin": "毛利率数据未披露，基于低净利率推测，毛利率可能在15%以下，成本控制或定价能力偏弱。",
+        "cash_flow_quality": "经营现金流数据缺失，无法评价利润含金量。",
+        "roe_trend": "ROE仅0.53%，处于极低水平，反映出资产利用效率极差。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，无法计算；但经营利润6403万与归母净利润5463万差距有限，推测一次性损益影响不大。",
+      "cash_profit_ratio": "经营现金流数据缺失，无法计算；需待中报验证。",
+      "related_party_ratio": "关联交易数据缺失，无法评估。",
+      "revenue_recognition_risk": "基于现有数据无法评估，缺少应收账款周转及预收款变化信息。",
+      "quality_conclusion": "存疑，需关注（关键数据缺失，但净利率低、ROE极弱，利润真实性存疑）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1研发费用9257万，占营收5.3%，显示公司持续投入技术储备，若未来转化为军品订单可能带来弹性。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用9257万元，营收17.43亿元"
+      },
+      {
+        "rank": 2,
+        "signal": "Q1经营利润6403万，虽规模小但维持盈利，未出现亏损，经营底线尚在。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "经营利润6403万"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "TTM PE 138倍，PB近3倍但ROE仅0.53%，估值与盈利能力严重背离，泡沫特征明显。",
+        "category": "估值过高",
+        "impact": "高",
+        "data_support": "PE=138.275，PB=2.9933，ROE=0.5266%"
+      },
+      {
+        "rank": 2,
+        "signal": "2026Q1净利率仅3.1%，属典型低效运营，缺乏利润弹性。",
+        "category": "毛利下降",
+        "impact": "高",
+        "data_support": "归母净利润5463万/营收17.43亿=3.1%"
+      },
+      {
+        "rank": 3,
+        "signal": "现金流数据缺失，历史上军品回款周期长，若应收高企，利润将进一步虚化。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "无现金流表数据，需后续跟踪"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用占比较高，长期存在技术突破可能，但短期难以兑现。",
+      "most_important_bear": "当前估值极高且ROE极低，股价严重脱离资产盈利能力，泡沫风险大。",
+      "decisive_factor": "军工订单能否大规模放量并显著提升净利率与ROE，是股价能否支撑的关键。"
+    },
+    "financial_quality_score": {
+      "score": 38,
+      "dimensions": {
+        "profitability": "12/25，净利率3.1%，ROE 0.53%，均显著低于行业，盈利能力极弱。",
+        "growth": "15/25，假设净利润增长33%，存在一定恢复预期，但基础薄弱。",
+        "cash_flow": "0/25，缺失现金流数据，无法评估，默认最差。",
+        "balance_sheet": "11/25，净资产规模较大但利用效率极低，推测负债率可能适中，但因数据缺失无法确认。"
+      },
+      "earnings_quality_adjustment": "由于现金流和关联交易数据缺失，无法验证利润真实性，综合下调5分。",
+      "conclusion": "财务质量低，盈利能力、资产效率差，缺失关键现金流数据，需谨慎。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "2026年中报经营现金流净额",
+        "current_value": "未知",
+        "threshold": "需为正且大于净利润的80%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "净资产收益率ROE",
+        "current_value": "0.53%",
+        "threshold": "下半年需回升至3%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "应回升至20%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "回避",
+      "reason": "当前估值严重偏离基本面，PE超过100倍而ROE不足1%，缺乏现金流验证；即使考虑军工题材，安全边际已基本消失。建议暂不介入，等待业绩实质性改善信号。",
+      "position_advice": "不持仓或清仓观望，待ROE回升至5%以上、PB压缩至1.5倍以下再考虑配置。",
+      "stop_loss": "若已持有，建议股价跌破20元或经营现金流持续为负时止损。"
+    },
+    "risk_disclaimer": "本分析基于历史财报和有限数据，市场存在不确定性，不构成投资建议。"
+  }
+}

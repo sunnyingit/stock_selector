@@ -1,0 +1,114 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-06-21T23:49:44.329833",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "石英晶振/频率控制元件",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "石英晶体谐振器、振荡器等频控器件制造",
+      "us_search_scope": "美股中从事精密计时、频率控制组件（MEMS/晶振）的直接竞争或同一产业链公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "SiTime是全球MEMS硅晶振龙头，泰晶科技以传统石英晶振为主，两者同属频控器件赛道，存在技术替代与竞争关系。SiTime的业绩指引、估值变动及终端需求判断直接反映频控行业景气度，通过行业对标逻辑传导至泰晶科技估值。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "CTS产品线包含频率控制器件，与泰晶科技处于同一大行业，但CTS业务多元，映射强度较弱，作为辅助参考。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "recent_3d_change_pct": -0.72,
+        "recent_3d_volatility": "先抑后扬再回落，振幅中等，反映市场对半导体制裁与消费电子需求的分歧",
+        "underlying_driver": "市场对下半年消费电子及物联网需求复苏强度存疑，叠加关税政策反复导致的避险情绪",
+        "transmission_path": "SiTime作为频控龙头，其订单和库存周期是全球消费电子景气度的先导指标；其股价走弱暗示终端需求复苏不及预期，或压制国内石英晶振的出口订单预期及估值溢价。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "SiTime走弱通过行业景气度传递负面情绪，但泰晶科技以内销为主、产品以传统晶振为主，影响程度中等。"
+      },
+      {
+        "us_code": "CTS",
+        "us_name": "CTS Corporation",
+        "recent_3d_change_pct": 0.85,
+        "recent_3d_volatility": "连续小阳线后小幅回调，整体偏稳",
+        "underlying_driver": "受益于汽车电子与工业终端需求韧性，以及公司回购预期",
+        "transmission_path": "CTS偏工业与汽车的频控需求相对稳健，对泰晶科技车载晶振方向有正面映射，但对整体营收拉动有限。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "工业/汽车频控需求传递积极信号，但泰晶科技该块收入占比不高，正面影响较小。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": -0.3,
+      "confidence": "中",
+      "key_driver_us": "SiTime Corporation (SITM)",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026Q1营收2.49亿元、净利润2304万元，同比略有增长；内需消费电子及IoT应用提供基本盘，但盈利能力尚在恢复，难以走出完全独立行情。",
+      "offsetting_factor": "公司主要面向国内市场及部分出口东南亚，北美直接敞口较小，且技术路线为传统石英，与SiTime的MEMS路线形成局部差异化竞争。内资定价及国产替代逻辑提供部分对冲。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SITM",
+        "event": "SiTime将于2026-05-14盘后发布一季度财报",
+        "expected_date": "2026-05-14",
+        "potential_impact": "若财报超预期并上修全年指引，可能提振全球频控板块情绪，带动泰晶科技高开1-3%；反之可能导致低开。",
+        "action_signal": "密切关注SiTime财报及盘后股价反应，作为短期操作窗口。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若SiTime因业绩不佳或宏观风险连续破位，将加剧A股电子元件板块避险情绪，泰晶科技可能被动跟跌。",
+        "trigger_level": "SITM跌破前低120美元（假设位）",
+        "suggested_action": "若SITM跌破关键位且泰晶科技同步跌破20日均线，建议减仓或设置止损。"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "MEMS硅晶振渗透率加速，传统石英晶振市场份额被侵蚀，影响泰晶科技长期成长逻辑。",
+        "trigger_level": "SiTime收入增速连续两季超30%且明确市占率提升",
+        "suggested_action": "若出现技术替代加速信号，应重新评估泰晶科技持仓逻辑，考虑减仓。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射龙头SiTime走势偏弱，行业景气度传导偏负面，但影响有限；泰晶科技基本面呈弱复苏，内生动力不足，难以摆脱大环境羁绊。短期缺乏独立上攻催化剂，建议等待SiTime财报明朗。",
+      "entry_signal": "SiTime财报超预期且股价跳空站稳5日线，或泰晶科技放量突破年线并伴随行业利好",
+      "exit_signal": "SiTime破位下跌或国内消费电子订单持续疲弱导致营收不及预期",
+      "key_watch_level": "泰晶科技股价20日均线及SiTime 120美元支撑"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射微幅负面，自身基本面平淡，短期缺乏明确方向，等待5月14日SiTime财报催化后再行决策。",
+      "position_advice": "现有仓位维持不超过10%，暂不加仓；空仓者等待信号明确。",
+      "stop_loss_signal": "泰晶科技收盘跌破前期低点（假设为18元）或SiTime财报后暴跌超8%",
+      "take_profit_signal": "SiTime财报后板块大涨且泰晶科技放量突破25元压力位，可部分止盈或上调止损"
+    }
+  }
+}

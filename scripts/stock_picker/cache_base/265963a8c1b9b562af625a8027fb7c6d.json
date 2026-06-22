@@ -1,0 +1,246 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "000426.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260601",
+        "open": 38.91,
+        "high": 40.96,
+        "low": 38.44,
+        "close": 39.69,
+        "vol": 550380.89,
+        "amount": 2204897.95
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260602",
+        "open": 40.59,
+        "high": 43.14,
+        "low": 39.66,
+        "close": 42.97,
+        "vol": 1023073.67,
+        "amount": 4253174.682
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260603",
+        "open": 41.97,
+        "high": 43.15,
+        "low": 41.6,
+        "close": 42.08,
+        "vol": 775915.55,
+        "amount": 3285197.035
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260604",
+        "open": 41.62,
+        "high": 41.75,
+        "low": 39.7,
+        "close": 39.89,
+        "vol": 697434.07,
+        "amount": 2808653.597
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260605",
+        "open": 39.68,
+        "high": 39.9,
+        "low": 37.83,
+        "close": 38.08,
+        "vol": 647721.83,
+        "amount": 2513085.285
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260608",
+        "open": 35.11,
+        "high": 36.44,
+        "low": 34.49,
+        "close": 35.06,
+        "vol": 761187.45,
+        "amount": 2703844.686
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260609",
+        "open": 35.08,
+        "high": 36.34,
+        "low": 34.45,
+        "close": 36.13,
+        "vol": 560169.93,
+        "amount": 1970756.82263
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260610",
+        "open": 34.62,
+        "high": 35.88,
+        "low": 34.22,
+        "close": 35.41,
+        "vol": 569675.42,
+        "amount": 2001492.61545
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260611",
+        "open": 35.31,
+        "high": 36.58,
+        "low": 35.17,
+        "close": 36.05,
+        "vol": 500277.78,
+        "amount": 1800026.81991
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260612",
+        "open": 37.5,
+        "high": 39.06,
+        "low": 36.68,
+        "close": 36.82,
+        "vol": 910524.78,
+        "amount": 3441588.42243
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260615",
+        "open": 39.0,
+        "high": 40.45,
+        "low": 38.38,
+        "close": 40.26,
+        "vol": 981453.06,
+        "amount": 3865317.47715
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260616",
+        "open": 39.7,
+        "high": 40.67,
+        "low": 39.5,
+        "close": 40.01,
+        "vol": 634101.9,
+        "amount": 2546757.53707
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260617",
+        "open": 40.0,
+        "high": 41.36,
+        "low": 39.7,
+        "close": 40.61,
+        "vol": 583909.56,
+        "amount": 2369438.32688
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260618",
+        "open": 40.6,
+        "high": 41.16,
+        "low": 38.8,
+        "close": 39.57,
+        "vol": 764831.44,
+        "amount": 3055757.56549
+      },
+      {
+        "ts_code": "000426.SZ",
+        "trade_date": "20260622",
+        "open": 39.25,
+        "high": 43.05,
+        "low": 38.5,
+        "close": 43.01,
+        "vol": 1123059.15,
+        "amount": 4659768.45339
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 43.01
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": 1.45
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 38.08,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 36.82,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 39.57,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "内蒙古兴业银锡矿业股份有限公司",
+      "main_business": "有色金属及贵金属采选与冶炼",
+      "business_scope": "矿产品和化工产品销售（需前置审批许可的项目除外）；金属及金属矿批发；矿山机械配件、轴承五金、机电、汽车配件销售、企业管理咨询。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+      "introduction": "内蒙古兴业银锡矿业股份有限公司（证券简称：兴业银锡；证券代码：000426）位于被誉为“中国有色金属之乡”的内蒙古赤峰市，是一家以金属矿产资源勘查和开发为主的大型矿业公司。公司坚持科技创新、可持续发展原则，确立了“生命责任重于山，尽职履责保安全”“珍爱自然资源，保护绿水青山”的安全、环保理念，将安全环保视作企业生存和发展的生命线，筑牢安全防线，打造本质安全型企业，践行绿色矿山发展，全面推进安全、绿色、和谐的新矿山建设。公司矿产资源品种多样、储备丰富，拥有国内以银、锡为主储量较大的有色多金属矿山，主要产品为铅、锌、铜、铁、锡、铋、钨、锑、银等有色金属、贵金属及黑金属，拥有银漫矿业、乾金达矿业、融冠矿业等十余家子公司。",
+      "employees": 1598
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-22 21:30:39"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 7637009.5758
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 7635158.8555
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 28.6293
+  },
+  "pb": {
+    "type": "other",
+    "data": 7.0547
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
+  }
+}

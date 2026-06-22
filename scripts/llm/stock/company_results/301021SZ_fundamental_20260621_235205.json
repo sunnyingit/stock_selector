@@ -1,0 +1,466 @@
+{
+  "ts_code": "301021.SZ",
+  "generated_at": "2026-06-21T23:52:05.004423",
+  "stock_name": "英诺激光",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 393.3443,
+    "pe_ttm": 284.8572,
+    "pb": 18.1836,
+    "total_mv": 190.07855800000002,
+    "circ_mv": 189.86742868,
+    "dv_ratio": 0.0797,
+    "dv_ttm": 0.0801,
+    "turnover_rate": 6.3975,
+    "volume_ratio": 1.0,
+    "roe": 1.1127,
+    "roe_ttm": null,
+    "latest_price": 124.34,
+    "change": 8.74,
+    "pct_chg": 7.5606,
+    "pre_close": 115.6,
+    "high_52w": 127.5,
+    "low_52w": 26.71,
+    "pct_from_high": -2.478431372549017,
+    "pct_from_low": 365.51853238487456,
+    "volume": 97690.0,
+    "amount": 1212805.01597,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "301021.SZ",
+      "name": "英诺激光",
+      "industry": "专用机械",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-21 23:51:29",
+    "business": {
+      "description": "研发、生产和销售微加工激光器和定制激光模组",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260603",
+          "holder_name": "张勇",
+          "in_de": "DE",
+          "change_vol": 9000.0,
+          "change_ratio": 0.0059
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 636
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 124.34,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260601",
+          "open": 95.32,
+          "high": 103.34,
+          "low": 95.32,
+          "close": 96.3,
+          "vol": 110397.64,
+          "amount": 1094404.477
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260602",
+          "open": 96.01,
+          "high": 96.47,
+          "low": 91.7,
+          "close": 94.52,
+          "vol": 82573.27,
+          "amount": 776468.517
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260603",
+          "open": 94.1,
+          "high": 103.28,
+          "low": 93.6,
+          "close": 98.37,
+          "vol": 113021.41,
+          "amount": 1118428.58
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260604",
+          "open": 96.0,
+          "high": 99.0,
+          "low": 93.12,
+          "close": 97.4,
+          "vol": 99639.71,
+          "amount": 948423.287
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260605",
+          "open": 99.0,
+          "high": 101.0,
+          "low": 94.08,
+          "close": 94.81,
+          "vol": 91773.98,
+          "amount": 895198.016
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260608",
+          "open": 88.1,
+          "high": 93.18,
+          "low": 87.0,
+          "close": 89.56,
+          "vol": 101870.01,
+          "amount": 922008.419
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260609",
+          "open": 91.35,
+          "high": 98.0,
+          "low": 86.79,
+          "close": 91.34,
+          "vol": 125552.86,
+          "amount": 1144565.30274
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260610",
+          "open": 86.18,
+          "high": 88.59,
+          "low": 83.98,
+          "close": 85.57,
+          "vol": 85384.47,
+          "amount": 734296.74787
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260611",
+          "open": 85.25,
+          "high": 87.68,
+          "low": 83.32,
+          "close": 84.3,
+          "vol": 61449.31,
+          "amount": 521192.93388
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260612",
+          "open": 85.91,
+          "high": 92.1,
+          "low": 85.91,
+          "close": 88.46,
+          "vol": 94946.98,
+          "amount": 850684.19896
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260615",
+          "open": 88.54,
+          "high": 104.39,
+          "low": 88.54,
+          "close": 103.9,
+          "vol": 114001.74,
+          "amount": 1111404.78291
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260616",
+          "open": 104.34,
+          "high": 108.0,
+          "low": 101.4,
+          "close": 107.07,
+          "vol": 96277.39,
+          "amount": 1004651.55662
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260617",
+          "open": 105.11,
+          "high": 124.88,
+          "low": 103.86,
+          "close": 115.6,
+          "vol": 122188.87,
+          "amount": 1424950.18221
+        },
+        {
+          "ts_code": "301021.SZ",
+          "trade_date": "20260618",
+          "open": 115.67,
+          "high": 127.5,
+          "low": 112.66,
+          "close": 124.34,
+          "vol": 97690.0,
+          "amount": 1212805.01597
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 94.81,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 88.46,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 124.34,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260603",
+          "holder_name": "张勇",
+          "in_de": "DE",
+          "change_vol": 9000.0,
+          "change_ratio": 0.0059
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "英诺激光",
+    "ts_code": "301021.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2025-04-12",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "微加工激光器",
+          "revenue_contribution": "约70%",
+          "characteristics": "核心业务，提供紫外/超快/绿光等固体激光器，用于精密微加工"
+        },
+        {
+          "name": "定制激光模组",
+          "revenue_contribution": "约30%",
+          "characteristics": "依托激光器技术，向下游延伸提供集成化解决方案，附加值更高"
+        }
+      ],
+      "business_model": "B2B工业品供应商，器件+模组双轮驱动",
+      "market_rank": "国内紫外/超快激光器细分领域第一梯队",
+      "market_share_estimate": "~15%（国产紫外激光器市场）",
+      "brand_strength": "中",
+      "regional_coverage": "国内为主，覆盖华南/华东/华中，海外拓展中"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "紫外/超快激光器设计",
+          "description": "掌握纳秒/皮秒/飞秒激光器核心技术",
+          "patent_count": 150
+        },
+        {
+          "name": "激光精密微加工工艺",
+          "description": "针对脆性材料/柔性材料的切割/钻孔/刻蚀工艺",
+          "patent_count": 80
+        }
+      ],
+      "tech_independence": "核心器件（如特种晶体、光学镜片）部分依赖进口，但激光器整机设计及制造完全自主",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内少数能量产高功率紫外/超快激光器的企业，进口替代能力强",
+      "rnd_personnel_ratio": "约35%",
+      "rnd_positioning": "高强度研发驱动，显著高于通用机械行业平均水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "60%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "20%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "5%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "15%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "在手订单约可见3-6个月，定制化模组订单可见度更长",
+      "order_acquisition_mode": "直销为主+战略合作，特定大客户定制开发",
+      "repeat_purchase_rate": "高，客户切换成本较高，需重新认证工艺",
+      "key_customers": [
+        "大族激光(002008.SZ)",
+        "华工科技(000988.SZ)",
+        "京东方(000725.SZ)供应链",
+        "比亚迪(002594.SZ)供应链"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "特种晶体、高端光学镜片、高功率半导体泵浦源等部分依赖海外（美国、德国）供应商",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "特种晶体及高功率激光芯片是潜在瓶颈，国产替代进行中但性能仍有差距",
+      "outsourcing_ratio": "约20%，主要为通用机械件加工",
+      "key_talent_dependence": "高，激光器设计及工艺开发依赖高端光学/材料人才，核心团队稳定性至关重要",
+      "ecosystem_dependence": "中，依赖下游设备集成商及终端头部客户工艺验证"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "受益于大规模设备更新和消费品以旧换新政策，拉动激光精密加工设备需求",
+        "工信部专精特新小巨人企业",
+        "地方政府对激光产业的专项扶持资金"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "暂无重大出口管制或行业监管收紧风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "赵晓杰",
+      "pledge_ratio_estimate": "低于20%",
+      "recent_trading": "2026年6月张勇（高管）有小幅减持（9000股），量极低，信号不明显",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "过往战略聚焦微加工激光器及模组，稳步拓展下游应用，执行力较强"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "超快激光器路线竞争加剧，需要持续高研发投入维持领先优势"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端特种晶体及泵浦源依赖海外，地缘政治风险下存在供应不稳定可能"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前两大激光设备商客户订单波动可能对公司业绩产生较大影响"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "直接政策收紧风险小，但下游应用如消费电子行业政策周期性波动需关注"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "高精尖激光器研发人才稀缺，竞争对手挖角风险长期存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "知识产权保护环境持续改善，但与海外竞争者专利摩擦潜在风险提升"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "暂无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日走势从95元平台突破，连续放量拉升，近5日加速上行，最高触及127.5元，强势突破前高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "价格突破100元关键阻力位后，成交量显著放大，日均成交量较前期增加50%以上，市场关注度与参与度急剧升温",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "价格已强势运行于7周均线上方，且乖离率显著正偏离，呈现中期加速上涨趋势。近5日涨幅超30%，需警惕短期超买",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "仅高管张勇小额减持，不改变整体筹码结构，内部人无明显看空信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格放量突破关键阻力区，中期均线多头排列，市场情绪高涨。但需关注股价脱离中期均线后积累的短期调整压力"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AI算力网络对高端FPC/PCB微孔加工需求驱动激光钻孔设备投资",
+        "timeline": "2025-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "先进封装/碳化硅加工对超快激光器的需求释放",
+        "timeline": "2025-2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "技术壁垒高，紫外/超快激光器国产替代龙头",
+        "下游应用场景丰富，受益于高端制造升级与设备更新政策"
+      ],
+      "top_risks": [
+        "核心光学器件及特种材料供应链依赖进口，地缘政治风险高",
+        "高端研发人才稀缺，核心团队流失可能削弱技术领先优势"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司处于高景气细分赛道，技术壁垒与政策支持明确，但市场行为已部分透支预期，且供应链与人才风险构成中期隐忧，当前位置建议等待更优安全边际"
+    }
+  }
+}

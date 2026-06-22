@@ -1,0 +1,198 @@
+{
+  "ts_code": "601318.SH",
+  "generated_at": "2026-06-21T23:58:49.921444",
+  "stock_name": "中国平安",
+  "industry": "保险",
+  "current_price": 49.38,
+  "raw_analysis_time": "2026-06-21 23:58:08",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 6.6343,
+    "pe_ttm": 6.7339,
+    "pb": 0.8781,
+    "total_mv": 8941.5536196,
+    "circ_mv": 5263.9401463799995,
+    "dv_ratio": 5.2045,
+    "dv_ttm": 5.4678,
+    "turnover_rate": 2.0434,
+    "volume_ratio": 2.58,
+    "roe": 2.479,
+    "roe_ttm": null,
+    "latest_price": 49.38,
+    "change": -3.38,
+    "pct_chg": -6.4064,
+    "pre_close": 52.76,
+    "high_52w": 74.88,
+    "low_52w": 49.37,
+    "pct_from_high": -34.05448717948717,
+    "pct_from_low": 0.02025521571805776,
+    "volume": 2178321.08,
+    "amount": 10954978.558,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2184.05,
+      "operate_profit_yi": 351.77,
+      "net_profit_yi": 332.63,
+      "net_profit_parent_yi": 250.22,
+      "basic_eps": 1.43,
+      "diluted_eps": 1.25
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-27",
+        "days_from_end": 86
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-27",
+        "days_from_end": 58
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "中国平安",
+    "ts_code": "601318.SH",
+    "industry": "保险",
+    "analysis_date": "2026-06-21",
+    "current_price": 49.38,
+    "overall_rating": "推荐",
+    "confidence": 0.75,
+    "summary": "估值处于历史绝对底部区间（PE 6.7倍/PB 0.88倍），一季度利润高增叠加高股息（5.47%），防御价值凸显；但需警惕资产负债表细节未知带来的资产质量风险，利润含金量待现金流验证。",
+    "valuation_method_selection": {
+      "industry_type": "银行/保险",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "金融企业不适用，资产以金融资产为主，现金流不反映企业核心价值"
+        },
+        {
+          "method": "PEG",
+          "reason": "保险业利润受投资收益及准备金等会计估计影响波动大，PEG难以反映真实成长性"
+        }
+      ],
+      "selection_rationale": "中国平安为综合金融保险集团，资产以公允价值计量及贷款为主，净资产是估值的核心锚点，故以PB为主导；PE作为盈利能力的辅助参考。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年全年营收增速8%，基于一季度已实现营收2184亿（年化推理全年约8700亿-9000亿），且权益市场回稳利于投资收益。",
+      "net_profit_growth_assumption": "预计2026年归母净利润增速15%，达约1010亿元。一季度淡季归母净利250亿，年化推算受经济复苏带动存量保单价值释放及投资回报改善。",
+      "forecast_net_profit": 1010,
+      "forecast_basis": "基于2025年年报（尚未披露详细）及2026年一季报归母净利250.22亿，假设后三季度与去年同环比回升。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 6.73,
+        "industry_avg_pe": "10~15倍",
+        "historical_pe_range": "8~20倍",
+        "pe_conclusion": "低估",
+        "pe_interpretation": "当前PE 6.73倍显著低于历史中枢及行业平均。保险业PE受权益市场波动影响大，极低PE往往对应市场极度悲观，若利润可持续，估值修复空间较大。"
+      },
+      "pb_analysis": {
+        "current_pb": 0.88,
+        "pb_conclusion": "低估",
+        "pb_interpretation": "PB低于1倍意味着股价低于清算价值（内含价值），对于仍在盈利且ROE维持在2.5%以上的金融控股公司属于极度低估，通常预示市场认为资产存在隐形坏账或尾部风险，但也提供了罕见的安全边际。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 0.45,
+        "peg_conclusion": "低估",
+        "peg_interpretation": "PEG=0.45（6.73/15），虽然不作为主导方法，但仍显示PEG<1，辅助验证了成长性足以消化当前低PE。"
+      },
+      "dcf_logic": "不适用（金融保险企业利润流与自由现金流脱节，内含价值（EV）评估更为有效，但由于未提供EV数据，此处不展开）",
+      "target_price_range": {
+        "low": 65.0,
+        "high": 85.0,
+        "basis": "基于2026年预测归母净利润1010亿，同时参考PB修复逻辑。给予主导方法PB 1.1~1.4倍（仅修复至净资产附近），或PE 12~15倍（常规估值修复），综合对应目标价65~85元。"
+      },
+      "safety_margin": "当前价格49.38元，距离目标价下限65元仍有32%的上涨空间，距离52周高点74.88元折价34%，安全边际极厚。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "一季度营收2184.05亿元，绝对额较大，由于未提供同比增速，仅能判断体量保持稳定。",
+        "net_profit": "归母净利润250.22亿元，折合EPS 1.43元，若以此为年化基准（无法完全反映保险季节性），全年盈利有望显著恢复。",
+        "gross_margin": "未提供营业成本，保险业不适用毛利率分析，关注综合成本率（暂无数据）。",
+        "cash_flow_quality": "未取得现金流量表，暂时无法评估经营性现金流覆盖倍数，但保险资金流入通常滞后于会计利润。存疑。",
+        "roe_trend": "年化ROE约2.48%（单季换算），偏低，但随着权益市场回暖和保单价值释放，预计全年ROE可回升至10%~12%，目前仅随市场周期波动。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未知（财报未列明非经常性损益明细），但保险业利润往往受金融资产公允价值变动损益（一次性成分高）影响，需全年度才可区分。",
+      "cash_profit_ratio": "未提供现金流表数据，比值无法计算。",
+      "related_party_ratio": "未知，综合金融集团内部关联交易较大，但在合并报表层面已抵消，需关注合规性。",
+      "revenue_recognition_risk": "保险收入确认基于精算假设，准备金计提变动对利润影响巨大，目前偏低迷环境下假设可能偏保守，存在未来释放利润的可能，但若经济恶化则有增提准备金风险。",
+      "quality_conclusion": "存疑，需关注（由于缺乏现金流数据及非经常损益明细，无法完全确认利润的现金含量与可持续性）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "高股息防御价值：股息率（TTM）高达5.47%，对保险股来说极罕见，具备类似固收产品的配资价值。",
+        "category": "股东回报",
+        "impact": "高",
+        "data_support": "股息率5.47%"
+      },
+      {
+        "rank": 2,
+        "signal": "估值极度低估：PB仅0.88倍，PE仅6.73倍，均为历史底部区间，远离52周高点74.88元，存在均值回归的反弹动能。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PB=0.88, PE=6.73"
+      },
+      {
+        "rank": 3,
+        "signal": "盈利企稳迹象：一季度归母净利润250.22亿，虽然单季EPS 1.43表现平淡，但未继续大规模计提减值，透露出基本面筑底信号。",
+        "category": "盈利增长",
+        "impact": "中",
+        "data_support": "归母净利润250.22亿"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "资产负债表未披露（重大信息缺失）：本次查询未获取到资产负债表，无法评估杠杆率、净资产规模、投资资产质量及商誉，属于极度关键的盲区。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "资产负债表数据缺失"
+      },
+      {
+        "rank": 2,
+        "signal": "股价跌破52周支撑并接近低点：最新价49.38元已几乎触及52周最低49.37元，弱势明确，高换手率（2.04%）与成交量比（2.58）显示恐慌盘涌出。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "接近52周低点，换手率显著放大"
+      },
+      {
+        "rank": 3,
+        "signal": "缺乏现金流验证：未提供现金流量表，无法排除利润来自于会计调整而非真金白银的风险，利润含金量存疑。",
+        "category": "现金流恶化",
+        "impact": "中",
+        "data_support": "现金流量表数据缺失"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "PB仅0.88倍叠加5.47%高股息率，构成了极端低估叠加高回报率的罕见组合。",
+      "most_important_bear": "缺乏资产负债表及现金流量表数据，无法评估资产质量与利润现金含量，存在投资"
+    }
+  }
+}

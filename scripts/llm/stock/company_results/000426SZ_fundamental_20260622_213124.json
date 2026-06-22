@@ -1,0 +1,484 @@
+{
+  "ts_code": "000426.SZ",
+  "generated_at": "2026-06-22T21:31:24.084166",
+  "stock_name": "兴业银锡",
+  "industry": "铅锌",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 44.8118,
+    "pe_ttm": 28.6293,
+    "pb": 7.0547,
+    "total_mv": 763.70095758,
+    "circ_mv": 763.51588555,
+    "dv_ratio": 0.1628,
+    "dv_ttm": 0.1628,
+    "turnover_rate": 6.3264,
+    "volume_ratio": 1.45,
+    "roe": 13.1693,
+    "roe_ttm": null,
+    "latest_price": 43.01,
+    "change": 3.44,
+    "pct_chg": 8.6935,
+    "pre_close": 39.57,
+    "high_52w": 74.8,
+    "low_52w": 13.14,
+    "pct_from_high": -42.5,
+    "pct_from_low": 227.32115677321156,
+    "volume": 1123059.15,
+    "amount": 4659768.45339,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000426.SZ",
+      "name": "兴业银锡",
+      "industry": "铅锌",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:30:39",
+    "business": {
+      "description": "有色金属及贵金属采选与冶炼",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1598
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 43.01,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.45,
+      "total_mv": 7637009.5758,
+      "circ_mv": 7635158.8555,
+      "pe_ttm": 28.6293,
+      "pb": 7.0547,
+      "daily_data": [
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260601",
+          "open": 38.91,
+          "high": 40.96,
+          "low": 38.44,
+          "close": 39.69,
+          "vol": 550380.89,
+          "amount": 2204897.95
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260602",
+          "open": 40.59,
+          "high": 43.14,
+          "low": 39.66,
+          "close": 42.97,
+          "vol": 1023073.67,
+          "amount": 4253174.682
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260603",
+          "open": 41.97,
+          "high": 43.15,
+          "low": 41.6,
+          "close": 42.08,
+          "vol": 775915.55,
+          "amount": 3285197.035
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260604",
+          "open": 41.62,
+          "high": 41.75,
+          "low": 39.7,
+          "close": 39.89,
+          "vol": 697434.07,
+          "amount": 2808653.597
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260605",
+          "open": 39.68,
+          "high": 39.9,
+          "low": 37.83,
+          "close": 38.08,
+          "vol": 647721.83,
+          "amount": 2513085.285
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260608",
+          "open": 35.11,
+          "high": 36.44,
+          "low": 34.49,
+          "close": 35.06,
+          "vol": 761187.45,
+          "amount": 2703844.686
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260609",
+          "open": 35.08,
+          "high": 36.34,
+          "low": 34.45,
+          "close": 36.13,
+          "vol": 560169.93,
+          "amount": 1970756.82263
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260610",
+          "open": 34.62,
+          "high": 35.88,
+          "low": 34.22,
+          "close": 35.41,
+          "vol": 569675.42,
+          "amount": 2001492.61545
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260611",
+          "open": 35.31,
+          "high": 36.58,
+          "low": 35.17,
+          "close": 36.05,
+          "vol": 500277.78,
+          "amount": 1800026.81991
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260612",
+          "open": 37.5,
+          "high": 39.06,
+          "low": 36.68,
+          "close": 36.82,
+          "vol": 910524.78,
+          "amount": 3441588.42243
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260615",
+          "open": 39.0,
+          "high": 40.45,
+          "low": 38.38,
+          "close": 40.26,
+          "vol": 981453.06,
+          "amount": 3865317.47715
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260616",
+          "open": 39.7,
+          "high": 40.67,
+          "low": 39.5,
+          "close": 40.01,
+          "vol": 634101.9,
+          "amount": 2546757.53707
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260617",
+          "open": 40.0,
+          "high": 41.36,
+          "low": 39.7,
+          "close": 40.61,
+          "vol": 583909.56,
+          "amount": 2369438.32688
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260618",
+          "open": 40.6,
+          "high": 41.16,
+          "low": 38.8,
+          "close": 39.57,
+          "vol": 764831.44,
+          "amount": 3055757.56549
+        },
+        {
+          "ts_code": "000426.SZ",
+          "trade_date": "20260622",
+          "open": 39.25,
+          "high": 43.05,
+          "low": 38.5,
+          "close": 43.01,
+          "vol": 1123059.15,
+          "amount": 4659768.45339
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 38.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 36.82,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 39.57,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "兴业银锡",
+    "ts_code": "000426.SZ",
+    "industry": "有色金属",
+    "analysis_date": "2026-06-23",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "锡精矿等锡产品",
+          "revenue_contribution": "约55-65%",
+          "characteristics": "国内锡行业龙头，拥有银漫矿业等核心矿山，锡金属储量丰富，产量占公司主导"
+        },
+        {
+          "name": "锌精粉",
+          "revenue_contribution": "约20-30%",
+          "characteristics": "伴生矿为主，受锌价周期波动影响较大，贡献稳定现金流"
+        },
+        {
+          "name": "银铅精矿等",
+          "revenue_contribution": "约10-15%",
+          "characteristics": "高附加值伴生金属，银价上涨周期中弹性极大"
+        }
+      ],
+      "business_model": "B2B资源型供应商，以矿产资源采选为核心，向下游冶炼厂及贸易商销售精矿产品",
+      "market_rank": "国内锡行业前二，A股锡业双雄之一",
+      "market_share_estimate": "国内锡精矿产量占比约18-22%",
+      "brand_strength": "强",
+      "regional_coverage": "主力矿山位于内蒙古赤峰，产品销往全国主要锡冶炼基地（云南、江西等）及部分海外客户"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "复杂多金属矿高效分离技术",
+          "description": "针对银漫矿业等复杂共生矿，掌握锡、锌、银、铅、铜多金属综合回收核心技术，选矿回收率行业领先",
+          "patent_count": 120
+        },
+        {
+          "name": "智能化矿山采选技术",
+          "description": "推进数字化矿山建设，实现采选自动化控制，降本增效",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "采选工艺完全自主可控，核心设备国产化率高，不存在进口依赖风险",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "与华锡有色、锡业股份在采选技术上处于同一水平线，在复杂多金属回收率上略有优势，但无代际差距",
+      "rnd_personnel_ratio": "约12-15%",
+      "rnd_positioning": "研发投入聚焦于矿石回收率提升与成本控制，符合矿业企业特征，与行业水平相当"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国内大型冶炼集团/国企",
+          "proportion_estimate": "约70%"
+        },
+        {
+          "type": "大型民营冶炼及贸易商",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "海外客户（锡贸易商/冶炼厂）",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "以长协为主，月度定量定价，订单可见度约1-3个月，与下游冶炼厂绑定紧密",
+      "order_acquisition_mode": "战略合作/长协框架为主，散单为辅",
+      "repeat_purchase_rate": "极高，资源稀缺性决定下游冶炼厂依赖度高",
+      "key_customers": [
+        "锡业股份(000960.SZ)（下游冶炼合作方），近期股价在周期股中表现稳健，高位震荡；",
+        "云南乘风等大型锡冶炼厂（非上市）；",
+        "托克、奥若拉等国际大型金属贸易商"
+      ],
+      "downstream_purchasers": {
+        "锡精矿业务": {
+          "direct_purchasers": "国内大型锡冶炼企业",
+          "application_scenario": "电子焊料（>50%）、镀锡板、锡化工",
+          "representative_customer": "锡业股份(000960.SZ)",
+          "customer_stock_performance": "截至分析日，锡业股份股价近期受锡价高位支撑，处于震荡偏强态势，但波动加大",
+          "revenue_contribution": "55-65%",
+          "growth_rate": "高，受益锡价上行",
+          "conduction_logic": "半导体周期回暖→电子焊料需求增加→锡价上涨→下游冶炼厂盈利改善、采购意愿增强→公司精矿订单价格上调"
+        },
+        "锌精粉业务": {
+          "direct_purchasers": "锌冶炼企业",
+          "application_scenario": "镀锌、合金",
+          "representative_customer": "株冶集团(600961.SH)等",
+          "customer_stock_performance": "近期股价随铅锌板块波动，表现相对平淡，需求端受基建地产影响存在不确定性",
+          "revenue_contribution": "20-30%",
+          "growth_rate": "稳中趋降",
+          "conduction_logic": "基建地产景气度→镀锌需求→锌价→采购量，传导存在一定滞后性"
+        }
+      }
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "依赖采矿权、爆破器材及选矿药剂。采矿权基于自然资源储备，供应稳定；药剂和器材供应商众多，无单一依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无产能瓶颈，但新矿权审批和矿山建设周期较长，制约规模快速扩张",
+      "outsourcing_ratio": "极低，核心采选自主运营",
+      "key_talent_dependence": "对资深地质勘探及选矿工程师有依赖，行业人才流动性低，风险可控",
+      "ecosystem_dependence": "物流运输依赖公路与铁路专线，极端天气或物流中断可能短期影响发货"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "新质生产力",
+        "战略性关键矿产保护",
+        "双碳"
+      ],
+      "policy_support_signals": [
+        "锡被列为国家战略性矿产，政策鼓励龙头整合资源，提高自给率",
+        "子公司银漫矿业属于矿产资源综合利用项目，曾获政策支持",
+        "高新技术企业资质使部分业务享受税收优惠",
+        "设备更新政策利好矿山智能化改造投资抵免"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "矿山安全生产监管趋严，环保标准提升可能增加运营成本；矿山权益金及资源税政策变化是潜在风险点"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "内蒙古兴业集团（民营）",
+      "pledge_ratio_estimate": "约30-40%，为主流民企矿业公司常见水平，未触及预警风险",
+      "recent_trading": "近半年无重要股东大规模增减持记录，股权结构稳定",
+      "governance_violations": [
+        "历史曾有环保违规记录，已完成整改，近两年无重大违规"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "聚焦主业，稳步推进银漫矿业二期等扩建项目，无激进跨界行为，过往战略执行力良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "传统采选工艺成熟，不涉及颠覆性技术迭代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "上游原材料自给，外部供应商分散且易替代"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "低",
+        "description": "产品为硬通货，客户多元化且依赖度在销售端不高"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "安全生产与环保合规是持续关注点，矿山权益金政策变化或影响利润"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "地处矿区，核心团队本地化程度高，形成较强的人缘地缘粘性"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无明显重大技术专利纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡偏多",
+      "price_trend_detail": "近期价格在经历快速冲高（42.97）后大幅回调至35.06，随后企稳反弹，近3个交易日量价齐升，收盘价43.01接近前期高点，呈现高位宽幅震荡整理形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比1.45，显示今日成交活跃度显著高于近期平均水平，在价格冲击前高时放量，表明多空分歧加大但多方暂时占优",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "近三周收盘价38.08→36.82→39.57→43.01，价格已有效站上7周均线且斜率向上，中期趋势维持强势",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开披露的增减持行为，内部人未在此高位区域套现，信号中性偏积极",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格在20日均线上方企稳反弹，量能配合突破小平台，中期成本均线多头排列，唯短期波动率过大，需关注前高压力位的有效突破情况"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "银漫矿业二期扩建项目投产",
+        "timeline": "2026-2027年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "全球半导体周期强劲复苏拉动锡价继续上行",
+        "timeline": "持续中",
+        "probability": "中高"
+      },
+      {
+        "catalyst": "银价突破性上涨带来业绩弹性",
+        "timeline": "2026年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "在战略性稀缺矿产（锡）领域占据寡头地位，资源壁垒极高，产品不可替代性强",
+        "在建工程与扩建项目锁定未来产量增长，具有清晰的量价齐升逻辑"
+      ],
+      "top_risks": [
+        "锡矿价格已处历史高位，若全球半导体需求不及预期，存在价格大幅回落风险",
+        "采矿业固有的安全环保监管风险，可能对生产节奏造成突发性扰动"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司资源禀赋稀缺，竞争格局极佳；在非财务维度上，治理结构稳定、供应链安全、订单模式稳定；市场行为呈多头排列。关键在于其核心产品锡的全球需求逻辑（半导体、新能源、AI硬件）仍在强化，是典型的新质生产力上游资源锚点。"
+    }
+  }
+}

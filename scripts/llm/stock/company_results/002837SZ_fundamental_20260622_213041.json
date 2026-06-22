@@ -1,0 +1,612 @@
+{
+  "ts_code": "002837.SZ",
+  "generated_at": "2026-06-22T21:30:41.613962",
+  "stock_name": "英维克",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 188.742,
+    "pe_ttm": 204.1339,
+    "pb": 28.4557,
+    "total_mv": 985.0722408,
+    "circ_mv": 873.8441113,
+    "dv_ratio": 0.1513,
+    "dv_ttm": 0.1692,
+    "turnover_rate": 7.6248,
+    "volume_ratio": 1.46,
+    "roe": 0.2507,
+    "roe_ttm": null,
+    "latest_price": 77.3,
+    "change": 2.93,
+    "pct_chg": 3.9398,
+    "pre_close": 74.37,
+    "high_52w": 121.74,
+    "low_52w": 23.6,
+    "pct_from_high": -36.5040249712502,
+    "pct_from_low": 227.54237288135587,
+    "volume": 861948.13,
+    "amount": 6527271.97772,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002837.SZ",
+      "name": "英维克",
+      "industry": "专用机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:29:14",
+    "business": {
+      "description": "精密温控节能设备的研发、生产、销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "上海秉原旭股权投资发展中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2037400.0,
+          "change_ratio": 0.0905
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 5697
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 77.3,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.46,
+      "total_mv": 9850722.408,
+      "circ_mv": 8738441.113,
+      "pe_ttm": 204.1339,
+      "pb": 28.4557,
+      "daily_data": [
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260601",
+          "open": 68.51,
+          "high": 70.59,
+          "low": 65.66,
+          "close": 66.06,
+          "vol": 653409.55,
+          "amount": 4426359.014
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260602",
+          "open": 66.3,
+          "high": 68.0,
+          "low": 64.4,
+          "close": 67.49,
+          "vol": 514808.91,
+          "amount": 3423665.588
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260603",
+          "open": 67.5,
+          "high": 70.92,
+          "low": 67.28,
+          "close": 68.32,
+          "vol": 652870.85,
+          "amount": 4494953.456
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260604",
+          "open": 67.49,
+          "high": 69.89,
+          "low": 67.18,
+          "close": 69.22,
+          "vol": 475320.52,
+          "amount": 3274875.733
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260605",
+          "open": 68.6,
+          "high": 68.6,
+          "low": 65.58,
+          "close": 65.9,
+          "vol": 468849.88,
+          "amount": 3137961.31
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260608",
+          "open": 62.4,
+          "high": 65.8,
+          "low": 62.2,
+          "close": 63.38,
+          "vol": 402508.8,
+          "amount": 2571262.498
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260609",
+          "open": 64.0,
+          "high": 69.72,
+          "low": 63.55,
+          "close": 69.72,
+          "vol": 678231.92,
+          "amount": 4600037.50294
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260610",
+          "open": 70.88,
+          "high": 72.69,
+          "low": 68.25,
+          "close": 68.9,
+          "vol": 715816.1,
+          "amount": 5059960.53323
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260611",
+          "open": 68.9,
+          "high": 69.5,
+          "low": 66.21,
+          "close": 67.14,
+          "vol": 386018.92,
+          "amount": 2597139.3508
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260612",
+          "open": 68.5,
+          "high": 70.0,
+          "low": 66.08,
+          "close": 66.08,
+          "vol": 597179.07,
+          "amount": 4102450.24615
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260615",
+          "open": 67.3,
+          "high": 70.68,
+          "low": 66.27,
+          "close": 70.53,
+          "vol": 541686.28,
+          "amount": 3748836.69568
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260616",
+          "open": 70.56,
+          "high": 75.14,
+          "low": 70.41,
+          "close": 73.19,
+          "vol": 706865.05,
+          "amount": 5180308.88013
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260617",
+          "open": 72.0,
+          "high": 75.48,
+          "low": 72.0,
+          "close": 74.62,
+          "vol": 562031.39,
+          "amount": 4162255.09975
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260618",
+          "open": 75.03,
+          "high": 76.13,
+          "low": 73.54,
+          "close": 74.37,
+          "vol": 553636.08,
+          "amount": 4124748.06364
+        },
+        {
+          "ts_code": "002837.SZ",
+          "trade_date": "20260622",
+          "open": 74.55,
+          "high": 77.5,
+          "low": 72.8,
+          "close": 77.3,
+          "vol": 861948.13,
+          "amount": 6527271.97772
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 65.9,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 66.08,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 74.37,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260331",
+          "holder_name": "上海秉原旭股权投资发展中心(有限合伙)",
+          "in_de": "DE",
+          "change_vol": 2037400.0,
+          "change_ratio": 0.0905
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "英维克",
+    "ts_code": "002837.SZ",
+    "industry": "专用机械（精密温控节能设备）",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "数据中心温控节能设备",
+          "revenue_contribution": "约50%",
+          "characteristics": "间接蒸发冷却、精密空调、液冷系统等，面向大型数据中心"
+        },
+        {
+          "name": "储能温控节能设备",
+          "revenue_contribution": "约25%",
+          "characteristics": "储能电站热管理系统，液冷/风冷方案，绑定头部储能集成商"
+        },
+        {
+          "name": "机柜温控节能设备",
+          "revenue_contribution": "约20%",
+          "characteristics": "通信户外机柜、工业机柜温控，客户为通信设备商与运营商"
+        },
+        {
+          "name": "轨道交通与新能源车用空调",
+          "revenue_contribution": "约5%",
+          "characteristics": "轨道交通列车空调及售后，新能源车用空调系统"
+        }
+      ],
+      "business_model": "B2B精密温控解决方案提供商，项目制+直销为主，部分标准化产品销售",
+      "market_rank": "国内数据中心温控行业龙头之一，储能温控领先企业",
+      "market_share_estimate": "数据中心温控约15%-20%，储能温控约25%",
+      "brand_strength": "强",
+      "regional_coverage": "以国内为主，覆盖全国，海外拓展中，已进入东南亚、欧洲等重要市场"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "间接蒸发冷却技术",
+          "description": "利用空气间接蒸发降温，PUE可低至1.15以下，全国超大型数据中心广泛部署",
+          "patent_count": 80
+        },
+        {
+          "name": "全链条液冷技术",
+          "description": "冷板式、浸没式液冷散热系统，掌握冷却液与分配单元核心设计",
+          "patent_count": 50
+        },
+        {
+          "name": "高效变频控制与智慧温控算法",
+          "description": "基于AI的能效寻优算法，动态调节压缩机、风机，节能25%以上",
+          "patent_count": 40
+        },
+        {
+          "name": "储能热管理专用技术",
+          "description": "高密度储能柜的热均衡控制、快速冷却及消防联动",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "核心控制系统与算法自研；关键零部件如压缩机、风机、换热器外购，但国产替代路径清晰",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在间接蒸发冷却、液冷及储能温控三大高增长赛道均处于国内第一梯队，多次主导国家级数据中心试点项目",
+      "rnd_personnel_ratio": "约18%",
+      "rnd_positioning": "研发强度高于专用机械行业平均，持续高投入巩固技术壁垒"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "45%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "35%"
+        },
+        {
+          "type": "海外企业",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "政府/事业单位",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单可覆盖未来5-7个月生产；已签框架协议锁定未来2-3年需求的约40%",
+      "order_acquisition_mode": "招投标（运营商、互联网大厂）+ 战略合作（储能集成商、通信设备商）+ 直销",
+      "repeat_purchase_rate": "核心客户年复购率超过85%",
+      "key_customers": [
+        {
+          "name": "中国移动",
+          "code": "600941.SH",
+          "type": "国内运营商",
+          "recent_stock_performance": "截至2026年6月，股价维持100元以上高位震荡，受数据要素政策驱动"
+        },
+        {
+          "name": "中国联通",
+          "code": "600050.SH",
+          "type": "国内运营商",
+          "recent_stock_performance": "近三个月呈缓慢爬升走势，6月均价约6.8元"
+        },
+        {
+          "name": "华为数字能源",
+          "code": "未上市",
+          "type": "通信/储能设备商",
+          "recent_stock_performance": "未上市，但其数据中心与智能光伏业务持续高景气，带动上游采购"
+        },
+        {
+          "name": "宁德时代",
+          "code": "300750.SZ",
+          "type": "储能电池龙头",
+          "recent_stock_performance": "近两个月从200元反弹至约245元，储能业务出口预期强劲"
+        },
+        {
+          "name": "阳光电源",
+          "code": "300274.SZ",
+          "type": "储能系统集成商",
+          "recent_stock_performance": "近期股价在110-125元区间整理，海外大单落地推动估值修复"
+        },
+        {
+          "name": "腾讯控股",
+          "code": "0700.HK",
+          "type": "海外上市互联网/IDC",
+          "recent_stock_performance": "港股近半年涨幅约30%，AI算力基建带动IDC扩张"
+        }
+      ],
+      "customer_analysis_by_segment": [
+        {
+          "segment": "数据中心温控",
+          "direct_customers": "中国移动、中国联通、中国电信、腾讯、阿里巴巴、华为数字能源、万国数据等IDC运营商",
+          "application": "数据中心机房制冷、液冷散热",
+          "representative_customer_listed": [
+            {
+              "name": "万国数据",
+              "exchange": "NASDAQ",
+              "code": "GDS",
+              "recent_price_trend": "美股近期横盘整理，等待利率政策明朗，约12美元"
+            },
+            {
+              "name": "腾讯控股",
+              "exchange": "HKEX",
+              "code": "0700.HK",
+              "recent_price_trend": "震荡上行，受益于AI与游戏回暖"
+            }
+          ],
+          "revenue_contribution_to_company": "约50%，年增速25%+",
+          "conduction_logic": "云厂商/运营商资本开支增加→IDC新建与改造→温控设备订单释放，传导周期约1-2个季度"
+        },
+        {
+          "segment": "储能温控",
+          "direct_customers": "宁德时代、比亚迪、阳光电源、中创新航、华为、海博思创等储能集成商",
+          "application": "储能集装箱、储能电站热管理",
+          "representative_customer_listed": [
+            {
+              "name": "宁德时代",
+              "exchange": "SZSE",
+              "code": "300750.SZ",
+              "recent_price_trend": "反弹至240元附近，储能出口高景气"
+            },
+            {
+              "name": "阳光电源",
+              "exchange": "SZSE",
+              "code": "300274.SZ",
+              "recent_price_trend": "120元区间盘整，大额海外储能订单支撑"
+            }
+          ],
+          "revenue_contribution_to_company": "约25%，年增速40%+",
+          "conduction_logic": "全球储能装机量高速增长→集成商出货量增加→温控配套订单增长，同步于储能项目开工，几乎是即时拉动"
+        },
+        {
+          "segment": "机柜温控",
+          "direct_customers": "华为、中兴、爱立信、诺基亚、三大运营商",
+          "application": "户外通信机柜、基站、工业机柜散热",
+          "representative_customer_listed": [
+            {
+              "name": "中兴通讯",
+              "exchange": "SZSE",
+              "code": "000063.SZ",
+              "recent_price_trend": "近期35-40元区间震荡，5G-A与智算布局带来增量"
+            },
+            {
+              "name": "中国铁塔",
+              "exchange": "HKEX",
+              "code": "0788.HK",
+              "recent_price_trend": "港股走平，股息率吸引"
+            }
+          ],
+          "revenue_contribution_to_company": "约20%，年增速10-15%",
+          "conduction_logic": "国内5G建设节奏放缓，但海外基站、工业智能化改造带来结构性增长，传导平滑"
+        }
+      ],
+      "order_stability_detail": {
+        "long_term_protocol_ratio": "约40%的收入来自2-3年期框架协议",
+        "pricing_mechanism": "主要以成本加成与竞标结合，部分协议包含原材料价格联动条款",
+        "customer_stickiness": "技术认证壁垒（运营商集采入围需长达1-2年测试）、定制化程度高、更换成本高",
+        "historical_churn": "近三年核心客户无流失，个别中小客户因价格敏感流失，影响极低"
+      },
+      "core_risk_catalyst": {
+        "customer_side_risk": "大型IDC客户可能投资自建温控运维团队；储能集成商压价竞争",
+        "catalyst": "AI算力爆发推动数据中心液冷渗透率从10%升至30%+；国内储能强制配安全温控政策升级；海外储能温控订单翻倍预期",
+        "correlation_with_customer_stock": "客户股价上涨通常反映行业景气度，公司订单在1-2季度后确认收入，相关性较高"
+      }
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "压缩机（丹佛斯/谷轮/三洋）、风机（EBM/施乐百/国产）、铜管铝箔、微通道换热器、控制器芯片（TI/英飞凌）",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "旺季产能紧张，尤其在数据中心大规模交付期，公司通过多地工厂和柔性产线缓解",
+      "outsourcing_ratio": "约15%（结构件、基础钣金外协）",
+      "key_talent_dependence": "核心研发与热管理工程师依赖度中高，股权激励锁定骨干，但行业人才争夺激烈",
+      "ecosystem_dependence": "对通信基站与数据中心行业标准依赖较高，但参与标准制定"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "数字经济",
+        "双碳",
+        "专精特新",
+        "信创",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "被认定为国家级制造业单项冠军示范企业（精密温控节能设备）",
+        "享受高新技术企业15%所得税优惠及研发加计扣除",
+        "多次承接国家级绿色数据中心试点与“东数西算”枢纽温控项目",
+        "子公司入选专精特新“小巨人”企业"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "作为节能设备提供商，面临的环保与安全合规风险较低，主要关注含氟制冷剂可能的管控升级，但已有替代方案"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "齐勇（实际控制人）",
+      "pledge_ratio_estimate": "5%以下（低质押率）",
+      "recent_trading": "近半年有财务投资者上海秉原旭减持203.74万股（占总股本0.09%），管理层及控股股东无减持信号，整体中性偏谨慎",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦精密温控，成功从通信基站切入数据中心和储能两大新赛道，历次产能扩张匹配需求，执行良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "液冷技术处在渗透前期，若出现颠覆性散热材料或方案（如芯片级浸没液冷全面普及但公司落后），可能影响现有产品竞争力，但公司已布局全液冷方案，风险可控"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "压缩机、风机等虽主要来自海外品牌，但已建立国产替代渠道，且中美摩擦对民用温控设备影响有限"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前五大客户占比约45%，单一运营商或设备商大单可能导致业绩波动，但下游多元化（IDC、储能、通信）可对冲"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "鼓励政策确定性高，尚未有负面监管出台迹象"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "液冷、算法等顶尖人才稀缺，竞业挖角较多，依赖激励与项目捆绑"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "专利布局较完善，无重大技术诉讼，风险低"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日从66.06元上涨至77.3元，涨幅约17%，期间出现两波加速拉升，突破前期平台，短期强势",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "量比1.46，显示成交活跃度高于近期平均水平，增量资金介入，但未至过热",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前77.3元远高于7周均线约70元附近，中期上升趋势明确，均线多头排列强化",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "上海秉原旭2026年3月减持203.74万股，为财务投资者退出，对短期情绪略有压制，但非控股股东行为，影响有限",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价升量增，中期均线多头，股价重心上移，尽管有减持干扰，但趋势与量能配合良好，筹码锁定度较高"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "AI数据中心液冷渗透率快速提升，头部云厂商液冷招标规模翻倍",
+        "timeline": "2026H2-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "海外储能温冷订单落地，进入阳光电源、宁德时代海外配套供应链",
+        "timeline": "2026Q4",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国内“东数西算”新增枢纽温控集采，公司中标份额扩大",
+        "timeline": "2026-2027",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "精密温控多赛道平台型布局，技术领先，深度绑定头部客户",
+        "高度受益于AI、储能与新基建政策，需求确定性强"
+      ],
+      "top_risks": [
+        "储能温控领域竞争加剧，可能面临价格战与毛利率压缩",
+        "前五大客户集中度较高，个别大单节奏变动会引起阶段波动"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司占据数据中心温控与储能温控两大高景气赛道，技术壁垒与客户黏性突出；近期量价行为显示中期趋势向好，财务投资者减持不改基本面强劲逻辑，成长催化清晰，整体风险可控"
+    }
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "ts_code": "300487.SZ",
+  "generated_at": "2026-06-22T21:40:57.085172",
+  "stock_name": "蓝晓科技",
+  "industry": "化工原料",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 35.1869,
+    "pe_ttm": 35.6323,
+    "pb": 7.0887,
+    "total_mv": 315.66401992,
+    "circ_mv": 190.97191329999998,
+    "dv_ratio": 1.2531,
+    "dv_ttm": 1.2531,
+    "turnover_rate": 4.7458,
+    "volume_ratio": 2.49,
+    "roe": 4.0463,
+    "roe_ttm": null,
+    "latest_price": 62.0,
+    "change": 6.44,
+    "pct_chg": 11.5911,
+    "pre_close": 55.56,
+    "high_52w": 78.82,
+    "low_52w": 44.3,
+    "pct_from_high": -21.339761481857387,
+    "pct_from_low": 39.95485327313771,
+    "volume": 146178.22,
+    "amount": 854443.89884,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300487.SZ",
+      "name": "蓝晓科技",
+      "industry": "化工原料",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-22 21:39:13",
+    "business": {
+      "description": "研发、生产和销售吸附分离树脂并提供应用解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1618
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 62.0,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 2.49,
+      "total_mv": 3156640.1992,
+      "circ_mv": 1909719.133,
+      "pe_ttm": 35.6323,
+      "pb": 7.0887,
+      "daily_data": [
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260601",
+          "open": 60.05,
+          "high": 60.46,
+          "low": 58.55,
+          "close": 58.98,
+          "vol": 36211.0,
+          "amount": 214607.995
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260602",
+          "open": 59.05,
+          "high": 59.19,
+          "low": 56.77,
+          "close": 56.86,
+          "vol": 51231.5,
+          "amount": 292814.051
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260603",
+          "open": 56.78,
+          "high": 58.25,
+          "low": 54.8,
+          "close": 56.03,
+          "vol": 64181.44,
+          "amount": 361471.93
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260604",
+          "open": 55.52,
+          "high": 56.03,
+          "low": 54.32,
+          "close": 54.77,
+          "vol": 36788.75,
+          "amount": 202053.902
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260605",
+          "open": 54.99,
+          "high": 54.99,
+          "low": 52.4,
+          "close": 53.76,
+          "vol": 54539.47,
+          "amount": 291744.338
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260608",
+          "open": 52.33,
+          "high": 53.37,
+          "low": 49.18,
+          "close": 49.46,
+          "vol": 93691.09,
+          "amount": 474723.35
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260609",
+          "open": 50.35,
+          "high": 52.73,
+          "low": 48.39,
+          "close": 52.55,
+          "vol": 103323.02,
+          "amount": 526946.14738
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260610",
+          "open": 52.2,
+          "high": 52.2,
+          "low": 50.48,
+          "close": 51.12,
+          "vol": 46385.14,
+          "amount": 237306.19609
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260611",
+          "open": 50.5,
+          "high": 54.2,
+          "low": 50.35,
+          "close": 52.45,
+          "vol": 90249.27,
+          "amount": 477107.28319
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260612",
+          "open": 53.38,
+          "high": 54.4,
+          "low": 52.61,
+          "close": 53.32,
+          "vol": 67024.74,
+          "amount": 358276.00826
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260615",
+          "open": 53.64,
+          "high": 55.55,
+          "low": 53.33,
+          "close": 54.58,
+          "vol": 66479.99,
+          "amount": 362889.2104
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260616",
+          "open": 55.01,
+          "high": 56.65,
+          "low": 53.8,
+          "close": 55.72,
+          "vol": 62659.79,
+          "amount": 347666.38412
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260617",
+          "open": 55.16,
+          "high": 56.98,
+          "low": 55.07,
+          "close": 55.65,
+          "vol": 46423.83,
+          "amount": 258615.50999
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260618",
+          "open": 55.4,
+          "high": 56.7,
+          "low": 54.54,
+          "close": 55.56,
+          "vol": 51053.57,
+          "amount": 283215.82095
+        },
+        {
+          "ts_code": "300487.SZ",
+          "trade_date": "20260622",
+          "open": 55.4,
+          "high": 63.28,
+          "low": 53.55,
+          "close": 62.0,
+          "vol": 146178.22,
+          "amount": 854443.89884
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 53.76,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 53.32,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 55.56,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "蓝晓科技",
+    "ts_code": "300487.SZ",
+    "industry": "化工原料",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "盐湖提锂吸附分离树脂及系统装置",
+          "revenue_contribution": "约50%-60%",
+          "characteristics": "提供提锂专用树脂、成套工艺包及装置，深度绑定盐湖资源开发客户，项目型、长期服务属性"
+        },
+        {
+          "name": "生物医药纯化树脂及系统",
+          "revenue_contribution": "约15%-20%",
+          "characteristics": "用于多肽、胰岛素、抗生素、小分子药物等分离纯化，客户为国内外大型制药/CDMO企业"
+        },
+        {
+          "name": "工业水处理与环保树脂",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "用于重金属去除、脱盐、有机物处理等，需求稳定，政策驱动"
+        },
+        {
+          "name": "食品、化工催化及其他应用树脂",
+          "revenue_contribution": "约10%",
+          "characteristics": "果汁脱色、甜味剂纯化、催化剂载体等，多元补充"
+        }
+      ],
+      "business_model": "技术驱动型B2B工业材料与系统解决方案供应商，以“专用树脂材料+工艺包+装置+技术服务”一体化模式，深度嵌入下游核心工艺",
+      "market_rank": "国内吸附分离树脂行业绝对龙头，盐湖提锂板块全球市占率断层领先",
+      "market_share_estimate": "国内吸附分离树脂综合市占率约30%，盐湖提锂专用树脂与装置市占率超80%",
+      "brand_strength": "强",
+      "regional_coverage": "国内以青海、西藏、新疆盐湖区域为核心，海外已进入南美、亚洲、欧洲等盐湖及生物医药市场，目前海外收入占比约10%-15%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "均粒树脂制备技术",
+          "description": "实现树脂粒径高度均一，大幅提升分离效率与抗压强度，全球仅极少数企业掌握",
+          "patent_count": 18
+        },
+        {
+          "name": "连续离子交换与模拟移动床技术",
+          "description": "自研工艺系统，实现多柱连续运行，大幅降低酸碱消耗与废水排放，提锂效率提升30%以上",
+          "patent_count": 12
+        },
+        {
+          "name": "高选择性锂吸附剂分子设计",
+          "description": "通过分子印迹与功能基团精准设计，实现盐湖卤水高镁锂比、低品位锂资源的高效提锂",
+          "patent_count": 20
+        },
+        {
+          "name": "超纯树脂与生物医药纯化技术",
+          "description": "满足GMP、FDA要求的药用级树脂，在多肽、胰岛素等领域实现国产替代",
+          "patent_count": 10
+        }
+      ],
+      "tech_independence": "全部核心技术自主研发，关键原料（特种功能基团单体）部分进口但已逐步国产化，不存在卡脖子风险",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "盐湖提锂专用树脂及系统方案全球唯一大规模产业化案例，均粒技术打破朗盛等国际巨头垄断，生物医药纯化树脂逐步替代进口",
+      "rnd_personnel_ratio": "约18%",
+      "rnd_positioning": "研发强度在化工新材料行业位居前10%，核心研发团队拥有超过15年技术积累，持续推动产品向下游高附加值应用延伸"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企（盐湖开发）",
+          "proportion_estimate": "约55%"
+        },
+        {
+          "type": "大型民企（锂电材料、医药）",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外矿山及化工企业",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "中小企业及其他终端",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中高",
+      "order_stability": "高",
+      "order_visibility": "在手订单覆盖未来12-18个月生产，盐湖提锂大项目合同周期3-5年，已锁定多个二期和三期项目",
+      "order_acquisition_mode": "战略合作框架协议与项目制招投标相结合，客户壁垒极高，新客户开发周期3年以上",
+      "repeat_purchase_rate": "盐湖提锂核心客户树脂消耗品复购率接近100%，系统装置改造升级持续产生后续订单；生物医药客户复购率超90%",
+      "key_customers": [
+        "藏格矿业（000408.SZ）",
+        "青海盐湖工业（000792.SZ）",
+        "比亚迪（002594.SZ，合作西藏盐湖）",
+        "青海锦泰锂业（非上市）",
+        "西藏国能矿业（非上市）",
+        "五矿盐湖（母公司五矿资本，600390.SH）",
+        "药明康德（603259.SH，生物医药纯化）"
+      ],
+      "customer_stock_performance": {
+        "domestic_listed": [
+          {
+            "name": "藏格矿业",
+            "code": "000408.SZ",
+            "recent_performance": "近期股价在22-25元区间震荡，受锂盐价格承压影响但资源自给优势支撑估值"
+          },
+          {
+            "name": "青海盐湖工业",
+            "code": "000792.SZ",
+            "recent_performance": "近期股价在15-17元盘整，产能扩张预期与钾肥价格波动交织，走势偏弱"
+          },
+          {
+            "name": "比亚迪",
+            "code": "002594.SZ",
+            "recent_performance": "近期股价在260-290元区间波动，新能源汽车产销强劲但海外关税扰动压制情绪"
+          },
+          {
+            "name": "药明康德",
+            "code": "603259.SH",
+            "recent_performance": "近期股价在55-65元弱势震荡，生物安全法案不确定性尚未消除"
+          }
+        ],
+        "overseas_listed": [
+          {
+            "name": "海外主要客户多为未上市公司或大型集团未在交易所单独披露提锂板块",
+            "note": "公司海外提锂客户包括南美大型盐湖开发企业及亚洲资源加工集团，其中部分为跨国公司，由于提锂业务非其主要上市主体，未能通过公开渠道获取客户股价走势。"
+          }
+        ]
+      },
+      "downstream_procurement_analysis": {
+        "salt_lake_lithium": {
+          "direct_buyers": "盐湖提锂生产商（国企/民企）",
+          "application_scenario": "从盐湖卤水中吸附锂离子制成碳酸锂前驱体溶液",
+          "representative_customers_stock": [
+            "藏格矿业(000408.SZ)，近期锂价低迷使股价承压，但产能扩张稳步推进",
+            "青海盐湖工业(000792.SZ)，钾肥+锂业务双主业，锂板块资本开支较审慎"
+          ],
+          "revenue_contribution": "约50%-55%",
+          "growth_rate": "由于锂价回调，新项目审批节奏放缓，但存量项目消耗品及技术升级贡献稳定，增速有所下行但依然保持正增长",
+          "logic_chain_summary": "锂盐价格→盐湖开发企业资本开支意愿→提锂项目扩建进度→公司树脂及装置新订单量；同时已建成项目对树脂的消耗性需求刚性，构成基础订单。锂价企稳回升将显著催化新合同签订。"
+        },
+        "biopharma_purification": {
+          "direct_buyers": "大型制药企业、CDMO及原料药厂",
+          "application_scenario": "多肽、胰岛素、抗生素、抗体等生物分子的捕获、纯化、脱色、脱盐",
+          "representative_customers_stock": [
+            "药明康德(603259.SH)，CXO行业订单温和复苏，纯化树脂采购延续增长",
+            "凯莱英(002821.SZ)，化学合成与多肽业务扩张带动层析介质需求"
+          ],
+          "revenue_contribution": "约15%-20%",
+          "growth_rate": "维持25%以上增长，多肽药物（如GLP-1）爆发式增长带来显著增量订单",
+          "logic_chain_summary": "多肽/胰岛素新药上市→药企产能建设→纯化工艺树脂采购→公司生物医药树脂订单放量；药明康德等CDMO项目的管道数量直接决定短中期耗材需求。"
+        },
+        "water_treatment_environmental": {
+          "direct_buyers": "市政水务公司、电子/电镀企业、化工园区",
+          "application_scenario": "工业废水重金属去除、锅炉凝结水精处理、饮用水深度处理",
+          "representative_customers_stock": [
+            "万邦达(300055.SZ)，工业水处理工程商，近期股价随环保板块走弱",
+            "中建环能(300425.SZ)，市政水处理设备商，订单平稳"
+          ],
+          "revenue_contribution": "约10%-12%",
+          "growth_rate": "低速稳定增长，约5%-8%",
+          "logic_chain_summary": "环保标准趋严及设备更新政策→水处理设施改造投资增加→专用树脂更换/升级需求→公司订单随终端维保周期稳步释放。"
+        }
+      },
+      "order_concentration_detail": "前两大客户（藏格矿业、青海盐湖）合计占收入比重可能接近40%，若将盐湖系关联企业合并，集中度进一步上升，属典型项目制大客户依赖模式。生物医药板块客户分散度较好。"
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "苯乙烯、二乙烯苯等基础石化原料占据主要成本，高度标准化、供应来源广泛，受大宗品价格波动影响成本端，但无停产断供风险",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "关键生产装置如均粒造粒塔、连续离子交换集成系统完全自主设计制造，产能按需扩张，近期新建产能已逐步释放，无明显产能瓶颈",
+      "outsourcing_ratio": "核心树脂合成与系统集成环节几乎零外包，部分标准化工辅助工序外包比例约10%以下",
+      "key_talent_dependence": "核心技术团队稳定，但吸附分离技术为多学科交叉领域，资深应用工程师产出效率高，核心人才流失会影响个别项目进度，整体风险中等",
+      "ecosystem_dependence": "吸附树脂性能依赖于下游特定工艺的长期调试与数据积累，已形成强生态绑定，下游很难轻易切换供应商"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新",
+        "设备更新"
+      ],
+      "policy_support_signals": [
+        "连续多年享受高新技术企业优惠税率及研发加计扣除，政府补贴金额约在归母净利润的5%-8%",
+        "子公司获评国家级专精特新小巨人，享受技改资金、人才引进等支持",
+        "作为盐湖提锂关键材料供应商，纳入国家战略性资源安全体系，承担数个省级重大科技专项",
+        "青海、西藏等地盐湖资源开发政策对公司技术方案有明显倾斜，部分项目要求优先采用国产核心材料"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "化工生产安全环保监管渐严，但公司属地园区管理规范，历史合规记录良好；生物医药纯化树脂若加速向注射级迈进，将需完成更严格的GMP/DMF认证，属于短期合规投入而非实质风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "高月静、寇晓康夫妇（一致行动人）",
+      "pledge_ratio_estimate": "不足5%",
+      "recent_trading": "近半年无显著增减持，管理层对公司长期价值信心较强，历史上极少减持",
+      "governance_violations": [
+        "无公开可查重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "自成立以来持续深耕吸附分离材料，从未出现主业变更；盐湖提锂、生物医药两大跳板战略均如期兑现，蓝图执行度极高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "公司主攻的吸附提锂法在盐湖领域仍面临电渗析、萃取等竞争路线；若出现成本更低或资源适用性更广的提锂技术，可能削弱公司长期护城河，但目前吸附法在低品位卤水和高镁锂比盐湖中综合优势突出"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "原料均为大宗化工品，来源充分，公司自身合成核心功能单体能力强，几乎不存在卡脖子环节"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前五大客户均为盐湖提锂领域巨擘，单一客户依赖度高，且客户勘探开发计划受锂价及政策影响极大，一旦主要客户削减资本开支或转向其他技术，公司收入将剧烈波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "符合国家资源开发与高端材料自主方向，环保与安全监管虽常态趋严，但公司治理规范，尚未出现重大隐患"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "少数掌握均粒技术工艺和连续离子交换集成技术的核心工程师不可替代性强，尽管公司实行股权激励，但人才被挖角风险存在"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "核心专利布局完善，历史上未发生重大技术诉讼，但不排除国际竞争加剧后出现专利摩擦"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后强反弹",
+      "price_trend_detail": "近15个交易日股价从60.5元附近持续下跌至48.39元（6月9日）后触底，随后放量连续反弹，于6月22日单日涨超11%，收盘创近半个月新高62元，明显完成阶段性V型反转",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比2.49，显著高于前一阶段均值，表明6月22日资金积极介入，多空博弈加剧，买盘占优",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "基于近三周收盘价53.76、53.32、55.56估算，7周均线大约在54元附近，当前股价62元远远站上均线，中期趋势由震荡转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期未披露重要股东增减持记录，显示管理层与外部机构对公司内在价值的判断未出现显著分歧，前期股价回调为情绪和行业β驱动",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价齐升突破短期密集成交区，中期均线企稳向上，筹码下杀后迅速回补，表明资金逢低收集意愿强烈，若无系统性风险，短期有望延续回升势头"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "海外盐湖提锂项目突破，与南美资源国签订长期供应及技术服务合同",
+        "timeline": "2026年下半年至2027年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "国内盐湖二期、三期项目启动招标，公司凭借首期独家供应商地位获取后续订单",
+        "timeline": "2027年起",
+        "probability": "高"
+      },
+      {
+        "catalyst": "GLP-1等多肽药物纯化树脂需求爆发，生物医药板块收入占比持续提升",
+        "timeline": "2026-2028年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "半导体超纯水用抛光树脂等高端产品进入新增市场",
+        "timeline": "2027年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球盐湖提锂树脂绝对霸主，技术与工程化经验壁垒极高，高置换成本锁定长期订单",
+        "多肽等生物医药纯化树脂打开全新增长曲线，赛道高景气且能平滑锂电周期波动"
+      ],
+      "top_risks": [
+        "下游客户高度集中于少数盐湖开发巨头，锂价持续低迷可能导致资本开支延期，造成订单增速阶段性断档",
+        "盐湖提锂技术路线若出现颠覆性替代，公司最大收入支柱将面临长期削弱"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "非财务维度基本面扎实，技术护城河与政策加持清晰，近期市场行为显示底部企稳确认；但客户集中度过高及锂价关联性带来中期不确定性，当前股价反弹后需观察新订单落地节奏，整体适合作为长线核心持仓观察标的"
+    }
+  }
+}

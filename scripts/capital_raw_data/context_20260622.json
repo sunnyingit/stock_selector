@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "export_date": "20260622",
+    "lookback_days": 60,
+    "data_time": "2026-06-22 17:22:45",
+    "data_source": "Tushare Pro",
+    "version": "2.0"
+  },
+  "data": {
+    "northbound": {
+      "latest": {
+        "trade_date": "20260618",
+        "hgt": "202318.27",
+        "sgt": "227025.29",
+        "ggt_ss": "31015.88",
+        "ggt_sz": "22976.09",
+        "north_money": 429343.56,
+        "south_money": "53991.97"
+      },
+      "summary": {
+        "mean_5d": 419628.08,
+        "mean_20d": 393934.55,
+        "sum_20d": 7878690.95,
+        "positive_days_20d": 20,
+        "max": 491027.71,
+        "min": 332577.01,
+        "sample_count": 21
+      }
+    },
+    "margin": {
+      "latest": {
+        "trade_date": "20260618",
+        "rzye_sh": "1495185799372.0",
+        "rqye_sh": "14089378242.0",
+        "rzrqye_sh": "1509275177614.0",
+        "rzmre_sh": "179607982680.0",
+        "rzche_sh": "172550263741.0",
+        "rqmcl_sh": "41813060.0",
+        "rzye_sz": "1439473632238.0",
+        "rqye_sz": "7591232768.0",
+        "rzrqye_sz": "1447064865006.0",
+        "rzmre_sz": "176757288296.0",
+        "rzche_sz": "170891609904.0",
+        "rqmcl_sz": "26893427.0",
+        "rzye": 2934659431610.0,
+        "rqye": 21680611010.0,
+        "rzrqye": 2956340042620.0
+      },
+      "summary": {
+        "mean_5d": 2892247577770.2,
+        "mean_20d": 2881623958520.8,
+        "max": 2934659431610.0,
+        "min": 2843413920944.0,
+        "sample_count": 22
+      }
+    },
+    "volume": {
+      "daily_detail": [
+        {
+          "trade_date": "20260525",
+          "close_sh": 4152.57,
+          "amount_total_yi": 3205.73,
+          "vol_ma5": null,
+          "vol_ma20": null,
+          "vol_ratio": null
+        },
+        {
+          "trade_date": "20260526",
+          "close_sh": 4145.37,
+          "amount_total_yi": 3243.69,
+          "vol_ma5": 3157.61,
+          "vol_ma20": null,
+          "vol_ratio": 1.027
+        },
+        {
+          "trade_date": "20260527",
+          "close_sh": 4093.73,
+          "amount_total_yi": 3238.56,
+          "vol_ma5": 3214.58,
+          "vol_ma20": null,
+          "vol_ratio": 1.007
+        },
+        {
+          "trade_date": "20260528",
+          "close_sh": 4098.64,
+          "amount_total_yi": 2968.15,
+          "vol_ma5": 3111.89,
+          "vol_ma20": null,
+          "vol_ratio": 0.954
+        },
+        {
+          "trade_date": "20260529",
+          "close_sh": 4068.57,
+          "amount_total_yi": 3319.03,
+          "vol_ma5": 3195.03,
+          "vol_ma20": null,
+          "vol_ratio": 1.039
+        },
+        {
+          "trade_date": "20260601",
+          "close_sh": 4057.74,
+          "amount_total_yi": 2877.49,
+          "vol_ma5": 3129.39,
+          "vol_ma20": null,
+          "vol_ratio": 0.92
+        },
+        {
+          "trade_date": "20260602",
+          "close_sh": 4075.1,
+          "amount_total_yi": 2792.99,
+          "vol_ma5": 3039.25,
+          "vol_ma20": null,
+          "vol_ratio": 0.919
+        },
+        {
+          "trade_date": "20260603",
+          "close_sh": 4083.97,
+          "amount_total_yi": 3130.28,
+          "vol_ma5": 3017.59,
+          "vol_ma20": null,
+          "vol_ratio": 1.037
+        },
+        {
+          "trade_date": "20260604",
+          "close_sh": 4057.78,
+          "amount_total_yi": 2757.67,
+          "vol_ma5": 2975.49,
+          "vol_ma20": null,
+          "vol_ratio": 0.927
+        },
+        {
+          "trade_date": "20260605",
+          "close_sh": 4027.74,
+          "amount_total_yi": 3069.19,
+          "vol_ma5": 2925.52,
+          "vol_ma20": null,
+          "vol_ratio": 1.049
+        },
+        {
+          "trade_date": "20260608",
+          "close_sh": 3959.34,
+          "amount_total_yi": 2792.74,
+          "vol_ma5": 2908.57,
+          "vol_ma20": null,
+          "vol_ratio": 0.96
+        },
+        {
+          "trade_date": "20260609",
+          "close_sh": 4010.03,
+          "amount_total_yi": 2640.3,
+          "vol_ma5": 2878.03,
+          "vol_ma20": null,
+          "vol_ratio": 0.917
+        },
+        {
+          "trade_date": "20260610",
+          "close_sh": 3993.23,
+          "amount_total_yi": 2619.24,
+          "vol_ma5": 2775.83,
+          "vol_ma20": null,
+          "vol_ratio": 0.944
+        },
+        {
+          "trade_date": "20260611",
+          "close_sh": 3987.01,
+          "amount_total_yi": 2552.02,
+          "vol_ma5": 2734.7,
+          "vol_ma20": null,
+          "vol_ratio": 0.933
+        },
+        {
+          "trade_date": "20260612",
+          "close_sh": 4031.51,
+          "amount_total_yi": 3214.95,
+          "vol_ma5": 2763.85,
+          "vol_ma20": null,
+          "vol_ratio": 1.163
+        },
+        {
+          "trade_date": "20260615",
+          "close_sh": 4096.47,
+          "amount_total_yi": 3031.2,
+          "vol_ma5": 2811.54,
+          "vol_ma20": null,
+          "vol_ratio": 1.078
+        },
+        {
+          "trade_date": "20260616",
+          "close_sh": 4091.89,
+          "amount_total_yi": 3064.7,
+          "vol_ma5": 2896.42,
+          "vol_ma20": 2992.83,
+          "vol_ratio": 1.058
+        },
+        {
+          "trade_date": "20260617",
+          "close_sh": 4108.08,
+          "amount_total_yi": 3091.76,
+          "vol_ma5": 2990.93,
+          "vol_ma20": 2999.73,
+          "vol_ratio": 1.034
+        },
+        {
+          "trade_date": "20260618",
+          "close_sh": 4090.48,
+          "amount_total_yi": 3310.09,
+          "vol_ma5": 3142.54,
+          "vol_ma20": 2991.16,
+          "vol_ratio": 1.053
+        },
+        {
+          "trade_date": "20260622",
+          "close_sh": 4163.1,
+          "amount_total_yi": 3737.19,
+          "vol_ma5": 3246.99,
+          "vol_ma20": 3032.85,
+          "vol_ratio": 1.151
+        }
+      ],
+      "latest": {
+        "trade_date": "20260622",
+        "sh_close": 4163.1,
+        "amount_sh_yi": 1704.0,
+        "amount_sz_yi": 2033.19,
+        "amount_total_yi": 3737.19,
+        "vol_ratio": 1.151,
+        "vol_ma5_yi": 3246.99,
+        "vol_ma10_yi": 3005.42,
+        "vol_ma20_yi": 3032.85
+      },
+      "summary": {
+        "mean_5d_yi": 3246.99,
+        "mean_20d_yi": 3032.85,
+        "max_60d_yi": 3737.19,
+        "min_60d_yi": 2552.02,
+        "vol_5d_trend": "连续5日放量趋势",
+        "vol_signal": "明显萎缩（3737亿，市场冷淡）；量比1.15（持平）",
+        "vol_price_match": "量价齐升（做多信号）",
+        "days_above_1w_yi": 0,
+        "sample_count": 23
+      }
+    },
+    "index": {
+      "latest": {
+        "trade_date": 20260622.0,
+        "close": 4163.1,
+        "open": 4093.95,
+        "high": 4164.42,
+        "low": 4070.17,
+        "close_ma5": 4110.0,
+        "close_ma20": 4069.62
+      },
+      "summary": {
+        "change_5d": 1.63,
+        "change_20d": 0.25,
+        "above_ma5": true,
+        "above_ma20": true,
+        "sample_count": 23
+      }
+    },
+    "insider": {
+      "last_7d": {
+        "buy": 0,
+        "sell": 0,
+        "total": 267
+      },
+      "last_30d": {
+        "buy": 0,
+        "sell": 0,
+        "total": 1143
+      }
+    },
+    "fund": {
+      "report_date": "20260331",
+      "stock_count": 1441,
+      "sample_count": 8000
+    },
+    "sentiment": {
+      "trade_date": "20260618",
+      "up_count": 91,
+      "down_count": 12,
+      "break_count": 42,
+      "bomb_rate": 31.6,
+      "limit_board_tiers": {
+        "1": 79,
+        "2": 7,
+        "3": 4,
+        "4": 1
+      },
+      "multi_board_count": 5,
+      "sentiment_level": "中性",
+      "leaders": [
+        {
+          "ts_code": "600353.SH",
+          "name": "旭光电子",
+          "limit_times": 4,
+          "close": "42.01",
+          "pct_chg": "10.0",
+          "limit": "U",
+          "industry": "元器件",
+          "area": "四川"
+        },
+        {
+          "ts_code": "002141.SZ",
+          "name": "贤丰控股",
+          "limit_times": 3,
+          "close": "4.71",
+          "pct_chg": "10.05",
+          "limit": "U",
+          "industry": "农业综合",
+          "area": "广东"
+        },
+        {
+          "ts_code": "002989.SZ",
+          "name": "中天精装",
+          "limit_times": 3,
+          "close": "37.37",
+          "pct_chg": "10.01",
+          "limit": "U",
+          "industry": "装修装饰",
+          "area": "深圳"
+        },
+        {
+          "ts_code": "600397.SH",
+          "name": "江钨装备",
+          "limit_times": 3,
+          "close": "20.2",
+          "pct_chg": "10.02",
+          "limit": "U",
+          "industry": "专用机械",
+          "area": "江西"
+        },
+        {
+          "ts_code": "603989.SH",
+          "name": "艾华集团",
+          "limit_times": 3,
+          "close": "41.5",
+          "pct_chg": "9.99",
+          "limit": "U",
+          "industry": "元器件",
+          "area": "湖南"
+        }
+      ],
+      "avg_fd_amount_wan": 83344491.44,
+      "strong_limit_count": 37,
+      "theme_map": {
+        "元器件": [
+          "旭光电子(4板)",
+          "艾华集团(3板)"
+        ],
+        "农业综合": [
+          "贤丰控股(3板)"
+        ],
+        "装修装饰": [
+          "中天精装(3板)"
+        ],
+        "专用机械": [
+          "江钨装备(3板)"
+        ]
+      },
+      "up_by_industry": {
+        "元器件": [
+          "旭光电子(4板)",
+          "艾华集团(3板)",
+          "中京电子(2板)",
+          "共达电声",
+          "洁美科技",
+          "意华股份",
+          "中瓷电子",
+          "麦捷科技",
+          "易德龙"
+        ],
+        "小金属": [
+          "中钨高新",
+          "东方锆业",
+          "翔鹭钨业",
+          "中稀有色",
+          "盛和资源",
+          "三祥新材",
+          "博迁新材"
+        ],
+        "汽车配件": [
+          "天海电子",
+          "天润工业",
+          "鑫宏业",
+          "常润股份",
+          "晋拓股份",
+          "华达科技"
+        ],
+        "化工原料": [
+          "黑猫股份",
+          "龙星科技",
+          "和远气体",
+          "新广益",
+          "长裕集团"
+        ],
+        "半导体": [
+          "太极实业",
+          "领先股份",
+          "晶升股份",
+          "裕太微-U",
+          "屹唐股份"
+        ],
+        "医疗保健": [
+          "九安医疗",
+          "奥美医疗",
+          "爱迪特",
+          "昭衍新药"
+        ],
+        "通信设备": [
+          "通鼎互联(2板)",
+          "中嘉博创",
+          "光迅科技"
+        ],
+        "铜": [
+          "海亮股份",
+          "江西铜业",
+          "江南新材"
+        ],
+        "中成药": [
+          "众生药业",
+          "华森制药",
+          "天目药业"
+        ],
+        "矿物制品": [
+          "金博股份(2板)",
+          "美畅股份",
+          "龙高股份"
+        ],
+        "专用机械": [
+          "江钨装备(3板)",
+          "合锻智能",
+          "威派格"
+        ],
+        "运输设备": [
+          "上海机电",
+          "北自科技",
+          "九州一轨"
+        ],
+        "环境保护": [
+          "盛剑科技(2板)",
+          "德创环保",
+          "碧兴物联"
+        ],
+        "工程机械": [
+          "冰轮环境(2板)",
+          "汉钟精机"
+        ],
+        "家居用品": [
+          "华瓷股份",
+          "梦百合"
+        ],
+        "其他建材": [
+          "长江材料",
+          "北京利尔"
+        ],
+        "IT设备": [
+          "智微智能(2板)",
+          "XD恒为科"
+        ],
+        "航空": [
+          "立航科技(2板)",
+          "博云新材"
+        ],
+        "电气设备": [
+          "丰元股份",
+          "华体科技"
+        ],
+        "软件服务": [
+          "东方国信",
+          "品高股份"
+        ],
+        "生物制药": [
+          "万泽股份"
+        ],
+        "区域地产": [
+          "阳光股份"
+        ],
+        "综合类": [
+          "国安股份"
+        ],
+        "农业综合": [
+          "贤丰控股(3板)"
+        ],
+        "旅游服务": [
+          "三特索道"
+        ],
+        "互联网": [
+          "天娱数科"
+        ],
+        "纺织": [
+          "兴业科技"
+        ],
+        "机械基件": [
+          "埃斯顿"
+        ],
+        "装修装饰": [
+          "中天精装(3板)"
+        ],
+        "染料涂料": [
+          "世名科技"
+        ],
+        "广告包装": [
+          "康欣新材"
+        ],
+        "全国地产": [
+          "香江控股"
+        ],
+        "供气供热": [
+          "亨通股份"
+        ],
+        "特种钢": [
+          "抚顺特钢"
+        ],
+        "纺织机械": [
+          "卓郎智能"
+        ],
+        "水务": [
+          "祥龙电业"
+        ],
+        "化学制药": [
+          "海欣股份"
+        ],
+        "服饰": [
+          "奥康国际"
+        ],
+        "公路": [
+          "恒通股份"
+        ],
+        "水泥": [
+          "韩建河山"
+        ]
+      },
+      "down_by_industry": {
+        "火力发电": [
+          "深南电A",
+          "粤电力Ａ",
+          "大唐发电"
+        ],
+        "电气设备": [
+          "万控智造",
+          "国晟科技"
+        ],
+        "机械基件": [
+          "中核科技"
+        ],
+        "矿物制品": [
+          "欧晶科技"
+        ],
+        "红黄酒": [
+          "百润股份"
+        ],
+        "专用机械": [
+          "金盾股份"
+        ],
+        "互联网": [
+          "狮头股份"
+        ],
+        "塑料": [
+          "赛伍技术"
+        ],
+        "玻璃": [
+          "山东玻纤"
+        ]
+      },
+      "trend_5d": [
+        {
+          "trade_date": "20260612",
+          "up": 89,
+          "down": 15,
+          "break": 62,
+          "bomb_rate": 41.1
+        },
+        {
+          "trade_date": "20260615",
+          "up": 145,
+          "down": 3,
+          "break": 43,
+          "bomb_rate": 22.9
+        },
+        {
+          "trade_date": "20260616",
+          "up": 117,
+          "down": 7,
+          "break": 38,
+          "bomb_rate": 24.5
+        },
+        {
+          "trade_date": "20260617",
+          "up": 86,
+          "down": 1,
+          "break": 28,
+          "bomb_rate": 24.6
+        },
+        {
+          "trade_date": "20260618",
+          "up": 91,
+          "down": 12,
+          "break": 42,
+          "bomb_rate": 31.6
+        }
+      ]
+    },
+    "market_breadth": {
+      "trade_date": "20260622",
+      "today": {
+        "total": 5510,
+        "up": 2916,
+        "down": 2468,
+        "flat": 126,
+        "ad_ratio": 1.182,
+        "earn_score": 5.79,
+        "up3": 1033,
+        "up5": 610,
+        "up9": 235,
+        "dn3": 714,
+        "dn5": 244,
+        "dn9": 25
+      },
+      "trend": {
+        "ad_ratio_5d_avg": 1.181,
+        "ad_ratio_20d_avg": 0.946,
+        "earn_score_5d_avg": 6.9,
+        "earn_score_20d_avg": -4.83,
+        "up3_5d_avg": 986.0
+      },
+      "breadth_signal": "偏多"
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "ts_code": "002028.SZ",
+  "generated_at": "2026-06-22T21:26:47.491577",
+  "stock_name": "思源电气",
+  "industry": "电气设备",
+  "current_price": 201.2,
+  "raw_analysis_time": "2026-06-22 21:26:07",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 49.9753,
+    "pe_ttm": 48.3862,
+    "pb": 9.7675,
+    "total_mv": 1574.29177818,
+    "circ_mv": 1228.69492233,
+    "dv_ratio": 0.2471,
+    "dv_ttm": 0.2471,
+    "turnover_rate": 2.9159,
+    "volume_ratio": 1.45,
+    "roe": 3.4795,
+    "roe_ttm": null,
+    "latest_price": 201.2,
+    "change": 11.0,
+    "pct_chg": 5.7834,
+    "pre_close": 190.2,
+    "high_52w": 239.12,
+    "low_52w": 69.92,
+    "pct_from_high": -15.858146537303453,
+    "pct_from_low": 187.75743707093818,
+    "volume": 178069.77,
+    "amount": 3537935.05208,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 45.69,
+      "operate_profit_yi": 6.66,
+      "net_profit_yi": 5.72,
+      "net_profit_parent_yi": 5.5,
+      "basic_eps": 0.7,
+      "diluted_eps": 0.7
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-25",
+        "days_from_end": 25
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-18",
+        "days_from_end": 108
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-18",
+        "days_from_end": 18
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-16",
+        "days_from_end": 47
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "思源电气",
+    "ts_code": "002028.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-22",
+    "current_price": 201.2,
+    "overall_rating": "中性",
+    "confidence": 0.42,
+    "summary": "高估值（PE 48倍，PB近10倍）与单季度孤证（仅有一季报）冲突，财报利好（高研发投入）但缺乏现金流验证，利润质量暂存疑，缺乏足够安全边际。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "当前PB接近10倍，远高于一般重资产企业，且公司属性偏技术成长型，PB作为辅助参考，但不作为主估值锚。"
+        },
+        {
+          "method": "DCF",
+          "reason": "缺乏资产负债表、现金流量表及历史自由现金流数据，无法构建可靠DCF模型。"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "缺乏折旧摊销及负债数据，无法计算EV与EBITDA。"
+        }
+      ],
+      "selection_rationale": "公司属于电力设备中的技术密集型赛道（如SVG、储能、数字化），研发费用率高（7.75%），具备成长科技属性，因此以PE及PEG为核心估值方法。但因极度缺乏现金流及资产负债数据，PEG测算主要依赖一季度净利润外推，风险极高。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "缺乏历史同比增长数据，仅基于单季度45.69亿营收，假设全年营收为Q1*4.2倍（考虑行业四季度大额确认），预计2026年营收约192亿，同比名义增速约15~20%。",
+      "net_profit_growth_assumption": "假设净利率维持12%左右（即约5.5亿/45.69亿），预计2026全年净利润23亿，对应同比净利增速约20~25%（此增速为估计值，用于PEG测算）。",
+      "forecast_net_profit": 23.0,
+      "forecast_basis": "2026Q1归母净利润5.5亿，基于电力设备行业Q4集中交货特征及Q1研发高投入节奏，给予全年4.2x系数。该预测极度依赖Q1数据外推，误差风险极大。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 48.39,
+        "industry_avg_pe": "25~35倍",
+        "historical_pe_range": "缺乏历史数据，同行业头部企业通常20~60倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "48倍PE远超行业均值，即便考虑公司技术领先性，当前估值已透支了5.5亿净利润对应的短期成长性。需未来高增速消化。"
+      },
+      "pb_analysis": {
+        "current_pb": 9.77,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB接近10倍，对应的年化ROE仅为3.48%（市场估值数据），说明资产盈利能力处于极低水平，高PB与低ROE形成巨大反差，属于高度溢价状态。若无明显ROE提升，估值回调压力大。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 22.5,
+        "estimated_peg": "若简单年化全年净利23亿（对应同比增速假设22.5%），PEG = 48.39 / 22.5 ≈ 2.15",
+        "peg_conclusion": "高估",
+        "peg_interpretation": "PEG高达2.15，远大于1，说明即使考虑增长，当前股价依然偏贵。若未来增速不及预期，戴维斯双杀风险显著。"
+      },
+      "dcf_logic": "不适用（缺乏历年自由现金流数据，且仅有一个季度财报，无法推演长期现金流折现模型）。",
+      "target_price_range": {
+        "low": 125,
+        "high": 145,
+        "basis": "基于预测2026年净利润23亿，给予处于历史中枢偏高的PE 35~40倍（因研发高增长给予溢价），对应市值805~920亿，折合股价约103~118元（注：基于总股本约7.82亿股）。但考虑到市场情绪溢价，给出极端乐观下的目标价125~145元。当前201元已严重脱离基本面锚定。"
+      },
+      "safety_margin": "当前价201.2元，远高于目标价上限145元，保本安全边际为-27.9%。当前价格需净利润翻倍或PE进一步扩张至60倍才能勉强支撑，安全垫严重不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "单季度营收45.69亿，年化推算超180亿规模，体量较大，但缺乏同比增速，无法判断动量。",
+        "net_profit": "归母净利润5.5亿，净利润率约12%，在制造行业中表现尚可，但需确认是否为淡季。",
+        "gross_margin": "未提供成本数据，无法计算毛利率。",
+        "cash_flow_quality": "关键数据缺失，无法判断经营现金流与净利润的匹配度，利润质量存疑。",
+        "roe_trend": "市场估值数据ROE仅3.48%，可能与一季度业绩占比低或净资产大幅扩张有关，显示出资产周转效率极低。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未提供非经常性损益明细，无法计算一次性损益占比，属于高风险敞口。",
+      "cash_profit_ratio": "缺乏经营性现金流与净利润数值，无法计算比值。若现金流大幅低于5.5亿净利润，则存在严重利润虚胖风险。",
+      "related_party_ratio": "未提供关联交易数据，无法评估。",
+      "revenue_recognition_risk": "无法评估。但Q1单季度45亿营收若存在大量应收账款而未收回，现金流将承压。缺乏预收款及应收账款周转率数据，风险不可控。",
+      "quality_conclusion": "存疑，需关注：因资产负债表与现金流量表完全缺失，无法剔除水分。高研发投入是唯一亮点，但利润含金量完全未知。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "极高研发投入（一季度3.54亿），占营收比例7.75%，显示公司具备持续的技术内生增长动力，符合成长科技特征。",
+        "category": "研发驱动",
+        "impact": "高",
+        "data_support": "2026Q1研发费用3.54亿，同期归母净利润5.5亿，研发强度极高。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "估值体系的极端失衡：PE 48倍、PB 9.77倍，但ROE仅3.48%，显示盈利效率极低，资产回报率不匹配高溢价。",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE(TTM) 48.39，PB 9.77，ROE 3.48%。"
+      },
+      {
+        "rank": 2,
+        "signal": "关键财务数据全面缺失（资产负债表、现金流），无法核验利润真伪。仅凭Q1利润单腿走路，风险敞口极大。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "仅提供单季度利润表，无现金流及负债数据。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发投入极高（3.54亿），技术驱动型增长潜力巨大。",
+      "most_important_bear": "估值极其昂贵（PE 48x / PB 9.8x），且对应ROE极低，缺乏基本面支撑。",
+      "decisive_factor": "下季度能否兑现经营现金流大幅流入及ROE回升至15%以上，是决定股价能否维持高位的关键。"
+    },
+    "financial_quality_score": {
+      "score": 42,
+      "dimensions": {
+        "profitability": "15/25分：净利润率12%算合格，但ROE仅3.48%，净资产盈利效率极差。",
+        "growth": "12/25分：缺乏对比基期，无法确认真实增长，且高基数下能否维持未知。",
+        "cash_flow": "5/25分：完全缺失现金流数据，基于保守原则给予极低分。",
+        "balance_sheet": "10/25分：完全缺失资产负债表，杠杆率、商誉、应收账款均不可知。"
+      },
+      "earnings_quality_adjustment": "因缺少现金流与负债数据，无法验证利润含金量，扣除8分。",
+      "conclusion": "财务质量存疑：单一利润表无法支撑高估值，需补充完整财务报告（资产负债表、现金流量表）后方可重估。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "经营性现金流/净利润",
+        "current_value": "未披露",
+        "threshold": "必须大于1.0",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "ROE(摊薄)",
+        "current_value": "3.48%",
+        "threshold": "年化15%以上",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未披露",
+        "threshold": "同比不下降",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "应收账款/营收",
+        "current_value": "未披露",
+        "threshold": "季度环比不超50%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "绝对估值处于历史高分位（PE 48倍），且Q1 ROE仅3.48%无法匹配目前近10倍PB。虽然研发投入表现出色，但在缺乏完整的资产负债表和现金流量表验证前，201.2元价格缺乏安全边际。建议等待中报数据——若经营现金流强劲且ROE回升至10%以上，方可考虑回调介入。",
+      "position_advice": "当前建议0仓位。若未来回调至140~150元且基本面数据确认向好，可配置不超过总仓位10%。",
+      "stop_loss": "若后续财报（中报）显示经营性现金流为负，或应收账款飙升至营收1.5倍以上，且毛利率下滑超5个百分点，则应维持回避并下修目标价。"
+    },
+    "risk_disclaimer": "本分析基于极度有限的历史数据（仅2026Q1利润表），缺少关键的资产负债表与现金流数据，存在严重的信息缺失风险。市场存在超出预期的波动，以上内容仅为基于有限数据的逻辑推演，不构成任何确定性投资建议。"
+  }
+}

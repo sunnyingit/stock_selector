@@ -1,0 +1,240 @@
+{
+  "ts_code": "300672.SZ",
+  "generated_at": "2026-06-22T21:32:01.577709",
+  "stock_name": "国科微",
+  "industry": "半导体",
+  "current_price": 315.19,
+  "raw_analysis_time": "2026-06-22 21:31:21",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": null,
+    "pe_ttm": null,
+    "pb": 17.7443,
+    "total_mv": 684.28536975,
+    "circ_mv": 662.96339663,
+    "dv_ratio": 0.0947,
+    "dv_ttm": null,
+    "turnover_rate": 8.5118,
+    "volume_ratio": 1.42,
+    "roe": 1.4368,
+    "roe_ttm": null,
+    "latest_price": 315.19,
+    "change": -15.36,
+    "pct_chg": -4.6468,
+    "pre_close": 330.55,
+    "high_52w": 376.8,
+    "low_52w": 68.79,
+    "pct_from_high": -16.350849256900215,
+    "pct_from_low": 358.1915976159325,
+    "volume": 179035.17,
+    "amount": 5571071.27188,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 6.33,
+      "operate_profit_yi": 0.6,
+      "net_profit_yi": 0.53,
+      "net_profit_parent_yi": 0.55,
+      "basic_eps": 0.2531,
+      "diluted_eps": 0.2531
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 119
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "国科微",
+    "ts_code": "300672.SZ",
+    "industry": "半导体",
+    "analysis_date": "2026-06-22",
+    "current_price": 315.19,
+    "overall_rating": "回避",
+    "confidence": 0.75,
+    "summary": "估值严重脱离基本面，当前PB高达17.7倍但ROE仅1.44%，盈利规模与研发投入形成巨大反差，利润质量因报告数据不完整存疑，缺乏安全边际。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "PB",
+          "reason": "半导体设计公司核心价值在于技术壁垒与未来现金流，PB仅适用于重资产周期行业，此处严重失真"
+        },
+        {
+          "method": "PE",
+          "reason": "当前盈利过低，PE将极端高企失去参考意义，但辅助参考"
+        }
+      ],
+      "selection_rationale": "作为集成电路设计企业，成长性为第一驱动，PEG可捕捉盈利增速与估值的匹配度；DCF从长期现金流创造力出发验证内在价值，双轮驱动更严谨。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "基于2026一季报营收6.33亿、年化简单估算约25亿，假设全年同比增长20%，因基数较低及国产替代趋势延续",
+      "net_profit_growth_assumption": "一季度归母净利润5494万，年化仅2.2亿，同比基数效应下假设全年增速30%，但绝对规模仍偏小",
+      "forecast_net_profit": 2.86,
+      "forecast_basis": "2025年报数据缺失，仅以2026Q1年化推算，但需注意半导体季节性明显，一季报往往全年占比较低，此预测极度保守且不确定性极高"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": null,
+        "industry_avg_pe": "50~80倍（成长期半导体设计公司）",
+        "historical_pe_range": "无完整数据支撑",
+        "pe_conclusion": "不适用",
+        "pe_interpretation": "未提供实时PE数据，但基于预测净利润2.86亿、总市值684亿，推算PE约239倍，远超行业均值，即使给予成长溢价也处于极度高估状态"
+      },
+      "pb_analysis": {
+        "current_pb": 17.74,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB高达17.7倍，但ROE仅1.44%，资产回报率极低，PB-ROE严重错配。正常逻辑下高PB必须由高ROE支撑，当前状况呈反向失衡，存在巨大估值泡沫风险"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 30.0,
+        "estimated_peg": 7.97,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测30%净利润增速，推算PE 239倍，PEG达7.97，远大于2.0的合理上限。即使给予最高增速容忍度，当前估值已完全透支未来数年成长预期"
+      },
+      "dcf_logic": "基于现有数据做粗略推演：2026Q1经营利润5981万，假设全年自由现金流2亿，给予15%高速增长预期至2030年、WACC 10%、永续增长3%，反向测算每股内在价值不足100元。当前315元价格需每年30%+增长持续5年以上才能勉强匹配，风险收益比严重失衡",
+      "target_price_range": {
+        "low": 65,
+        "high": 98,
+        "basis": "采用PEG合理值1.5~2.0区间反推，预测净利润2.86亿元，对应合理PE 45~60倍，总市值129~172亿，折合每股59~79元；叠加DCF估算交叉验证，给予65~98元目标区间。当前价格已完全脱离基本面锚定"
+      },
+      "safety_margin": "当前价格315.19元，远高于目标价中枢80元，溢价幅度超290%，安全边际为负值，价格回归过程中潜在下行空间超70%"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营业收入6.33亿元，环比/同比趋势因无对比数据无法判断，绝对规模尚可",
+        "net_profit": "归母净利润5494万元，净利润率仅8.7%，盈利能力偏弱",
+        "gross_margin": "数据缺失，无法评估毛利率水平与趋势",
+        "cash_flow_quality": "经营性现金流数据缺失，无法验证利润含金量",
+        "roe_trend": "ROE仅1.44%（年化约5.76%），资产运用效率极低，难以支撑高PB估值"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "数据不足，无法计算一次性损益占比，需关注年报披露",
+      "cash_profit_ratio": "无现金流量表数据，利润含金量无法验证，此为重大信息缺失风险",
+      "related_party_ratio": "无相关数据，无法评估关联交易风险",
+      "revenue_recognition_risk": "无预收款、应收账款周转数据，收入确认激进程度无法判断，但科技公司通常需警惕渠道压货",
+      "quality_conclusion": "存疑，需关注。关键验证数据严重缺失，利润真实性无法确认"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度营收6.33亿维持一定规模，公司仍具备业务基础",
+        "category": "其他",
+        "impact": "低",
+        "data_support": "2026Q1总营收6.33亿"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用1.65亿投入较大，远期存在技术变现可能",
+        "category": "研发驱动",
+        "impact": "低",
+        "data_support": "2026Q1研发费用1.65亿，占营收26%"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PB 17.7倍与ROE 1.44%极端错配，估值泡沫特征显著",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "市场估值PB=17.7443，财务指标ROE=1.4368%"
+      },
+      {
+        "rank": 2,
+        "signal": "净利润规模极小，一季报归母净利润仅5494万，对应684亿市值年化回报率极低",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "总市值684.29亿 vs 季度净利润0.55亿"
+      },
+      {
+        "rank": 3,
+        "signal": "关键财报数据严重缺失（资产负债表、现金流量表、同比趋势），透明度风险突出",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "仅提供利润表截图数据，无法进行完整财务分析"
+      },
+      {
+        "rank": 4,
+        "signal": "换手率8.51%偏高，筹码博弈情绪浓厚，非基本面驱动",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "换手率=8.5118%"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "一季度营收维持6.33亿规模，显示业务基本盘尚未崩塌",
+      "most_important_bear": "PB 17.7倍与ROE 1.44%的极端错配，估值存在严重泡沫，回归压力巨大",
+      "decisive_factor": "市场投机情绪与筹码博弈将主导短期股价，但理性回归基本面只是时间问题"
+    },
+    "financial_quality_score": {
+      "score": 18,
+      "dimensions": {
+        "profitability": "3/25分：净利润率不足9%、ROE仅1.44%，盈利能力极弱，与市值规模完全不符",
+        "growth": "8/25分：一季度数据不具代表性，但即使假设全年增长3倍，也难以匹配当前估值",
+        "cash_flow": "0/25分：现金流数据完全缺失，无法评估真实造血能力，默认最差情形",
+        "balance_sheet": "7/25分：无资产负债表，ROE极低暗示资产结构可能存在严重问题或资产闲置严重"
+      },
+      "earnings_quality_adjustment": "因缺少现金流量表与资产负债表，利润含金量、负债风险均无法验证，扣除15分；研发费用远超净利润贡献，技术转化路径不明朗，再扣5分",
+      "conclusion": "财务质量极弱，信息严重不透明，缺乏投资决策的基础数据支撑"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度毛利率",
+        "current_value": "数据缺失",
+        "threshold": ">35%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026中报"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "数据缺失",
+        "threshold": ">0.8",
+        "direction": "需要保持",
+        "verify_timing": "2026中报"
+      },
+      {
+        "metric": "ROE",
+        "current_value": "1.44%",
+        "threshold": ">8%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前315.19元的价格对应PB 17.7倍、推算PE超200倍，而ROE仅1.44%、季度净利润仅5494万，估值完全脱离基本面。即使未来成长性兑现，也需要数十年时间消化当前泡沫。建议果断离场规避估值回归风险。",
+      "position_advice": "零仓位，已持有者建议分批卖出。该标的仅适合风险承受能力极强的投机者基于技术面博弈，价值投资者没有任何买入理由",
+      "stop_loss": "无需止损设置，因建议不参与。若因特殊情况必须持有，以52周低点68.79元作为心理底线，跌破则确认基本面彻底恶化"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据与已提供信息，关键数据大量缺失，预测不确定性极高。市场存在极端情绪化波动可能，本报告不构成任何买入或卖出建议，投资者需自行承担决策风险。"
+  }
+}

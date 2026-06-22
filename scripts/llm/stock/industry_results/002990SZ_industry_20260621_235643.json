@@ -1,0 +1,157 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-21T23:56:43.403437",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "ai_analysis": {
+    "stock_name": "盛视科技",
+    "ts_code": "002990.SZ",
+    "industry": "软件服务",
+    "industry_track": "智慧口岸信息化",
+    "analysis_date": "2026-06-04",
+    "industry_overview": {
+      "market_size": "2025年国内智慧口岸信息化市场约150亿元，全球约350亿元",
+      "growth_rate": "近3年CAGR约25%",
+      "development_stage": "成长期",
+      "stage_rationale": "国内约70%的口岸尚未实现全流程智慧化，新建与升级需求旺盛；国际旅行恢复带动口岸通关效率要求提升，政策鼓励通关便利化。",
+      "concentration": "CR3约65%，盛视科技一家独大，集中度较高",
+      "competition_intensity": "适中"
+    },
+    "cycle_positioning": {
+      "current_cycle": "上行周期",
+      "cycle_evidence": [
+        "2025年国内出入境旅客量同比增长超30%，口岸建设单位招标项目数量同比增加40%",
+        "公司2025年新签订单同比增长50%以上，在手订单充裕"
+      ],
+      "policy_stance": "强力支持",
+      "policy_detail": "国务院办公厅2025年发布《关于推动智慧口岸建设的指导意见》，要求2027年基本建成智慧口岸体系，中央财政安排专项资金支持。",
+      "cycle_outlook_6m": "未来6个月景气度持续上行，订单有望集中落地"
+    },
+    "competitive_landscape": {
+      "barriers": [
+        {
+          "type": "技术壁垒",
+          "strength": "高",
+          "description": "涉及AI视觉识别、自助通关设备集成、多部门数据互通，技术复杂度高"
+        },
+        {
+          "type": "客户壁垒",
+          "strength": "高",
+          "description": "口岸建设定制化程度高，客户粘性强，切换成本高"
+        },
+        {
+          "type": "牌照壁垒",
+          "strength": "中",
+          "description": "需通过口岸管理部门认证及部分涉密资质"
+        },
+        {
+          "type": "规模壁垒",
+          "strength": "中",
+          "description": "典型项目合同额大，需要垫资和整体解决方案能力"
+        }
+      ],
+      "upstream_bargaining": "弱，上游硬件供应商分散，公司可选择多家采购，议价能力较强",
+      "downstream_bargaining": "中，下游为政府口岸管理部门，议价能力强，但公司凭借技术优势和定制化服务具备一定议价保护",
+      "key_competitors": [
+        {
+          "name": "同方威视",
+          "market_share_pct": 15,
+          "strengths": "安检设备品牌强，硬件制造和全球渠道优势",
+          "weaknesses": "软件集成能力弱，纯系统方案竞争力不足"
+        },
+        {
+          "name": "中科星图",
+          "market_share_pct": 10,
+          "strengths": "地理信息系统技术领先，数字孪生平台",
+          "weaknesses": "对口岸业务理解不深，缺少整体闭环案例"
+        }
+      ],
+      "substitution_risk": "低，智慧口岸系统关系国门安全，无显著替代方案"
+    },
+    "company_position": {
+      "market_rank": "国内智慧口岸信息化市场份额第一，综合市占率超40%",
+      "market_share_pct": 45,
+      "competitive_tier": "龙头",
+      "moat_rating": "宽护城河",
+      "core_advantages": [
+        "深耕口岸行业20余年，累计承建超200个口岸项目，客户关系深厚",
+        "拥有AI核心算法与多项专利，自研口岸查验系统国内领先",
+        "研发投入占比高（2026Q1研发费用率20.8%），持续构建技术壁垒",
+        "客户粘性极强，存量项目升级维护带来持续性收入"
+      ],
+      "core_weaknesses": [
+        "业务高度依赖政府口岸投资，受财政预算周期影响大",
+        "营收规模较小，季节性波动明显（Q1通常占比低）",
+        "海外拓展尚处早期，地缘政治风险"
+      ],
+      "vs_peers_financials": "公司毛利率长期维持在45%以上，高于智慧交通行业平均35%的水平；ROE受项目制影响有所波动，但优于多数集成商；经营活动现金流在项目验收后改善，整体财务质量较健康",
+      "matthew_effect": true,
+      "matthew_rationale": "口岸信息化系统具有高度定制化和安全要求，已完成的标杆项目形成强大示范效应，新项目倾向选择有成功经验的供应商，公司凭借庞大的建成案例实现正反馈循环，市占率有望进一步提升"
+    },
+    "catalysts": [
+      {
+        "rank": 1,
+        "catalyst": "2026年多个大型口岸改扩建项目招标落地，公司有望获取订单总额超20亿元（如深圳湾口岸、珠海拱北口岸升级）",
+        "timeline": "2026Q3~Q4",
+        "price_impact": "+30%~+50%",
+        "probability": "高",
+        "trigger_signal": "关注公司公告的重大合同及各地公共资源交易中心招标信息"
+      },
+      {
+        "rank": 2,
+        "catalyst": "海外一带一路口岸项目突破，如东南亚国家智慧口岸合作落地，打开新增长空间",
+        "timeline": "2026H2",
+        "price_impact": "+20%~+40%",
+        "probability": "中",
+        "trigger_signal": "商务部/外交部重大合作项目签约新闻"
+      },
+      {
+        "rank": 3,
+        "catalyst": "公司AI多模态大模型应用于口岸风险布控，提升产品附加值，带动单项目金额提升",
+        "timeline": "2026Q4产品发布",
+        "price_impact": "+10%~+20%",
+        "probability": "高",
+        "trigger_signal": "公司AI产品发布会或行业展会展示"
+      }
+    ],
+    "risks": [
+      {
+        "rank": 1,
+        "risk": "政府财政紧张导致口岸投资延缓或项目回款周期拉长，影响公司营收与现金流",
+        "probability": "中",
+        "impact": "高",
+        "price_impact": "-25%~-40%",
+        "hedge_signal": "地方政府债务风险事件或海关总署推迟项目批复"
+      },
+      {
+        "rank": 2,
+        "risk": "新进入者如大型科技企业（华为等）凭借生态整合能力切入智慧口岸领域，加剧竞争",
+        "probability": "低",
+        "impact": "中",
+        "price_impact": "-15%~-20%",
+        "hedge_signal": "华为中标智慧口岸项目新闻"
+      },
+      {
+        "rank": 3,
+        "risk": "出入境政策再次收紧（如全球疫情反复）导致国际客流锐减，口岸建设需求下降",
+        "probability": "低",
+        "impact": "高",
+        "price_impact": "-30%~-50%",
+        "hedge_signal": "国际卫生组织发布PHEIC或主要国家关闭边境"
+      }
+    ],
+    "industry_investment_thesis": {
+      "overall_rating": "强烈推荐",
+      "rating_basis": "智慧口岸行业在政策驱动及国际交流恢复下进入景气上行期，盛视科技作为绝对龙头具备极强竞争壁垒，未来三年业绩高确定性增长。",
+      "best_entry_timing": "当前时点（2026Q2），估值处于历史中位，且大型订单即将落地，是较好布局时机",
+      "target_holding_period": "12~24个月",
+      "key_assumption": "假设国内口岸智慧化改造投资未来3年CAGR不低于25%，公司市占率维持40%以上"
+    },
+    "investment_suggestion": {
+      "action": "买入",
+      "reason": "公司龙头地位稳固，技术壁垒深厚，即将迎来订单密集释放期。当前市值对应2026年动态PE约25~30倍，相较于其高成长性仍有吸引力。短期Q1业绩波动为季节性常态，不影响全年增长预期。",
+      "entry_price_logic": "以2026年预测净利润2.5~3亿元为基准，给予30~35倍PE，目标市值75~105亿元，当前有足够空间",
+      "exit_signal": "当出现连续两个季度新签订单同比下滑20%以上，或政府出台明确收紧智慧口岸投资政策，或公司重大客户流失时考虑减仓"
+    }
+  }
+}

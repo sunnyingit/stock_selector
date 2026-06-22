@@ -1,0 +1,94 @@
+{
+  "ts_code": "688729.SH",
+  "generated_at": "2026-06-22T21:19:16.807316",
+  "stock_name": "屹唐股份",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688729.SH",
+    "stock_name": "屹唐股份",
+    "industry": "半导体",
+    "sub_sector": "半导体设备（晶圆制造设备）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "半导体设备，聚焦干法去胶、快速热处理、镀膜设备",
+      "us_search_scope": "美股半导体设备龙头（AMAT、LRCX、KLAC、TER等）及产业链基础设施供应商",
+      "mapping_gap": "直接竞争对手AMAT、LRCX等无本次分析时段内近3日数据，以半导体制造必需的基础电源/冷却设备商Vertiv（VRT）作为间接映射标的，反映产业链整体景气度",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "产业链间接映射（半导体制造基础设施）",
+        "mapping_strength": 5,
+        "relationship_detail": "Vertiv为半导体晶圆厂提供关键电源、热管理和冷却解决方案，其订单与全球半导体资本支出高度相关。屹唐股份作为晶圆制造设备商，受益于同一扩产周期，VRT的股价走势可间接映射半导体设备需求的景气方向",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先小幅上涨（05-08涨0.5%），后显著拉高（05-09涨2.51%），最后小幅回调（05-10跌1.28%），整体累计收涨，振幅温和",
+        "underlying_driver": "05-09上涨可能受AI数据中心扩张及全球半导体制造基建投资加速消息推动；05-10回调为正常获利了结，未破坏上升通道",
+        "transmission_path": "Vertiv反映半导体建厂基础设施需求 → 晶圆厂新扩建项目增加 → 对屹唐股份干法去胶、RTP等设备采购需求上升 → 景气度传导",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT整体走强印证半导体资本开支周期延续，间接利好设备商，但映射强度中等，且屹唐股份以内需和国产替代为主要驱动力，美股情绪推动作用有限"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "VRT（Vertiv）的走势传递半导体资本开支景气信号",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "屹唐股份作为国内干法去胶设备龙头，受益于国产替代和晶圆厂扩产，2026Q1营收同比增长10.37%、净利润同比增长1.59%，基本面稳健，但体量较小、客户集中度高，难以完全脱离板块情绪",
+      "offsetting_factor": "内资及政策主导逻辑（大基金三期、设备国产化）可部分对冲美股的短期波动，科创板交易结构以内资为主，受海外利率及风险偏好直接影响较弱"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "VRT",
+        "event": "VRT季度财报或半导体设备订单数据公布",
+        "expected_date": "2026-07",
+        "potential_impact": "若VRT业绩超预期且上调全年指引，将进一步确认半导体投资周期强度，对屹唐股价形成正向催化；若不及预期，则压制估值",
+        "action_signal": "关注VRT财报前一周的股价走势及分析师预期变化，作为调整仓位的辅助信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "半导体材料及设备零部件成本受铜、铝等大宗商品影响，若上游涨价侵蚀利润率，可能对冲营收增长利好",
+        "trigger_level": "伦铜价格突破11000美元/吨或国内PPI连续三个月超预期上行",
+        "suggested_action": "若成本端压力持续且公司毛利率环比下滑超过2个百分点，减仓至半仓以下"
+      },
+      {
+        "risk_type": "供应链脱钩",
+        "description": "美国对华半导体设备出口管制升级，可能限制部分零部件进口，影响屹唐股份的交付能力",
+        "trigger_level": "美国商务部新增对华设备禁令，涉及等离子体源或射频电源等关键部件",
+        "suggested_action": "立即评估供应链替代方案，若无法在6个月内完成替代，清仓离场"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射标的VRT短期走势偏强，但映射强度仅为中等，传导效果有限；屹唐股份自身国产替代逻辑清晰，Q1营收净利双增，具备逆周期韧性，当前市场环境下缺乏明确多空催化剂，更适合等待右侧信号",
+      "entry_signal": "VRT放量突破前高130美元且屹唐股份单日成交额放大至5日均量1.5倍以上，或公司公告重大设备订单/新产线验证通过",
+      "exit_signal": "VRT连续3日收于20日均线下方且屹唐股份跌破科创板半导体设备指数重要支撑位",
+      "key_watch_level": "VRT 120美元支撑、屹唐股份近期整理平台下沿（如适用）"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射情绪中性偏积极，但直接对标不足；A股自身逻辑未出现强化信号，且缺乏催化事件，宜维持现有仓位观察，不宜贸然加仓或减仓",
+      "position_advice": "已有仓位暂持，总仓位不超过组合的10%；未入场者等待明确催化剂后以底仓分批布局",
+      "stop_loss_signal": "若VRT出现单日跌幅超过5%并伴随全球半导体设备股集体回调，或屹唐股份年报/季报低于预期，止损离场",
+      "take_profit_signal": "短期内若屹唐股份因国产替代主题急拉20%以上且估值超出行业均值2倍，可部分止盈"
+    }
+  }
+}

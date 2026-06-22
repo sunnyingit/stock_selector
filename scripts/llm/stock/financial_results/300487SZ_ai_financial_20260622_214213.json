@@ -1,0 +1,240 @@
+{
+  "ts_code": "300487.SZ",
+  "generated_at": "2026-06-22T21:42:13.377865",
+  "stock_name": "蓝晓科技",
+  "industry": "化工原料",
+  "current_price": 62.0,
+  "raw_analysis_time": "2026-06-22 21:41:02",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 35.1869,
+    "pe_ttm": 35.6323,
+    "pb": 7.0887,
+    "total_mv": 315.66401992,
+    "circ_mv": 190.97191329999998,
+    "dv_ratio": 1.2531,
+    "dv_ttm": 1.2531,
+    "turnover_rate": 4.7458,
+    "volume_ratio": 2.49,
+    "roe": 4.0463,
+    "roe_ttm": null,
+    "latest_price": 62.0,
+    "change": 6.44,
+    "pct_chg": 11.5911,
+    "pre_close": 55.56,
+    "high_52w": 78.82,
+    "low_52w": 44.3,
+    "pct_from_high": -21.339761481857387,
+    "pct_from_low": 39.95485327313771,
+    "volume": 146178.22,
+    "amount": 854443.89884,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 6.07,
+      "operate_profit_yi": 2.12,
+      "net_profit_yi": 1.82,
+      "net_profit_parent_yi": 1.82,
+      "basic_eps": 0.36,
+      "diluted_eps": 0.36
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 23
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-23",
+        "days_from_end": 113
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-24",
+        "days_from_end": 24
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-20",
+        "days_from_end": 51
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "蓝晓科技",
+    "ts_code": "300487.SZ",
+    "industry": "化工原料",
+    "analysis_date": "2026-06-22",
+    "current_price": 62.0,
+    "overall_rating": "中性",
+    "confidence": 0.55,
+    "summary": "估值处于历史中枢中低位，PE 35.6倍匹配成长预期，但利润质量与现金流数据缺失，安全边际有限，需等待半年报验证。",
+    "valuation_method_selection": {
+      "industry_type": "重资产/周期",
+      "primary_method": "PB",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "化工行业资本开支重，无现金流数据，DCF不确定性高"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "缺少资产负债表和现金流数据，无法计算EV/EBITDA"
+        }
+      ],
+      "selection_rationale": "化工原料属重资产/周期行业，PB为传统核心锚定；同时公司具备新材料成长性，辅以PE估值，并在有增速假设时参考PEG。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增长20%，基于盐湖提锂在手订单充足及高附加值树脂产品放量。",
+      "net_profit_growth_assumption": "预计净利润增速25%，高毛利产品占比提升，费用率稳定。",
+      "forecast_net_profit": 9.0,
+      "forecast_basis": "2026Q1营收6.07亿、净利润1.82亿，TTM净利润约8.86亿，延续近两年提锂领域景气，全年有望实现9亿净利润。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 35.6323,
+        "industry_avg_pe": "30~40倍",
+        "historical_pe_range": "35~60倍",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "当前PE处于历史估值偏低区域，与行业平均水平相当，叠加25%的预期净利增速，估值基本匹配成长性。"
+      },
+      "pb_analysis": {
+        "current_pb": 7.0887,
+        "pb_conclusion": "合理",
+        "pb_interpretation": "PB 7倍对应年化ROE约16%（单季ROE 4.05%），高PB由高盈利支撑，在化工新材料领域属正常溢价。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 25.0,
+        "estimated_peg": 1.43,
+        "peg_conclusion": "合理",
+        "peg_interpretation": "PEG略高于1，反映市场对盐湖提锂等成长业务的持续预期，未出现过度高估。"
+      },
+      "dcf_logic": "不适用（无现金流数据，化工行业资本开支大，DCF不确定性高）。",
+      "target_price_range": {
+        "low": 53.0,
+        "high": 71.0,
+        "basis": "基于预测2026年净利润9.0亿，给予主导参考PE 30~40倍（历史中枢下沿），总股本5.09亿，对应目标价53~71元。"
+      },
+      "safety_margin": "当前价62元接近目标价中枢65元，安全边际有限，偏离上下沿各约17%和13%。"
+    },
+    "latest_report": {
+      "report_period": "2026一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入6.07亿元，绝对规模稳健，同比增速暂未披露。",
+        "net_profit": "归母净利润1.82亿元，单季盈利保持较高水平。",
+        "gross_margin": "由营业利润2.12亿推算营业利润率约35.0%，显示高毛利特征，产品结构向高附加值倾斜。",
+        "cash_flow_quality": "经营现金流未披露，无法判断利润含金量。",
+        "roe_trend": "单季ROE 4.05%折算年化约16%，盈利能力较强且持续性可期。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "未披露一次性损益明细，暂无法评估占比。",
+      "cash_profit_ratio": "经营现金流/净利润：数据缺失，无法计算。",
+      "related_party_ratio": "关联交易数据未披露，无法评估。",
+      "revenue_recognition_risk": "预收款及应收账款变动数据缺失，无法判断收入确认激进程度。",
+      "quality_conclusion": "存疑，需关注（因关键现金流与资产负债表数据缺失，利润质量难以验证）"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "2026Q1营业利润率高达35.0%，体现吸附分离材料高附加值特征，盈利能力突出。",
+        "category": "毛利提升",
+        "impact": "高",
+        "data_support": "营业利润2.12亿，营收6.07亿，营业利润率35.0%。"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用0.30亿，占营收5%，研发驱动巩固技术壁垒，利好长期成长。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用3009万元，占营收4.96%。"
+      },
+      {
+        "rank": 3,
+        "signal": "单季ROE 4.05%，年化约16%，高净资产收益率对高PB形成支撑。",
+        "category": "ROE提升",
+        "impact": "中",
+        "data_support": "单季净利润1.82亿，净资产约44.5亿，ROE 4.05%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "市盈率35.6倍，若行业景气度下滑或新材料竞争加剧，估值存在收缩风险。",
+        "category": "业绩不及预期",
+        "impact": "中",
+        "data_support": "当前PE TTM 35.63倍，历史高位区间40~60倍，但行业波动下可能下修。"
+      },
+      {
+        "rank": 2,
+        "signal": "现金流数据缺失，无法验证净利润真实性，若经营现金流长期弱于净利润则存在虚胖风险。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "未披露现金流量表，经营现金流/净利润无法计算。"
+      },
+      {
+        "rank": 3,
+        "signal": "资产负债率与应收/存货情况不明，若应收账款增速超营收，可能隐含回款压力。",
+        "category": "应收风险",
+        "impact": "中",
+        "data_support": "资产负债表数据缺失，无法评估。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "高营业利润率（35%）验证产品定价权与成本控制力，为盈利质量提供部分支撑。",
+      "most_important_bear": "现金流数据缺失，利润质量无法验证，存在‘账面利润’但现金沉淀的风险。",
+      "decisive_factor": "2026年半年报能否证明经营性现金流强劲（如经营现金流/净利润>1），将决定估值能否维持。"
+    },
+    "financial_quality_score": {
+      "score": 57,
+      "dimensions": {
+        "profitability": "盈利能力评分22/25：高毛利、高ROE，盈利能力强，但缺少毛利率趋势细节。",
+        "growth": "成长性评分20/25：预期25%净利增速，订单驱动，但一季报未证实同比高增。",
+        "cash_flow": "现金流质量评分10/25：数据缺失，暂中线给予保守分。",
+        "balance_sheet": "资产负债表健康度评分10/25：数据缺失，无法评估杠杆与资产质量。"
+      },
+      "earnings_quality_adjustment": "因一次性损益不明、现金流数据缺失，综合下调5分，最终57分。",
+      "conclusion": "财务数据不完整，盈利表象较好但质量存疑，需补充现金流与资产负债表数据后方可定论。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "下季度营收同比增速",
+        "current_value": "未知（2026Q1 6.07亿）",
+        "threshold": ">15%",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流/净利润比值",
+        "current_value": "数据缺失",
+        "threshold": ">0.8（警戒值）",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "毛利率（营业利润率）",
+        "current_value": "35.0%",
+        "threshold": ">30%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "持有",
+      "reason": "当前估值合理（PE 35.6倍），但现金流与资产负债数据不完整，利润质量无法确认。建议持有者等待半年报披露，若经营现金流强劲且营收增速>20%，可考虑加仓；否则警惕利润虚胖风险。",
+      "position_advice": "已有仓位持有，新增资金暂不参与；总仓位不超过10%，待数据明朗后分批调整。",
+      "stop_loss": "若半年报经营现金流/净利润<0.8，或单季营收增速低于15%，应减仓至防御水平（跌破58元考虑止损）。"
+    },
+    "risk_disclaimer": "本分析基于历史财报数据及有限披露，市场存在不确定性，不构成投资建议。蓝晓科技财务数据不完整，分析结论依赖较多假设，投资者需关注后续披露并自行判断。"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "300058.SZ"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260601",
+        "open": 16.83,
+        "high": 18.3,
+        "low": 16.65,
+        "close": 17.96,
+        "vol": 6019376.7,
+        "amount": 10585034.865
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260602",
+        "open": 17.72,
+        "high": 17.73,
+        "low": 16.66,
+        "close": 17.09,
+        "vol": 4493807.14,
+        "amount": 7651277.848
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260603",
+        "open": 16.65,
+        "high": 16.99,
+        "low": 16.04,
+        "close": 16.55,
+        "vol": 3490172.14,
+        "amount": 5800863.242
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260604",
+        "open": 16.2,
+        "high": 16.22,
+        "low": 15.72,
+        "close": 15.91,
+        "vol": 2790035.21,
+        "amount": 4448873.04
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260605",
+        "open": 16.16,
+        "high": 16.35,
+        "low": 15.38,
+        "close": 15.49,
+        "vol": 2771440.67,
+        "amount": 4359219.804
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260608",
+        "open": 14.61,
+        "high": 15.73,
+        "low": 14.57,
+        "close": 15.05,
+        "vol": 2500179.98,
+        "amount": 3797706.485
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260609",
+        "open": 15.2,
+        "high": 15.7,
+        "low": 14.81,
+        "close": 15.56,
+        "vol": 2431396.17,
+        "amount": 3735654.75233
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260610",
+        "open": 15.19,
+        "high": 15.47,
+        "low": 14.61,
+        "close": 14.75,
+        "vol": 2359720.84,
+        "amount": 3532853.94947
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260611",
+        "open": 14.62,
+        "high": 14.74,
+        "low": 14.23,
+        "close": 14.41,
+        "vol": 1939478.49,
+        "amount": 2794547.56622
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260612",
+        "open": 14.59,
+        "high": 14.97,
+        "low": 14.31,
+        "close": 14.36,
+        "vol": 2021348.9,
+        "amount": 2960554.55142
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260615",
+        "open": 14.63,
+        "high": 15.15,
+        "low": 14.63,
+        "close": 15.07,
+        "vol": 2379752.29,
+        "amount": 3550880.43455
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260616",
+        "open": 15.0,
+        "high": 15.34,
+        "low": 14.73,
+        "close": 15.08,
+        "vol": 2239891.85,
+        "amount": 3367262.3916
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260617",
+        "open": 14.88,
+        "high": 15.03,
+        "low": 14.74,
+        "close": 14.95,
+        "vol": 1908591.73,
+        "amount": 2837887.00204
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260618",
+        "open": 14.85,
+        "high": 15.6,
+        "low": 14.65,
+        "close": 15.25,
+        "vol": 3162565.44,
+        "amount": 4815113.57751
+      },
+      {
+        "ts_code": "300058.SZ",
+        "trade_date": "20260622",
+        "open": 14.99,
+        "high": 16.12,
+        "low": 14.89,
+        "close": 16.02,
+        "vol": 3995994.81,
+        "amount": 6282441.15861
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 16.02
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": 1.71
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 15.49,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 14.36,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 15.25,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ann_date": "20260603",
+        "holder_name": "熊剑",
+        "in_de": "DE",
+        "change_vol": 354540.0,
+        "change_ratio": 0.0102
+      },
+      {
+        "ann_date": "20260603",
+        "holder_name": "赵文权",
+        "in_de": "DE",
+        "change_vol": 15500000.0,
+        "change_ratio": 0.4457
+      }
+    ],
+    "columns": [
+      "ann_date",
+      "holder_name",
+      "in_de",
+      "change_vol",
+      "change_ratio"
+    ]
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "北京蓝色光标数据科技集团股份有限公司",
+      "main_business": "为企业提供品牌管理服务。",
+      "business_scope": "一般项目：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；广告设计、代理；大数据服务；广告制作；广告发布；信息技术咨询服务；货物进出口；技术进出口；进出口代理；咨询策划服务；市场营销策划；项目策划与公关服务；软件开发；企业形象策划；会议及展览服务。（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）（不得从事国家和本市产业政策禁止和限制类项目的经营活动。）",
+      "introduction": "北京蓝色光标数据科技集团股份有限公司所处行业为其他信息传播服务业。经营范围:企业形象策划;营销信息咨询(中介除外);公关咨询;会议服务;公共关系专业培训;设计、制作、代理、发布广告。",
+      "employees": 2431
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-22 21:34:03"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 5751534.3624
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 5571644.3406
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 225.3145
+  },
+  "pb": {
+    "type": "other",
+    "data": 7.2211
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
+  }
+}

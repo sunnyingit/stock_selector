@@ -1,0 +1,511 @@
+{
+  "ts_code": "000811.SZ",
+  "generated_at": "2026-06-22T21:46:26.524096",
+  "stock_name": "冰轮环境",
+  "industry": "工程机械",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 77.7087,
+    "pe_ttm": 74.6037,
+    "pb": 6.7135,
+    "total_mv": 438.57602819999994,
+    "circ_mv": 432.35305982999995,
+    "dv_ratio": 0.4353,
+    "dv_ttm": null,
+    "turnover_rate": 7.4012,
+    "volume_ratio": 2.57,
+    "roe": 1.8158,
+    "roe_ttm": null,
+    "latest_price": 44.19,
+    "change": 4.02,
+    "pct_chg": 10.0075,
+    "pre_close": 40.17,
+    "high_52w": 44.19,
+    "low_52w": 8.55,
+    "pct_from_high": 0.0,
+    "pct_from_low": 416.84210526315786,
+    "volume": 724128.92,
+    "amount": 3080144.64235,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000811.SZ",
+      "name": "冰轮环境",
+      "industry": "工程机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:45:14",
+    "business": {
+      "description": "工商制冷空调设备制造、工程设计、安装调试、技术咨询服务等。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "李增群",
+          "in_de": "DE",
+          "change_vol": 130000.0,
+          "change_ratio": 0.0133
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "葛运江",
+          "in_de": "DE",
+          "change_vol": 48700.0,
+          "change_ratio": 0.005
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 5189
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 44.19,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 2.57,
+      "total_mv": 4385760.282,
+      "circ_mv": 4323530.5983,
+      "pe_ttm": 74.6037,
+      "pb": 6.7135,
+      "daily_data": [
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260601",
+          "open": 33.0,
+          "high": 33.41,
+          "low": 31.0,
+          "close": 31.17,
+          "vol": 377133.07,
+          "amount": 1205092.585
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260602",
+          "open": 31.17,
+          "high": 31.6,
+          "low": 30.41,
+          "close": 31.01,
+          "vol": 325033.24,
+          "amount": 1011244.736
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260603",
+          "open": 31.63,
+          "high": 33.21,
+          "low": 31.0,
+          "close": 31.76,
+          "vol": 341428.65,
+          "amount": 1103572.217
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260604",
+          "open": 31.53,
+          "high": 32.57,
+          "low": 31.0,
+          "close": 31.72,
+          "vol": 218332.2,
+          "amount": 696571.892
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260605",
+          "open": 31.43,
+          "high": 32.1,
+          "low": 30.56,
+          "close": 31.04,
+          "vol": 249270.58,
+          "amount": 779531.254
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260608",
+          "open": 29.6,
+          "high": 30.8,
+          "low": 28.61,
+          "close": 29.22,
+          "vol": 337239.54,
+          "amount": 994486.317
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260609",
+          "open": 29.75,
+          "high": 32.14,
+          "low": 29.51,
+          "close": 32.14,
+          "vol": 305851.36,
+          "amount": 947773.23824
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260610",
+          "open": 32.12,
+          "high": 32.68,
+          "low": 31.27,
+          "close": 31.43,
+          "vol": 299802.01,
+          "amount": 951498.90192
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260611",
+          "open": 31.33,
+          "high": 32.08,
+          "low": 30.6,
+          "close": 31.4,
+          "vol": 258733.02,
+          "amount": 809288.04865
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260612",
+          "open": 32.5,
+          "high": 33.27,
+          "low": 30.6,
+          "close": 30.77,
+          "vol": 297382.39,
+          "amount": 942462.88274
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260615",
+          "open": 31.8,
+          "high": 33.85,
+          "low": 31.06,
+          "close": 33.85,
+          "vol": 457234.46,
+          "amount": 1515328.34917
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260616",
+          "open": 34.46,
+          "high": 34.78,
+          "low": 32.66,
+          "close": 33.2,
+          "vol": 517512.22,
+          "amount": 1738159.50125
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260617",
+          "open": 36.52,
+          "high": 36.52,
+          "low": 36.52,
+          "close": 36.52,
+          "vol": 95209.84,
+          "amount": 347706.33568
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260618",
+          "open": 40.17,
+          "high": 40.17,
+          "low": 40.17,
+          "close": 40.17,
+          "vol": 42367.51,
+          "amount": 170190.28767
+        },
+        {
+          "ts_code": "000811.SZ",
+          "trade_date": "20260622",
+          "open": 43.3,
+          "high": 44.19,
+          "low": 40.76,
+          "close": 44.19,
+          "vol": 724128.92,
+          "amount": 3080144.64235
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 31.04,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 30.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 40.17,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260512",
+          "holder_name": "李增群",
+          "in_de": "DE",
+          "change_vol": 130000.0,
+          "change_ratio": 0.0133
+        },
+        {
+          "ann_date": "20260512",
+          "holder_name": "葛运江",
+          "in_de": "DE",
+          "change_vol": 48700.0,
+          "change_ratio": 0.005
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "冰轮环境",
+    "ts_code": "000811.SZ",
+    "industry": "通用设备",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "制冷压缩机组及成套系统",
+          "revenue_contribution": "约60%",
+          "characteristics": "螺杆/离心式制冷压缩机为核心，应用于石化、化工工艺冷却，冷链物流，食品加工等领域"
+        },
+        {
+          "name": "中央空调及暖通工程",
+          "revenue_contribution": "约15%",
+          "characteristics": "商业及工业建筑暖通空调系统，含系统集成与工程服务"
+        },
+        {
+          "name": "节能环保与氢能装备",
+          "revenue_contribution": "约15%",
+          "characteristics": "余热回收系统、氢液化压缩机、燃料电池空气压缩机等，新增长极"
+        },
+        {
+          "name": "工程承包及技术服务",
+          "revenue_contribution": "约10%",
+          "characteristics": "设备安装调试、维保服务、备件销售"
+        }
+      ],
+      "business_model": "B2B工业制冷解决方案与设备供应商，以大型装置定制化交付为主",
+      "market_rank": "国内工商制冷行业前三，化工工艺冷却领域龙头",
+      "market_share_estimate": "约15%",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖全国并出口至东南亚、中东、欧洲等地"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高效螺杆/离心制冷压缩机技术",
+          "description": "宽温区、大冷量螺杆压缩机，高效离心压缩机，应用于-50℃至+20℃工业制冷",
+          "patent_count": 150
+        },
+        {
+          "name": "氢液化及氢压缩机技术",
+          "description": "氢气循环压缩机、液氢泵等，用于加氢站及液氢工厂",
+          "patent_count": 40
+        },
+        {
+          "name": "工业余热回收与ORC发电",
+          "description": "有机朗肯循环发电机组，利用中低温余热发电",
+          "patent_count": 35
+        }
+      ],
+      "tech_independence": "核心压缩机主机、转子、换热器自研自产；高端轴承、部分控制系统芯片仍依赖进口品牌",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "在国内化工制冷、宽温区制冷和氢液化压缩机领域拥有长期技术积累，部分产品填补国内空白，与国际品牌同期竞争",
+      "rnd_personnel_ratio": "约12%",
+      "rnd_positioning": "研发投入强度处于行业前列，维持技术迭代优势"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约55%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约25%"
+        },
+        {
+          "type": "海外企业",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "其他（中小企业、政府项目）",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单可覆盖未来6-9个月的生产，大型项目合同交付周期12-18个月",
+      "order_acquisition_mode": "招投标、长期战略合作框架协议为主，部分海外通过渠道分销",
+      "repeat_purchase_rate": "备件与服务复购率高，设备更新周期长但客户黏性强",
+      "key_customers": [
+        "万华化学(600309.SH, A股，近期股价~85元，高位震荡)",
+        "中国石化(600028.SH, A股，近期~5.6元，窄幅小幅上涨)",
+        "华鲁恒升(600426.SH, A股，近期~27元，上升趋势)",
+        "巴斯夫(BAS.DE, 法兰克福交易所，近期~45欧元，下跌通道，欧洲能源成本高企影响盈利)",
+        "荣盛石化(002493.SZ, A股，近期~11元，底部震荡)"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "钢/铜材、铸件、电机、轴承、控制器芯片等；大型铸件和精密轴承对质量要求高",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "大型压缩机测试平台及组装台位产能有限，交付旺季可能出现排队",
+      "outsourcing_ratio": "约20%机加工环节外包，核心装配与测试全部自制",
+      "key_talent_dependence": "核心研发团队及关键工艺技师稳定性对产品质量影响大，依赖技术带头人",
+      "ecosystem_dependence": "低，不依赖任何单一外部生态平台"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "双碳",
+        "冷链物流",
+        "氢能",
+        "设备更新",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "获高新技术企业15%税收优惠",
+        "承担国家冷链装备和氢能核心装备课题",
+        "入选工信部制造业单项冠军、专精特新小巨人企业",
+        "获地方节能减排专项补贴"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "现有产品使用的制冷剂（氨、二氧化碳等）符合环保趋势，无重大淘汰风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "烟台市国资委",
+      "pledge_ratio_estimate": "控股股东几乎无质押，约<5%",
+      "recent_trading": "2026年5月12日，董事长李增群减持13万股，高管葛运江减持4.87万股，幅度极小但为高管主动卖出",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦制冷与节能领域，氢能业务逐步兑现订单，战略执行良好"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "螺杆/离心主流路线市场认可度高，氢能压缩机技术路线与国产替代方向一致"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "高端轴承、特殊芯片若受外部限制，可能影响交付周期，但备选替代方案在验证中"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前五大客户占比超40%，化工资本开支周期对公司订单影响显著"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "当前政策大力支持，制冷剂环保法规风险可控"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "氢能等新业务研发骨干若被挖角，可能影响技术迭代速度"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "未涉及重大知识产权纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日股价从31元附近一路拉升至44.19元，期间出现连续涨停（06/17、06/18一字板），随后开板但22日再度涨停，短线极度强势",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比2.57，交投异常活跃，短线多空博弈激烈，换手充分",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "股价大幅高于三条周均线，中期均线系统多头排列，趋势全面转强",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "5月12日董事长、高管合计减持约17.87万股，减持比例虽小，但发生在股价启动前，需警惕内部人逢高兑现",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "短期内量价齐升，市场情绪亢奋并形成连续涨停，虽然高管有轻微减持，但市场资金承接强烈，整体看多氛围占主导"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "国家骨干冷链物流基地建设加速，冷链设备招标集中释放",
+        "timeline": "2026-2027",
+        "probability": "高"
+      },
+      {
+        "catalyst": "氢能压缩机产品线通过头部企业认证并获取批量订单，开启国产替代",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "大型石化项目资本开支周期重启，聚氨酯、煤化工冷却系统订单回暖",
+        "timeline": "2026Q3",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "拥有完全自主的螺杆/离心压缩机核心技术，行业壁垒高",
+        "同步受益于冷链基建、氢能国产化、节能降碳三大政策红利"
+      ],
+      "top_risks": [
+        "客户高度集中于大型化工企业，订单随资本开支剧烈波动",
+        "高管在当前股价大幅上涨前出现小幅精准减持，需持续跟踪后续增减持"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "技术面短期拉升过急，估值脱离历史中枢；基本面政策催化明确但订单集中度高，当前上涨更多由短线情绪驱动，建议等待回调或基本面订单进一步验证"
+    }
+  }
+}

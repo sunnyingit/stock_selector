@@ -1,0 +1,151 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-21T23:56:38.479435",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "ai_analysis": {
+    "stock_code": "002990.SZ",
+    "stock_name": "盛视科技",
+    "industry": "软件服务",
+    "sub_sector": "人工智能（智慧口岸/智能交通）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "智慧口岸/智能交通解决方案",
+      "us_search_scope": "在美股中搜索：1) 计算机视觉与AI安防解决方案提供商；2) 智能交通与智慧城市基础设施美股；3) 上游AI芯片及视觉算法授权商；4) 机场/口岸运营相关技术公司。",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Vertiv 是全球关键数字基础设施和持续电源解决方案龙头，其业务涉及数据中心、通信网络和智能交通基础设施的电力与散热。盛视科技的智慧口岸和智能交通系统高度依赖数据中心处理和高可靠性电源，Vertiv的产品需求和订单景气度直接反映了全球智慧城市基础设施的投资力度，与盛视科技在国内的智能交通项目景气度存在产业链正向关联。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "ADT",
+        "us_name": "ADT Inc.",
+        "mapping_type": "技术对标",
+        "mapping_strength": 6,
+        "relationship_detail": "ADT 是美国领先的智能安防和自动化解决方案提供商，主营集成安防、访问控制、视频监控。盛视科技的核心是智慧口岸的证件识别、人脸识别、安检系统，两者在计算机视觉算法、安防系统集成上技术路径相似。ADT在商业和政府安防领域的订单增长，可反映全球对安全技术投入的趋势，从而影响盛视科技的估值情绪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AENA",
+        "us_name": "Aena S.M.E., S.A. (ADR)",
+        "mapping_type": "核心客户",
+        "mapping_strength": 5,
+        "relationship_detail": "Aena 是全球领先的机场运营商，经营管理西班牙及欧美多国机场。盛视科技的产品应用于机场口岸查验和旅客通行，Aena的资本开支计划（如机场扩建、安检升级）反映了全球民航口岸对智能通关设备的需求。作为终端客户类型，Aena的业绩展望和股价走势可间接映射盛视科技海外出口及国内口岸升级的市场空间预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMBA",
+        "us_name": "Ambarella, Inc.",
+        "mapping_type": "供应商",
+        "mapping_strength": 4,
+        "relationship_detail": "Ambarella 是高清视频处理和计算机视觉芯片的全球领先供应商，其SoC广泛应用于安防摄像头、智能交通摄像头和高级驾驶辅助系统。盛视科技的智能查验设备（如人脸识别一体机、车牌识别系统）需要高性能图像处理芯片。Ambarella的出货量和技术代际更新，反映了上游视觉AI硬件的成本和技术趋势，间接影响盛视科技的产品迭代和成本结构。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "先小幅上涨，后冲高回落，波动中等，整体收涨。",
+        "underlying_driver": "市场对AI与智慧城市基础设施长期投入的持续押注，加之VRT财报后订单指引稳健，股价有韧性。",
+        "transmission_path": "VRT作为智能交通和数据中心基础设施的关键设备商，其股价稳定并小幅上行，预示全球智慧城市和交通数字化的资本开支并未缩减。这通过‘全球AI基建景气度’通道，为盛视科技在国内智慧口岸、交通大项目的稳定推进提供正向外部参照。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "VRT走强对智慧交通基础设施板块有温和提振，有利于盛视科技的行业估值基准。"
+      },
+      {
+        "us_code": "ADT",
+        "us_name": "ADT Inc.",
+        "recent_3d_change_pct": -0.15,
+        "recent_3d_volatility": "窄幅震荡，交投清淡，波动较小。",
+        "underlying_driver": "ADT近期缺乏明显催化剂，股价跟随大盘窄幅整理。美国安防市场处于稳态，无爆发式增长也无明显衰退。",
+        "transmission_path": "作为商业安防和智能识别的技术对标，ADT的平淡走势显示全球安防科技领域处于‘预期兑现期’，而非‘估值扩张期’。这传导至盛视科技，表现为海外对纯安防技术估值的谨慎，不支持盛视科技因主题炒作获得过高溢价，股价将更依赖自身业绩。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "ADT没给出强多或强空信号，对盛视科技的情绪指引中性，着重基本面验证。"
+      },
+      {
+        "us_code": "AENA",
+        "us_name": "Aena S.M.E., S.A. (ADR)",
+        "recent_3d_change_pct": 1.4,
+        "recent_3d_volatility": "稳步攀升，波动率较低，上升趋势稳健。",
+        "underlying_driver": "全球国际旅行持续复苏，2026年夏季航季预期强劲，AENA作为欧洲主要枢纽运营商直接受益。旅客量增长驱动机场加大对安检、通关效率的技术投入。",
+        "transmission_path": "AENA股价上行印证了民航口岸的繁忙和对高效通关技术的刚性需求。作为盛视科技的终端场景映射，这一积极信号直接暗示国内智慧口岸升级（如海南全岛封关运作、一线口岸扩建）的必要性和紧迫性，有利于盛视科技获取更多订单。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中偏高",
+        "impact_reasoning": "最直接地反映了口岸运营方的高景气度，直接利好盛视科技的业务场景。"
+      },
+      {
+        "us_code": "AMBA",
+        "us_name": "Ambarella, Inc.",
+        "recent_3d_change_pct": -0.35,
+        "recent_3d_volatility": "跟随大盘科技股先升后降，波动幅度狭窄。",
+        "underlying_driver": "市场对汽车和IoT视觉芯片库存调整的担忧仍存，但AI视觉的长期渗透逻辑有支撑，处于多空平衡。",
+        "transmission_path": "Ambarella股价平稳偏弱，意味着短期内视觉AI上游芯片成本压力不大，供应充足。这对盛视科技的供应链属于中性偏正面（成本端可控），但不提供强劲的估值向上弹性。",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "成本端大致稳定，无风险亦无重大利好，让盛视科技焦点仍在其下游业务拓展。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 2,
+      "confidence": "中",
+      "key_driver_us": "AENA 和 VRT 传递出的智慧交通与口岸高景气信号",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "盛视科技2026年Q1净利润同比增长380.95%，营收同比增长2.27%，显示出强劲的业绩复苏和利润弹性；作为国内智慧口岸龙头，受益于海南封关、口岸基建等确定的国内政策周期，具备较强的内生增长动力，能有效对冲海外情绪小幅波动。",
+      "offsetting_factor": "内资和政策完全主导（智慧口岸是国家基础设施战略，不受海外资金流动直接影响）；业绩增长强劲是核心独立行情基础。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AENA",
+        "event": "2026年夏季旅游旺季前瞻指引或月度旅客数据发布",
+        "expected_date": "2026-06-01",
+        "potential_impact": "若旅客量继续超预期增长，会强化全球口岸扩产预期，对盛视科技形成情绪正向催化，可能吸引主题投资资金流入。",
+        "action_signal": "关注盛视科技6月初的股价是否放量突破前期平台，可适度跟随。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内其他AI安防巨头（如海康、大华）加大对口岸和交通细分赛道的争夺，可能压低盛视科技毛利率。",
+        "trigger_level": "盛视科技后续财报显示毛利环比下滑超过3个百分点",
+        "suggested_action": "若毛利端出现显著恶化，应暂停加仓并减仓观察。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "VRT、AENA短期过快上涨后若因宏观原因出现回调，可能暂时打击A股智慧交通板块情绪。",
+        "trigger_level": "VRT 跌破125美元 或 AENA 单日大跌超5%",
+        "suggested_action": "若VRT跌破125，应考虑适当降低盛视科技仓位至半仓以下，规避情绪传导。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "1. 美股口岸与智能交通核心标的(AENA, VRT)走势偏多，为盛视科技提供了温和的外部正向环境；2. 盛视科技自身Q1业绩高弹性(利润+380%)使其具备极强的独立行情基础，可充分消化美股微小波动；3. 智慧口岸处于国内政策驱动的订单爆发期，基本面强度决定了其只需外部的偏多基调配合，即可发动攻势。",
+      "entry_signal": "股价缩量回踩短期均线(10日/20日)且未有重大美股破位信号时，是理想介入点。",
+      "exit_signal": "美股映射标的整体转势(如AENA、VRT同步单周大跌超7%)，或公司订单/签约公告显著低于预期时，需考虑退出。",
+      "key_watch_level": "重点观察 AENA 在160美元上方的稳定性和 VRT 125美元的支撑。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股口岸及智能基础设施映射股走势偏多，未出现负面扰动。盛视科技一季报净利润高弹性已确立业绩拐点，在国内智慧口岸建设加速的背景下，其强大的独立基本面与外部温和情绪形成共振，是主动加仓的时机。",
+      "position_advice": "可将仓位提升至7成以上，作为当前软件服务板块中的核心配置。",
+      "stop_loss_signal": "股价跌破 Q1 业绩披露后的首个跳空缺口上沿，或 VRT 跌破 125美元。",
+      "take_profit_signal": "短期连续急拉偏离20日线超过25%，或后续季度营收增速未能匹配利润增速，出现增收不增利时，分批止盈。"
+    }
+  }
+}

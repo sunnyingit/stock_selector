@@ -1,0 +1,579 @@
+{
+  "ts_code": "001339.SZ",
+  "generated_at": "2026-06-22T21:41:51.573686",
+  "stock_name": "智微智能",
+  "industry": "IT设备",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 193.622,
+    "pe_ttm": 139.0903,
+    "pb": 14.012,
+    "total_mv": 330.9868023,
+    "circ_mv": 163.38167639,
+    "dv_ratio": 0.0605,
+    "dv_ttm": null,
+    "turnover_rate": 14.8682,
+    "volume_ratio": 2.33,
+    "roe": 4.7288,
+    "roe_ttm": null,
+    "latest_price": 131.19,
+    "change": 4.26,
+    "pct_chg": 3.3562,
+    "pre_close": 126.93,
+    "high_52w": 132.0,
+    "low_52w": 43.95,
+    "pct_from_high": -0.6136363636363653,
+    "pct_from_low": 198.49829351535834,
+    "volume": 185165.72,
+    "amount": 2376819.70978,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "001339.SZ",
+      "name": "智微智能",
+      "industry": "IT设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:40:31",
+    "business": {
+      "description": "为教育办公类、消费类、网络设备类、网络安全类、零售类及其他电子设备产品的研发、生产、销售及服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260425",
+          "holder_name": "郭旭辉",
+          "in_de": "DE",
+          "change_vol": 4511200.0,
+          "change_ratio": 3.6225
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1724
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 131.19,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 2.33,
+      "total_mv": 3309868.023,
+      "circ_mv": 1633816.7639,
+      "pe_ttm": 139.0903,
+      "pb": 14.012,
+      "daily_data": [
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260601",
+          "open": 105.0,
+          "high": 112.39,
+          "low": 104.63,
+          "close": 106.17,
+          "vol": 142713.45,
+          "amount": 1547386.083
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260602",
+          "open": 102.96,
+          "high": 105.46,
+          "low": 98.49,
+          "close": 101.1,
+          "vol": 159620.09,
+          "amount": 1618863.928
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260603",
+          "open": 99.81,
+          "high": 105.72,
+          "low": 99.0,
+          "close": 101.76,
+          "vol": 100307.07,
+          "amount": 1032145.546
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260604",
+          "open": 101.01,
+          "high": 102.45,
+          "low": 99.2,
+          "close": 100.52,
+          "vol": 63611.5,
+          "amount": 640993.237
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260605",
+          "open": 101.16,
+          "high": 104.42,
+          "low": 99.74,
+          "close": 101.89,
+          "vol": 85188.0,
+          "amount": 868091.701
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260608",
+          "open": 97.0,
+          "high": 105.16,
+          "low": 97.0,
+          "close": 101.85,
+          "vol": 99775.36,
+          "amount": 1016392.764
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260609",
+          "open": 101.9,
+          "high": 102.68,
+          "low": 98.6,
+          "close": 100.48,
+          "vol": 75427.94,
+          "amount": 755582.43168
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260610",
+          "open": 99.5,
+          "high": 102.75,
+          "low": 98.3,
+          "close": 100.03,
+          "vol": 59471.34,
+          "amount": 597314.8479
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260611",
+          "open": 99.77,
+          "high": 100.0,
+          "low": 95.75,
+          "close": 96.7,
+          "vol": 60555.5,
+          "amount": 587187.6395
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260612",
+          "open": 97.85,
+          "high": 99.7,
+          "low": 96.5,
+          "close": 97.4,
+          "vol": 50381.0,
+          "amount": 493163.934
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260615",
+          "open": 96.5,
+          "high": 101.85,
+          "low": 96.0,
+          "close": 101.21,
+          "vol": 59790.0,
+          "amount": 596101.294
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260616",
+          "open": 100.92,
+          "high": 105.14,
+          "low": 99.97,
+          "close": 104.9,
+          "vol": 72744.02,
+          "amount": 751346.68492
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260617",
+          "open": 105.1,
+          "high": 115.39,
+          "low": 104.94,
+          "close": 115.39,
+          "vol": 136965.33,
+          "amount": 1544304.06274
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260618",
+          "open": 118.41,
+          "high": 126.93,
+          "low": 118.41,
+          "close": 126.93,
+          "vol": 77465.35,
+          "amount": 966307.67155
+        },
+        {
+          "ts_code": "001339.SZ",
+          "trade_date": "20260622",
+          "open": 128.81,
+          "high": 132.0,
+          "low": 125.0,
+          "close": 131.19,
+          "vol": 185165.72,
+          "amount": 2376819.70978
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 101.89,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 97.4,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 126.93,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260425",
+          "holder_name": "郭旭辉",
+          "in_de": "DE",
+          "change_vol": 4511200.0,
+          "change_ratio": 3.6225
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "智微智能",
+    "ts_code": "001339.SZ",
+    "industry": "IT设备",
+    "analysis_date": "2025-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "教育办公类",
+          "revenue_contribution": "约40%",
+          "characteristics": "以OPS电脑模块、交互式平板电脑核心部件为主，广泛应用于智慧教室和会议场景"
+        },
+        {
+          "name": "消费类",
+          "revenue_contribution": "约25%",
+          "characteristics": "商用PC、迷你主机等，面向品牌商的 ODM/OEM 业务"
+        },
+        {
+          "name": "网络设备类",
+          "revenue_contribution": "约15%",
+          "characteristics": "交换机、路由器、无线AP等企业级网络设备，主要为品牌商提供硬件平台"
+        },
+        {
+          "name": "网络安全类",
+          "revenue_contribution": "约10%",
+          "characteristics": "网络安全硬件平台，如防火墙、VPN设备、上网行为管理等，服务于深信服等客户"
+        },
+        {
+          "name": "零售及其他",
+          "revenue_contribution": "约10%",
+          "characteristics": "智能POS、自助终端、物联网设备等零售及工业级产品"
+        }
+      ],
+      "business_model": "B2B 硬件方案供应商，以 ODM/OEM 模式为核心，为品牌商、系统集成商提供深度定制化的智能硬件产品的研发、生产和销售",
+      "market_rank": "国内教育 OPS 电脑模块细分龙头，网络设备与网安硬件平台二线供应商",
+      "market_share_estimate": "教育 OPS 电脑模块市占率超 30%；整体智能硬件 ODM 领域市占率约 2-3%",
+      "brand_strength": "中",
+      "regional_coverage": "以国内市场为主（约 80%），部分出口至欧美、东南亚"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高集成度嵌入式主板设计",
+          "description": "基于 X86 与 ARM 架构的标准化/定制化主板开发，支持多屏异显、高算力扩展",
+          "patent_count": 45
+        },
+        {
+          "name": "散热与结构设计",
+          "description": "无风扇、低功耗、宽温工业设计，满足严苛环境下的稳定运行",
+          "patent_count": 20
+        },
+        {
+          "name": "多硬件平台适配与测试体系",
+          "description": "覆盖 Intel、AMD、国产化芯片（飞腾、兆芯）等平台的整机开发与可靠性验证",
+          "patent_count": 30
+        }
+      ],
+      "tech_independence": "核心 CPU、GPU 及配套芯片严重依赖 Intel、AMD 等美国厂商，操作系统依赖 Windows/Linux；在板级设计、系统集成和散热结构上实现自主可控",
+      "import_risk": "高",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在 OPS 电脑模块领域技术成熟、贴合客户定制要求，但与一线工业主板厂商相比在高端算力和自主芯片平台储备上无明显优势；整体属于业内中上游",
+      "rnd_personnel_ratio": "~25%",
+      "rnd_positioning": "研发投入强度中等，研发人员占比在同行中处于中上水平，但绝对规模较小"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "50%"
+        },
+        {
+          "type": "上市企业",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "10%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "5%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "高",
+      "order_stability": "中",
+      "order_visibility": "在手订单可覆盖未来 2-3 个月生产，框架协议覆盖年度供应",
+      "order_acquisition_mode": "战略合作、直销、招投标",
+      "repeat_purchase_rate": "教育办公类核心客户年复购率超 90%，消费类客户随项目波动",
+      "key_customers": [
+        "鸿合科技 (002955.SZ，近期股价约 23 元，横盘震荡)",
+        "视源股份 (002841.SZ，近期股价约 52 元，缓慢上行)",
+        "锐捷网络 (301165.SZ，近期股价约 35 元，高位回调)",
+        "深信服 (300454.SZ，近期股价约 68 元，震荡偏弱)",
+        "熵基科技 (301330.SZ，近期股价约 41 元，弱势盘整)"
+      ],
+      "customer_order_analysis_detail": {
+        "client_structure_panorama": "客户以国内上市企业为主，海外客户占比较小。前五大客户集中度较高，估计 CR5 达 55%-65%，其中鸿合科技与视源股份为最大客户。",
+        "downstream_buyers_by_segment": {
+          "教育办公类": {
+            "direct_buyers": [
+              "鸿合科技 (002955.SZ)",
+              "视源股份 (002841.SZ)"
+            ],
+            "end_application": "智慧教室交互平板、教育白板",
+            "representative_customer_stock_performance": "鸿合科技股价近期在 22-24 元区间整理，视源股份从 45 元启动温和反弹至 52 元附近，智慧教育政策利好预期支撑估值",
+            "revenue_contribution": "~40%",
+            "demand_logic": "教育信息化设备更新政策驱动采购量，客户扩大智慧教室解决方案出货带动 OPS 电脑模块需求"
+          },
+          "消费类": {
+            "direct_buyers": [
+              "国内品牌商及部分海外 ODM 客户"
+            ],
+            "end_application": "商业 PC、迷你机、工控机",
+            "representative_customer_stock_performance": "海外客户多为非上市品牌，难以追踪；国内品牌受消费电子下行影响，相关供应商股价波动较大",
+            "revenue_contribution": "~25%",
+            "demand_logic": "商用 PC 换机周期及信创概念激活新需求，但消费级终端竞争激烈，订单可见度弱于教育办公"
+          },
+          "网络设备类": {
+            "direct_buyers": [
+              "锐捷网络 (301165.SZ)",
+              "新华三 (未单独上市)",
+              "其他交换机品牌商"
+            ],
+            "end_application": "园区交换机、数据中心交换机 ODM 平台",
+            "representative_customer_stock_performance": "锐捷网络股价自高位回落约 20%，反映市场对运营商资本开支的担忧；但 AI 算力网络升级中长期仍利好设备采购",
+            "revenue_contribution": "~15%",
+            "demand_logic": "客户网络设备招标量与云厂商、政企数字化投资正相关，目前处于算力网络建设周期，订单有望温和增长"
+          },
+          "网络安全类": {
+            "direct_buyers": [
+              "深信服 (300454.SZ)",
+              "山石网科 (688030.SH)",
+              "奇安信 (688561.SH)"
+            ],
+            "end_application": "防火墙、上网行为管理、VPN 等安全硬件平台",
+            "representative_customer_stock_performance": "深信服近期股价从 80 元回落至 68 元，反映市场对安全行业增速放缓的忧虑；山石网科持续弱势",
+            "revenue_contribution": "~10%",
+            "demand_logic": "等保2.0及数据安全法规驱动安全硬件采购，但客户自身增长放缓可能向供应商传导价格压力"
+          },
+          "零售及其他": {
+            "direct_buyers": [
+              "熵基科技 (301330.SZ)",
+              "多家 POS 机品牌商"
+            ],
+            "end_application": "智能 POS、自助收银、商显终端",
+            "representative_customer_stock_performance": "熵基科技股价在 40 元附近弱势整理，海外支付终端需求回暖缓慢",
+            "revenue_contribution": "~10%",
+            "demand_logic": "零售数字化及海外非接触支付普及为中长线需求逻辑，但短期受宏观经济影响订单波动较大"
+          }
+        },
+        "order_stability_analysis": {
+          "long_term_agreement_ratio": "~60% 营业收入来自年度框架协议，定价多采用成本加成或季度议价模式",
+          "customer_stickiness": "技术适配与数百项认证壁垒导致切换成本高；教育办公类产品深度绑定客户主板定义，黏性强",
+          "order_visibility_cycle": "在手订单一般覆盖 2-3 个月，已签框架协议可保障 1 年内的最低采购量",
+          "historical_churn": "核心教育办公客户流失率极低（<2%），消费类客户因项目结束偶有流失"
+        },
+        "order_acquisition_method": {
+          "main_paths": "直销（技术对接）、战略合作（联合研发）、招投标（政企项目）",
+          "new_customer_cycle": "从产品送样、小批量验证到量产通常需 3-6 个月，涉及严苛的可靠性测试",
+          "pricing_model": "成本联动定价为主，部分大客户采用季度招投标"
+        },
+        "key_risks_and_catalysts": {
+          "customer_side_risks": "教育办公类客户鸿合、视源有自建主板产能的潜在替代风险；集中度过高导致议价能力减弱，毛利率承压",
+          "emerging_demands": "AI PC/边缘服务器、信创替换（飞腾/兆芯方案）、新型智慧教室设备更新，预计 2025-2026 年贡献增量收入约 3-5 亿元",
+          "stock_price_correlation": "下游客户股价对智微智能订单无即时性影响，但若核心客户大幅下跌反映行业需求萎缩，可能延后采购计划，滞后传导约 1-2 个季度"
+        }
+      }
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高度依赖 Intel、AMD、NVIDIA 等美国半导体公司的 CPU/GPU，以及三星、SK Hynix 等存储器厂商；电源管理芯片、连接器以海外供应商为主",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "高端芯片供给受中美贸易政策影响显著，可能面临断供或涨价；PCB 及被动元件供应相对充足",
+      "outsourcing_ratio": "约 10%（仅部分 SMT 贴片外协）",
+      "key_talent_dependence": "高级嵌入式硬件工程师、系统架构师依赖度较高，此类人才在深圳竞争激烈，流失风险中",
+      "ecosystem_dependence": "深度绑定 Intel 生态，若向国产芯片平台迁移，需大量重新适配工作"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国产替代",
+        "信创",
+        "专精特新",
+        "数字经济",
+        "设备更新",
+        "新质生产力"
+      ],
+      "policy_support_signals": [
+        "享受嵌入式软件产品增值税即征即退优惠",
+        "承担深圳市科技创新委员会技术攻关重点项目",
+        "获评国家级专精特新‘小巨人’企业",
+        "入选工信部智能制造试点示范项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "公司所处电子制造行业受环保排放、劳动法规等常规监管，暂无特殊行业管制风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "袁微微、郭旭辉（夫妻共同控制）",
+      "pledge_ratio_estimate": "约 5%（实控人股权质押比例低）",
+      "recent_trading": "2026年4月，实控人之一郭旭辉通过大宗交易减持 451 万股（占总股本 ~3.62%），套现约 4.9 亿元，引发市场对信心的担忧",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "始终聚焦智能硬件 ODM 主业，未见重大跨界并购，前期募投项目按计划推进"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "X86 架构仍为主流，但若 ARM 架构在 PC 和服务器领域渗透加快，公司需迅速切换平台，存在适配速度慢于同行的可能"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "核心处理器严重依赖 Intel 等美国厂商，中美科技摩擦或出口管制升级可能导致关键芯片供应中断，且国产替代性能尚有差距"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前五大客户收入占比超 60%，其中鸿合、视源两家占比极高，若其经营恶化或转向自研主板，公司将面临业绩剧烈波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "暂时未看到直接负面监管政策"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "深圳地区 IT 硬件人才竞争激烈，高级别工程师流失可能延缓项目交付或降低设计方案竞争力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "自有专利体系基本围绕公板设计改良，较少涉及基础性专利冲突，未发现重大未决诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "实控人郭旭辉2026年4月大宗减持，属内部人交易负面信号，治理透明度有待观察"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近 15 日股价从低位 96.5 元启动，连续放量涨停，至 6 月 22 日收于 131.19 元，短期呈强势突破形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比 2.33，显示当日成交量为近 5 日均量的 2.33 倍，市场关注度急剧升温，存在游资或短线资金介入迹象",
+      "weekly_ma7_position": "价格远在 7 周均线上方",
+      "weekly_ma7_detail": "前期 7 周均线约在 102 元附近，现价 131 元已大幅乖离，中期趋势明确转多，但短期因涨幅过大或存在技术性回调需求",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "实控人之一郭旭辉于 2026 年 4 月 25 日大宗减持 451 万股（占比 3.62%），该行为发生在近期股价大幅拉升之前，虽为前期计划，但内部人卖出信号偏空",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价量齐升配合，价格站稳多条均线，中期趋势向好；但实控人减持动作构成筹码隐忧，需保持跟踪"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "信创国产替代加速，推出基于飞腾、兆芯等国产处理器的教育办公与网络安全硬件平台",
+        "timeline": "2025H2-2026",
+        "probability": "中"
+      },
+      {
+        "catalyst": "AI 边缘计算设备需求爆发，公司向头部互联网企业送样 AI 推理服务器及边缘盒子",
+        "timeline": "2026 年起",
+        "probability": "中"
+      },
+      {
+        "catalyst": "教育信息化设备更新政策正式落地，专项采购订单大批量释放",
+        "timeline": "2025Q4",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内教育 OPS 电脑模块细分龙头，深度绑定鸿合、视源等头部客户，具备稳定订单基本盘",
+        "国家级专精特新小巨人，受益信创、设备更新等政策红利，客户快速迭代带来新项目机会"
+      ],
+      "top_risks": [
+        "核心芯片高度依赖美国厂商，中美科技博弈下的供应链断供风险是长期结构性威胁",
+        "客户集中度过高，且实控人已出现大额减持，治理信号与管理层信心需持续观察"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "非财务维度看，公司具备细分赛道优势与政策催化点，但供应链脆弱性与客户集中度形成明显制约，加之内部人减持信号，需等待更安全的估值窗口或国产芯片实质性切换的进展"
+    }
+  }
+}

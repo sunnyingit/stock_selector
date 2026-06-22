@@ -1,0 +1,86 @@
+{
+  "ts_code": "600397.SH",
+  "generated_at": "2026-06-21T22:59:07.597977",
+  "stock_name": "江钨装备",
+  "industry": "专用机械",
+  "ai_analysis": {
+    "stock_code": "600397.SH",
+    "stock_name": "江钨装备",
+    "industry": "专用机械",
+    "sub_sector": "有色金属采选/冶炼专用装备制造",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "钨矿采选及深加工装备制造/硬质合金设备制造",
+      "us_search_scope": "美股有色金属矿机（如CAT）、硬质合金工具（如肯纳金属KMT）、粉末冶金设备、特种材料供应链相关公司",
+      "mapping_gap": "美股无直接对应钨矿装备的专用机械上市公司，最接近替代标的为材料环节的硬质合金/特种金属公司及大型矿机龙头",
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "VRT.N",
+        "us_name": "Vertiv Holdings",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 3,
+        "relationship_detail": "VRT主营数据中心电力/温控设备，与江钨装备所属的有色金属矿机/硬质合金设备行业无直接产业链关联，但在专用设备/工业机械板块情绪上有微弱间接影响",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "VRT.N",
+        "us_name": "Vertiv Holdings",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "小幅震荡上行，累计涨幅有限",
+        "underlying_driver": "AI数据中心资本开支预期波动，与有色金属矿机行业无直接关联",
+        "transmission_path": "极弱情绪映射，专用机械板块情绪微弱传导，无实际供应链逻辑",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "VRT的专用设备属性与江钨装备细分赛道差异巨大，产业链无交集，影响可忽略"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "低",
+      "key_driver_us": "无明确核心驱动美股标的",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "江钨装备作为国内钨产业链关键装备供应商，订单受国内钨矿采选及深加工产业周期主导，与美股映射标的几乎无联动，自身基本面独立性极强",
+      "offsetting_factor": "内资主导定价、钨产业战略资源属性强、政策独立、无外需挂钩逻辑"
+    },
+    "catalyst_alerts": [],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "钨精矿价格大幅波动可能影响下游装备采购意愿",
+        "trigger_level": "国内钨精矿价格周跌幅超5%",
+        "suggested_action": "若钨价连续下行且矿山资本开支预期转弱，应考虑减仓规避下游设备需求萎缩风险"
+      },
+      {
+        "risk_type": "政策风险",
+        "description": "钨资源开采总量控制指标及出口管制政策变化",
+        "trigger_level": "自然资源部出台超预期收紧的钨矿开采指标或出口管制升级",
+        "suggested_action": "政策出台后若市场解读为利空且股价跌破20日均线，应止损离场"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "江钨装备无直接美股映射标的，美股走势对该A股无实质性传导逻辑；公司自身基本面由国内钨产业链景气度及资本开支周期决定，独立行情能力强；当前美股专用设备情绪极弱传导，A股定价逻辑完全内资主导，外部映射失效",
+      "entry_signal": "无基于美股联动的介入信号，应关注国内钨精矿价格企稳回升及矿山设备招标公告",
+      "exit_signal": "无基于美股联动的退出信号，若自身年报/季报不及预期或钨价趋势性下行则考虑退出",
+      "key_watch_level": "国内钨精矿长单报价及江钨集团设备招标动态"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射传导链断裂，无有效外部情绪锚点；该股定价完全内资逻辑，当前缺乏明确的美股联动信号，建议观望等待国内产业催化剂",
+      "position_advice": "若已持仓可继续持有，不加仓；空仓者不宜以美股联动逻辑介入",
+      "stop_loss_signal": "跌破国内钨产业景气度指标（如钨精矿月度均价连续两月下行）或股价放量跌破60日均线",
+      "take_profit_signal": "出现钨矿设备大额订单公告或国内基建/矿山资本开支政策刺激信号时考虑分批止盈"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-21T23:57:12.699176",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "current_price": 55.78,
+  "raw_analysis_time": "2026-06-21 23:55:56",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 171.2031,
+    "pe_ttm": 248.1156,
+    "pb": 5.8532,
+    "total_mv": 146.06115716,
+    "circ_mv": 76.98677508,
+    "dv_ratio": 0.3757,
+    "dv_ttm": 0.1793,
+    "turnover_rate": 12.7494,
+    "volume_ratio": 1.94,
+    "roe": 0.1528,
+    "roe_ttm": null,
+    "latest_price": 55.78,
+    "change": 1.94,
+    "pct_chg": 3.6033,
+    "pre_close": 53.84,
+    "high_52w": 70.8,
+    "low_52w": 25.22,
+    "pct_from_high": -21.21468926553672,
+    "pct_from_low": 121.17367168913562,
+    "volume": 175966.0,
+    "amount": 1006021.366,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 2.27,
+      "operate_profit_yi": 0.02,
+      "net_profit_yi": 0.04,
+      "net_profit_parent_yi": 0.04,
+      "basic_eps": 0.01,
+      "diluted_eps": 0.01
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-15",
+        "days_from_end": 105
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "盛视科技",
+    "ts_code": "002990.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2026-06-21",
+    "current_price": 55.78,
+    "overall_rating": "强烈回避",
+    "confidence": 0.75,
+    "summary": "PE(TTM)高达248倍，一季度盈利微薄（净利润仅381万元），研发费用高企侵蚀利润，估值严重透支，缺乏任何安全边际，利润质量存疑，建议强烈回避。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "DCF",
+      "excluded_methods": [
+        {
+          "method": "股息率",
+          "reason": "股息率仅0.18%，公司处于高研发投入期，不分红或极少分红，股息率模型不适用"
+        },
+        {
+          "method": "EV/EBITDA",
+          "reason": "缺乏详细的折旧摊销及利息数据，且软件服务公司轻资产属性下EV/EBITDA参考意义有限"
+        }
+      ],
+      "selection_rationale": "软件服务行业属于典型成长科技板块，盈利波动大但成长预期高，PEG为主估值方法可较好平衡成长与估值，DCF作为辅助评估长期价值底线。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速25%，基于公司在智慧口岸、智慧城市领域的龙头地位，行业数字化建设需求持续，但需注意软件业务高度季节性，一季度为淡季，营收2.27亿元，全年预计约10亿元。",
+      "net_profit_growth_assumption": "预计净利润增速30%，主要考虑高研发投入（研发费用占营收20.8%）将逐步转化为产品竞争力，但利润释放仍滞后，预测2026年归母净利润约0.77亿元。",
+      "forecast_net_profit": 0.77,
+      "forecast_basis": "2026Q1净利润381万元，TTM净利润约0.59亿元，假设下半年项目集中验收，利润加速释放，同比增长约30%，对应全年0.77亿元。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 248.12,
+        "industry_avg_pe": "40~60倍（软件服务行业可比公司平均PE）",
+        "historical_pe_range": "因盈利大幅波动，历史PE区间失真，无法提供稳定参考",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE 248.12倍，远超行业平均水平，即使考虑未来高成长性，TTM净利润仅0.59亿元也难以支撑如此估值，PE已完全脱离基本面。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.85,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 5.85倍，对应ROE 15.28%，PB-ROE匹配度一般，净资产溢价过高，缺乏足够回报支撑。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 30.0,
+        "estimated_peg": 8.27,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速30%计算，PEG高达8.27，远大于2的警戒线，估值泡沫显著。"
+      },
+      "dcf_logic": "公司处于高研发投入阶段，历史自由现金流很可能为负，且无现金流量表数据，DCF模型难以可靠应用。定性判断：当前市值146亿隐含未来现金流的极高增长假定，但以现有盈利基础，即便乐观假设也难达此市值。",
+      "target_price_range": {
+        "low": 8.8,
+        "high": 14.7,
+        "basis": "基于预测2026年净利润0.77亿元，总股本2.618亿股，EPS约0.294元，给予主导方法PEG=1对应30倍PE计算得8.82元，如给予偏乐观的50倍PE（仍然远低于当前248倍）对应14.7元，目标价区间8.8~14.7元。"
+      },
+      "safety_margin": "当前价格55.78元，较目标价上限14.7元溢价279%，无任何安全边际，下行风险极大。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "营收2.27亿元，同比数据未提供，从绝对规模看属于淡季水平，需依赖下半年集中确认。",
+        "net_profit": "归母净利润381万元，营业利润仅189万元，盈利微薄，扣非前可能存在非经常性损益支撑。",
+        "gross_margin": "毛利率数据未提供，无法评估产品竞争力与成本控制。",
+        "cash_flow_quality": "暂无现金流量表数据，无法对比经营现金流与净利润，利润含金量无法验证。",
+        "roe_trend": "市场估值中ROE为15.28%，为TTM数据，以当前盈利规模看，年化ROE可能更低，盈利能力有待提升。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "一季度净利润381万，营业利润189万，差额192万（占净利润50.4%）极可能来自营业外收入或税收优惠，非经常性损益占比过高，利润高度依赖一次性收益。",
+      "cash_profit_ratio": "无现金流数据，无法计算；但利润规模极小，且非经常性比例高，利润质量存疑。",
+      "related_party_ratio": "无关联交易数据，无法评估。",
+      "revenue_recognition_risk": "无应收账款、预收款项及收入确认政策详细数据，无法评估。但软件行业定制化项目收入确认具有一定弹性，需警惕提前确认收入风险。",
+      "quality_conclusion": "存疑，需关注——非经常性损益占比过半，经营现金流未知，利润真实性及可持续性存重大疑问。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "研发费用高达4727万元，占营收20.8%，表明公司持续高强度研发投入，技术储备有望转化为未来成长动力。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "2026Q1研发费用4726.7万元，营收2.27亿元，占比20.8%。"
+      },
+      {
+        "rank": 2,
+        "signal": "公司处于智慧口岸、智慧城市等景气赛道，受益于数字化新基建政策，长期需求空间较大。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "行业定性判断，非直接财报数据。"
+      },
+      {
+        "rank": 3,
+        "signal": "股价自52周低点25.22元反弹至55.78元，涨幅121%，技术面呈现一定关注度与资金介入迹象。",
+        "category": "估值修复",
+        "impact": "低",
+        "data_support": "52周高低：70.8/25.22，当前价距低点涨幅121.2%。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE(TTM)高达248倍，市值146亿，TTM净利润仅0.59亿，估值严重脱离基本面，泡沫特征明显。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "PE 248.12，TTM净利润约0.59亿元，市值146亿。"
+      },
+      {
+        "rank": 2,
+        "signal": "一季度净利润仅381万元，营业利润189万元，盈利规模极小，且利润高度依赖非经常性收益，核心业务造血能力薄弱。",
+        "category": "利润质量",
+        "impact": "高",
+        "data_support": "2026Q1净利润381万，营业利润189万，差额192万。"
+      },
+      {
+        "rank": 3,
+        "signal": "无经营性现金流数据，但高研发费用与低利润组合下，自由现金流大概率持续为负，现金流风险高。",
+        "category": "现金流恶化",
+        "impact": "高",
+        "data_support": "研发费用4727万，远超营业利润，需大量外部融资或消耗现金。"
+      },
+      {
+        "rank": 4,
+        "signal": "换手率高达12.75%，投机气氛浓厚，筹码稳定性差，股价易大幅波动。",
+        "category": "其他",
+        "impact": "中",
+        "data_support": "交易日期20260618，换手率12.75%。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用占收入20.8%，高研发投入奠定长期技术基础。",
+      "most_important_bear": "PE(TTM)248倍，盈利基础微弱，估值泡沫显著。",
+      "decisive_factor": "未来能否实现爆发式业绩增长以消化当前极高估值，是决定股价走向的决定性因素。"
+    },
+    "financial_quality_score": {
+      "score": 28,
+      "dimensions": {
+        "profitability": "盈利能力极弱，一季度净利润率仅1.68%，营业利润率更低；TTM净利润0.59亿，对应146亿市值，盈利规模完全不匹配，评分5/25。",
+        "growth": "成长性不确定，预计全年增长30%但缺乏历史数据支撑，且基数极低，成长质量存疑，评分10/25。",
+        "cash_flow": "无现金流量表，但基于利润结构与研发投入判断，经营现金流大概率不佳，自由现金流可能为负，评分3/25。",
+        "balance_sheet": "无资产负债表数据，无法评估负债率、商誉、应收等风险，保守评分10/25。"
+      },
+      "earnings_quality_adjustment": "非经常性损益占比可能超50%，现金流质量无法验证，综合下调5分。",
+      "conclusion": "财务质量差，盈利规模薄弱且质量存疑，成长性有待验证，现金流风险突出。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "季度营收增速（同比）",
+        "current_value": "无同比数据",
+        "threshold": "需持续高于30%",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "无数据",
+        "threshold": "至少40%以上",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营活动现金流量净额",
+        "current_value": "无数据",
+        "threshold": "必须转正且覆盖净利润",
+        "direction": "需要向上突破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "研发费用资本化比例",
+        "current_value": "未知",
+        "threshold": "不得超过50%",
+        "direction": "不能跌破",
+        "verify_timing": "年报"
+      },
+      {
+        "metric": "应收账款/营收比例",
+        "current_value": "无数据",
+        "threshold": "较上年同期不得大幅上升",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "卖出",
+      "reason": "当前股价55.78元对应248倍PE，基于2026年预测净利润0.77亿，合理目标价仅8.8~14.7元，潜在下行空间达74%以上。一季度净利润381万元，非经常性损益占比过高，现金流未知且可能为负，基本面完全不支撑高估值。建议已持仓者减仓或清仓，未持仓者坚决回避。",
+      "position_advice": "无持仓优势，不建议任何仓位介入。若后续季度营收环比增速持续超50%，且经营性现金流转正并大幅增长，可重新评估。",
+      "stop_loss": "不适用买入操作。若持有，以52周低点25元作为最后心理支撑，跌破应无条件离场；同时设置跟踪指标：若单季度营收增速降至10%以下或毛利率跌破30%，加速卖出。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报及有限市场数据，缺乏完整资产负债表与现金流量表，部分判断依赖假设与推断，存在较大不确定性。市场有风险，投资需谨慎，本报告不构成任何投资建议。"
+  }
+}

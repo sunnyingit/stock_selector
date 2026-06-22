@@ -1,0 +1,94 @@
+{
+  "ts_code": "601689.SH",
+  "generated_at": "2026-06-21T23:26:15.522011",
+  "stock_name": "拓普集团",
+  "industry": "汽车配件",
+  "ai_analysis": {
+    "stock_code": "601689.SH",
+    "stock_name": "拓普集团",
+    "industry": "汽车配件",
+    "sub_sector": "新能源汽车零部件（减震器、热管理、底盘、内饰）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "新能源汽车零部件供应商，特斯拉一级供应商",
+      "us_search_scope": "美股中的新能源汽车整车龙头（核心客户）及汽车零部件供应链可比公司",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "mapping_type": "核心客户",
+        "mapping_strength": 10,
+        "relationship_detail": "特斯拉是拓普集团最重要的新能源整车客户，贡献约20%-30%的收入，其产量预期、新车规划直接决定拓普的订单与产品交付，估值与特斯拉销量高度绑定。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSLA",
+        "us_name": "特斯拉",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "先跌后涨再跌，振幅较大，整体重心小幅下移",
+        "underlying_driver": "短期受全球宏观经济数据反复、降息预期摇摆及投资者对特斯拉FSD商业化进展分歧影响，缺乏明确方向",
+        "transmission_path": "特斯拉股价波动直接影响拓普集团的订单预期和市场估值对标情绪；特斯拉若走弱，市场担心其扩产放缓和配套订单放缓，拓普股价易受压制",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "特斯拉近三日累计微跌且波动加大，未形成强势上升趋势，对拓普的提振效应减弱，情绪传导偏负面"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "TSLA",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "拓普集团2026年一季度营收66.28亿，净利润5.52亿，显示主业高景气，且平台化、模块化供货能力持续深化，内资定价及自身业绩支撑强，不易完全跟跌美股情绪",
+      "offsetting_factor": "国内新能源汽车政策独立、自主品牌客户（吉利、比亚迪）贡献部分平滑特斯拉订单波动，且公司业绩增速本身决定估值上限"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "TSLA",
+        "event": "特斯拉二季度全球交付预估数据及FSD V13版本推送进展",
+        "expected_date": "2026-07-01",
+        "potential_impact": "若交付超预期，则拓普向上弹性打开，幅度或达+5%以上；若低于预期，可能形成短期-3%至-5%的压力",
+        "action_signal": "密切跟踪特斯拉周度产量及交付指引，将其作为拓普加仓或减仓的信号"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "特斯拉若因宏观或自身交付问题跌破380美元关键支撑，可能引发系统性避险情绪传导至A股供应商",
+        "trigger_level": "TSLA连续两日收盘低于380美元",
+        "suggested_action": "若TSLA跌破380且拓普同步跌破30日均线，应减仓至半仓以下以规避联动下杀"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "国内外对手在热管理、一体化压铸领域价格战加剧，可能侵蚀拓普毛利",
+        "trigger_level": "季度毛利率环比下降超过2个百分点",
+        "suggested_action": "出现毛利率连续恶化时，降低拓普长期仓位配置，转向更强势的细分龙头"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "特斯拉短期无强催化且波动收敛，拓普自身业绩扎实但估值短期缺乏事件驱动，联动方向不明。强独立行情下，跟随美股抛售风险低，但向上突破亦需特斯拉情绪配合，故维持中性观望。",
+      "entry_signal": "特斯拉放量站稳420美元并伴随拓普放量突破年线，或拓普公布超预期订单时",
+      "exit_signal": "特斯拉跌破380美元或拓普自身业绩预告大幅低于预期",
+      "key_watch_level": "TSLA 380-420美元区间，拓普集团对应股价30日及60日均线"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股核心映射标的特斯拉尚未给出明确方向，拓普自身业绩强劲有能力抗跌，但缺乏向上催化剂，适宜保持仓位等待更佳介入时机",
+      "position_advice": "当前仓位适中，不宜追高或割肉，等待特斯拉下一轮交付数据催化",
+      "stop_loss_signal": "TSLA跌破380美元或拓普跌破30日均线且无基本面支撑",
+      "take_profit_signal": "特斯拉反弹至450美元以上且拓普创新高，可视拆解利润分批止盈"
+    }
+  }
+}

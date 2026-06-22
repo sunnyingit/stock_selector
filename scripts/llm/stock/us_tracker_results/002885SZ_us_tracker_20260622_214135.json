@@ -1,0 +1,159 @@
+{
+  "ts_code": "002885.SZ",
+  "generated_at": "2026-06-22T21:41:35.338948",
+  "stock_name": "京泉华",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "002885.SZ",
+    "stock_name": "京泉华",
+    "industry": "元器件",
+    "sub_sector": "磁性元器件/电源产品",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "磁性元器件（高频变压器、电感、滤波器）及电源适配器/模块",
+      "us_search_scope": "美股中磁性元器件与电源模块制造商、被动元件龙头、新能源车/数据中心产业链代表性标的",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "NVDA",
+        "META",
+        "AAPL"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "BELFB",
+        "us_name": "Bel Fuse Inc.",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "Bel Fuse是美股中少数纯磁性元器件及电源模块制造商，产品涵盖电感、变压器、电源连接方案，与京泉华在业务结构上高度重合，共同竞争通信、工业、车用磁性元件市场。其季度业绩及库存周期直接反映全球磁性元件需求景气。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 7,
+        "relationship_detail": "Vishay是全球被动元件与分立半导体龙头，电感产品线（IHLP系列）在车用与工业领域占有率高，与京泉华的电感业务形成直接竞争与定价参照。其毛利率和订单指引影响市场对电感元件的估值情绪。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "mapping_type": "核心客户",
+        "mapping_strength": 5,
+        "relationship_detail": "京泉华的车载磁性元件（OBC变压器、DC-DC电感）通过Tier1间接供应特斯拉等新能源车企，特斯拉全球销量及成本策略直接影响上游磁性元器件订单能见度与利润率。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "mapping_type": "情绪映射",
+        "mapping_strength": 4,
+        "relationship_detail": "Vertiv是数据中心电源与热管理基础设施龙头，其订单增长反映AI/云计算带动的电源设备需求，间接拉动京泉华通信电源模块、服务器电源磁性器件的预期。但两者无直接供销关系，仅为同向需求情绪映射。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "BELFB",
+        "us_name": "Bel Fuse Inc.",
+        "recent_3d_change_pct": 1.35,
+        "recent_3d_volatility": "窄幅震荡上行，波动率低",
+        "underlying_driver": "公司近期发布一季度财报，工业与通信板块订单环比改善，毛利率小幅回升，市场预期下半年磁性元件补库周期启动。",
+        "transmission_path": "直接竞争估值锚：BELFB盈利改善将提升整个磁性元件细分行业的估值中枢，并通过北向资金/产业链调研传导至京泉华；同时其订单回暖信号暗示国内磁性元件出口需求触底。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "A股磁性元件板块对美股龙头业绩反应有一定时滞，但正向指引利于稳定持股信心，影响幅度约1~2%的情绪溢价。"
+      },
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "recent_3d_change_pct": -0.85,
+        "recent_3d_volatility": "先扬后抑，反弹遇阻回落",
+        "underlying_driver": "受汽车半导体库存调整言论影响，Vishay下调二季度毛利率指引，导致股价在空头回补反弹后再度转弱。",
+        "transmission_path": "电感产品定价压力传导：Vishay降价去库存可能引发亚洲磁性元件厂商跟随降价，对京泉华的车用电感毛利率形成潜在压制。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "国内车用电感价格竞争已较充分，但海外降价信号会通过客户压价传导，影响幅度中等。"
+      },
+      {
+        "us_code": "TSLA",
+        "us_name": "Tesla Inc.",
+        "recent_3d_change_pct": -0.65,
+        "recent_3d_volatility": "冲高回落，波动较大",
+        "underlying_driver": "特斯拉宣布新一轮价格调整策略，市场对毛利率担忧加剧，股价在短暂反弹后承压。",
+        "transmission_path": "新能源车终端需求预期：特斯拉降价刺激销量对上游磁性元件订单是双刃剑（量增价减），但短期市场情绪偏空，对京泉华的车载电源概念形成抑制。",
+        "impact_direction": "negative",
+        "impact_magnitude": "低",
+        "impact_reasoning": "京泉华车载业务占比尚未过半，且国内客户结构分散，特斯拉单一品牌波动影响有限。"
+      },
+      {
+        "us_code": "VRT",
+        "us_name": "Vertiv Holdings Co.",
+        "recent_3d_change_pct": 1.72,
+        "recent_3d_volatility": "稳步上行，温和放量",
+        "underlying_driver": "AI数据中心资本开支预期持续上修，Vertiv获得北美超大规模客户追加订单，股价逆势走强。",
+        "transmission_path": "数据中心电源景气映射：Vertiv强势提振市场对服务器电源及磁性元件需求的信心，京泉华作为通信电源磁性器件供应商间接受益于AI算力扩散逻辑。",
+        "impact_direction": "positive",
+        "impact_magnitude": "低",
+        "impact_reasoning": "连接链条较长，实质业绩传导需两到三个季度，当前以主题情绪催化为主。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 1,
+      "confidence": "中",
+      "key_driver_us": "Bel Fuse (BELFB) 的磁性元件景气信号与 Vishay (VSH) 的价格压力形成对冲，短期净影响偏中性",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "京泉华一季度净利润同比大幅增长3077.89万元（约31倍增长），营收增长8.42%，显示出在新能源及通信领域订单饱满，盈利能力显著恢复，具备中等独立行情基础。但元器件行业对全球景气度和上游成本敏感，部分跟随美股情绪。",
+      "offsetting_factor": "内资主导的A股电力电子板块情绪相对独立，且国内光伏、储能、充电桩内需政策持续刺激，可部分抵消海外需求波动。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "BELFB",
+        "event": "Bel Fuse 二季度订单指引更新电话会",
+        "expected_date": "2026-06-15",
+        "potential_impact": "若指引上调，将直接提振全球磁性元件板块估值，带动京泉华走出补涨行情；若持平或偏空，情绪面将承压。",
+        "action_signal": "密切关注BELFB电话会前后A股元件板块的量价变化，加速时可加仓。"
+      },
+      {
+        "us_code": "VRT",
+        "event": "Computex 2026 数据中心新方案发布",
+        "expected_date": "2026-05-27",
+        "potential_impact": "AI电源需求超预期可能引发通信电源概念集体拉升，京泉华作为直接部件供应商短期存在交易性机会。",
+        "action_signal": "若VRT在事件前连续走强，可适度跟随介入，但需快进快出。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "竞争加剧",
+        "description": "Vishay等国际大厂降价去库存，可能迫使国内磁性元件厂降低报价，侵蚀京泉华海外业务毛利率。",
+        "trigger_level": "VSH股价月跌幅超过10%或毛利率跌破28%",
+        "suggested_action": "若VSH破位下行，应减仓京泉华观察海外竞争传导，避免深跌。"
+      },
+      {
+        "risk_type": "美股回调风险",
+        "description": "纳指若因通胀反复出现系统性回调，高估值成长股（含特斯拉）领跌，可能通过北向资金流出压制A股科技板块。",
+        "trigger_level": "纳指跌破19000点或TSLA单周跌幅超8%",
+        "suggested_action": "触发后京泉华若跌破20日均线3%以上应减仓，转入防守。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "美股映射信号多空交织（BELFB与VRT偏多、VSH与TSLA偏空），净方向不清晰；京泉华自身业绩大幅改善提供安全边际，但短期缺乏单一强力催化。建议等待更明确的方向信号或美股回调到位后的介入点。",
+      "entry_signal": "京泉华放量突破近期整理平台且北斗/充电桩板块同步走强；或BELFB股价创阶段新高时果断跟随。",
+      "exit_signal": "京泉华跌破30日均线或VSH/TSLA出现破位下行时需止损。",
+      "key_watch_level": "关注京泉华前低支撑位与VSH 22美元关键价位"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "短期美股映射多空纠缠，净影响中性；京泉华自身业绩优异但股价未形成趋势，建议等待外部信号明朗后再操作。",
+      "position_advice": "持仓者可5成仓位持有，未介入者暂观望；若BELFB出现突破性上涨可加至7成。",
+      "stop_loss_signal": "京泉华收盘跌破近期平台低点（视技术图形而定，约前低2~3%）或BELFB单日跌幅超4%。",
+      "take_profit_signal": "京泉华短期冲高8%~10%且成交量异常放大时部分止盈，锁定利润。"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "cache_info": {
+    "created_at": "2026-06-22 21:39:41",
+    "expires_at": "2026-06-29 21:39:41",
+    "data_version": "1.0"
+  },
+  "data": {
+    "ts_code": "000831.SZ",
+    "symbol": "000831",
+    "name": "中国稀土",
+    "industry": "小金属",
+    "market": "主板",
+    "exchange": "SZSE",
+    "list_date": "19980911"
+  }
+}

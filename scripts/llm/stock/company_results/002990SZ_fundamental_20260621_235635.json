@@ -1,0 +1,469 @@
+{
+  "ts_code": "002990.SZ",
+  "generated_at": "2026-06-21T23:56:35.685736",
+  "stock_name": "盛视科技",
+  "industry": "软件服务",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 171.2031,
+    "pe_ttm": 248.1156,
+    "pb": 5.8532,
+    "total_mv": 146.06115716,
+    "circ_mv": 76.98677508,
+    "dv_ratio": 0.3757,
+    "dv_ttm": 0.1793,
+    "turnover_rate": 12.7494,
+    "volume_ratio": 1.94,
+    "roe": 0.1528,
+    "roe_ttm": null,
+    "latest_price": 55.78,
+    "change": 1.94,
+    "pct_chg": 3.6033,
+    "pre_close": 53.84,
+    "high_52w": 70.8,
+    "low_52w": 25.22,
+    "pct_from_high": -21.21468926553672,
+    "pct_from_low": 121.17367168913562,
+    "volume": 175966.0,
+    "amount": 1006021.366,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002990.SZ",
+      "name": "盛视科技",
+      "industry": "软件服务",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 23:55:57",
+    "business": {
+      "description": "专业提供智慧口岸查验系统整体解决方案及其智能产品。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 1268
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 55.78,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260601",
+          "open": 47.0,
+          "high": 49.78,
+          "low": 46.31,
+          "close": 48.47,
+          "vol": 120039.0,
+          "amount": 582670.732
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260602",
+          "open": 48.47,
+          "high": 48.75,
+          "low": 46.66,
+          "close": 47.22,
+          "vol": 72080.63,
+          "amount": 341489.127
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260603",
+          "open": 47.22,
+          "high": 48.34,
+          "low": 46.0,
+          "close": 47.89,
+          "vol": 84155.07,
+          "amount": 396096.826
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260604",
+          "open": 47.4,
+          "high": 48.26,
+          "low": 46.6,
+          "close": 47.26,
+          "vol": 58429.0,
+          "amount": 277326.013
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260605",
+          "open": 47.12,
+          "high": 47.59,
+          "low": 45.71,
+          "close": 46.77,
+          "vol": 63447.0,
+          "amount": 295809.579
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260608",
+          "open": 44.44,
+          "high": 46.55,
+          "low": 44.31,
+          "close": 45.15,
+          "vol": 57252.0,
+          "amount": 259276.92
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260609",
+          "open": 46.05,
+          "high": 46.36,
+          "low": 44.5,
+          "close": 45.06,
+          "vol": 42965.0,
+          "amount": 192857.277
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260610",
+          "open": 44.44,
+          "high": 44.99,
+          "low": 43.71,
+          "close": 44.32,
+          "vol": 39754.0,
+          "amount": 176056.032
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260611",
+          "open": 43.77,
+          "high": 44.05,
+          "low": 42.5,
+          "close": 43.27,
+          "vol": 45572.0,
+          "amount": 196925.546
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260612",
+          "open": 43.41,
+          "high": 45.84,
+          "low": 43.29,
+          "close": 44.96,
+          "vol": 62114.0,
+          "amount": 277934.1
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260615",
+          "open": 45.5,
+          "high": 49.46,
+          "low": 45.01,
+          "close": 49.46,
+          "vol": 78703.0,
+          "amount": 379931.724
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260616",
+          "open": 52.52,
+          "high": 54.41,
+          "low": 52.52,
+          "close": 54.41,
+          "vol": 87290.0,
+          "amount": 467923.36
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260617",
+          "open": 55.93,
+          "high": 56.5,
+          "low": 53.53,
+          "close": 53.84,
+          "vol": 179675.5,
+          "amount": 984509.791
+        },
+        {
+          "ts_code": "002990.SZ",
+          "trade_date": "20260618",
+          "open": 55.02,
+          "high": 59.22,
+          "low": 55.02,
+          "close": 55.78,
+          "vol": 175966.0,
+          "amount": 1006021.366
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 46.77,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 44.96,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 55.78,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "盛视科技",
+    "ts_code": "002990.SZ",
+    "industry": "软件服务",
+    "analysis_date": "2025-06-19",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "智慧口岸整体解决方案",
+          "revenue_contribution": "约85%-90%",
+          "characteristics": "提供口岸旅客、车辆、货检查验系统集成与智能设备，常以总包形式承接大型口岸智能化建设项目"
+        },
+        {
+          "name": "智能终端及设备",
+          "revenue_contribution": "约10%-15%",
+          "characteristics": "自助查验通道、智能闸机、多功能机器人、红外测温模组等自研硬件产品，部分可单独销售或集成在方案中"
+        }
+      ],
+      "business_model": "B2G项目型解决方案供应商，以系统集成带动自研软硬件产品销售",
+      "market_rank": "国内智慧口岸行业绝对龙头",
+      "market_share_estimate": "约60%-70%",
+      "brand_strength": "强",
+      "regional_coverage": "业务覆盖全国主要陆路、海港、空港口岸，已拓展至边检、海关总署所属多数口岸，境外已进入中东、东南亚等地"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "多模态生物识别融合技术",
+          "description": "人脸、虹膜、指纹、步态等多模态识别算法，实现口岸非接触、快速通行",
+          "patent_count": 0
+        },
+        {
+          "name": "智慧查验机器人及AGV调度系统",
+          "description": "自主导航、AI视觉检测、环境感知，用于旅客及车辆查验",
+          "patent_count": 0
+        },
+        {
+          "name": "红外测温与健康申报一体化系统",
+          "description": "体温监测、电子健康申报、风险预警联动",
+          "patent_count": 0
+        },
+        {
+          "name": "数字孪生口岸平台",
+          "description": "三维可视化、设备管控、应急指挥调度",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心算法与软硬件平台自研，少量通用组件如工业相机、工控机外购，不构成卡脖子",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "参与多项口岸行业标准制定，承担国家重点项目，人脸识别认证准确率与通行效率在口岸场景处于行业最前沿",
+      "rnd_personnel_ratio": "超过30%",
+      "rnd_positioning": "研发投入占比在同行中处于较高水平，持续迭代口岸查验技术"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "90%以上"
+        },
+        {
+          "type": "国企/央企（如港中旅、招商局港口等）",
+          "proportion_estimate": "约5%"
+        },
+        {
+          "type": "海外政府及机构",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "分散",
+      "top_customer_risk": "低",
+      "order_stability": "中",
+      "order_visibility": "在手订单可覆盖未来2-3年建设周期，大项目跨年执行",
+      "order_acquisition_mode": "公开招投标为主，部分为单一来源采购或竞争性磋商",
+      "repeat_purchase_rate": "口岸新建与改扩建带来持续需求，老客户复购率较高",
+      "key_customers": [
+        "深圳口岸办",
+        "新疆霍尔果斯口岸",
+        "横琴口岸",
+        "港珠澳大桥管理局",
+        "珠海拱北口岸",
+        "厦门边检总站",
+        "香港入境事务处（部分项目）",
+        "阿联酋口岸（海外）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为电子元器件（工业相机、传感器、工控主板）、机械结构件、算法算力平台，供应充足，无单一依赖",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "项目交付受口岸基建进度与验收节奏影响，自身产能弹性大，无硬性产能瓶颈",
+      "outsourcing_ratio": "硬件组装部分外包，软件开发与系统集成核心环节自控，整体外包比例较低",
+      "key_talent_dependence": "核心算法与系统架构师为技术壁垒，公司股份激励覆盖核心技术骨干，流失风险可控",
+      "ecosystem_dependence": "依赖口岸基建投资、政府口岸办规划，与中国边检、海关体系深度融合，形成深度绑定生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "数字经济",
+        "信创",
+        "设备更新",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "国家级专精特新小巨人企业",
+        "享受软件企业增值税即征即退优惠",
+        "承担多项国家重点研发计划课题",
+        "多地政府对口岸智能化改造提供财政专项，间接拉动公司订单"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "业务完全符合国家安全与信创要求，无重大政策打压风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "瞿磊",
+      "pledge_ratio_estimate": "很低（无质押或近乎为零）",
+      "recent_trading": "近半年无重要股东或董监高减持记录",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚持智慧口岸主赛道，成功开拓海内外市场，往期战略目标基本达成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "生物识别与AI技术快速迭代，但公司有深厚积累，并与实际场景深度绑定，被替代风险较小"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "核心软硬件自研，外购部件通用性强，不存在核心物料单一来源风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "单个项目金额可能较大，如大型枢纽口岸建设，若个别大项目进度延迟或取消可能影响短期业绩，但整体客户分散在全国"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "业务与国家安全、信创方向高度一致，政策支持明确"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "AI算法人才竞争激烈，但公司激励充分，人才相对稳定"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "自主知识产权体系完整，无重大未决诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15个交易日股价从47元附近强势突破至55元以上，期间两次涨停，显示短期强势拉升",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月18日及前几日成交显著放大，6月18日量比约2.2，高位换手明显，市场博弈加剧",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前股价55.78元远超7周均线（根据近期走势估算在47元以下），中期趋势偏多，但需留意大幅偏离后的震荡风险",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公告减持或增持，筹码相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "连阳拉升伴随放量，突破前期震荡区间，技术面强势；但高位放巨量部分资金有分歧，短期可能震荡整固"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "海南全岛封关运作口岸智能化招标集中释放",
+        "timeline": "2025年下半年至2026年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "横琴粤澳深度合作区升级及新口岸建设",
+        "timeline": "2025-2026年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "中东及东南亚智慧口岸项目订单落地",
+        "timeline": "2025年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "设备更新及口岸升级改造政策拉动存量改造需求",
+        "timeline": "持续进行",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "国内智慧口岸市占率超60%的绝对龙头，技术与场景壁垒深厚",
+        "订单持续受益于口岸新建+改造+海外拓展，增长确定性较强"
+      ],
+      "top_risks": [
+        "大项目收入确认节奏受政府验收影响，可能造成季度间业绩波动",
+        "短期股价拉升幅度较大，存在技术性回调风险"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "非财务维度显示公司技术壁垒强、政策支持明确、订单可见度高，治理稳健；市场行为虽有短期过热迹象，但中长期逻辑通顺，整体健康度较高"
+    }
+  }
+}

@@ -8,26 +8,6 @@
     "data": [
       {
         "ts_code": "600110.SH",
-        "trade_date": "20260528",
-        "open": 10.48,
-        "high": 11.51,
-        "low": 10.48,
-        "close": 11.51,
-        "vol": 2324842.71,
-        "amount": 2590614.58
-      },
-      {
-        "ts_code": "600110.SH",
-        "trade_date": "20260529",
-        "open": 11.7,
-        "high": 12.66,
-        "low": 11.51,
-        "close": 12.66,
-        "vol": 2771037.92,
-        "amount": 3438621.25
-      },
-      {
-        "ts_code": "600110.SH",
         "trade_date": "20260601",
         "open": 12.61,
         "high": 13.19,
@@ -190,11 +170,6 @@
     "type": "dataframe",
     "data": [
       {
-        "trade_date": "20260529",
-        "close": 12.66,
-        "MA7": NaN
-      },
-      {
         "trade_date": "20260605",
         "close": 11.29,
         "MA7": NaN
@@ -232,6 +207,6 @@
   },
   "update_time": {
     "type": "other",
-    "data": "2026-06-19 22:06:42"
+    "data": "2026-06-21 23:15:40"
   }
 }

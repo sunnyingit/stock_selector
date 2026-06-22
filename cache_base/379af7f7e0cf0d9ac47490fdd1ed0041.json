@@ -8,16 +8,6 @@
     "data": [
       {
         "ts_code": "603738.SH",
-        "trade_date": "20260529",
-        "open": 49.7,
-        "high": 50.57,
-        "low": 43.0,
-        "close": 43.42,
-        "vol": 566528.12,
-        "amount": 2586963.296
-      },
-      {
-        "ts_code": "603738.SH",
         "trade_date": "20260601",
         "open": 43.33,
         "high": 44.76,
@@ -180,11 +170,6 @@
     "type": "dataframe",
     "data": [
       {
-        "trade_date": "20260529",
-        "close": 43.42,
-        "MA7": NaN
-      },
-      {
         "trade_date": "20260605",
         "close": 44.49,
         "MA7": NaN
@@ -222,6 +207,6 @@
   },
   "update_time": {
     "type": "other",
-    "data": "2026-06-20 00:58:24"
+    "data": "2026-06-21 12:40:46"
   }
 }

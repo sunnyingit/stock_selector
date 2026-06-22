@@ -1,0 +1,466 @@
+{
+  "ts_code": "000831.SZ",
+  "generated_at": "2026-06-22T21:40:20.257080",
+  "stock_name": "中国稀土",
+  "industry": "小金属",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 407.6975,
+    "pe_ttm": 294.9908,
+    "pb": 14.2221,
+    "total_mv": 703.5893904,
+    "circ_mv": 703.5893904,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 9.4333,
+    "volume_ratio": 1.19,
+    "roe": 2.8411,
+    "roe_ttm": null,
+    "latest_price": 66.3,
+    "change": 4.4,
+    "pct_chg": 7.1082,
+    "pre_close": 61.9,
+    "high_52w": 66.88,
+    "low_52w": 32.15,
+    "pct_from_high": -0.8672248803827727,
+    "pct_from_low": 106.2208398133748,
+    "volume": 1001076.75,
+    "amount": 6368713.9959,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000831.SZ",
+      "name": "中国稀土",
+      "industry": "小金属",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:39:40",
+    "business": {
+      "description": "稀土冶炼分离及稀土技术研发及服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 538
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 66.3,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.19,
+      "total_mv": 7035893.904,
+      "circ_mv": 7035893.904,
+      "pe_ttm": 294.9908,
+      "pb": 14.2221,
+      "daily_data": [
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260601",
+          "open": 48.8,
+          "high": 49.58,
+          "low": 48.13,
+          "close": 48.85,
+          "vol": 198099.15,
+          "amount": 969607.965
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260602",
+          "open": 48.8,
+          "high": 50.5,
+          "low": 47.43,
+          "close": 49.93,
+          "vol": 296254.34,
+          "amount": 1447354.723
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260603",
+          "open": 49.8,
+          "high": 53.37,
+          "low": 49.2,
+          "close": 52.97,
+          "vol": 591565.07,
+          "amount": 3098328.536
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260604",
+          "open": 52.48,
+          "high": 55.0,
+          "low": 51.63,
+          "close": 53.64,
+          "vol": 507326.21,
+          "amount": 2704892.252
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260605",
+          "open": 53.0,
+          "high": 56.0,
+          "low": 52.51,
+          "close": 54.32,
+          "vol": 487646.58,
+          "amount": 2678297.994
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260608",
+          "open": 52.0,
+          "high": 54.97,
+          "low": 51.36,
+          "close": 51.73,
+          "vol": 483190.9,
+          "amount": 2550067.347
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260609",
+          "open": 52.5,
+          "high": 55.98,
+          "low": 51.91,
+          "close": 55.52,
+          "vol": 661806.77,
+          "amount": 3596717.67251
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260610",
+          "open": 54.8,
+          "high": 56.68,
+          "low": 53.7,
+          "close": 54.08,
+          "vol": 423151.83,
+          "amount": 2318615.39258
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260611",
+          "open": 54.39,
+          "high": 54.96,
+          "low": 53.1,
+          "close": 53.79,
+          "vol": 337388.11,
+          "amount": 1815945.38246
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260612",
+          "open": 54.48,
+          "high": 59.17,
+          "low": 53.88,
+          "close": 56.04,
+          "vol": 876580.26,
+          "amount": 4961215.40593
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260615",
+          "open": 56.05,
+          "high": 58.87,
+          "low": 55.0,
+          "close": 58.4,
+          "vol": 826516.19,
+          "amount": 4679176.7807
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260616",
+          "open": 57.3,
+          "high": 62.96,
+          "low": 56.74,
+          "close": 60.97,
+          "vol": 1021918.33,
+          "amount": 6200414.21045
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260617",
+          "open": 59.9,
+          "high": 61.68,
+          "low": 57.93,
+          "close": 59.09,
+          "vol": 714262.39,
+          "amount": 4250289.34343
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260618",
+          "open": 58.6,
+          "high": 63.4,
+          "low": 58.52,
+          "close": 61.9,
+          "vol": 780916.3,
+          "amount": 4813388.3239
+        },
+        {
+          "ts_code": "000831.SZ",
+          "trade_date": "20260622",
+          "open": 62.9,
+          "high": 66.88,
+          "low": 61.5,
+          "close": 66.3,
+          "vol": 1001076.75,
+          "amount": 6368713.9959
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 54.32,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 56.04,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 61.9,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中国稀土",
+    "ts_code": "000831.SZ",
+    "industry": "小金属",
+    "analysis_date": "2026-06-23",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "稀土氧化物",
+          "revenue_contribution": "约70%",
+          "characteristics": "涵盖氧化镨钕、氧化镝、氧化铽等主流稀土元素，产品纯度可达5N级，下游用于永磁材料、催化材料等。"
+        },
+        {
+          "name": "稀土金属及合金",
+          "revenue_contribution": "约20%",
+          "characteristics": "以镨钕金属、金属铽等为主，直接供给钕铁硼磁材企业用于熔炼。"
+        },
+        {
+          "name": "技术服务及稀土应用",
+          "revenue_contribution": "约10%",
+          "characteristics": "技术咨询及少量后端应用开发，处于培育阶段。"
+        }
+      ],
+      "business_model": "B2B资源加工型企业。以稀土矿采购和冶炼分离为核心，向下游材料企业提供标准化及定制化稀土原料产品。",
+      "market_rank": "国内稀土冶炼分离行业绝对龙头之一，隶属中国稀土集团",
+      "market_share_estimate": "~25%（全国冶炼分离指标口径）",
+      "brand_strength": "强",
+      "regional_coverage": "立足江西赣州（中重稀土核心产区），辐射全国主要稀土永磁产业集群（包头、宁波、赣州）。"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "南方离子型稀土绿色高效分离技术",
+          "description": "针对南方离子型稀土矿的复杂成分，采用模糊萃取、联动萃取等工艺，实现15种稀土元素的全分离。",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "完全自主可控。中国掌握全球最完整的稀土分离技术链，公司技术及设备几乎不依赖进口。",
+      "import_risk": "低",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "公司在离子型稀土分离领域工艺成熟，但行业内（如北方稀土）整体技术差距不大，竞争壁垒更多体现在国家总量控制指标配额而非颠覆性技术。",
+      "rnd_personnel_ratio": "未明确披露",
+      "rnd_positioning": "公司在绿色冶炼、高纯产品制备上保持研发投入，但在下游高端新材料应用研发上滞后于部分同业。"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "30%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "50%"
+        },
+        {
+          "type": "海外客户",
+          "proportion_estimate": "15%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "5%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "订单可见度约1-2个月。稀土行业通常以月度或季度长协价协商为主，长单锁定总量但价格随行就市，在手订单难以覆盖远期产能。",
+      "order_acquisition_mode": "战略合作框架协议及长协锁定为主，辅以现货市场销售。",
+      "repeat_purchase_rate": "高（下游磁材厂对原料品质一致性要求高，粘性强）",
+      "key_customers": [
+        "中科三环（A股：000970.SZ）",
+        "金力永磁（A股：300748.SZ）",
+        "宁波韵升（A股：600366.SH）",
+        "日本日立金属（非上市，已被收购整合）",
+        "德国VACUUMSCHMELZE（非上市）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "高度依赖中国稀土集团内部稀土矿的分配以及海外进口矿（如美国矿）。稀土矿原料供给受国家总量控制和集团调配影响极大。",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高（集团关联矿企为唯一主供源；海外进口矿亦有特定来源）",
+      "bottleneck_risk": "核心瓶颈在于冶炼分离指标配额，而非产能本身。若无配额增量，产量难以大幅提升。",
+      "outsourcing_ratio": "极低（冶炼分离为环保及牌照壁垒极高的行业，几乎无外包可能）",
+      "key_talent_dependence": "对拥有复杂元素分离经验的资深工程师依赖度中高，但作为老牌央企，团队相对稳定。",
+      "ecosystem_dependence": "严重依赖下游稀土永磁行业的景气度。"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "战略资源管控"
+      ],
+      "policy_support_signals": [
+        "受国家稀土开采和冶炼分离总量控制指标保护，形成天然准入壁垒。",
+        "作为中国稀土集团旗下核心上市平台，享有资产注入预期及政府资源倾斜。",
+        "受益于稀土高端应用产业（新能源车、机器人）的政策鼓励。"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "公司为正规大型央企，环保达标，不涉黑稀土。政策风险在于若未来国家放开总量控制，可能导致竞争加剧，但短期概率极低。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国稀土集团有限公司",
+      "pledge_ratio_estimate": "0%（暂无大股东高比例质押迹象）",
+      "recent_trading": "暂无内部人明显增减持信号。",
+      "governance_violations": [
+        "无重大历史违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚持内生增长与外延并购结合，作为集团唯一上市平台，正逐步承接集团优质资产，战略目标清晰且执行力强。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "稀土冶炼分离技术路线成熟且极其稳定，未来几十年内无颠覆性替代技术风险。"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "严重依赖中国稀土集团内矿企提供原料，若集团内部利益分配或海外矿进口政策有变，可能面临原料不足。"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "下游主要客户均为大型钕铁硼磁材巨头，集中度较高，若下游需求放缓将直接冲击订单。"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "央企背景，合规性极强，受环保及配额政策保护。"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "央企体制内福利完备，核心技术人员多为资深专家，流动性较低。"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "无重大未决诉讼，生产工艺为行业通用技术迭代而来。"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "冶炼过程涉及放射性废渣及高盐氨氮废水处理，随时面临极高的环保核查压力"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日价格拉出陡峭上升通道，6月22日盘中创阶段性高点66.88，收于66.3。连续阳线推升动能极强。",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比1.19，且近期日成交额从10亿级跳升至60亿级，市场资金介入极其明显，处于高活跃度状态。",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新周收盘66.3，远高于上周56.04，已经完全脱离均线牵引，呈现加速赶顶或主升浪末期的技术特征。",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "暂无内部人最新增减持记录。",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价齐升，趋势强度极高，短线由买方主导。需警惕连续暴涨后的高位获利盘回吐压力。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "中国稀土集团后续优质矿产及冶炼资产注入上市公司",
+        "timeline": "未来1-3年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "新能源车、低空经济、人形机器人爆发驱动稀土永磁需求激增",
+        "timeline": "正在进行",
+        "probability": "高"
+      },
+      {
+        "catalyst": "稀土价格企稳回升带动存货价值重估",
+        "timeline": "2026年下半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "稀缺牌照护城河：拥有国家稀土冶炼分离总量控制指标，天然垄断优势无法复制。",
+        "集团背书与整合预期：作为中国稀土集团唯一上市平台，资产注入预期下成长确定性高。"
+      ],
+      "top_risks": [
+        "供给端刚性限制：产量高度依赖配额，无法通过市场开拓自主快速增产。",
+        "稀土价格波动：公司本质是资源加工商，若稀土氧化物价格持续下跌，公司存货减值及毛利将承压。"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司作为国家级战略资源整合平台，拥有难以替代的产业链地位。结合近期市场对战略小金属极高的做多热情以及集团明确的资产注入预期，基本面与市场情绪共振向上。"
+    }
+  }
+}

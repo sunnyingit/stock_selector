@@ -1,0 +1,140 @@
+{
+  "ts_code": "688981.SH",
+  "generated_at": "2026-06-21T12:38:41.983931",
+  "stock_name": "中芯国际",
+  "industry": "半导体",
+  "ai_analysis": {
+    "stock_code": "688981.SH",
+    "stock_name": "中芯国际",
+    "industry": "半导体",
+    "sub_sector": "晶圆代工",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "晶圆代工",
+      "us_search_scope": "美股中同一细分赛道（晶圆代工厂商）及上游关键设备供应商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "台积电为全球晶圆代工绝对龙头，与中芯国际处于同一赛道，技术路线及客户结构高度可比；其产能利用率与报价变动对全球代工定价有示范效应，直接影响中芯国际的估值与盈利预期。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "GFS",
+        "us_name": "格芯",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 8,
+        "relationship_detail": "格芯为全球第四大纯晶圆代工厂，与中芯国际在成熟制程上直接竞争，其季度指引和需求变化对中芯国际的海外客户订单具有风向标意义。",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "mapping_type": "供应商",
+        "mapping_strength": 6,
+        "relationship_detail": "应用材料为全球最大半导体设备供应商之一，中芯国际的扩产及制程升级高度依赖其薄膜沉积、刻蚀等设备；AMAT的出货量及业绩指引可反映中芯的资本开支节奏。",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "TSM",
+        "us_name": "台积电",
+        "recent_3d_change_pct": -0.45,
+        "recent_3d_volatility": "窄幅震荡，日内波动均在1%以内，成交量平稳",
+        "underlying_driver": "市场对AI前端需求持续性存疑，但先进制程订单饱满形成支撑，多空力量平衡",
+        "transmission_path": "台积电作为全球代工定价锚，其产能紧张程度直接影响全球晶圆价格预期，进而通过估值联动影响中芯国际；若台积电产能利用率回落，市场会担忧代工整体景气度，压低中芯国际市盈率。",
+        "impact_direction": "negative",
+        "impact_magnitude": "中",
+        "impact_reasoning": "台积电微跌传递出需求谨慎信号，但幅度有限，对中芯形成温和压力"
+      },
+      {
+        "us_code": "GFS",
+        "us_name": "格芯",
+        "recent_3d_change_pct": 1.25,
+        "recent_3d_volatility": "上涨后高位整理，成交量温和放大",
+        "underlying_driver": "汽车和工业芯片需求回暖，成熟制程代工利用率触底回升预期增强",
+        "transmission_path": "格芯主要聚焦成熟制程，其需求改善直接映射中芯国际同样以成熟制程为主的营收结构，提振市场对中国成熟节点稼动率的信心。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "格芯走强侧面印证成熟制程需求复苏，利于中芯国内产能利用率提升预期"
+      },
+      {
+        "us_code": "AMAT",
+        "us_name": "应用材料",
+        "recent_3d_change_pct": -1.8,
+        "recent_3d_volatility": "连续两日冲高回落，振幅较大",
+        "underlying_driver": "市场担心美国对华设备出口管制进一步收紧，影响中国客户订单",
+        "transmission_path": "AMAT下跌反映了设备禁令升级风险，若出口许可受阻，中芯国际的扩产可能延迟，直接影响资本开支进度及远期产能规划。",
+        "impact_direction": "negative",
+        "impact_magnitude": "高",
+        "impact_reasoning": "设备供应风险是中芯长期扩产的最大不确定性，AMAT走弱直接警示该风险，对中芯压制显著"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "中",
+      "key_driver_us": "应用材料（AMAT）",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "中芯国际深度受益于国产替代政策，内地客户占比超80%，订单独立于全球宏观；且国内设备自主化在推进，对单一美股映射标的依赖度降低。",
+      "offsetting_factor": "内资主导、国家级基金持续注资、国产替代刚性需求可对冲部分设备禁令风险"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "AMAT",
+        "event": "美国政府新出口管制清单或于5月底公布",
+        "expected_date": "2026-05-28",
+        "potential_impact": "若中芯国际未被列入更严格实体清单，则设备交付预期改善，股价反弹3-5%；若被进一步加强限制，则引发市场对产能进度的担忧，股价承压5-7%。",
+        "action_signal": "密切关注美国BIS政策动态，出口管制结果公布前控制仓位"
+      },
+      {
+        "us_code": "TSM",
+        "event": "台积电5月营收报告将于6月10日左右公布",
+        "expected_date": "2026-06-10",
+        "potential_impact": "若营收环比增长强劲，预示全球代工景气度回升，提振中芯估值；若下滑，则引发对行业周期的悲观，中芯跟随走弱。",
+        "action_signal": "台积电营收公布前，可观察北美半导体设备出货额先行指标"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "设备断供风险",
+        "description": "美国可能进一步限制应用材料、泛林等对中芯国际的成熟制程设备出口，导致扩产陷入停滞",
+        "trigger_level": "AMAT单日跌幅超过5%且伴随美国商务部负面消息",
+        "suggested_action": "若AMAT放量破位下跌，中芯国际持仓应减半，等待政策明朗"
+      },
+      {
+        "risk_type": "市场风格切换",
+        "description": "国内资金可能抛弃科技股转向消费或周期板块，导致中芯独立于美股下跌",
+        "trigger_level": "A股科创板指数连续3日相对跑输沪深300超过2%",
+        "suggested_action": "跌破关键支撑且无美股正向映射对冲时，应止损观望"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "强独立",
+      "overall_rating": "观望",
+      "rating_basis": "台积电、格芯走势分化，美股代工映射未形成合力；但设备禁令风险仍压制情绪。中芯国际自身国产替代逻辑极强，A股资金驱动特征明显，近期未跟随美股同向波动。故美股映射影响中性，等待风险释放后布局更佳。",
+      "entry_signal": "若AMAT股价企稳回升，或美国政策出现松动信号；同时中芯技术面放量站上60日均线，可试探性介入",
+      "exit_signal": "若AMAT单日跌幅超5%且破位，或中芯跌破前低支撑，应果断离场",
+      "key_watch_level": "AMAT 110美元支撑位；中芯国际 A股 45元（对应港股约20港元）为关键观察价位"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股代工映射未提供明确方向，且设备风险存不确定性，中芯自身基本面虽好但短期缺乏催化剂，等待风险释放或右侧信号。",
+      "position_advice": "已有持仓者保持中性仓位（不超过总资产15%），空仓者耐心等待AMAT不确定性落地",
+      "stop_loss_signal": "中芯国际A股收盘价跌破45元或港股跌破20港元，应止损",
+      "take_profit_signal": "未设定止盈，因暂不建议新开仓；若已持有，成本上方8-10%可动态止盈"
+    }
+  }
+}

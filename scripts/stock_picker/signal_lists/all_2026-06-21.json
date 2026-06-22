@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "scan_id": "all_2026-06-21",
+    "scan_date": "2026-06-21",
+    "total_signals": 0,
+    "new_signals": 0,
+    "merged_signals": 77,
+    "signal_expire_days": 15,
+    "note": "本次扫描无新信号，重复信号已归属历史扫描文件",
+    "last_update": "2026-06-22",
+    "completed_count": 0,
+    "tracking_count": 0,
+    "win_count": 0,
+    "loss_count": 0,
+    "win_rate": 0,
+    "fully_verified": true,
+    "verified": true
+  },
+  "signals": []
+}

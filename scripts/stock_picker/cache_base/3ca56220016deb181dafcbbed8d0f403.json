@@ -1,0 +1,246 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "603306.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260601",
+        "open": 109.0,
+        "high": 112.7,
+        "low": 102.2,
+        "close": 102.39,
+        "vol": 171752.18,
+        "amount": 1819215.364
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260602",
+        "open": 103.84,
+        "high": 104.5,
+        "low": 100.0,
+        "close": 101.81,
+        "vol": 132069.1,
+        "amount": 1344853.818
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260603",
+        "open": 105.0,
+        "high": 111.99,
+        "low": 105.0,
+        "close": 106.98,
+        "vol": 223350.26,
+        "amount": 2438493.173
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260604",
+        "open": 105.0,
+        "high": 106.35,
+        "low": 102.8,
+        "close": 103.63,
+        "vol": 137496.3,
+        "amount": 1435248.379
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260605",
+        "open": 101.99,
+        "high": 104.11,
+        "low": 98.2,
+        "close": 98.95,
+        "vol": 140374.38,
+        "amount": 1414087.78
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260608",
+        "open": 89.86,
+        "high": 95.2,
+        "low": 89.86,
+        "close": 91.43,
+        "vol": 146311.6,
+        "amount": 1353448.349
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260609",
+        "open": 93.58,
+        "high": 99.5,
+        "low": 91.57,
+        "close": 98.97,
+        "vol": 161494.29,
+        "amount": 1530670.011
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260610",
+        "open": 96.0,
+        "high": 102.5,
+        "low": 95.09,
+        "close": 99.3,
+        "vol": 133366.13,
+        "amount": 1325018.982
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260611",
+        "open": 98.75,
+        "high": 103.34,
+        "low": 97.33,
+        "close": 102.7,
+        "vol": 137244.48,
+        "amount": 1375866.489
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260612",
+        "open": 105.98,
+        "high": 108.09,
+        "low": 99.0,
+        "close": 100.98,
+        "vol": 146188.19,
+        "amount": 1509565.95
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260615",
+        "open": 101.48,
+        "high": 107.97,
+        "low": 99.01,
+        "close": 105.04,
+        "vol": 141034.07,
+        "amount": 1471553.682
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260616",
+        "open": 107.0,
+        "high": 108.28,
+        "low": 103.95,
+        "close": 106.3,
+        "vol": 99145.36,
+        "amount": 1052032.105
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260617",
+        "open": 104.16,
+        "high": 109.27,
+        "low": 104.16,
+        "close": 107.96,
+        "vol": 110543.36,
+        "amount": 1189236.516
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260618",
+        "open": 106.4,
+        "high": 111.86,
+        "low": 106.4,
+        "close": 111.5,
+        "vol": 122726.33,
+        "amount": 1348445.886
+      },
+      {
+        "ts_code": "603306.SH",
+        "trade_date": "20260622",
+        "open": 112.0,
+        "high": 118.26,
+        "low": 108.0,
+        "close": 110.2,
+        "vol": 174772.71,
+        "amount": 1955205.462
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 110.2
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": 1.41
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 98.95,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 100.98,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 111.5,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "华懋(厦门)新材料科技股份有限公司",
+      "main_business": "汽车被动安全部件的研发、生产、销售",
+      "business_scope": "工程和技术研究和试验发展；汽车零部件及配件制造；化纤织造加工；其他非家用纺织制成品制造；运动防护用具制造；非医用日用防护口罩生产；医用防护口罩生产；其他未列明医疗设备及器械制造。（以上经营项目不含外商投资准入特别管理措施范围内的项目）。",
+      "introduction": "华懋（厦门）新材料科技股份有限公司（原“华懋（厦门）纺织有限公司”）简称“HMT”，于2002年成立，注册资本23616.9004万元人民币。HMT是一家集研发、生产与销售为一体的高新技术企业，业务领域覆盖汽车安全气囊布、汽车安全气囊袋/OPW、安全带、夹网布、防弹布等工业用布。公司拥有雄厚的研发力量、健全的生产线、先进的生产设备、严格的生产管控及完善的检测体系，为优质产品提供保障。所生产的面料深受海内外顾客的肯定与信赖。公司通过ISO9001及ISO/TS16949质量管理体系认证，并建立了一系列旨在以顾客为中心，持续改进的高效管理制度。始终秉承“热情、智慧、创新、勤奋”的经营理念，强化与顾客互动合作，提高顾客满意度，促进共同发展，成为客户首选的供应商，供应商首选的客户。",
+      "employees": 3726
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-22 21:34:33"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 3631042.614
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 3631042.614
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 253.8495
+  },
+  "pb": {
+    "type": "other",
+    "data": 11.2973
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
+  }
+}

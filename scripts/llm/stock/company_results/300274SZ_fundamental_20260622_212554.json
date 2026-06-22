@@ -1,0 +1,506 @@
+{
+  "ts_code": "300274.SZ",
+  "generated_at": "2026-06-22T21:25:54.896192",
+  "stock_name": "阳光电源",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 25.175,
+    "pe_ttm": 28.4149,
+    "pb": 6.9643,
+    "total_mv": 3388.8715178999996,
+    "circ_mv": 2594.9735957199996,
+    "dv_ratio": 1.2296,
+    "dv_ttm": 0.9946,
+    "turnover_rate": 7.176,
+    "volume_ratio": 1.7,
+    "roe": 4.81,
+    "roe_ttm": null,
+    "latest_price": 163.46,
+    "change": 16.48,
+    "pct_chg": 11.2124,
+    "pre_close": 146.98,
+    "high_52w": 209.88,
+    "low_52w": 59.87,
+    "pct_from_high": -22.117400419287208,
+    "pct_from_low": 173.02488725572073,
+    "volume": 1139215.49,
+    "amount": 18215161.19,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300274.SZ",
+      "name": "阳光电源",
+      "industry": "电气设备",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-22 21:25:02",
+    "business": {
+      "description": "光伏逆变器、风能变流器及其它电力电源的研发、生产、销售和服务,为可再生能源发电行业用户提供系统解决方案。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260529",
+          "holder_name": "阳光电源股份有限公司-2026年员工持股计划",
+          "in_de": "IN",
+          "change_vol": 7213327.0,
+          "change_ratio": 0.4537
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 19006
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 163.46,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.7,
+      "total_mv": 33888715.179,
+      "circ_mv": 25949735.9572,
+      "pe_ttm": 28.4149,
+      "pb": 6.9643,
+      "daily_data": [
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260601",
+          "open": 183.82,
+          "high": 186.98,
+          "low": 172.68,
+          "close": 174.0,
+          "vol": 719156.85,
+          "amount": 12777680.109
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260602",
+          "open": 179.99,
+          "high": 181.01,
+          "low": 167.5,
+          "close": 172.7,
+          "vol": 635626.22,
+          "amount": 10944223.211
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260603",
+          "open": 171.0,
+          "high": 175.67,
+          "low": 166.7,
+          "close": 170.8,
+          "vol": 642972.19,
+          "amount": 11018002.332
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260604",
+          "open": 168.79,
+          "high": 169.0,
+          "low": 163.0,
+          "close": 164.35,
+          "vol": 678026.28,
+          "amount": 11200203.994
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260605",
+          "open": 165.99,
+          "high": 166.25,
+          "low": 152.85,
+          "close": 153.75,
+          "vol": 840043.65,
+          "amount": 13241538.824
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260608",
+          "open": 150.11,
+          "high": 153.75,
+          "low": 146.0,
+          "close": 146.8,
+          "vol": 590254.84,
+          "amount": 8828200.692
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260609",
+          "open": 149.44,
+          "high": 153.3,
+          "low": 144.57,
+          "close": 152.5,
+          "vol": 603097.43,
+          "amount": 8990805.78589
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260610",
+          "open": 150.27,
+          "high": 150.44,
+          "low": 141.21,
+          "close": 143.55,
+          "vol": 648767.79,
+          "amount": 9377653.29925
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260611",
+          "open": 144.33,
+          "high": 152.05,
+          "low": 142.37,
+          "close": 146.75,
+          "vol": 549007.65,
+          "amount": 8114227.10119
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260612",
+          "open": 149.68,
+          "high": 157.0,
+          "low": 146.28,
+          "close": 148.76,
+          "vol": 863185.1,
+          "amount": 13089457.5606
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260615",
+          "open": 151.0,
+          "high": 151.51,
+          "low": 146.44,
+          "close": 149.1,
+          "vol": 565458.41,
+          "amount": 8386309.659
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260616",
+          "open": 150.41,
+          "high": 156.83,
+          "low": 147.88,
+          "close": 152.49,
+          "vol": 701206.77,
+          "amount": 10759046.8877
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260617",
+          "open": 150.0,
+          "high": 152.32,
+          "low": 146.8,
+          "close": 149.15,
+          "vol": 604967.8,
+          "amount": 8995881.85144
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260618",
+          "open": 148.16,
+          "high": 151.68,
+          "low": 145.25,
+          "close": 146.98,
+          "vol": 611956.52,
+          "amount": 9044250.82233
+        },
+        {
+          "ts_code": "300274.SZ",
+          "trade_date": "20260622",
+          "open": 149.5,
+          "high": 167.15,
+          "low": 149.06,
+          "close": 163.46,
+          "vol": 1139215.49,
+          "amount": 18215161.19
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 153.75,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 148.76,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 146.98,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260529",
+          "holder_name": "阳光电源股份有限公司-2026年员工持股计划",
+          "in_de": "IN",
+          "change_vol": 7213327.0,
+          "change_ratio": 0.4537
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "阳光电源",
+    "ts_code": "300274.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2025-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "光伏逆变器等电力转换设备",
+          "revenue_contribution": "约45%",
+          "characteristics": "光伏逆变器全球龙头，涵盖户用、工商业、大型地面电站，持续向高功率密度、智能化演进"
+        },
+        {
+          "name": "储能系统",
+          "revenue_contribution": "约35%",
+          "characteristics": "提供储能变流器、电池系统集成，覆盖电源侧、电网侧、用户侧"
+        },
+        {
+          "name": "新能源投资开发",
+          "revenue_contribution": "约15%",
+          "characteristics": "风光电站EPC及自持运营，重资产模式，与设备销售协同"
+        },
+        {
+          "name": "其他（风能变流器、新能源汽车驱动等）",
+          "revenue_contribution": "约5%",
+          "characteristics": "风能变流器、水面光伏系统、电控等，多方位布局"
+        }
+      ],
+      "business_model": "B2B为主，系统解决方案提供商（设备+服务+投资开发）",
+      "market_rank": "全球光伏逆变器出货量前二（与华为伯仲之间），国内储能系统集成商前二",
+      "market_share_estimate": "全球逆变器市占率约30%",
+      "brand_strength": "强",
+      "regional_coverage": "国内+海外（亚太、欧洲、美洲、中东非）双轮驱动，海外收入占比超40%"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "三电平及多电平逆变拓扑",
+          "description": "提升转换效率达99%以上，核心专利",
+          "patent_count": 300
+        },
+        {
+          "name": "光储深度融合技术",
+          "description": "直流耦合、智能充放电策略",
+          "patent_count": 150
+        },
+        {
+          "name": "智能电网支撑技术",
+          "description": "构网型逆变器（Grid-forming），弱电网适应性、黑启动、惯量响应",
+          "patent_count": 80
+        },
+        {
+          "name": "液冷散热技术",
+          "description": "在大型储能和大型逆变器应用，提升功率密度与寿命",
+          "patent_count": 50
+        }
+      ],
+      "tech_independence": "核心功率半导体器件（IGBT/碳化硅）部分依赖进口（英飞凌、安森美等），控制芯片平台级自研，功率模块封装环节存在国产替代方案，整体自研程度高但存在关键器件卡脖子风险",
+      "import_risk": "中",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "全球首发2000V高压光伏逆变器，构网型技术领先，储能系统集成与PCS双强，多个大型标杆项目",
+      "rnd_personnel_ratio": "约40%",
+      "rnd_positioning": "研发强度与华为数字能源、锦浪科技、固德威等同属行业第一梯队"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企/央企（电站投资方）",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "海外EPC/开发商",
+          "proportion_estimate": "约35%"
+        },
+        {
+          "type": "分销商/安装商（户用/工商业）",
+          "proportion_estimate": "约15%"
+        }
+      ],
+      "customer_concentration": "相对集中（前五大客户占比约30%）",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单饱满，覆盖未来6-9个月以上交付量；2025年大型地面电站项目订单占比高",
+      "order_acquisition_mode": "招投标+战略合作+渠道分销（海外户用）",
+      "repeat_purchase_rate": "战略客户复购率极高，依赖品牌及技术兼容性生态",
+      "key_customers": [
+        "国家电投集团（A股：未上市，港股：中国电力 02380.HK；近期股价：约4.5港元，高位震荡）",
+        "华能集团（A股：华能国际 600011.SH；近期股价：约9.5元，下跌趋势）",
+        "Nextracker Inc.（美股：NXT；近期股价：约48美元，上涨通道，受益于美国跟踪支架需求）",
+        "BayWa r.e.（德交所：BYW；近期股价：约36欧元，上涨创阶段新高，受益于欧洲光伏分销）",
+        "Engie SA（法交所：ENGI；近期股价：约18欧元，稳健上涨，欧洲能源转型核心买家）"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心功率半导体（IGBT模块）对英飞凌、安森美依赖性高；结构件、电感电容等被动元器件国产化充分",
+      "supplier_concentration": "中高（IGBT供应商可选范围窄，但战略备库充足）",
+      "single_supplier_risk": "中（英飞凌为核心，但已引入斯达半导、中车时代等替代方案）",
+      "bottleneck_risk": "高功率IGBT模块及碳化硅器件在需求爆发期可能出现结构性短缺",
+      "outsourcing_ratio": "约15%（部分PCBA加工、钣金结构件）",
+      "key_talent_dependence": "电力电子、软件算法、海外销售高管依赖度高，但人才梯队建设行业领先",
+      "ecosystem_dependence": "对国网/南网电科院、TÜV认证机构的耦合度中等"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "专精特新（子公司）",
+        "设备更新",
+        "新型储能"
+      ],
+      "policy_support_signals": [
+        "国家级高新技术企业，享受15%所得税优惠",
+        "承担多项国家重点研发计划（智能电网、储能）",
+        "逆变器及储能系统入选工信部单项冠军产品",
+        "多地政府风光基地项目绑定本地制造，获得土地、税收支持"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "海外市场反规避调查、强迫劳动法案（新疆硅料关联）可造成间接壁垒；国内电力市场化改革若电价下行将影响下游投资回报率"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "曹仁贤（创始人、董事长）",
+      "pledge_ratio_estimate": "低（<5%）",
+      "recent_trading": "2026年5月29日，员工持股计划增持721.33万股，占总股本0.45%，彰显管理层对未来发展的信心",
+      "governance_violations": [
+        "无重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦清洁电力转换，向储能、氢能延伸，执行坚决，历年目标达成率高"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "组串式与集中式并重，构网型技术超前布局，对钙钛矿、固态电池等远期替代有充足时间反应"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "IGBT仍受海外供应影响，地缘政治升级时存在断供或延期风险，但公司已建立国产替代路径"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "部分大型央企客户订单占比高，招标政策或付款节奏变化可能影响现金流"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "欧美贸易保护（反倾销、碳足迹关税）及国内新能源电价退坡构成主要政策压力"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "行业对电力电子及算法人才争夺激烈，薪酬及股权激励需持续加码"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "中",
+        "description": "海外竞争对手（如SMA、SolarEdge）的专利摩擦升级可能性存在"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "供应链涉及多晶硅端可能被境外NGO关注，公司通过垂直一体化绿色溯源管理应对"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌后反弹",
+      "price_trend_detail": "近15日股价从186.98高点持续下跌至141.21低点，跌幅超24%；最后交易日（6月22日）放巨量反弹至163.46，振幅达12.5%，呈典型超跌后抄底形态",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比1.7，6月22日成交量较前日均值大幅增加近100%，创近两周最高单日成交量，显示有大资金承接",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "反弹后价格约163，而7周均线估算在168-172区间，目前仍未收复，中期趋势仍偏弱；修复需要日线收盘站稳170元以上",
+      "shareholder_signal": "净增持",
+      "shareholder_detail": "2026年5月底，员工持股计划以自有资金从二级市场增持721万股，增持比例0.45%，为强势产业资本看多信号",
+      "overall_market_sentiment": "短期中性偏多，中期有待修复确认",
+      "market_sentiment_basis": "产业资本逆势增持叠加低位巨量长阳，构成经典技术性底部信号；但价格仍在7周均线之下，需观察后续资金跟进力度，若缩量回踩不破150，则底部确立概率提升"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "构网型储能（Grid-forming）大规模招标",
+        "timeline": "2025年下半年至2026年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "美国IRA补贴细则下，本土化产能释放（德州工厂投产）",
+        "timeline": "2026年Q1",
+        "probability": "中"
+      },
+      {
+        "catalyst": "中东、拉美大型光储项目中标",
+        "timeline": "2025年Q4",
+        "probability": "高"
+      },
+      {
+        "catalyst": "氢能电解槽电源产品商业化突破",
+        "timeline": "2026年上半年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "全球光伏逆变器与储能系统双龙头，品牌与技术护城河深厚",
+        "产业资本（员工持股）逆势增持，估值底部信号明确"
+      ],
+      "top_risks": [
+        "IGBT等核心器件海外断供，虽路径可替代但短期影响交付",
+        "海外贸易壁垒升级超预期（如欧美强迫劳动相关扣押）"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司行业地位稳固，光储一体化进入全球放量期；近期股价深度调整后出现产业资本增持及巨量承接信号，中期配置价值凸显；关键观察点：后续一周能否在150-160区间缩量企稳，以及海外大单公告"
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "ts_code": "000021.SZ",
+  "generated_at": "2026-06-21T23:47:24.304195",
+  "stock_name": "深科技",
+  "industry": "元器件",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 61.0518,
+    "pe_ttm": 57.831,
+    "pb": 5.1896,
+    "total_mv": 693.35245992,
+    "circ_mv": 693.25085964,
+    "dv_ratio": 0.4276,
+    "dv_ttm": 0.4995,
+    "turnover_rate": 11.9818,
+    "volume_ratio": 1.29,
+    "roe": 1.8307,
+    "roe_ttm": null,
+    "latest_price": 44.04,
+    "change": 1.13,
+    "pct_chg": 2.6334,
+    "pre_close": 42.91,
+    "high_52w": 47.03,
+    "low_52w": 16.62,
+    "pct_from_high": -6.357644056984907,
+    "pct_from_low": 164.9819494584837,
+    "volume": 1886099.24,
+    "amount": 8236411.12943,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000021.SZ",
+      "name": "深科技",
+      "industry": "元器件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 23:46:47",
+    "business": {
+      "description": "集成电路相关产品,自主研发产品,硬盘相关产品,电子产品制造服务,新能源业务",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 29330
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 44.04,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260601",
+          "open": 39.01,
+          "high": 39.7,
+          "low": 36.28,
+          "close": 36.43,
+          "vol": 1815753.23,
+          "amount": 6862487.716
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260602",
+          "open": 36.55,
+          "high": 37.84,
+          "low": 35.17,
+          "close": 37.18,
+          "vol": 1568442.61,
+          "amount": 5743976.668
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260603",
+          "open": 37.35,
+          "high": 39.79,
+          "low": 37.31,
+          "close": 38.3,
+          "vol": 1880732.21,
+          "amount": 7290738.601
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260604",
+          "open": 37.51,
+          "high": 40.35,
+          "low": 37.5,
+          "close": 39.68,
+          "vol": 1662804.67,
+          "amount": 6550356.937
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260605",
+          "open": 38.68,
+          "high": 39.3,
+          "low": 37.68,
+          "close": 38.13,
+          "vol": 1362653.39,
+          "amount": 5246077.065
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260608",
+          "open": 35.7,
+          "high": 37.03,
+          "low": 34.85,
+          "close": 35.37,
+          "vol": 1186883.32,
+          "amount": 4271846.467
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260609",
+          "open": 36.25,
+          "high": 37.58,
+          "low": 35.79,
+          "close": 37.54,
+          "vol": 1121730.62,
+          "amount": 4120489.60935
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260610",
+          "open": 36.7,
+          "high": 39.32,
+          "low": 36.28,
+          "close": 38.56,
+          "vol": 1447768.27,
+          "amount": 5488297.38835
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260611",
+          "open": 37.78,
+          "high": 39.48,
+          "low": 37.38,
+          "close": 39.08,
+          "vol": 1298236.63,
+          "amount": 5018748.42382
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260612",
+          "open": 40.42,
+          "high": 40.55,
+          "low": 36.8,
+          "close": 37.09,
+          "vol": 1445140.88,
+          "amount": 5599872.68422
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260615",
+          "open": 37.88,
+          "high": 39.5,
+          "low": 36.46,
+          "close": 39.47,
+          "vol": 1327925.73,
+          "amount": 5102805.73784
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260616",
+          "open": 39.75,
+          "high": 41.34,
+          "low": 39.74,
+          "close": 40.77,
+          "vol": 1563359.84,
+          "amount": 6337496.118
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260617",
+          "open": 39.85,
+          "high": 42.96,
+          "low": 39.85,
+          "close": 42.91,
+          "vol": 1654931.46,
+          "amount": 6952080.32811
+        },
+        {
+          "ts_code": "000021.SZ",
+          "trade_date": "20260618",
+          "open": 42.85,
+          "high": 46.18,
+          "low": 42.31,
+          "close": 44.04,
+          "vol": 1886099.24,
+          "amount": 8236411.12943
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 38.13,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 37.09,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 44.04,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "深科技",
+    "ts_code": "000021.SZ",
+    "industry": "元器件",
+    "analysis_date": "2025-05-20",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "电子产品制造服务",
+          "revenue_contribution": "约55%（估算，含EMS整机/模块）",
+          "characteristics": "为品牌客户提供PCBA、整机组装等代工，覆盖消费电子、通信、汽车电子等"
+        },
+        {
+          "name": "集成电路相关产品",
+          "revenue_contribution": "约25%（估算，含封测与模组）",
+          "characteristics": "存储芯片封装测试及模组制造（DRAM/NAND/SSD），具备先进封装能力"
+        },
+        {
+          "name": "新能源业务",
+          "revenue_contribution": "约10%（估算，含充电桩/储能）",
+          "characteristics": "新能源汽车充电桩、储能系统组件ODM/OEM"
+        },
+        {
+          "name": "硬盘相关产品",
+          "revenue_contribution": "约5-8%（估算，含磁头/盘片组件）",
+          "characteristics": "硬盘精密零部件及磁头组件代工，受HDD市场萎缩影响"
+        },
+        {
+          "name": "自主研发产品",
+          "revenue_contribution": "约2%（估算，含电表/工业控制）",
+          "characteristics": "智能电能表、工业控制板卡等自有品牌/设计产品"
+        }
+      ],
+      "business_model": "B2B电子制造服务及封装测试供应商，以代工服务为核心，商业模式偏向EMS+封测服务",
+      "market_rank": "国内EMS前三，存储封测头部",
+      "market_share_estimate": "国内EMS市场约3%，国内存储封测市场约12%",
+      "brand_strength": "强",
+      "regional_coverage": "覆盖全球，国内制造基地（深圳/成都/东莞/桂林）+海外基地（马来西亚/菲律宾/英国等）"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "先进存储封装",
+          "description": "DRAM/NAND/SSD封测，具备多层堆叠、SiP封装能力",
+          "patent_count": 0
+        },
+        {
+          "name": "高精密制造工艺",
+          "description": "硬盘磁头/盘片精密装配、汽车电子焊接与系统集成",
+          "patent_count": 0
+        },
+        {
+          "name": "电子产品整机EMS",
+          "description": "消费电子、通信设备、医疗等整机代工及测试",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "核心设备仍依赖进口高端封装设备（如ASM、Disco），但工艺自研能力较强，部分非关键设备已国产化",
+      "import_risk": "中",
+      "tech_leadership": "国内存储封装领域持平，EMS领域持平",
+      "tech_leadership_rationale": "存储封装技术国内领先但并非绝对主导，与国际一线封测厂有差距；EMS工艺管理能力较强，但技术本身非颠覆性",
+      "rnd_personnel_ratio": "约8-10%（推测）",
+      "rnd_positioning": "研发重点在工艺与良率提升，偏工程化，基础研究投入相对有限"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "海外",
+          "proportion_estimate": "约40-45%"
+        },
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "约5%"
+        },
+        {
+          "type": "国企/央企",
+          "proportion_estimate": "约5-10%"
+        },
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约25-30%"
+        },
+        {
+          "type": "中小企业",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中，前五大客户占比估计超过50%",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "电子制造服务通常有3-6个月滚动订单可见度，部分长期协议覆盖1年",
+      "order_acquisition_mode": "主要依赖长期战略合作与框架协议，部分涉及招投标及客户主动送单",
+      "repeat_purchase_rate": "较高，核心客户合作关系超过10年",
+      "key_customers": [
+        "华为",
+        "希捷（Seagate）",
+        "金士顿（Kingston）",
+        "美的",
+        "ABB"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要依赖半导体芯片（NAND/DRAM颗粒、主控芯片）、PCB、被动元件、塑胶五金结构件、先进封装设备及测试设备",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端封装测试产能利用率较高，东莞/成都基地满载时可能出现产能瓶颈；HDD产线受行业萎缩影响产能过剩",
+      "outsourcing_ratio": "约15-20%（部分简单工序外协至中小EMS厂）",
+      "key_talent_dependence": "工程与工艺管理人才依赖度较高，尤其是封测与汽车电子领域，行业人才争夺激烈",
+      "ecosystem_dependence": "高度依赖核心客户的技术路线与产品创新，对华为/希捷等生态粘性强"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "数字经济",
+        "智能网联汽车",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "承担国家/地方先进封装研发项目",
+        "子公司获得专精特新资质",
+        "享受高新技术企业税收优惠",
+        "获得新能源充电桩建设补贴（地方性）"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "国际贸易制裁风险：为华为提供代工服务可能受美国技术出口管制影响；新能源业务政策风向变化风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国电子信息产业集团（CEC）",
+      "pledge_ratio_estimate": "预估较低（<10%）",
+      "recent_trading": "暂无显著增减持记录",
+      "governance_violations": [
+        "无近期重大违规记录"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "战略聚焦电子制造与半导体封测，执行力中等，但新能源业务进展较慢"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "存储封装技术迭代快，若无突破性自研先进封装能力，可能被替代"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "封测设备依赖进口，若日韩或欧美设备商受限，扩产或工艺升级受阻"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "前两大客户华为及某国际存储巨头收入占比可能超30%，任一客户流失或缩减订单将造成重大冲击"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "华为供应链制裁持续，若海外对华为禁令再加码，相关代工订单或受影响"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "封装工艺及汽车电子工程师市场抢手，人才流失至长鑫/长江存储等新兴企业风险"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "虽有技术与工艺积累，但较少涉及底层IP纠纷，代工模式相对安全"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "无重大ESG负面事件"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日从36.43震荡上攻至44.04，突破前高阻力，创阶段性新高，上涨动力强劲",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "近4交易日成交放量，尤其最近两日量能创新高，显示资金明显涌入",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "最新价格44.04远超预估的7周均线（约38.6附近），中期趋势明确向上",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开增/减持记录，无内部人信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "放量突破，价格创近期新高，量价配合良好，市场筹码换手充分且趋势向上"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "存储芯片封装需求回暖（DDR5/企业级SSD放量）",
+        "timeline": "2025年下半年",
+        "probability": "中"
+      },
+      {
+        "catalyst": "华为供应链全面回归叠加汽车电子新品导入",
+        "timeline": "2025年内",
+        "probability": "中"
+      },
+      {
+        "catalyst": "新能源充电桩业务获新政策支持及海外订单突破",
+        "timeline": "2025-2026年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国有控股+华为及国际大厂深度绑定，具备稳定的客户基础与系统制造能力",
+        "全球布局的存储封测+EMS产能，具备应对供应链转移的弹性"
+      ],
+      "top_risks": [
+        "海外制裁风险向华为供应链传导，可能导致重要订单波动",
+        "存储封装受行业周期及技术替代冲击，利润率承压且扩产不确定性较高"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司制造与封测能力扎实，受益于国产替代及存储景气度回升预期，但客户集中度高且地缘政治风险未消退，估值爆发力受限。中期受益催化但需跟踪订单落地情况。"
+    }
+  }
+}

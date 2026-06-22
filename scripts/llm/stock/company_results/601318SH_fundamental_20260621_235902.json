@@ -1,0 +1,399 @@
+{
+  "ts_code": "601318.SH",
+  "generated_at": "2026-06-21T23:59:02.644543",
+  "stock_name": "中国平安",
+  "industry": "保险",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 6.6343,
+    "pe_ttm": 6.7339,
+    "pb": 0.8781,
+    "total_mv": 8941.5536196,
+    "circ_mv": 5263.9401463799995,
+    "dv_ratio": 5.2045,
+    "dv_ttm": 5.4678,
+    "turnover_rate": 2.0434,
+    "volume_ratio": 2.58,
+    "roe": 2.479,
+    "roe_ttm": null,
+    "latest_price": 49.38,
+    "change": -3.38,
+    "pct_chg": -6.4064,
+    "pre_close": 52.76,
+    "high_52w": 74.88,
+    "low_52w": 49.37,
+    "pct_from_high": -34.05448717948717,
+    "pct_from_low": 0.02025521571805776,
+    "volume": 2178321.08,
+    "amount": 10954978.558,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "601318.SH",
+      "name": "中国平安",
+      "industry": "保险",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 23:58:08",
+    "business": {
+      "description": "以保险业务为核心,以统一品牌向客户提供包括保险、银行、证券、信托等多元化金融服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 258806
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 49.38,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260601",
+          "open": 53.49,
+          "high": 54.1,
+          "low": 53.15,
+          "close": 53.85,
+          "vol": 775306.6,
+          "amount": 4162422.693
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260602",
+          "open": 53.86,
+          "high": 54.55,
+          "low": 53.62,
+          "close": 54.08,
+          "vol": 784941.04,
+          "amount": 4245154.925
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260603",
+          "open": 54.06,
+          "high": 54.2,
+          "low": 53.5,
+          "close": 53.7,
+          "vol": 625066.13,
+          "amount": 3361445.868
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260604",
+          "open": 53.61,
+          "high": 54.08,
+          "low": 53.04,
+          "close": 53.23,
+          "vol": 576225.88,
+          "amount": 3084164.36
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260605",
+          "open": 53.3,
+          "high": 54.58,
+          "low": 53.24,
+          "close": 53.48,
+          "vol": 937165.1,
+          "amount": 5047248.522
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260608",
+          "open": 53.06,
+          "high": 53.96,
+          "low": 52.9,
+          "close": 53.38,
+          "vol": 720540.31,
+          "amount": 3845596.526
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260609",
+          "open": 53.18,
+          "high": 54.05,
+          "low": 53.15,
+          "close": 53.93,
+          "vol": 710030.01,
+          "amount": 3811033.908
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260610",
+          "open": 52.25,
+          "high": 53.48,
+          "low": 52.1,
+          "close": 53.22,
+          "vol": 903235.26,
+          "amount": 4779498.278
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260611",
+          "open": 53.22,
+          "high": 53.97,
+          "low": 52.35,
+          "close": 52.64,
+          "vol": 647641.47,
+          "amount": 3426033.713
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260612",
+          "open": 52.46,
+          "high": 54.24,
+          "low": 52.11,
+          "close": 54.01,
+          "vol": 1102952.54,
+          "amount": 5923966.809
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260615",
+          "open": 54.3,
+          "high": 55.96,
+          "low": 53.8,
+          "close": 54.23,
+          "vol": 1010576.55,
+          "amount": 5527730.148
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260616",
+          "open": 53.99,
+          "high": 54.09,
+          "low": 52.75,
+          "close": 52.99,
+          "vol": 812507.9,
+          "amount": 4325837.393
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260617",
+          "open": 53.24,
+          "high": 53.34,
+          "low": 52.5,
+          "close": 52.76,
+          "vol": 653905.76,
+          "amount": 3453554.961
+        },
+        {
+          "ts_code": "601318.SH",
+          "trade_date": "20260618",
+          "open": 52.59,
+          "high": 52.64,
+          "low": 49.37,
+          "close": 49.38,
+          "vol": 2178321.08,
+          "amount": 10954978.558
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 53.48,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 54.01,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 49.38,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中国平安",
+    "ts_code": "601318.SH",
+    "industry": "保险",
+    "analysis_date": "2026-06-18",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "寿险及健康险",
+          "revenue_contribution": "约50-55%",
+          "characteristics": "核心盈利来源，以长期保障型产品为主，内含价值占比大"
+        },
+        {
+          "name": "财产保险",
+          "revenue_contribution": "约18-22%",
+          "characteristics": "车险为主，非车险快速发展，综合成本率行业领先"
+        },
+        {
+          "name": "银行业务",
+          "revenue_contribution": "约15-20%",
+          "characteristics": "通过平安银行经营，贡献稳定利息收入和中间业务收入"
+        },
+        {
+          "name": "资产管理",
+          "revenue_contribution": "约5-8%",
+          "characteristics": "含信托、证券、基金、融资租赁等轻资产业务"
+        },
+        {
+          "name": "金融科技与医疗健康",
+          "revenue_contribution": "约3-5%",
+          "characteristics": "包括陆金所、金融壹账通、平安好医生等，科技输出与生态协同"
+        }
+      ],
+      "business_model": "综合金融+科技赋能，以保险为核心，统一品牌向个人、企业及政府客户提供一站式金融服务，兼具B2C、B2B和B2G特征，重度依赖代理人、银保及线上渠道",
+      "market_rank": "保险行业综合实力第一，寿险、财险原保费收入均居国内前二，银行、证券、信托等也位于行业上游",
+      "market_share_estimate": "寿险市场份额约13-15%，财险约18-20%，均为行业标杆",
+      "brand_strength": "强",
+      "regional_coverage": "全国性覆盖，在多数省份机构渗透至县域；海外布局以香港、东南亚为主"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "人工智能与大模型",
+          "description": "在理赔、客服、核保中大规模应用AI，自研行业大模型，覆盖金融与医疗场景",
+          "patent_count": 0
+        },
+        {
+          "name": "区块链",
+          "description": "应用于保险智能合约、供应链金融、医疗数据共享等领域，专利申请量居全球金融科技前列",
+          "patent_count": 0
+        },
+        {
+          "name": "云计算与分布式架构",
+          "description": "平安云承载集团90%以上业务系统，具备金融级安全与高可用能力",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "高度自研，核心系统自主可控，个别高端硬件（如高端服务器芯片）依赖进口，但软件层完全自研",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "金融科技专利积累数量行业第一，AI、区块链、云原生等多项技术被政府及行业协会评为标杆，科技子公司对外输出解决方案至数百家金融机构",
+      "rnd_personnel_ratio": "约30%（集团科技类员工近10万人，占全员近40%，但部分分布于子公司运营，集团口径研发人员占比~30%）",
+      "rnd_positioning": "在传统保险和银行同业中科技投入绝对规模最大、人员占比最高，属于行业技术引领者"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "个人客户",
+          "proportion_estimate": "约80%"
+        },
+        {
+          "type": "中小企业",
+          "proportion_estimate": "约10%"
+        },
+        {
+          "type": "政府/大型国企/G端",
+          "proportion_estimate": "约5%"
+        },
+        {
+          "type": "大型民企/外资",
+          "proportion_estimate": "约5%"
+        }
+      ],
+      "customer_concentration": "极度分散",
+      "top_customer_risk": "低",
+      "order_stability": "高",
+      "order_visibility": "寿险期交保单可持续缴费10-30年，续期保费提供长期稳定现金流；财险和团体险多为一年期，但续保率稳定。整体可见度极高，未来多年有效业务价值已锁定",
+      "order_acquisition_mode": "代理人直销、银保渠道、线上直销、团险招投标、战略合作框架协议",
+      "repeat_purchase_rate": "个人客户交叉销售渗透率约40%，寿险13个月续保率约85-90%，财险续保率约70%以上",
+      "key_customers": [
+        "无单一重大客户，团体客户包括部分大型央企国企（如中石油、国家电网等），但均为分散型业务"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "上游主要为再保险机构（如中国再保险、慕尼黑再保险等）和金融基础设施（支付清算系统、征信系统），以及代理人、银保等销售渠道，整体依赖度有限且替代方案多元",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无明显生产瓶颈，主要制约在于高质量代理人招募和科技人才的吸引与留存",
+      "outsourcing_ratio": "极低，主要业务均自营，IT开发少量非核心模块外部委托",
+      "key_talent_dependence": "对精算、科技、投资及高级代理人队伍依赖度较高。代理人规模收缩可能影响新业务价值增长，科技人才竞争激烈但集团品牌吸引力强",
+      "ecosystem_dependence": "对银保合作银行渠道有一定依赖，但平安银行自身即占据重要份额，外部合作也较分散；线上生态逐渐向自营APP和客户生态圈迁移，对外部互联网平台依赖降低"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "数字经济",
+        "双碳",
+        "专精特新",
+        "信创"
+      ],
+      "policy_support_signals": [
+        "作为主要参与机构承担第三支柱个人养老金试点和专属商业养老保险试点",
+        "享受高新技术企业及研发加计扣除等税收优惠（科技子公司）",
+        "连续多年入选国家知识产权示范企业，多项科技项目获国家部委立项",
+        "旗下多家子公司获专精特新小巨人或国家高新技术企业认定"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "作为系统重要性金融机构，面临严格的偿付能力监管（偿二代二期）、公司治理合规及消费者权益保护要求；产品定价利率持续下调可能压缩利差，但此项属行业共性风险"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "无实际控制人，股权分散，核心管理层以创始人马明哲为灵魂人物，董事会决策机制成熟",
+      "pledge_ratio_estimate": "非常低，估计质押比例小于1%",
+      "recent_trading": "近期无公开披露的控股股东或高管大量增减持，管理层持股以股权激励形式持有，无大规模减持",
+      "governance_violations": [
+        "2021年因信贷违规等被银保监罚款，但金额有限，列为常规监管处罚"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期坚持“综合金融+医疗健康”战略，持续推进科技转型，过往十年主要战略目标大部分达成，但部分科技子公司上市与盈利进度慢于预期"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "金融科技投入巨大但已形成壁垒，AI和云原生是行业主流方向，路线选择稳固，不存在颠覆性技术替代"
+      }
+    ]
+  }
+}

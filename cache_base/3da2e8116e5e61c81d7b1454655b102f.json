@@ -1,0 +1,212 @@
+{
+  "ts_code": {
+    "type": "other",
+    "data": "601318.SH"
+  },
+  "daily_data": {
+    "type": "dataframe",
+    "data": [
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260601",
+        "open": 53.49,
+        "high": 54.1,
+        "low": 53.15,
+        "close": 53.85,
+        "vol": 775306.6,
+        "amount": 4162422.693
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260602",
+        "open": 53.86,
+        "high": 54.55,
+        "low": 53.62,
+        "close": 54.08,
+        "vol": 784941.04,
+        "amount": 4245154.925
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260603",
+        "open": 54.06,
+        "high": 54.2,
+        "low": 53.5,
+        "close": 53.7,
+        "vol": 625066.13,
+        "amount": 3361445.868
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260604",
+        "open": 53.61,
+        "high": 54.08,
+        "low": 53.04,
+        "close": 53.23,
+        "vol": 576225.88,
+        "amount": 3084164.36
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260605",
+        "open": 53.3,
+        "high": 54.58,
+        "low": 53.24,
+        "close": 53.48,
+        "vol": 937165.1,
+        "amount": 5047248.522
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260608",
+        "open": 53.06,
+        "high": 53.96,
+        "low": 52.9,
+        "close": 53.38,
+        "vol": 720540.31,
+        "amount": 3845596.526
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260609",
+        "open": 53.18,
+        "high": 54.05,
+        "low": 53.15,
+        "close": 53.93,
+        "vol": 710030.01,
+        "amount": 3811033.908
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260610",
+        "open": 52.25,
+        "high": 53.48,
+        "low": 52.1,
+        "close": 53.22,
+        "vol": 903235.26,
+        "amount": 4779498.278
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260611",
+        "open": 53.22,
+        "high": 53.97,
+        "low": 52.35,
+        "close": 52.64,
+        "vol": 647641.47,
+        "amount": 3426033.713
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260612",
+        "open": 52.46,
+        "high": 54.24,
+        "low": 52.11,
+        "close": 54.01,
+        "vol": 1102952.54,
+        "amount": 5923966.809
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260615",
+        "open": 54.3,
+        "high": 55.96,
+        "low": 53.8,
+        "close": 54.23,
+        "vol": 1010576.55,
+        "amount": 5527730.148
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260616",
+        "open": 53.99,
+        "high": 54.09,
+        "low": 52.75,
+        "close": 52.99,
+        "vol": 812507.9,
+        "amount": 4325837.393
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260617",
+        "open": 53.24,
+        "high": 53.34,
+        "low": 52.5,
+        "close": 52.76,
+        "vol": 653905.76,
+        "amount": 3453554.961
+      },
+      {
+        "ts_code": "601318.SH",
+        "trade_date": "20260618",
+        "open": 52.59,
+        "high": 52.64,
+        "low": 49.37,
+        "close": 49.38,
+        "vol": 2178321.08,
+        "amount": 10954978.558
+      }
+    ],
+    "columns": [
+      "ts_code",
+      "trade_date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vol",
+      "amount"
+    ]
+  },
+  "latest_price": {
+    "type": "other",
+    "data": 49.38
+  },
+  "volume_ratio": {
+    "type": "other",
+    "data": null
+  },
+  "weekly_ma7": {
+    "type": "dataframe",
+    "data": [
+      {
+        "trade_date": "20260605",
+        "close": 53.48,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260612",
+        "close": 54.01,
+        "MA7": NaN
+      },
+      {
+        "trade_date": "20260618",
+        "close": 49.38,
+        "MA7": NaN
+      }
+    ],
+    "columns": [
+      "trade_date",
+      "close",
+      "MA7"
+    ]
+  },
+  "shareholder_trade": {
+    "type": "other",
+    "data": null
+  },
+  "company_info": {
+    "type": "dict",
+    "data": {
+      "com_name": "中国平安保险(集团)股份有限公司",
+      "main_business": "以保险业务为核心,以统一品牌向客户提供包括保险、银行、证券、信托等多元化金融服务。",
+      "business_scope": "（一）投资保险企业；（二）监督管理控股投资企业的各种国内、国际业务；（三）开展保险资金运用业务；（四）经批准开展国内、国际保险业务；（五）经国家金融监督管理总局及国家有关部门批准的其他业务。",
+      "introduction": "中国平安保险（集团）股份有限公司是一家个人金融服务提供商。该公司提供保险、银行、投资以及互联网金融产品及服务。该公司通过四个业务部门运营。保险部门提供人寿保险和财产保险，包括定期保险、终身保险、养老保险、年金保险、汽车保险，以及健康保险。银行部门从事与企业客户相关的贷款及中介业务以及零售业务。资产管理部门从事证券业务、信托业务及其他资产管理业务，包括投资、经纪、贸易及资产管理服务。互联网金融部门提供互联网金融产品与服务。",
+      "employees": 258806
+    }
+  },
+  "update_time": {
+    "type": "other",
+    "data": "2026-06-21 23:58:08"
+  }
+}

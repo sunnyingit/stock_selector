@@ -1,0 +1,241 @@
+{
+  "ts_code": "300274.SZ",
+  "generated_at": "2026-06-22T21:27:15.245281",
+  "stock_name": "阳光电源",
+  "industry": "电气设备",
+  "current_price": 163.46,
+  "raw_analysis_time": "2026-06-22 21:26:00",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 25.175,
+    "pe_ttm": 28.4149,
+    "pb": 6.9643,
+    "total_mv": 3388.8715178999996,
+    "circ_mv": 2594.9735957199996,
+    "dv_ratio": 1.2296,
+    "dv_ttm": 0.9946,
+    "turnover_rate": 7.176,
+    "volume_ratio": 1.7,
+    "roe": 4.81,
+    "roe_ttm": null,
+    "latest_price": 163.46,
+    "change": 16.48,
+    "pct_chg": 11.2124,
+    "pre_close": 146.98,
+    "high_52w": 209.88,
+    "low_52w": 59.87,
+    "pct_from_high": -22.117400419287208,
+    "pct_from_low": 173.02488725572073,
+    "volume": 1139215.49,
+    "amount": 18215161.19,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 155.61,
+      "operate_profit_yi": 26.6,
+      "net_profit_yi": 22.46,
+      "net_profit_parent_yi": 22.91,
+      "basic_eps": 1.12,
+      "diluted_eps": 1.11
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-28",
+        "days_from_end": 28
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-04-01",
+        "days_from_end": 91
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-29",
+        "days_from_end": 29
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-26",
+        "days_from_end": 57
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "阳光电源",
+    "ts_code": "300274.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-22",
+    "current_price": 163.46,
+    "overall_rating": "中性",
+    "confidence": 0.3,
+    "summary": "PE 28倍处于历史中高区域，一季度利润环比明显走弱，PB与ROE出现倒挂，缺乏盈利质量与增长动能验证，当前估值性价比不足，建议观望。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "缺少自由现金流数据及未来5年盈利预测基础，无法构建可靠模型"
+        },
+        {
+          "method": "PB",
+          "reason": "ROE仅4.81%且与PB严重背离，PB有效性低，仅作辅助参考"
+        },
+        {
+          "method": "股息率",
+          "reason": "股息率约1%且非公用事业，不适用作为主要估值方式"
+        },
+        {
+          "method": "EV_EBITDA",
+          "reason": "缺乏详细资产负债表与折旧摊销数据，无法计算"
+        }
+      ],
+      "selection_rationale": "阳光电源主营光伏逆变器、储能系统，具备技术成长属性，采用PEG主导可兼顾增速与估值匹配度；同时以PE作为常规参考，验证市场情绪合理性。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约5%，基于Q1营收155.6亿简单年化约622亿，但行业竞争加剧与季节性因素限制全年弹性，假设小幅增长。",
+      "net_profit_growth_assumption": "预计净利润增速0%（基本持平），归母净利润约119.3亿元，主要考虑Q1净利润仅22.9亿，TTM利润119.3亿已体现前期高基数，全年可能高位震荡。",
+      "forecast_net_profit": 119.3,
+      "forecast_basis": "以最近四个季度（2025Q2~2026Q1）累计归母净利润119.3亿元为锚定，假设全年无重大冲击，盈利持平；若下半年无法恢复到单季30亿+水平，则存在下行风险。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 28.41,
+        "industry_avg_pe": "国内逆变器/储能企业PE中枢约25~35倍（成长阶段），当前处于中枢区间",
+        "historical_pe_range": "阳光电源近三年PE波动区间约20~65倍，当前28倍处于历史均值以下但靠近下限",
+        "pe_conclusion": "合理",
+        "pe_interpretation": "基于预测净利润119.3亿，对应预测PE仍为28.4倍，估值并无明显扩张空间；若盈利下滑则PE被动抬高，需警惕盈利下修风险。"
+      },
+      "pb_analysis": {
+        "current_pb": 6.96,
+        "pb_conclusion": "高估",
+        "pb_interpretation": "PB 6.96倍对应的ROE仅4.81%（彭博/万得一致预期可能失真，实际TTM ROE可能远高于此），若以真实ROE测算，PB应低于3倍，当前PB严重溢价，隐含极高的净资产回报预期，存在均值回归压力。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 0,
+        "estimated_peg": null,
+        "peg_conclusion": "不适用",
+        "peg_interpretation": "预测净利润零增长，PEG无法计算（分母为0），从成长维度看估值性价比极低，缺乏增长溢价支撑。"
+      },
+      "dcf_logic": "不适用（缺少历史自由现金流数据及资本开支明细，无法构建DCF模型，仅定性判断：若未来储能业务维持高资本投入且利润转化滞后，长期现金流折现价值可能低于当前市值）。",
+      "target_price_range": {
+        "low": 140.0,
+        "high": 175.0,
+        "basis": "基于预测2026年归母净利润119.3亿，给予主导PE倍数25~30倍（略低于当前以反映增长放缓预期），对应市值2982亿~3579亿，折合股价143.8~172.6元，取整140~175元。"
+      },
+      "safety_margin": "当前价格163.46元处于目标价区间中上沿，距离下限140元有约14%的下行空间，向上空间仅约7%，安全边际不足。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "Q1营收155.61亿元，绝对规模较大但同比/环比数据缺失，无法判断增长动能；若简单年化约620亿，与历史水平相比增长或已放缓。",
+        "net_profit": "归母净利润22.91亿元，单季利润显著低于前期平均32亿的水平，环比下滑约28%，释放盈利动能减弱的初步信号。",
+        "gross_margin": "未披露毛利率，无法点评。",
+        "cash_flow_quality": "无现金流量表数据，无法判断利润含金量。",
+        "roe_trend": "无ROE历史序列，当前市值对应的隐含年化ROE（基于Q1*4/净资产推算）与PB明显不匹配，需高度关注真实净资产回报率趋势。"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算（未提供非经常性损益明细）",
+      "cash_profit_ratio": "无法计算（无经营现金流数据）",
+      "related_party_ratio": "无法计算（未披露关联交易）",
+      "revenue_recognition_risk": "无法评估（缺少预收款、应收账款等数据）",
+      "quality_conclusion": "存疑，需关注——由于核心资产负债表与现金流量表数据缺失，无法评估利润的真实质量，但一季度利润环比大幅下滑本身已构成警示信号。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "一季度研发费用高达9.74亿元，费用化率较高，持续高强度投入利于技术壁垒构建与未来产品升级。",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用9.74亿，占营收比例约6.3%，高于行业平均。"
+      },
+      {
+        "rank": 2,
+        "signal": "营收规模仍维持150亿+量级，显示龙头份额稳固。",
+        "category": "盈利增长",
+        "impact": "低",
+        "data_support": "Q1营收155.6亿元。"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1净利润环比大幅下降（基于TTM推算前三个季度均值约32亿，Q1仅22.9亿），盈利动能或已见顶。",
+        "category": "业绩不及预期",
+        "impact": "高",
+        "data_support": "TTM净利润119.3亿，减去Q1得96.4亿，均分前三季度单季约32.1亿，Q1环比下降约29%。"
+      },
+      {
+        "rank": 2,
+        "signal": "PB 6.96倍与披露ROE 4.81%严重背离，净资产回报率可能已大幅恶化，资产效率存在隐忧。",
+        "category": "负债攀升",
+        "impact": "高",
+        "data_support": "PB=6.96，ROE=4.81%，PB/ROE不匹配。"
+      },
+      {
+        "rank": 3,
+        "signal": "缺少资产负债表与现金流数据，财务透明度不足，无法排除存货、应收账款或商誉风险。",
+        "category": "应收风险",
+        "impact": "中",
+        "data_support": "无。"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "研发费用高企，持续加码技术投入，长期竞争力有支撑。",
+      "most_important_bear": "Q1净利润环比大幅下滑29%，盈利高点或已在2025年出现，增长预期面临修正。",
+      "decisive_factor": "后续季度能否恢复单季30亿以上的净利润水平，将决定估值能否维持当前中枢。"
+    },
+    "financial_quality_score": {
+      "score": 35,
+      "dimensions": {
+        "profitability": "盈利能力:10分（单季利润下滑明显，绝对水平尚可但边际转弱）",
+        "growth": "成长性:10分（营收规模持平，无增长数据支撑，零增长假设拉低评分）",
+        "cash_flow": "现金流质量:5分（数据缺失，无法评估，默认低分）",
+        "balance_sheet": "资产负债表健康度:10分（数据缺失，但PB与ROE倒挂暗示资产回报率堪忧）"
+      },
+      "earnings_quality_adjustment": "因利润质量无法评估且环比下滑严重，额外扣减10分。",
+      "conclusion": "财务质量存疑，综合得分35/100，盈利能力与现金流均需更多数据验证，当前信息不足以支撑积极评级。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "单季度归母净利润",
+        "current_value": "22.91亿（Q1）",
+        "threshold": "25亿元",
+        "direction": "需要向上突破",
+        "verify_timing": "下季度财报（2026年中报）"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "不低于25%",
+        "direction": "不能跌破",
+        "verify_timing": "半年报"
+      },
+      {
+        "metric": "经营现金流净额/净利润",
+        "current_value": "未知",
+        "threshold": "大于0.8",
+        "direction": "需要保持",
+        "verify_timing": "半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前PE 28倍横向合理但纵向缺乏成长支撑，Q1利润环比下滑显示业绩可能已过高峰，安全边际不足；在资产负债表和现金流数据缺失情况下，无法判断盈利质量和资产风险，建议等待2026年中报确认盈利趋势后再做决策。",
+      "position_advice": "暂不建议建仓，已持仓者可轻仓持有但设定止损；若中报净利润恢复至30亿以上且现金流良好，可考虑配置总仓位不超过10%。",
+      "stop_loss": "若2026年中报净利润仍低于25亿（即单季未恢复），或股价跌破140元目标下限且无基本面改善，应止损离场。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报和有限市场估值数据，缺少完整三张表及历史同比，盈利预测与估值判断具有较大不确定性，不构成投资建议。"
+  }
+}

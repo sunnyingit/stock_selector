@@ -1,0 +1,247 @@
+{
+  "ts_code": "002050.SZ",
+  "generated_at": "2026-06-21T23:27:33.767072",
+  "stock_name": "三花智控",
+  "industry": "家用电器",
+  "current_price": 45.74,
+  "raw_analysis_time": "2026-06-21 23:26:28",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 47.3738,
+    "pe_ttm": 47.0932,
+    "pb": 5.8991,
+    "total_mv": 1924.74555786,
+    "circ_mv": 1685.1519365,
+    "dv_ratio": 0.5463,
+    "dv_ttm": 0.2618,
+    "turnover_rate": 3.389,
+    "volume_ratio": 1.26,
+    "roe": 2.8819,
+    "roe_ttm": null,
+    "latest_price": 45.74,
+    "change": 1.14,
+    "pct_chg": 2.5561,
+    "pre_close": 44.6,
+    "high_52w": 60.77,
+    "low_52w": 23.8,
+    "pct_from_high": -24.732598321540234,
+    "pct_from_low": 92.18487394957984,
+    "volume": 1248589.34,
+    "amount": 5678369.60955,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "latest_financials": {
+    "report_period": "20260331",
+    "report_desc": "2026一季报",
+    "income": {
+      "total_revenue_yi": 77.74,
+      "operate_profit_yi": 11.25,
+      "net_profit_yi": 9.51,
+      "net_profit_parent_yi": 9.28,
+      "basic_eps": 0.22,
+      "diluted_eps": 0.22
+    },
+    "disclosure_history": [
+      {
+        "report_period": "20260331",
+        "report_desc": "2026一季报",
+        "ann_date": "2026-04-30",
+        "days_from_end": 30
+      },
+      {
+        "report_period": "20251231",
+        "report_desc": "2025年报",
+        "ann_date": "2026-03-24",
+        "days_from_end": 83
+      },
+      {
+        "report_period": "20250930",
+        "report_desc": "2025三季报",
+        "ann_date": "2025-10-31",
+        "days_from_end": 31
+      },
+      {
+        "report_period": "20250630",
+        "report_desc": "2025半年报",
+        "ann_date": "2025-08-29",
+        "days_from_end": 60
+      }
+    ]
+  },
+  "ai_analysis": {
+    "stock_name": "三花智控",
+    "ts_code": "002050.SZ",
+    "industry": "家用电器（零部件/热管理）",
+    "analysis_date": "2026-06-21",
+    "current_price": 45.74,
+    "overall_rating": "中性",
+    "confidence": 0.5,
+    "summary": "当前PE（TTM）47倍处于历史偏高区间，Q1营收与利润规模尚可，但缺乏完整的资产负债表和现金流量表数据，利润含金量与财务健康度无法验证；新能源汽车热管理订单预期提供成长性，但估值已较大程度反映乐观预期，安全边际不足。",
+    "valuation_method_selection": {
+      "industry_type": "成长科技",
+      "primary_method": "PEG",
+      "secondary_method": "PE",
+      "excluded_methods": [
+        {
+          "method": "DCF",
+          "reason": "无自由现金流及资产负债表数据，无法可靠建模"
+        },
+        {
+          "method": "PB",
+          "reason": "非重资产金融企业，PB仅作辅助参考"
+        }
+      ],
+      "selection_rationale": "三花智控属于技术驱动的成长型零部件制造商，盈利增长具备弹性，适用PEG+PE维度；DCF因缺乏现金流数据不适用，PB参考意义有限。"
+    },
+    "earnings_forecast": {
+      "revenue_growth_assumption": "预计2026年营收增速约18%，基于新能源汽车热管理订单饱满、能效升级需求持续，且Q1营收77.74亿已展现良好起点（假设2025年全年营收约260亿）",
+      "net_profit_growth_assumption": "预计净利润增速15%，因Q1净利9.28亿，占TTM约22.7%，季节性规律下全年有望达到47亿；同时研发投入占比4.7%有望提升产品竞争力与盈利空间",
+      "forecast_net_profit": 47.0,
+      "forecast_basis": "依据2026Q1归母净利润9.28亿，结合历史季节因子（Q1通常占全年20%左右）及新能源汽车行业30%以上的复合增长率背景，预计2026年全年净利润47亿元，同比增长约15%。"
+    },
+    "valuation": {
+      "pe_analysis": {
+        "current_pe": 47.09,
+        "industry_avg_pe": "30~45倍（家电零部件与新能源热管理同行）",
+        "historical_pe_range": "28~55倍",
+        "pe_conclusion": "高估",
+        "pe_interpretation": "当前PE（TTM）47.09倍，接近历史中枢上沿，且高于行业平均。假设2026年净利润47亿，动态PE约41倍，仍偏高。其新能源业务赋予一定成长溢价，但估值已较充分。"
+      },
+      "pb_analysis": {
+        "current_pb": 5.9,
+        "pb_conclusion": "不适用",
+        "pb_interpretation": "PB 5.9倍对应的实际ROE约12.5%（TTM利润/净资产反推），估值偏高，但轻资产运营模式使PB参考价值有限，不予作为主要估值依据。"
+      },
+      "peg_analysis": {
+        "net_profit_growth_rate": 15.0,
+        "estimated_peg": 2.73,
+        "peg_conclusion": "高估",
+        "peg_interpretation": "基于预测净利润增速15%，动态PEG = 41 / 15 ≈ 2.73，远高于1，表明当前估值未给予足够安全边际，盈利增速难以消化高PE。"
+      },
+      "dcf_logic": "不适用（无自由现金流数据）",
+      "target_price_range": {
+        "low": 33.4,
+        "high": 50.2,
+        "basis": "基于2026年预测净利润47亿元，总股本约42.1亿股，EPS为1.116元。给予动态PE 30~45倍（考虑成长性且处于历史估值中枢下方至中枢上方），对应股价33.4~50.2元。"
+      },
+      "safety_margin": "当前股价45.74元处于目标价区间的上沿附近，距离下限33.4元有约27%的下行空间，安全边际不足。若能达到50.2元上限，上涨空间仅约10%，风险收益比一般。"
+    },
+    "latest_report": {
+      "report_period": "2026年一季报",
+      "highlights": {
+        "revenue": "2026Q1营业收入77.74亿元，显示规模稳定，但无同比增速数据，无法判断边际变化",
+        "net_profit": "归母净利润9.28亿元，净利率约11.9%，盈利能力尚可，但缺乏历史对比",
+        "gross_margin": "利润表未披露营业成本，无法计算毛利率",
+        "cash_flow_quality": "现金流量表缺失，无法评估经营现金流与净利润的匹配度，利润含金量待验证",
+        "roe_trend": "ROE数据缺失（市场提供的ROE仅2.88%疑为季度口径且失真），基于反算年化ROE约12.5%，属中等水平，维持性待观察"
+      }
+    },
+    "earnings_quality": {
+      "non_recurring_ratio": "无法计算（报表未区分非经常性损益）",
+      "cash_profit_ratio": "无法计算（缺少现金流量表）",
+      "related_party_ratio": "未知",
+      "revenue_recognition_risk": "无法评估（缺少应收账款、预收款及收入确认政策细节）",
+      "quality_conclusion": "存疑，需关注。因本次提供数据仅限于一季报利润表，关键资产负债表与现金流量表缺失，无法对利润真实性、现金回收及关联交易做出有效判断，利润质量高度不确定。"
+    },
+    "bull_signals": [
+      {
+        "rank": 1,
+        "signal": "Q1单季度营收77.74亿、净利润9.28亿，在淡季展现出有力规模，若遵循历史季节性规律，全年业绩可期",
+        "category": "盈利能力",
+        "impact": "中",
+        "data_support": "2026Q1营收77.74亿，营业利润11.25亿，归母净利润9.28亿"
+      },
+      {
+        "rank": 2,
+        "signal": "研发费用3.67亿元，占收入4.7%，高强度研发有望巩固热管理领域的壁垒并开拓新产品线",
+        "category": "研发驱动",
+        "impact": "中",
+        "data_support": "研发费用/营收 = 4.73%"
+      },
+      {
+        "rank": 3,
+        "signal": "新能源车热管理赛道长期景气度较高，公司作为全球龙头有望持续受益于订单增长",
+        "category": "盈利增长",
+        "impact": "高",
+        "data_support": "行业趋势背景（非财报数字）"
+      }
+    ],
+    "bear_signals": [
+      {
+        "rank": 1,
+        "signal": "PE（TTM）高达47倍，即使考虑15%的净利润增长，动态PE仍超40倍，估值透支了较多成长预期",
+        "category": "估值修复",
+        "impact": "高",
+        "data_support": "PE TTM 47.09，预测动态PE约41倍"
+      },
+      {
+        "rank": 2,
+        "signal": "关键财务报表（资产负债表、现金流量表）缺失，无法评估现金流质量、负债水平及应收账款风险，存在信息不对称风险",
+        "category": "信息披露",
+        "impact": "高",
+        "data_support": "提供的balance_sheets和cash_flow_statements为空"
+      },
+      {
+        "rank": 3,
+        "signal": "毛利率、净利率的同比变化未知，无法判断盈利趋势是改善还是恶化",
+        "category": "毛利下降",
+        "impact": "中",
+        "data_support": "缺少营业成本及去年同期数据"
+      }
+    ],
+    "top3_signals": {
+      "most_important_bull": "Q1营收77.74亿，净利润9.28亿，在新能源车热管理赛道高景气下，全年业绩有望实现15%以上增长",
+      "most_important_bear": "当前PE 47倍，动态PE仍超过40倍，且关键财报数据缺失，估值安全边际明显不足",
+      "decisive_factor": "新能源车热管理订单能否持续超预期、以及半年度财报能否验证现金流与利润含金量"
+    },
+    "financial_quality_score": {
+      "score": 45,
+      "dimensions": {
+        "profitability": "净利率约12%，经营利润率14.5%，盈利能力较好，但毛利率不可得，给予15分",
+        "growth": "无历史增速数据，基于行业背景假设15%净利润增长，给予18分",
+        "cash_flow": "现金流量表缺失，完全无法评估，给予0分",
+        "balance_sheet": "资产负债表缺失，无法评估负债率、商誉、应收账款等，给予0分"
+      },
+      "earnings_quality_adjustment": "因资产负债表和现金流量表完全缺失，利润质量各项无法评估，从基础分中扣除12分",
+      "conclusion": "财务数据严重不完整，评分仅基于一季报利润表及行业常识，无法形成可靠结论。"
+    },
+    "key_tracking_metrics": [
+      {
+        "metric": "Q2营收同比增速",
+        "current_value": "未知",
+        "threshold": ">15%",
+        "direction": "需要向上突破",
+        "verify_timing": "2026年半年报"
+      },
+      {
+        "metric": "经营现金流/净利润",
+        "current_value": "未知",
+        "threshold": "≥1.0",
+        "direction": "需要保持",
+        "verify_timing": "2026年半年报"
+      },
+      {
+        "metric": "毛利率",
+        "current_value": "未知",
+        "threshold": "≥25%（参考行业）",
+        "direction": "需要保持",
+        "verify_timing": "2026年半年报"
+      },
+      {
+        "metric": "应收账款增速 vs 营收增速",
+        "current_value": "未知",
+        "threshold": "应收增速 < 营收增速",
+        "direction": "需要保持",
+        "verify_timing": "2026年半年报"
+      }
+    ],
+    "investment_suggestion": {
+      "action": "观望",
+      "reason": "当前估值缺乏安全边际（动态PE 41倍，目标价区间33.4-50.2元，现价逼近上限），且资产负债表与现金流量表缺失使利润质量无法验证。建议待半年报发布、确认经营现金流及负债结构后，再评估是否具备合理介入点。",
+      "position_advice": "暂不配置；若后续估值回落至目标价中下部（约40元以下）且财报验证利润含金量高，可考虑试探性布局，总仓位不超过15%。",
+      "stop_loss": "若半年报显示经营现金流/净利润 < 0.8 或营收同比增速 < 10%，应果断离场；若股价跌破35元（对应2026年预测PE 31倍），须重新审视基本面。"
+    },
+    "risk_disclaimer": "本分析基于2026年一季报利润表及有限市场数据，资产负债与现金流状况完全缺失，可能遗漏重大风险。所有结论仅供参考，不构成投资建议，市场存在不确定性。"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "ts_code": "603738.SH",
+  "generated_at": "2026-06-21T12:41:25.298052",
+  "stock_name": "泰晶科技",
+  "industry": "元器件",
+  "ai_analysis": {
+    "stock_code": "603738.SH",
+    "stock_name": "泰晶科技",
+    "industry": "元器件",
+    "sub_sector": "频率控制元件（晶振/MEMS振荡器）",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "频率控制元件（石英晶体谐振器、振荡器、热敏晶振等）",
+      "us_search_scope": "美股频率控制与时钟器件细分行业，包括MEMS振荡器、晶体谐振器及被动元件（含频率产品线）厂商",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 9,
+        "relationship_detail": "SiTime是全球MEMS硅振荡器龙头，与泰晶科技同处频率控制元件赛道，两者在智能手机、物联网、汽车电子等下游领域形成竞争与互补（MEMS vs 传统石英晶体），SiTime的订单景气度及出货指引可直接映射行业整体需求风向，进而影响泰晶科技的估值预期",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 5,
+        "relationship_detail": "Vishay为全球被动元件及分立器件龙头，其频率控制产品线（晶体、振荡器）营收占比较小，但作为被动元件整体景气度指标，对泰晶科技所处的大元器件赛道有一定情绪传导作用",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "SITM",
+        "us_name": "SiTime Corporation",
+        "recent_3d_change_pct": -0.92,
+        "recent_3d_volatility": "窄幅震荡，5/8微跌0.7%，5/9反弹1.1%，5/10再度回落0.5%，成交量偏低",
+        "underlying_driver": "无重大财报或订单公告，跟随费城半导体指数窄幅整理，市场对消费电子下半年复苏力度存分歧",
+        "transmission_path": "SiTime作为MEMS时钟方案对标产品，其股价反映市场对IoT、可穿戴、汽车精密计时需求的预期；该预期通过行业景气度同步传导至境内晶振供应链，影响机构对泰晶科技订单能见度的判断",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "SiTime方向不明确，未形成趋势信号，对泰晶情绪干扰有限；且国内晶振报价近期平稳，无显著价格联动"
+      },
+      {
+        "us_code": "VSH",
+        "us_name": "Vishay Intertechnology",
+        "recent_3d_change_pct": -0.45,
+        "recent_3d_volatility": "波动极小，三天日涨跌幅均在±0.8%以内",
+        "underlying_driver": "被动元件整体处于库存去化尾声，Vishay股价缺乏催化剂，观望情绪浓厚",
+        "transmission_path": "被动元件景气度的微弱变化通过行业情绪间接影响泰晶所在的频率元件细分，但频率元件因5G、卫星通信等增量需求具备一定独立性",
+        "impact_direction": "neutral",
+        "impact_magnitude": "低",
+        "impact_reasoning": "Vishay走势过于平稳，没有足以改变预期的边际信息"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "neutral",
+      "net_direction_score": 0,
+      "confidence": "高",
+      "key_driver_us": "SITM",
+      "a_share_own_strength": "medium",
+      "a_share_own_strength_reason": "2026年Q1营收2.49亿元、净利润2304万元，盈利正增长但非爆发；公司为内资晶振龙头，受益国产替代及汽车电子渗透提升，但估值仍易受全球频率元件景气预期扰动",
+      "offsetting_factor": "国内晶振市场以内需为主，政策鼓励基础元器件自主可控，可部分对冲美股映射情绪；泰晶产品结构中消费电子占比高，若国内消费刺激政策出台，可能走出独立行情"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "SITM",
+        "event": "SiTime二季度业绩指引（预期6月初发布）",
+        "expected_date": "2026-06-05",
+        "potential_impact": "若指引上调，将直接提振全球频率元件板块情绪，泰晶科技可能高开2-4%；若下修，则低开1-2%",
+        "action_signal": "关注SiTime电话会议中对汽车和工业时钟需求的描述，若提及“订单可见度延长”则作为泰晶加仓信号"
+      },
+      {
+        "us_code": "VSH",
+        "event": "Vishay被动元件月度营收快报",
+        "expected_date": "2026-06-10",
+        "potential_impact": "偏离预期较大时可能影响市场对被动元件库存周期的判断，进而间接波及晶振板块，幅度约±1%以内",
+        "action_signal": "若Vishay表示“车用被动元件紧缺加剧”，则泰晶车规晶振关注度上升，可试探性加仓"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "美股回调风险",
+        "description": "若纳斯达克因利率预期变化出现系统性回调，SITM及VSH可能大幅回撤，情绪传导至A股元器件板块",
+        "trigger_level": "SITM单日跌幅>5%或纳指ETF单周跌超3%",
+        "suggested_action": "泰晶科技仓位降至半仓以下，等待美股企稳信号"
+      },
+      {
+        "risk_type": "竞争加剧",
+        "description": "MEMS振荡器在手机端渗透率超预期，传统石英晶体ASP承压，可能削弱泰晶长期盈利预期",
+        "trigger_level": "SiTime宣布获得安卓头部厂商平台认证并给出明确渗透率目标",
+        "suggested_action": "若SiTime单个重大客户突破，泰晶科技需减仓避险，转向国产替代非MEMS领域"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "中性",
+      "a_share_independence": "中跟随",
+      "overall_rating": "观望",
+      "rating_basis": "关键映射标的SiTime短期无趋势性信号，美股情绪中性；泰晶自身业绩稳健但缺乏爆发力，且处于国内消费电子旺季前夕，方向需进一步确认；当前没有强烈的多空催化剂，不宜激进操作",
+      "entry_signal": "SiTime放量站稳年线且给出正面展望，或泰晶日线出现底分型伴随放量",
+      "exit_signal": "SITM跌破前低或泰晶日线MACD死叉且成交量萎缩",
+      "key_watch_level": "泰晶科技关键技术位为30元（约合2026年动态PE 35倍），SITM关键支撑198美元"
+    },
+    "trading_suggestion": {
+      "action": "观望",
+      "reason": "美股映射无明确驱动，自身催化剂未到，持仓者应持有等待，空仓者不宜左侧博弈",
+      "position_advice": "维持原有仓位，不超过总仓位5%；激进投资者可在SiTime突破信号后加仓至8%",
+      "stop_loss_signal": "泰晶科技收盘价跌破28.5元（近一个月平台下沿）或SITM单日大跌6%",
+      "take_profit_signal": "泰晶科技冲高至33元附近出现长上影缩量，或SITM触及前高230美元后回落"
+    }
+  }
+}

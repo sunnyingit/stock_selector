@@ -1,0 +1,518 @@
+{
+  "ts_code": "002028.SZ",
+  "generated_at": "2026-06-22T21:26:01.865486",
+  "stock_name": "思源电气",
+  "industry": "电气设备",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 49.9753,
+    "pe_ttm": 48.3862,
+    "pb": 9.7675,
+    "total_mv": 1574.29177818,
+    "circ_mv": 1228.69492233,
+    "dv_ratio": 0.2471,
+    "dv_ttm": 0.2471,
+    "turnover_rate": 2.9159,
+    "volume_ratio": 1.45,
+    "roe": 3.4795,
+    "roe_ttm": null,
+    "latest_price": 201.2,
+    "change": 11.0,
+    "pct_chg": 5.7834,
+    "pre_close": 190.2,
+    "high_52w": 239.12,
+    "low_52w": 69.92,
+    "pct_from_high": -15.858146537303453,
+    "pct_from_low": 187.75743707093818,
+    "volume": 178069.77,
+    "amount": 3537935.05208,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002028.SZ",
+      "name": "思源电气",
+      "industry": "电气设备",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:25:03",
+    "business": {
+      "description": "输配电设备的研发、生产、销售及服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 11007
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 201.2,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.45,
+      "total_mv": 15742917.7818,
+      "circ_mv": 12286949.2233,
+      "pe_ttm": 48.3862,
+      "pb": 9.7675,
+      "daily_data": [
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260601",
+          "open": 205.5,
+          "high": 219.81,
+          "low": 203.5,
+          "close": 216.0,
+          "vol": 217503.21,
+          "amount": 4662151.897
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260602",
+          "open": 214.19,
+          "high": 214.49,
+          "low": 204.0,
+          "close": 206.27,
+          "vol": 117383.28,
+          "amount": 2439154.206
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260603",
+          "open": 204.1,
+          "high": 204.27,
+          "low": 191.9,
+          "close": 194.13,
+          "vol": 195322.68,
+          "amount": 3805760.137
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260604",
+          "open": 190.01,
+          "high": 198.77,
+          "low": 190.0,
+          "close": 192.8,
+          "vol": 112147.77,
+          "amount": 2188446.074
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260605",
+          "open": 191.05,
+          "high": 192.78,
+          "low": 176.46,
+          "close": 177.49,
+          "vol": 226660.46,
+          "amount": 4124937.423
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260608",
+          "open": 170.0,
+          "high": 183.48,
+          "low": 170.0,
+          "close": 177.59,
+          "vol": 143938.78,
+          "amount": 2543030.206
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260609",
+          "open": 180.0,
+          "high": 185.0,
+          "low": 177.5,
+          "close": 183.3,
+          "vol": 102596.13,
+          "amount": 1865780.90015
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260610",
+          "open": 180.8,
+          "high": 180.8,
+          "low": 172.28,
+          "close": 175.0,
+          "vol": 108010.77,
+          "amount": 1897453.05432
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260611",
+          "open": 174.97,
+          "high": 175.29,
+          "low": 170.0,
+          "close": 172.0,
+          "vol": 58741.94,
+          "amount": 1012144.49351
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260612",
+          "open": 174.33,
+          "high": 176.82,
+          "low": 171.15,
+          "close": 173.3,
+          "vol": 89079.6,
+          "amount": 1549635.89388
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260615",
+          "open": 173.5,
+          "high": 178.5,
+          "low": 170.37,
+          "close": 178.0,
+          "vol": 110721.91,
+          "amount": 1928904.95301
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260616",
+          "open": 176.5,
+          "high": 180.8,
+          "low": 174.0,
+          "close": 174.48,
+          "vol": 101719.16,
+          "amount": 1798437.31888
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260617",
+          "open": 180.01,
+          "high": 188.98,
+          "low": 180.01,
+          "close": 186.93,
+          "vol": 173215.16,
+          "amount": 3214404.56474
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260618",
+          "open": 189.0,
+          "high": 197.88,
+          "low": 188.71,
+          "close": 190.2,
+          "vol": 137376.09,
+          "amount": 2660200.02289
+        },
+        {
+          "ts_code": "002028.SZ",
+          "trade_date": "20260622",
+          "open": 194.01,
+          "high": 203.0,
+          "low": 193.55,
+          "close": 201.2,
+          "vol": 178069.77,
+          "amount": 3537935.05208
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 177.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 173.3,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 190.2,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "思源电气",
+    "ts_code": "002028.SZ",
+    "industry": "电气设备",
+    "analysis_date": "2026-06-22",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "开关类产品（GIS/HGIS等）",
+          "revenue_contribution": "约35%",
+          "characteristics": "高压组合电器，技术壁垒高，主要用于电网变电站"
+        },
+        {
+          "name": "线圈类产品（变压器、消弧线圈等）",
+          "revenue_contribution": "约20%",
+          "characteristics": "公司传统优势产品，市占率高，电网基础设备"
+        },
+        {
+          "name": "无功补偿类（SVG/SVC等）",
+          "revenue_contribution": "约20%",
+          "characteristics": "新能源并网与工业用户电能质量治理核心产品"
+        },
+        {
+          "name": "智能设备（继电保护、监控系统等）",
+          "revenue_contribution": "约15%",
+          "characteristics": "电网二次设备，提供变电站自动化整体解决方案"
+        },
+        {
+          "name": "EPC及服务",
+          "revenue_contribution": "约10%",
+          "characteristics": "包括海外输变电工程项目总包及设备成套"
+        }
+      ],
+      "business_model": "以B2B为主，面向电网公司、大型工业用户及海外电力市场，提供产品+解决方案+EPC服务",
+      "market_rank": "高压开关与无功补偿领域国内前三，消弧线圈市占率第一",
+      "market_share_estimate": "GIS国产厂商前三~15%，SVG国内前二~20%，消弧线圈~40%",
+      "brand_strength": "强",
+      "regional_coverage": "国内全覆盖，海外覆盖东南亚、非洲、中东、欧洲等60多个国家"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高压气体绝缘开关（GIS）技术",
+          "description": "具备550kV及以下GIS自主设计与制造能力，核心绝缘与开断技术自研",
+          "patent_count": 200
+        },
+        {
+          "name": "新一代柔性直流输电电能治理技术",
+          "description": "SVG及柔直换流阀技术达到国际先进水平，支持新能源高比例接入",
+          "patent_count": 150
+        },
+        {
+          "name": "智能变电站系统技术",
+          "description": "智能终端、合并单元、继电保护全系列自研，通过国家电网入网测试",
+          "patent_count": 100
+        }
+      ],
+      "tech_independence": "全部核心产品均基于自主研发设计，关键零部件如真空灭弧室、操动机构等实现自主生产，极少数高端芯片及传感器尚依赖进口",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在GIS/SVG市场与ABB、西门子等国际巨头在高端市场仍有差距，但性价比与响应速度优势明显，国内技术上与国际一线持平",
+      "rnd_personnel_ratio": "约30%",
+      "rnd_positioning": "研发投入强度持续高于行业平均，近三年研发营收比超10%，处于国内电气设备企业领先水平"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企（国家电网、南方电网等）",
+          "proportion_estimate": "约50%"
+        },
+        {
+          "type": "大型民企/工业企业（冶金、化工、新能源电站等）",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "海外电力公司及总包商",
+          "proportion_estimate": "约20%"
+        },
+        {
+          "type": "政府及基础设施项目",
+          "proportion_estimate": "约10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单饱满，可覆盖未来9-12个月生产，电网长期协议框架覆盖未来3-5年",
+      "order_acquisition_mode": "招投标、框架协议、战略合作、直销",
+      "repeat_purchase_rate": "电网客户复购率极高，二次设备及改造升级项目持续产生订单",
+      "key_customers": [
+        "国家电网有限公司（未上市，全球最大公用事业企业）",
+        "中国南方电网有限责任公司（未上市）",
+        "华能国际电力股份有限公司（600011.SH，近期股价震荡回升）",
+        "西门子能源（西门子能源，XETRA: ENR，近期股价偏弱，电力设备竞争）",
+        "中国电力建设集团（601669.SH，近期股价随基建波动）"
+      ],
+      "downstream_analysis": [
+        {
+          "business_segment": "开关类产品",
+          "direct_buyers": "国家电网、南方电网、省电力公司",
+          "representative_listed_customers": "无（客户为未上市电网公司），但终端用户包含华能国际（600011.SH）等，股价近期由低点反弹约10%",
+          "segment_revenue_contribution": "约35%",
+          "growth_trend": "电网骨干网架及特高压配套持续拉动，预计增长15-20%",
+          "purchaser_sentiment_conduction": "电网年度投资计划增加 -> 招标金额扩容 -> 开关类订单增长 -> 公司营收提升"
+        },
+        {
+          "business_segment": "无功补偿类",
+          "direct_buyers": "风电/光伏运营商、钢铁/石化企业、电网公司",
+          "representative_listed_customers": "龙源电力（001289.SZ），近期股价震荡偏弱；宝钢股份（600019.SH），股价弱势调整；国电南瑞（600406.SH）为集成商而非终端客户",
+          "segment_revenue_contribution": "约20%",
+          "growth_trend": "新能源并网要求推动SVG需求，预期增速20-25%",
+          "purchaser_sentiment_conduction": "新能源装机高增 -> 消纳压力加大 -> SVG及动态无功补偿需求急升 -> 公司订单与收入加速"
+        },
+        {
+          "business_segment": "EPC及海外业务",
+          "direct_buyers": "海外国家电力局、国际工程承包商",
+          "representative_listed_customers": "中国电建（601669.SH），股价中长期上行通道；北方国际（000065.SZ），股价近期反弹",
+          "segment_revenue_contribution": "约10%",
+          "growth_trend": "受益于一带一路及全球电网升级，订单增速约25-30%",
+          "purchaser_sentiment_conduction": "全球能源基建升温 -> EPC发包增加 -> 公司海外订单持续落地 -> 海外收入占比提升"
+        }
+      ],
+      "order_acquisition_details": {
+        "long_term_agreement_ratio": "约60%收入来自年度框架及长期协议",
+        "pricing_mechanism": "框架协议内价格每年议价或调整，产品型订单多为成本加成或随铜、钢材联动",
+        "catalyst": "电网投资超预期、特高压新线路核准、海外大型EPC中标",
+        "replacement_risk": "国网推动内部保护及自动化设备国产化自供风险中低，但对一次设备自供能力弱"
+      }
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为铜材、硅钢片、环氧树脂、开关部件等，基本国内供应充分，部分高精度传感器及芯片依赖进口",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高压试验能力及GIS洁净装配车间产能相对紧张，但扩产项目在建，仍无明显瓶颈",
+      "outsourcing_ratio": "约30%（部分机加工、铸件及非核心组件外包）",
+      "key_talent_dependence": "高压开关老专家及电力电子研发骨干为核心，存在一定的中高流失压力，但公司激励机制完善",
+      "ecosystem_dependence": "对国网及南网的技术标准有较强依赖，需持续跟踪并适应其反措和标准升级"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "新质生产力",
+        "国产替代",
+        "双碳",
+        "设备更新",
+        "新型电力系统",
+        "特高压"
+      ],
+      "policy_support_signals": [
+        "国家级高新技术企业，享受15%所得税优惠税率",
+        "承担多项国家电网重大装备科技攻关项目",
+        "入选工信部制造业单项冠军示范企业（消弧线圈）",
+        "连续多年获得政府研发及技改补贴",
+        "特高压建设及电网设备更新政策明确拉动采购"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "电力设备行业属于强监管行业，存在标准升级和并网技术要求提高的压力，但公司作为头部企业受益于行业门槛提高"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "无单一实际控制人，股权分散，公众持股为主",
+      "pledge_ratio_estimate": "低（大股东几乎无质押）",
+      "recent_trading": "近半年无大股东及高管大规模增减持记录，仅个别高管小额减持后即停止",
+      "governance_violations": [],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "长期聚焦输配电主业，并购均围绕核心能力展开，历史增长目标基本达成"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "主流GIS及SVG技术路线明确，固态开关等颠覆性技术短期内难以替代现有产品"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "部分核心IGBT及控制芯片仍依赖进口，存在地缘政治导致断供可能，但公司已推进国产替代方案"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "对国网/南网依赖度约50%，若电网投资下滑将直接影响；但电网投资具有逆周期属性，且公司已拓展海外及工业客户"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "电网设备入网认证严格，但公司产品资质齐全，标准变化反而有助于清退小厂"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "电力电子与高压领域复合型人才稀缺，若激励不足可能被挖角；公司近年来实施员工持股计划，风险可控"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有大量有效专利，且过往无重大技术侵权诉讼"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": []
+    },
+    "market_behavior_analysis": {
+      "price_trend": "震荡筑底后回升",
+      "price_trend_detail": "近15日由219.81高点快速回调至170后反弹，近5个交易日逐步企稳上升，今日收盘201.2，距离前高仍有一定距离",
+      "volume_ratio_signal": "温和放量",
+      "volume_ratio_detail": "今日量比1.45，成交178069手，高于近几日平均水平，市场关注度回升，买盘积极",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "根据最近三周收盘价（177.49,173.3,190.2）及其他周线估算，7周均线约178-183，当前价格201.2明显站上7周均线，中期趋势转强",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近三月无董监高及大股东增减持记录，表明内部人未对当前股价表达强烈多空看法",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "价格在快速调整后放量重上7周均线，量价配合健康，技术面由弱转强，筹码结构改善"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "特高压及超高压GIS新一轮招标启动",
+        "timeline": "2026Q3-Q4",
+        "probability": "高"
+      },
+      {
+        "catalyst": "大型海外EPC项目签约",
+        "timeline": "2026H2",
+        "probability": "中"
+      },
+      {
+        "catalyst": "新能源并网SVG订单加速释放",
+        "timeline": "2026-2027",
+        "probability": "高"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "低风险趋势",
+      "top_advantages": [
+        "一次设备+二次设备一体化解决方案能力业内稀缺，技术壁垒深",
+        "深度绑定新型电力系统建设，多产品线同时受益于新能源并网、特高压及设备更新政策"
+      ],
+      "top_risks": [
+        "若电网智能化投资节奏放缓，高度依赖电网的营收结构面临增长压力",
+        "高端功率半导体供应链受海外制约，极端情况下影响SVG及柔直产品交付"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "非财务维度呈现强劲的竞争格局、清晰的政策驱动和健康的订单储备，市场行为亦出现转强信号，整体基本面健康，中长期成长逻辑坚实。"
+    }
+  }
+}

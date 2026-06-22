@@ -1,0 +1,367 @@
+{
+  "ts_code": "600392.SH",
+  "stock_name": "盛和资源",
+  "generated_at": "2026-06-22T17:18:31.959135",
+  "raw_news_count": 27,
+  "ai_analysis": {
+    "stock_name": "盛和资源",
+    "ts_code": "600392.SH",
+    "analysis_date": "2026-06-22",
+    "analysis_time": "17:16:00",
+    "total_news_count": 27,
+    "analyzed_news_count": 20,
+    "valid_news_count": 8,
+    "expired_news_count": 12,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏空",
+    "sentiment_basis": "基于T1~T2时效内有效新闻的综合判断。T1新闻（近48小时）主要为行业情绪驱动（AI/军工需求炒作）与ESG评级（中性），无直接公司重大利好；T2新闻（3~7天）中存在明确的股东减持利空（王全根累计减持0.77%，涉及金额数亿），且已出现异常波动公告与机构净卖出信号。T3过期新闻已排除不计。多空力量对比中，行业情绪面偏多但已被市场反应，公司面实质利空更为真实且权重更高，整体偏空。",
+    "confidence": 0.65,
+    "bullish_count": 3,
+    "bearish_count": 4,
+    "neutral_count": 1,
+    "sentiment_score": {
+      "bullish_weighted_score": 1.7,
+      "bearish_weighted_score": 3.1,
+      "net_score": -1.4,
+      "bull_bear_ratio": "1:1.82",
+      "score_note": "利好来源主要为T1时效的行业题材新闻（★★），T2的融资买入数据视作中性偏多（★），因T2时效衰减已降权（×0.7）；利空来源为T2时效的股东减持（★★★★原始评级，T2时效降为★★★）及异常波动公告（中性偏空），部分因T2时效降权。所有T3/T4过期新闻已归零处理。"
+    },
+    "price_impact_forecast": {
+      "direction": "震荡",
+      "signal_strength": "偏空",
+      "signal_description": "偏空信号，近3~7日内股东减持与异常波动为主要压力驱动，T1行业情绪面炒作虽偏多但非直接基本面利好，且连续涨停后市场分歧加剧，机构净卖出表明资金面趋弱，整体动能偏向空方。",
+      "upside_condition": "T+0~T+3若有新的公司级重大利好（如大额订单、业绩预增公告）发布，或大盘/稀土板块强势放量上攻，可扭转空头情绪。",
+      "downside_condition": "若无新增利好，在股东减持及异常波动公告压力下，短线资金获利出逃概率较高，股价可能继续下行修正。",
+      "time_window": "T+0~T+3短线",
+      "limit_up_signal": "弱，除非发布百亿级以上利好且大盘配合，否则触发条件不充分。",
+      "limit_down_signal": "弱，因前期已连续涨停、今日可能有震荡，若无恐慌性利空，触发跌停需大盘系统性下跌配合。",
+      "key_uncertainty_factors": [
+        "大盘日内情绪与资金面流向",
+        "稀土板块整体热度持续性",
+        "公司是否有未预披露的重大基本面变化",
+        "大宗商品价格（稀土、镝等）日内波动"
+      ]
+    },
+    "summary": "偏空（中等信号）：近一周股东减持公告为核心利空驱动，行业题材情绪面利好已部分释放，若缺乏新增实质利好且大盘配合度低，短线或承压震荡，警惕减持落地带来的持续抛压。",
+    "key_news_analysis": [
+      {
+        "rank": 1,
+        "title": "AI高容MLCC爆发，全球高纯镝紧缺！重稀土格局或重塑，多股迎来涨停",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-22 03:27:00",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布仅约14小时，市场消化时间极短，冲击力保持原始评级，权重系数1.0。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，为行业需求端题材驱动，可提升板块关注度及估值想象空间，但非公司直接基本面利好，信号强度中等。",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "该新闻属于稀土行业需求端题材炒作，提及MLCC及军工需求增长可能推动高纯镝等重稀土价格上涨，有利于提升盛和资源的市场情绪溢价。由于并非公司具体业务订单或业绩，本质属于情绪面与题材共振，时效性极强但基本面支撑偏弱，冲击力评为★★★。需观察市场是否已提前反应板块联动（今日板块较强）。"
+      },
+      {
+        "rank": 2,
+        "title": "AI与军工等需求驱动 稀有金属股集体走强 东方钽业涨停",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-22 03:27:00",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布仅约14小时，原始评级处理。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但为同质化行业新闻，与新闻1内容高度重叠，叠加效应有限。",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "与新闻1内容高度重复，强调AI与军工需求驱动稀有金属行情，进一步强化市场情绪。由于非新增信息，实际增量冲击力有限，仅作为情绪叠加因子。"
+      },
+      {
+        "rank": 3,
+        "title": "资源为王时代开启！A股稀有金属股强势 云南锗业涨停",
+        "source": "搜狐网",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-22 03:17:00",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "约14小时，处理同上。",
+        "already_priced_in": "未反映",
+        "is_duplicate": true,
+        "duplicate_note": "为同时间段行业情绪新闻，与新闻1、2重叠，内容无增量信息。",
+        "event_type": "行业动态",
+        "sentiment": "利好",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "+正向",
+        "signal_strength": "偏多",
+        "price_impact_signal": "偏多信号，但因信息重复，边际递减效应明显，不单独增加冲击权重。",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "同类题材反复报道，本质是当日行情热点解读，对盛和资源股价影响已与整体板块情绪绑定，难以产生独立冲击。"
+      },
+      {
+        "rank": 4,
+        "title": "盛和资源伦交所ESG评级较上年维持C+...",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-21 23:29:02",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T1",
+        "timeliness_label": "即时有效",
+        "timeliness_note": "发布约18小时，评级维持不变，属常规披露，原始冲击力低。",
+        "already_priced_in": "未反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性信号，评级无变化，对短期股价基本无影响。",
+        "impact_time_window": "参考价值有限",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "ESG评级为C+且维持上年水平，在A股市场ESG投资尚非主流定价因子，该消息对日内或短期股价几乎无脉冲影响，仅作公司治理背景参考。"
+      },
+      {
+        "rank": 5,
+        "title": "盛和资源6月18日获融资买入9.92亿元，融资余额28.24亿元",
+        "source": "新浪财经",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 23:55:28",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布已超过3天，T2时效降级，冲击力下调1档，权重系数0.7。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "其他",
+        "sentiment": "中性",
+        "impact_level": "低",
+        "impact_stars_original": "★★",
+        "impact_stars_adjusted": "★",
+        "price_impact_direction": "○中性",
+        "signal_strength": "中性",
+        "price_impact_signal": "中性偏多信号，融资买入显示杠杆资金参与热情，但因T2且6月18日股价已有反应，现为复盘数据。",
+        "impact_time_window": "T+5~T+20中线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "大额融资买入表明短线多头力量较强，但该数据对应交易日为6月18日，当时股价已出现异常波动，现属历史资金面参考。T2时效下已部分反映在股价中，当前时间窗口参考价值削弱。"
+      },
+      {
+        "rank": 6,
+        "title": "A股晚间密集风险澄清多只大涨热门股挤除题材泡沫",
+        "source": "新浪网",
+        "source_credibility": "主流财经",
+        "credibility_pct": 85,
+        "published_at": "2026-06-18 19:43:00",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "超过3天，T2时效，权重0.7。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "监管",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号，市场风险澄清氛围对短线炒作情绪构成压制，但因非针对盛和资源独有，冲击力一般。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "风险澄清密集发布，旨在为题材炒作降温，对稀土板块中已经连续大涨的盛和资源具有情绪修正作用。但该新闻为宏观监管面描述，信号已部分反映在6月18日之后的震荡中。"
+      },
+      {
+        "rank": 7,
+        "title": "3天2板盛和资源：股东王全根4月30日至6月16日累计减持1350万股",
+        "source": "东方财富",
+        "source_credibility": "一般财经",
+        "credibility_pct": 70,
+        "published_at": "2026-06-18 09:44:16",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "发布约4天，T2时效降级，冲击力下调1档。",
+        "already_priced_in": "部分反映",
+        "is_duplicate": true,
+        "duplicate_note": "此事件在6月16日首次公告（新闻14-20），此为后续市场反应报道，核心信息已重复。",
+        "event_type": "股权变动",
+        "sentiment": "利空",
+        "impact_level": "高",
+        "impact_stars_original": "★★★★",
+        "impact_stars_adjusted": "★★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号，股东大幅减持在连续涨停背景下是明确利空，但因已过数天且股价已现异常波动，利空部分消化。",
+        "impact_time_window": "T+1~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "王全根作为持股5%以上股东，减持1350万股（占总股本约0.77%），减持期间为4月30日至6月16日，正好与股价大幅上涨窗口重合，有高位套现嫌疑，对持股信心打击较大。异常波动公告同期发布，加剧市场疑虑。但由于公告已过数日且股价已出现波动，当前时效下利空冲击递减。"
+      },
+      {
+        "rank": 8,
+        "title": "[异常波动]盛和资源(600392):盛和资源控股股份有限公司股票交易异常波动公告",
+        "source": "中财网",
+        "source_credibility": "官方公告",
+        "credibility_pct": 100,
+        "published_at": "2026-06-18 09:41:07",
+        "fetched_at": "2026-06-22 17:16:00",
+        "timeliness_level": "T2",
+        "timeliness_label": "短期有效",
+        "timeliness_note": "约4天，T2时效，权重0.7。",
+        "already_priced_in": "已反映",
+        "is_duplicate": false,
+        "duplicate_note": null,
+        "event_type": "监管",
+        "sentiment": "利空",
+        "impact_level": "中",
+        "impact_stars_original": "★★★",
+        "impact_stars_adjusted": "★★",
+        "price_impact_direction": "-负向",
+        "signal_strength": "偏空",
+        "price_impact_signal": "偏空信号，异常波动公告要求公司自查披露，通常引发投资者谨慎情绪，对短线炒作有冷却效应。",
+        "impact_time_window": "T+0~T+3短线",
+        "limit_up_down_risk": "无明显涨跌停风险",
+        "reason": "公司自查无应披露而未披露的重大事项，但公告本身释放了股价短期涨幅过大、偏离基本面的官方预警信号，叠加股东减持，构成双杀情绪。时效性已过高峰，当前信号减弱。"
+      }
+    ],
+    "categorized_insights": {
+      "positive_factors": [
+        "T1：AI/军工需求驱动稀土价格上涨预期，提振板块估值（行业情绪，★★★）",
+        "T1：稀有金属板块集体走强，市场关注度提升（资金行为，★★）"
+      ],
+      "negative_factors": [
+        "T2：持股5%以上股东王全根累计减持0.77%公司股份，涉及金额数亿，高位套现信号明确（★★★★原始，T2调整为★★★）",
+        "T2：公司发布股票交易异常波动公告，监管降温意图明显（★★★原始，T2调整为★★）",
+        "T2：机构净卖出3.07亿元，显示专业资金高位兑现意愿强烈（★★★）",
+        "T1/T2：市场风险澄清氛围对题材股炒作构成抑制（★★原始，T2调整为★）"
+      ],
+      "neutral_factors": [
+        "T1：ESG评级维持C+，无新增信息",
+        "T2：融资买入数据为历史资金面参考"
+      ],
+      "expired_factors": [
+        "T3/T4无相关过期高冲击事件，所有过期新闻均已排除不计入评分。"
+      ],
+      "geopolitical_factors": [
+        "无直接地缘政治因素影响。"
+      ]
+    },
+    "event_timeline": {
+      "immediate_impact": {
+        "timeframe": "T+0~T+3（1~3个交易日）",
+        "events": [
+          "T1：AI/军工需求题材驱动稀土板块情绪（利多）",
+          "T2残余影响：减持/异常波动公告压制（利空）"
+        ],
+        "signal": "偏空，短线多空交织，减持利空尚未完全消化，题材情绪托底但不足以独立推升，预计震荡偏弱。"
+      },
+      "short_term_impact": {
+        "timeframe": "T+5~T+20（本月内）",
+        "events": [
+          "T2：股东减持计划完成后的后续影响消化",
+          "T2：异常波动自查后可能的监管指引或公司动态"
+        ],
+        "signal": "偏空，若无新利好催化，减持余威及高位筹码松动压力可能导致股价重心下移。"
+      },
+      "long_term_impact": {
+        "timeframe": "1个月以上",
+        "events": [
+          "T3/T4：无趋势性高冲击过期事件"
+        ],
+        "signal": "中性偏空，稀土中长期需求逻辑仍在，但公司治理信号（减持）及目前估值偏高需时间消化，不确定性较高。"
+      }
+    },
+    "risk_assessment": {
+      "level": "高",
+      "main_risks": [
+        {
+          "risk": "大股东减持持续发酵引发跟风抛售",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，可能导致短线破位下行，但若无新增利空，尚不具备连续跌停条件。",
+          "trigger_condition": "若大宗减持信息被市场进一步解读，或新浮现其他5%以上股东减持意向公告。"
+        },
+        {
+          "risk": "稀土板块情绪迅速退潮",
+          "signal": "偏空",
+          "potential_impact_signal": "偏空，板块整体承压将放大盛和资源跌幅。",
+          "trigger_condition": "稀土现货价格走弱，或行业龙头发布利空，或大盘出现系统性调整。"
+        },
+        {
+          "risk": "异常波动公告后续监管介入",
+          "signal": "偏空",
+          "potential_impact_signal": "强烈看空，若监管层下发关注函或停牌核查，短期流动性将冻结。",
+          "trigger_condition": "交易所下发关注函、要求进一步披露或采取警示措施。"
+        }
+      ],
+      "tail_risk": "极端情景：公司因异常波动停牌核查且发现未披露重大利空（如更多股东质押平仓风险），叠加稀土价格暴跌，可能触发连续跌停，但目前该情景概率较低，前提是出现新的监管介入或基本面崩塌信号。"
+    },
+    "investment_suggestion": {
+      "action": "观望",
+      "urgency": "较紧急（本周内）",
+      "reason": "当前时效内新闻（近48小时）缺乏公司直接重大利好，行业题材情绪已被市场部分消化，而近一周股东减持与异常波动公告构成实质性利空压力。在没有新的强有力做多信号出现前，追高风险较大。建议观望，等待更明确的突破或回调企稳信号。",
+      "entry_strategy": "观望为主。若考虑中线介入，应等待股价回落至连续涨停前平台区域并缩量企稳，且确认无新增减持公告或监管利空；短线无良好盈亏比进场点。",
+      "position_size": "当前不建议新开仓。已有持仓者应评估减持事件影响，若跌破关键技术位应酌情减仓以控制风险。",
+      "key_watch_points": [
+        "后续是否有其他5%以上股东减持预告披露",
+        "公司近期是否将发布业绩预告或其他经营进展",
+        "稀土现货价格（氧化镝、镨钕等）走势",
+        "7月初公布的6月产销或运营数据",
+        "是否会收到交易所进一步监管问询"
+      ]
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-22 17:16:55",
+      "news_time_range": "Mon, 02 Fe 至 Tue, 26 Ma"
+    }
+  }
+}

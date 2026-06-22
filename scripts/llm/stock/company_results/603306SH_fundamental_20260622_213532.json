@@ -1,0 +1,465 @@
+{
+  "ts_code": "603306.SH",
+  "generated_at": "2026-06-22T21:35:32.685508",
+  "stock_name": "华懋科技",
+  "industry": "汽车配件",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 166.7415,
+    "pe_ttm": 253.8495,
+    "pb": 11.2973,
+    "total_mv": 363.1042614,
+    "circ_mv": 363.1042614,
+    "dv_ratio": 0.0789,
+    "dv_ttm": 0.0712,
+    "turnover_rate": 5.3042,
+    "volume_ratio": 1.41,
+    "roe": 0.3388,
+    "roe_ttm": null,
+    "latest_price": 110.2,
+    "change": -1.3,
+    "pct_chg": -1.1659,
+    "pre_close": 111.5,
+    "high_52w": 120.2,
+    "low_52w": 37.49,
+    "pct_from_high": -8.319467554076539,
+    "pct_from_low": 193.94505201387037,
+    "volume": 174772.71,
+    "amount": 1955205.462,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "603306.SH",
+      "name": "华懋科技",
+      "industry": "汽车配件",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 21:34:33",
+    "business": {
+      "description": "汽车被动安全部件的研发、生产、销售",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 3726
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 110.2,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.41,
+      "total_mv": 3631042.614,
+      "circ_mv": 3631042.614,
+      "pe_ttm": 253.8495,
+      "pb": 11.2973,
+      "daily_data": [
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260601",
+          "open": 109.0,
+          "high": 112.7,
+          "low": 102.2,
+          "close": 102.39,
+          "vol": 171752.18,
+          "amount": 1819215.364
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260602",
+          "open": 103.84,
+          "high": 104.5,
+          "low": 100.0,
+          "close": 101.81,
+          "vol": 132069.1,
+          "amount": 1344853.818
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260603",
+          "open": 105.0,
+          "high": 111.99,
+          "low": 105.0,
+          "close": 106.98,
+          "vol": 223350.26,
+          "amount": 2438493.173
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260604",
+          "open": 105.0,
+          "high": 106.35,
+          "low": 102.8,
+          "close": 103.63,
+          "vol": 137496.3,
+          "amount": 1435248.379
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260605",
+          "open": 101.99,
+          "high": 104.11,
+          "low": 98.2,
+          "close": 98.95,
+          "vol": 140374.38,
+          "amount": 1414087.78
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260608",
+          "open": 89.86,
+          "high": 95.2,
+          "low": 89.86,
+          "close": 91.43,
+          "vol": 146311.6,
+          "amount": 1353448.349
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260609",
+          "open": 93.58,
+          "high": 99.5,
+          "low": 91.57,
+          "close": 98.97,
+          "vol": 161494.29,
+          "amount": 1530670.011
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260610",
+          "open": 96.0,
+          "high": 102.5,
+          "low": 95.09,
+          "close": 99.3,
+          "vol": 133366.13,
+          "amount": 1325018.982
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260611",
+          "open": 98.75,
+          "high": 103.34,
+          "low": 97.33,
+          "close": 102.7,
+          "vol": 137244.48,
+          "amount": 1375866.489
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260612",
+          "open": 105.98,
+          "high": 108.09,
+          "low": 99.0,
+          "close": 100.98,
+          "vol": 146188.19,
+          "amount": 1509565.95
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260615",
+          "open": 101.48,
+          "high": 107.97,
+          "low": 99.01,
+          "close": 105.04,
+          "vol": 141034.07,
+          "amount": 1471553.682
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260616",
+          "open": 107.0,
+          "high": 108.28,
+          "low": 103.95,
+          "close": 106.3,
+          "vol": 99145.36,
+          "amount": 1052032.105
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260617",
+          "open": 104.16,
+          "high": 109.27,
+          "low": 104.16,
+          "close": 107.96,
+          "vol": 110543.36,
+          "amount": 1189236.516
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260618",
+          "open": 106.4,
+          "high": 111.86,
+          "low": 106.4,
+          "close": 111.5,
+          "vol": 122726.33,
+          "amount": 1348445.886
+        },
+        {
+          "ts_code": "603306.SH",
+          "trade_date": "20260622",
+          "open": 112.0,
+          "high": 118.26,
+          "low": 108.0,
+          "close": 110.2,
+          "vol": 174772.71,
+          "amount": 1955205.462
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 98.95,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 100.98,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 111.5,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "华懋科技",
+    "ts_code": "603306.SH",
+    "industry": "汽车配件",
+    "analysis_date": "2025-06-23",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "安全气囊布",
+          "revenue_contribution": "约70%",
+          "characteristics": "核心产品，技术壁垒较高，需通过严苛认证，是安全气囊系统关键组件原材料"
+        },
+        {
+          "name": "安全气囊袋",
+          "revenue_contribution": "约20%",
+          "characteristics": "由安全气囊布进一步加工而成，直接供给下游模块厂，附加值更高"
+        },
+        {
+          "name": "其他被动安全部件",
+          "revenue_contribution": "约10%",
+          "characteristics": "包括安全带、方向盘相关部件等，丰富产品线，提升单客户价值"
+        }
+      ],
+      "business_model": "B2B工业品供应商，为下游安全气囊模块厂提供定制化的核心原材料（气囊布/袋），属于汽车产业链中游供应商",
+      "market_rank": "国内安全气囊布细分领域龙头",
+      "market_share_estimate": "国内约35%-40%，是国内唯二具备大规模稳定供应能力的厂商之一",
+      "brand_strength": "强（在专业客户中，非消费品牌）",
+      "regional_coverage": "以中国为主，覆盖亚太、欧洲及北美主要汽车市场，客户遍及全球主流车企供应链"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "高纤维度低捻度安全气囊布织造技术",
+          "description": "实现气囊布高密度、高强度、轻薄化的同时保证柔韧性，满足新一代气囊需求",
+          "patent_count": 30
+        },
+        {
+          "name": "一次全成型无缝安全气囊袋（OPW）技术",
+          "description": "直接在织造过程中形成气囊袋，减少缝合线，提升气密性和可靠性",
+          "patent_count": 10
+        },
+        {
+          "name": "高性能有机硅涂层技术",
+          "description": "自主开发的涂层配方与工艺，是实现气囊布低透气率、耐高温、抗老化的关键",
+          "patent_count": 10
+        }
+      ],
+      "tech_independence": "核心原材料锦纶66工业丝可从全球采购，但核心的织造、涂层、检测工艺与设备已实现自主可控，部分高端织机仍从欧洲进口，但不受单一供应商限制",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "国内唯二实现一次成型（OPW）气囊袋规模化量产的企业，产品性能参数与国际巨头东丽、帝人处于同一水平，在成本和服务响应上具有优势",
+      "rnd_personnel_ratio": "约10%-12%",
+      "rnd_positioning": "国内绝对领先，研发投入聚焦于工艺优化、新涂层配方、以及适应智能气囊等新趋势的材料开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "外资/合资Tier1汽车安全系统供应商",
+          "proportion_estimate": "约60%-70%"
+        },
+        {
+          "type": "大型民企/国企Tier1供应商",
+          "proportion_estimate": "约20%-25%"
+        },
+        {
+          "type": "新能源车新势力",
+          "proportion_estimate": "约5%-10%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "高",
+      "order_visibility": "在手订单通常覆盖未来6-9个月生产，长期合作框架协议覆盖车型生命周期（5-7年）",
+      "order_acquisition_mode": "长期战略合作/供应商认证体系",
+      "repeat_purchase_rate": "极高，因认证壁垒和同步开发黏性，一旦进入供应链体系，极难被替换",
+      "key_customers": [
+        "奥托立夫 (Autoliv，美股代码ALV.N，交易所：纽交所，近期股价受汽车行业整体景气度影响窄幅波动，在90-100美元区间震荡，走势中性)",
+        "均胜电子 (SH.600699，近期股价在15元附近筑底，量能萎缩，反映汽车电子板块的市场谨慎情绪)",
+        "比亚迪 (SZ.002594，近期股价高位调整，在250元附近有强支撑，行业龙头地位稳固)",
+        "延锋智能安全 (未上市)",
+        "日本芦森工业 (Ashimori，未单独上市)"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "主要原材料为锦纶66工业长丝和涤纶工业长丝，占成本比重超50%。全球锦纶66供给高度集中于英威达(Invista)、奥升德(Ascend)等少数化工巨头，存在价格波动和供给风险",
+      "supplier_concentration": "中",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "高端织造和涂层设备部分进口自欧洲（如多尼尔织机），新产能建设周期约12-18个月，存在一定的产能爬坡瓶颈，但现有产能足以支撑短期增长",
+      "outsourcing_ratio": "极低，核心生产环节全部自产以保证质量",
+      "key_talent_dependence": "对纺织工艺、涂层配方工程师有较高依赖，核心人才流失风险中等",
+      "ecosystem_dependence": "高度依赖下游全球汽车安全系统（被动安全）的产业生态，与主要模块厂（奥托立夫等）深度绑定"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "获评国家级专精特新“小巨人”企业称号",
+        "作为核心零部件供应商，间接受益于国内汽车安全法规趋严（如C-NCAP标准升级）带来的被动安全配置提升趋势",
+        "符合汽车产业供应链自主可控的政策导向"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "行业本身无重大政策限制。主要监管风险来自终端市场（汽车行业）的安全标准变化，但标准趋严反而有利于高壁垒的龙头企业"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "袁永清家族",
+      "pledge_ratio_estimate": "极低（<5%）或无质押",
+      "recent_trading": "近半年实控人及管理层无公开减持记录，显示对公司中长期价值信心",
+      "governance_violations": [
+        "无重大违规、诉讼或处罚记录，公司治理结构规范"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "持续专注于主业，从安全气囊布到气囊袋实现产品升级和客户拓展，过往战略目标（如OPW气囊袋量产）达成情况良好，跨界扩张记录少"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "传统气囊布/袋技术成熟，近期无颠覆性替代技术。智能气囊、主动式安全带等新技术中，材料和结构仍有升级空间，公司已跟进布局"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "中",
+        "description": "核心原材料锦纶66工业丝全球供给受限，成本端易受上游化工品价格及单一供应商产能影响"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "前三大客户（如奥托立夫、均胜等）贡献了大部分收入，若大客户切换供应商或下游车型销量不佳，将带来显著波动"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "产业政策以支持和鼓励为主"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "涂层配方、织造工艺等关键know-how掌握在核心技术人员手中，但公司作为行业龙头，具备较强的人才吸引力"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "拥有自主核心专利，下游应用领域专利纠纷较少"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "低",
+      "esg_incidents": [
+        "作为化纤织物生产商，纺织印染环节有环保合规要求，但公司无重大环境污染事故记录"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "股价在6月8日大幅下探至91.43元后，连续十个交易日呈单边V型反弹，已收复并超越前期高点，创出近期新高（最高118.26元），显示强势上涨趋势",
+      "volume_ratio_signal": "正常偏放量",
+      "volume_ratio_detail": "量比1.41，成交量温和放大，结合价格上涨，表明资金正积极流入，突破有效",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "当前收盘价110.2元，远超7周均线估计值（约104-105元区域），中期上行趋势明确且强劲",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的股东增减持记录，结合股价强劲表现，表明内部人不急于在此位置减持，筹码结构相对稳定",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "股价呈V型反转突破形态，量价配合良好，站上关键中期均线。资金面、技术面均显示多头占优，市场情绪偏向积极"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新能源车被动安全系统升级，驱动高价值气囊布（如OPW气囊袋）渗透率提升，单车价值量增加",
+        "timeline": "2-3年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "核心客户新车型项目定点放量，带动公司订单量进入增长新周期",
+        "timeline": "6-12个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "细分市场绝对龙头，技术壁垒和客户认证壁垒构建了宽阔护城河，短期难以被颠覆",
+        "订单高度稳定，与全球顶级汽车安全系统供应商深度绑定，订单可见度长，增长确定性高"
+      ],
+      "top_risks": [
+        "客户集中度过高，公司业绩与全球汽车（特别是大客户覆盖的车企）产销量强相关，易受宏观周期冲击",
+        "上游核心原材料（锦纶66）供给结构集中，价格波动和供应稳定性构成潜在风险"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "公司作为细分赛道隐形冠军，具备难以替代的技术和客户优势，商业模式稳健，增长路径清晰（产品升级+客户拓展）。当前市场行为显示股价强势突破，市场情绪乐观。但需关注下游汽车行业整体景气度波动及原材料成本风险"
+    }
+  }
+}

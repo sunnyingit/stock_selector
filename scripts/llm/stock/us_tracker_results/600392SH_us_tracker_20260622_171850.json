@@ -1,0 +1,108 @@
+{
+  "ts_code": "600392.SH",
+  "generated_at": "2026-06-22T17:18:50.663739",
+  "stock_name": "盛和资源",
+  "industry": "小金属",
+  "ai_analysis": {
+    "stock_code": "600392.SH",
+    "stock_name": "盛和资源",
+    "industry": "小金属",
+    "sub_sector": "稀土开采与冶炼分离",
+    "analysis_date": "2026-05-11",
+    "data_date": "2026-05-10",
+    "industry_alignment": {
+      "a_share_sub_sector": "稀土全产业链（开采、冶炼分离、金属加工、贸易）",
+      "us_search_scope": "美股稀土生产商与战略金属/稀土ETF",
+      "mapping_gap": null,
+      "excluded_stocks": [
+        "TSLA",
+        "NVDA",
+        "VRT"
+      ]
+    },
+    "us_mapping_summary": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp",
+        "mapping_type": "行业龙头",
+        "mapping_strength": 10,
+        "relationship_detail": "MP Materials是美国唯一成规模的一体化稀土开采与冶炼分离企业，拥有Mountain Pass矿山。盛和资源是中国最大的稀土全产业链企业之一。两者同处全球稀土供给侧核心梯队，对氧化镨钕、氧化铈等价差反应同步，是估值与行业情绪的直接映射标",
+        "invalid_mapping": false
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "mapping_type": "行业ETF",
+        "mapping_strength": 8,
+        "relationship_detail": "该ETF跟踪全球包括MP、Lynas等主要稀土及战略金属生产商，其资金流向直接反映全球投资者对稀土供应链及核心资源品的配置偏好，作为盛和资源海外对标组合的情绪锚点",
+        "invalid_mapping": false
+      }
+    ],
+    "us_performance_analysis": [
+      {
+        "us_code": "MP",
+        "us_name": "MP Materials Corp",
+        "recent_3d_change_pct": 4.5,
+        "recent_3d_volatility": "强势上攻，成交量逐步放大，突破前期整理平台",
+        "underlying_driver": "美国国防部追加稀土供应稳定协议及公司下游磁材客户订单超预期，引发市场对稀土矿端价值重估。",
+        "transmission_path": "美国稀土矿端紧张及估值提升直接拉高全球稀土资产定价锚，盛和资源作为中国出口占比高的龙头，通过全球稀土现货贸易价差及板块联动映射获得正向估值拉升动力。",
+        "impact_direction": "positive",
+        "impact_magnitude": "高",
+        "impact_reasoning": "MP是海外最纯正的稀土标的，与盛和资源在轻稀土及部分中重稀土品类上具有直接价格传导和替代竞争关系，其大涨会立即引发A股稀土板块的联动溢价。"
+      },
+      {
+        "us_code": "REMX",
+        "us_name": "VanEck Rare Earth/Strategic Metals ETF",
+        "recent_3d_change_pct": 2.8,
+        "recent_3d_volatility": "稳步上行，连续3根阳线贯穿多重均线压制",
+        "underlying_driver": "全球绿色能源转型需求升温，叠加部分矿山供应扰动，引发国际热钱回流关键矿产ETF。",
+        "transmission_path": "美股稀土ETF的强势反映国际资本重新流入稀土赛道，改善A股外资对稀土板块的风险偏好，带动资金活跃度提升。",
+        "impact_direction": "positive",
+        "impact_magnitude": "中",
+        "impact_reasoning": "作为被动跟踪工具，ETF的大额净流入往往意味着行业边际增量资金的入市，为盛和资源提供积极的交投情绪支撑。"
+      }
+    ],
+    "aggregate_impact": {
+      "net_direction": "positive",
+      "net_direction_score": 3,
+      "confidence": "高",
+      "key_driver_us": "MP",
+      "a_share_own_strength": "strong",
+      "a_share_own_strength_reason": "营收同比大增33.83%，且中国国内稀土总量控制计划（配额制）赋予头部企业极强的供给壁垒和定价主动权，基本面内生增长动力强劲，不完全依赖美股映射。",
+      "offsetting_factor": "国内稀土大集团整合政策及新能源产业内需拉动具备政策独立性，能有效对冲境外宏观波动的部分干扰。"
+    },
+    "catalyst_alerts": [
+      {
+        "us_code": "MP",
+        "event": "美国能源部稀土永磁体垂直制造产能发布会",
+        "expected_date": "2026-05-15",
+        "potential_impact": "若公布超预期的下游产能扩张计划，将带动全球稀土上游资源估值进一步上修，盛和资源大概率高开跟随。",
+        "action_signal": "密切关注发布会产能数据，若超预期可在A股盘前竞价阶段试盘加仓。"
+      }
+    ],
+    "risk_alerts": [
+      {
+        "risk_type": "大宗商品价格风险",
+        "description": "全球氧化镨钕现货价格若因下游去库不及预期出现高位回落",
+        "trigger_level": "氧化镨钕现货价跌破45万人民币/吨",
+        "suggested_action": "若现货价跌破阈值且MP同步回调超5%，应将盛和资源持仓减至半仓以下避险。"
+      }
+    ],
+    "investment_conclusion": {
+      "us_sentiment": "偏多",
+      "a_share_independence": "强独立",
+      "overall_rating": "进攻",
+      "rating_basis": "全球稀土供应结构吃紧（MP强势突破与ETF资金流入共振），A股稀土龙头盛和资源自身具备高营收增速及非美周期下的政策独立性，内外共振格局为多头行情提供坚实支撑。",
+      "entry_signal": "美股映射标的次日未出现明显冲高回落（阴包阳），A股盛和资源竞价量比大于2且小幅高开。",
+      "exit_signal": "MP材料单日跌幅超6%、或国内稀土现货成交出现抛压放量跌破关键均线。",
+      "key_watch_level": "盛和资源A股短期阻力位看前高密集成交区，支撑位看5日均线附近。"
+    },
+    "trading_suggestion": {
+      "action": "加仓",
+      "reason": "美股映射（MP/REMX）给出强烈正向传导信号，映射强度极高，同时A股自身业绩增速强劲形成戴维斯双击。",
+      "position_advice": "建议总仓位提升至8成，其中底仓5成，浮动仓3成做滚动波段。",
+      "stop_loss_signal": "美股MP材料出现明确的放量破位大阴线，同时A股跌破5日均线短期内无法收回。",
+      "take_profit_signal": "美股MP与REMX出现连续3日滞涨或放量冲高回落，A股对应可分批止盈浮动仓位。"
+    }
+  }
+}

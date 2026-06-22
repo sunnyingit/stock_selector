@@ -1,0 +1,431 @@
+{
+  "ts_code": "002171.SZ",
+  "generated_at": "2026-06-21T23:11:12.897316",
+  "stock_name": "楚江新材",
+  "industry": "铜",
+  "valuation_metrics": {
+    "trade_date": "20260618",
+    "pe": 65.1377,
+    "pe_ttm": 63.738,
+    "pb": 2.8025,
+    "total_mv": 249.60784901999997,
+    "circ_mv": 248.19344270000002,
+    "dv_ratio": null,
+    "dv_ttm": 0.5202,
+    "turnover_rate": 13.1428,
+    "volume_ratio": 1.22,
+    "roe": 1.5916,
+    "roe_ttm": null,
+    "latest_price": 15.38,
+    "change": 0.38,
+    "pct_chg": 2.5333,
+    "pre_close": 15.0,
+    "high_52w": 15.96,
+    "low_52w": 8.21,
+    "pct_from_high": -3.634085213032582,
+    "pct_from_low": 87.33252131546892,
+    "volume": 2120910.13,
+    "amount": 3239108.90104,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "002171.SZ",
+      "name": "楚江新材",
+      "industry": "铜",
+      "market": "主板"
+    },
+    "data_time": "2026-06-21 23:10:37",
+    "business": {
+      "description": "主要从事黄铜、锡磷青铜两大系列铜基合金板带材的研发、生产、销售和服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 8218
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 15.38,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": null,
+      "total_mv": null,
+      "circ_mv": null,
+      "pe_ttm": null,
+      "pb": null,
+      "daily_data": [
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260601",
+          "open": 11.7,
+          "high": 12.04,
+          "low": 11.6,
+          "close": 11.75,
+          "vol": 507221.49,
+          "amount": 601519.629
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260602",
+          "open": 11.75,
+          "high": 12.04,
+          "low": 11.59,
+          "close": 11.97,
+          "vol": 597952.8,
+          "amount": 712464.453
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260603",
+          "open": 12.13,
+          "high": 13.17,
+          "low": 12.13,
+          "close": 12.88,
+          "vol": 1777303.22,
+          "amount": 2300985.364
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260604",
+          "open": 12.67,
+          "high": 12.98,
+          "low": 12.39,
+          "close": 12.72,
+          "vol": 1354947.9,
+          "amount": 1718029.53
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260605",
+          "open": 12.7,
+          "high": 13.27,
+          "low": 12.7,
+          "close": 12.85,
+          "vol": 1452624.04,
+          "amount": 1885751.759
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260608",
+          "open": 12.51,
+          "high": 13.24,
+          "low": 12.45,
+          "close": 13.24,
+          "vol": 1460201.89,
+          "amount": 1894944.276
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260609",
+          "open": 13.18,
+          "high": 13.47,
+          "low": 12.93,
+          "close": 13.44,
+          "vol": 1454498.3,
+          "amount": 1926561.32331
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260610",
+          "open": 13.2,
+          "high": 13.35,
+          "low": 12.6,
+          "close": 12.7,
+          "vol": 1039329.07,
+          "amount": 1337645.54853
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260611",
+          "open": 12.35,
+          "high": 13.18,
+          "low": 12.24,
+          "close": 12.88,
+          "vol": 1032389.67,
+          "amount": 1333788.1942
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260612",
+          "open": 13.1,
+          "high": 13.71,
+          "low": 12.89,
+          "close": 13.59,
+          "vol": 1668831.75,
+          "amount": 2231944.47917
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260615",
+          "open": 13.58,
+          "high": 14.03,
+          "low": 13.46,
+          "close": 13.77,
+          "vol": 1751138.14,
+          "amount": 2415925.0414
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260616",
+          "open": 13.77,
+          "high": 14.88,
+          "low": 13.6,
+          "close": 14.34,
+          "vol": 1876855.2,
+          "amount": 2669154.87425
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260617",
+          "open": 14.01,
+          "high": 15.48,
+          "low": 13.83,
+          "close": 15.0,
+          "vol": 2398195.1,
+          "amount": 3495821.45648
+        },
+        {
+          "ts_code": "002171.SZ",
+          "trade_date": "20260618",
+          "open": 14.85,
+          "high": 15.96,
+          "low": 14.65,
+          "close": 15.38,
+          "vol": 2120910.13,
+          "amount": 3239108.90104
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 12.85,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 13.59,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 15.38,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "楚江新材",
+    "ts_code": "002171.SZ",
+    "industry": "铜",
+    "analysis_date": "2025-07-16",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "黄铜、锡磷青铜铜基合金板带材",
+          "revenue_contribution": "占主营收入比例大于90%",
+          "characteristics": "传统高性能铜合金材料，广泛应用于电子电气、通讯、汽车、家电等领域，属于基础工业材料"
+        }
+      ],
+      "business_model": "B2B工业品材料供应商，产品同质化程度较高，以规模、成本、渠道和客户关系为核心竞争要素",
+      "market_rank": "国内铜板带材行业前列，属于第一梯队",
+      "market_share_estimate": "估计全国铜板带材市占率约8%-12%",
+      "brand_strength": "中",
+      "regional_coverage": "全国性覆盖，主要为华东、华南等制造业集聚区"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "铜合金熔炼与轧制工艺",
+          "description": "核心在于合金成分控制、板型控制、表面质量处理，行业通用工艺较多，工艺诀窍沉淀于产线参数与经验积累",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "全部自研，常规材料环节不存在卡脖子风险，但高精度装备如精密轧机、检测仪器有部分进口依赖",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "产品以黄铜、锡磷青铜为主，属于成熟大类材料，技术壁垒主要体现在成品率、一致性、成本控制，差异化难度较大",
+      "rnd_personnel_ratio": "信息不足，预估低于10%",
+      "rnd_positioning": "作为传统加工行业，研发强度普遍不高，更多聚焦工艺优化与新产品认证导入"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "大型民企",
+          "proportion_estimate": "约40%-50%"
+        },
+        {
+          "type": "中小企",
+          "proportion_estimate": "约30%-40%"
+        },
+        {
+          "type": "海外",
+          "proportion_estimate": "约10%-20%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "订单可见度通常为1-3个月，以短单和月度订单为主，价格随行就市，缺少长期锁价锁量协议",
+      "order_acquisition_mode": "直销+渠道分销，部分大客户长期合作供货",
+      "repeat_purchase_rate": "较高，下游客户切换成本低，但运行稳定后倾向于维持供应商名录",
+      "key_customers": [
+        "无公开披露的长期单一巨量客户，以电子电气、汽车零部件行业的知名制造企业为主"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心原材料为电解铜、废杂铜，完全大宗商品化，采购来源多样，但价格高度依赖期货市场，成本透明度高",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "低",
+      "bottleneck_risk": "无明显产能瓶颈，行业整体开工率受订单和加工费制约，非设备不足",
+      "outsourcing_ratio": "预计外包加工比例较低，核心熔铸、热轧和冷轧工序均自制",
+      "key_talent_dependence": "对经验型工艺工程师、设备维护人员有一定依赖，但整体可替代性中等，不存在单点人物风险",
+      "ecosystem_dependence": "对下游电子、汽车、家电行业景气度高度敏感，对特定平台无依赖"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "设备更新",
+        "高端制造基础材料"
+      ],
+      "policy_support_signals": [
+        "部分地方政府对技改项目给予补贴",
+        "进入部分省级新材料重点企业名单",
+        "暂无国家级专精特新小巨人或制造业单项冠军明确认定信息"
+      ],
+      "regulatory_risk": "中",
+      "regulatory_risk_detail": "作为高耗能和涉及金属熔炼的行业，面临日趋严格的环保排放标准和能耗双控限制，新产能审批难度加大，存量产能可能面临限产压力"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "信息不足",
+      "pledge_ratio_estimate": "信息不足",
+      "recent_trading": "近半年增减持情况未提供",
+      "governance_violations": [
+        "信息不足，暂无公开重大违规披露"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "主业聚焦铜基材料加工，未见明显的跨界或主业频繁变更，战略清晰但缺乏爆发性增长逻辑"
+    },
+    "esg_summary": {
+      "environmental_risk": "高",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "8218名员工规模较大，但作为重资产、高耗能行业，环保和安全是持续挑战"
+      ]
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "黄铜、锡磷青铜技术成熟百年，短期内被颠覆概率极低，但高端材料升级缓慢会压低长期估值"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "主材电解铜为全球大宗商品，供应来源广泛，核心设备虽部分进口但在国内已有替代选择"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "下游需求受宏观周期影响大，客户结构相对稳健但集中度中等，一旦下游大幅砍单将直接冲击产能利用率和加工费"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "中",
+        "description": "环保、能耗、双碳政策持续加码，铜加工被多地视为两高项目，存在限产和成本抬升的风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "低",
+        "description": "工艺经验可复制传承，人力市场可替代性较高"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "行业以工艺技术诀窍为主，非专利密集型，知识产权纠纷风险较低"
+      }
+    ],
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日价格从11.75快速拉升至15.38，涨幅约31%，连续出现大阳线并刷新阶段高点，短期呈显著强势上攻",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "6月3日起成交量明显放大，尤其是6月17日和18日量能达到前期数倍，为典型的量增价涨，资金入场迹象突出",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "基于近两周价格飙升，股价大幅站上7周均线，中期趋势已转折向上，均线由平转多头排列可能性高",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近半年无股东增减持记录，缺乏内部多空信号，当前行情驱动力主要来自市场面",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "连续放量上涨、量价配合良好、中期周线级别突破，筹码锁定迹象与短线获利盘回吐风险并存，整体短期倾向多头，但波动风险加大"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "铜价或加工费上涨周期带动盈利能力修复",
+        "timeline": "6-12个月",
+        "probability": "中"
+      },
+      {
+        "catalyst": "向高附加值铜合金板材延伸，提升产品结构和单位毛利",
+        "timeline": "1-2年",
+        "probability": "低"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "国内铜板带材细分领域具备规模优势和稳固客户网络，属于内需基础材料不可缺的环节",
+        "成本结构中原材料为大宗铜，波动风险向下游可部分传导，商业模式抗风险能力中等"
+      ],
+      "top_risks": [
+        "加工费长期承压，产品差异化程度低，毛利率空间被上下游双向压缩",
+        "环保和能耗政策监管持续升级，可能导致额外资本开支或产能受限"
+      ],
+      "investment_suggestion": "中性",
+      "suggestion_basis": "公司处于成熟基础材料行业，无明显技术壁垒和爆发增长点，近期股价快速上涨主要由资金驱动而非基本面质变，需警惕短期过热后的剧烈波动，中长期需跟踪高端化转型的实质进展"
+    }
+  }
+}

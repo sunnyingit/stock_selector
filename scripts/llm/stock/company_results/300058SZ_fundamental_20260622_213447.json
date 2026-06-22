@@ -1,0 +1,499 @@
+{
+  "ts_code": "300058.SZ",
+  "generated_at": "2026-06-22T21:34:47.667147",
+  "stock_name": "蓝色光标",
+  "industry": "广告包装",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 256.004,
+    "pe_ttm": 225.3145,
+    "pb": 7.2211,
+    "total_mv": 575.15343624,
+    "circ_mv": 557.16443406,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 11.4896,
+    "volume_ratio": 1.71,
+    "roe": 1.5905,
+    "roe_ttm": null,
+    "latest_price": 16.02,
+    "change": 0.77,
+    "pct_chg": 5.0492,
+    "pre_close": 15.25,
+    "high_52w": 24.43,
+    "low_52w": 6.08,
+    "pct_from_high": -34.42488743348343,
+    "pct_from_low": 163.48684210526315,
+    "volume": 3995994.81,
+    "amount": 6282441.15861,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "300058.SZ",
+      "name": "蓝色光标",
+      "industry": "广告包装",
+      "market": "创业板"
+    },
+    "data_time": "2026-06-22 21:34:03",
+    "business": {
+      "description": "为企业提供品牌管理服务。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [
+        {
+          "ann_date": "20260603",
+          "holder_name": "熊剑",
+          "in_de": "DE",
+          "change_vol": 354540.0,
+          "change_ratio": 0.0102
+        },
+        {
+          "ann_date": "20260603",
+          "holder_name": "赵文权",
+          "in_de": "DE",
+          "change_vol": 15500000.0,
+          "change_ratio": 0.4457
+        }
+      ],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 2431
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 16.02,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 1.71,
+      "total_mv": 5751534.3624,
+      "circ_mv": 5571644.3406,
+      "pe_ttm": 225.3145,
+      "pb": 7.2211,
+      "daily_data": [
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260601",
+          "open": 16.83,
+          "high": 18.3,
+          "low": 16.65,
+          "close": 17.96,
+          "vol": 6019376.7,
+          "amount": 10585034.865
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260602",
+          "open": 17.72,
+          "high": 17.73,
+          "low": 16.66,
+          "close": 17.09,
+          "vol": 4493807.14,
+          "amount": 7651277.848
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260603",
+          "open": 16.65,
+          "high": 16.99,
+          "low": 16.04,
+          "close": 16.55,
+          "vol": 3490172.14,
+          "amount": 5800863.242
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260604",
+          "open": 16.2,
+          "high": 16.22,
+          "low": 15.72,
+          "close": 15.91,
+          "vol": 2790035.21,
+          "amount": 4448873.04
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260605",
+          "open": 16.16,
+          "high": 16.35,
+          "low": 15.38,
+          "close": 15.49,
+          "vol": 2771440.67,
+          "amount": 4359219.804
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260608",
+          "open": 14.61,
+          "high": 15.73,
+          "low": 14.57,
+          "close": 15.05,
+          "vol": 2500179.98,
+          "amount": 3797706.485
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260609",
+          "open": 15.2,
+          "high": 15.7,
+          "low": 14.81,
+          "close": 15.56,
+          "vol": 2431396.17,
+          "amount": 3735654.75233
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260610",
+          "open": 15.19,
+          "high": 15.47,
+          "low": 14.61,
+          "close": 14.75,
+          "vol": 2359720.84,
+          "amount": 3532853.94947
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260611",
+          "open": 14.62,
+          "high": 14.74,
+          "low": 14.23,
+          "close": 14.41,
+          "vol": 1939478.49,
+          "amount": 2794547.56622
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260612",
+          "open": 14.59,
+          "high": 14.97,
+          "low": 14.31,
+          "close": 14.36,
+          "vol": 2021348.9,
+          "amount": 2960554.55142
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260615",
+          "open": 14.63,
+          "high": 15.15,
+          "low": 14.63,
+          "close": 15.07,
+          "vol": 2379752.29,
+          "amount": 3550880.43455
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260616",
+          "open": 15.0,
+          "high": 15.34,
+          "low": 14.73,
+          "close": 15.08,
+          "vol": 2239891.85,
+          "amount": 3367262.3916
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260617",
+          "open": 14.88,
+          "high": 15.03,
+          "low": 14.74,
+          "close": 14.95,
+          "vol": 1908591.73,
+          "amount": 2837887.00204
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260618",
+          "open": 14.85,
+          "high": 15.6,
+          "low": 14.65,
+          "close": 15.25,
+          "vol": 3162565.44,
+          "amount": 4815113.57751
+        },
+        {
+          "ts_code": "300058.SZ",
+          "trade_date": "20260622",
+          "open": 14.99,
+          "high": 16.12,
+          "low": 14.89,
+          "close": 16.02,
+          "vol": 3995994.81,
+          "amount": 6282441.15861
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 15.49,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 14.36,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 15.25,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": [
+        {
+          "ann_date": "20260603",
+          "holder_name": "熊剑",
+          "in_de": "DE",
+          "change_vol": 354540.0,
+          "change_ratio": 0.0102
+        },
+        {
+          "ann_date": "20260603",
+          "holder_name": "赵文权",
+          "in_de": "DE",
+          "change_vol": 15500000.0,
+          "change_ratio": 0.4457
+        }
+      ]
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "蓝色光标",
+    "ts_code": "300058.SZ",
+    "industry": "广告包装",
+    "analysis_date": "2026-06-23",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "全案推广服务",
+          "revenue_contribution": "~50%",
+          "characteristics": "覆盖策略、创意、媒介投放全链条，面向大型企业及政府"
+        },
+        {
+          "name": "全案广告代理",
+          "revenue_contribution": "~40%",
+          "characteristics": "基于数据洞察的数字媒体与出海广告投放，含TikTok、Google等"
+        },
+        {
+          "name": "元宇宙/AIGC业务",
+          "revenue_contribution": "~10%",
+          "characteristics": "虚拟人、数字藏品、AI生成内容，布局前沿但商业化仍在初期"
+        }
+      ],
+      "business_model": "B2B综合营销服务集团，以人力和创意为交付核心，辅以技术平台的解决方案型模式",
+      "market_rank": "国内营销传播集团头部，出海广告投放领域前三",
+      "market_share_estimate": "~5-10%（高度分散市场）",
+      "brand_strength": "强",
+      "regional_coverage": "大中华区为核心，海外覆盖北美、欧洲、东南亚"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "AIGC内容生成",
+          "description": "基于大模型的广告文案、图片、视频生成，内部已全面推广使用",
+          "patent_count": 0
+        },
+        {
+          "name": "数据中台与分析引擎",
+          "description": "用户画像、归因分析、程序化广告购买决策系统",
+          "patent_count": 0
+        },
+        {
+          "name": "虚拟人/元宇宙技术",
+          "description": "高精度虚拟人建模、实时动作捕捉与渲染",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "软件层面依赖海外大模型API及广告平台数据接口，硬件无依赖；技术壁垒以应用层为主",
+      "import_risk": "中",
+      "tech_leadership": "持平",
+      "tech_leadership_rationale": "在AIGC营销应用上动作较快，但技术底层无核心壁垒，同属广告集团跟随策略明显",
+      "rnd_personnel_ratio": "~10-15%（以创意及技术应用人员为主）",
+      "rnd_positioning": "作为服务商研发强度偏低，重点在工具化应用而非底层技术开发"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "政府/G端",
+          "proportion_estimate": "~15%"
+        },
+        {
+          "type": "大型民企/外企",
+          "proportion_estimate": "~60%"
+        },
+        {
+          "type": "中小企业",
+          "proportion_estimate": "~25%"
+        }
+      ],
+      "customer_concentration": "相对集中",
+      "top_customer_risk": "中",
+      "order_stability": "中",
+      "order_visibility": "以项目制执行为主，部分年框服务可覆盖3-6个月收入，出海业务受地缘政策影响波动较大",
+      "order_acquisition_mode": "比稿竞标为主，部分战略合作框架协议，出海业务依赖媒体端返点及直销",
+      "repeat_purchase_rate": "大客户续约率较高（>70%），但单客户预算受宏观经济影响波动大",
+      "key_customers": [
+        "腾讯控股",
+        "网易",
+        "京东",
+        "字节跳动",
+        "BMW",
+        "中国银联",
+        "部分中央及地方政府"
+      ]
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "核心依赖海外媒体平台（Google、Meta、TikTok）的媒介资源返点；对AIGC大模型API有依赖",
+      "supplier_concentration": "高",
+      "single_supplier_risk": "高",
+      "bottleneck_risk": "海外广告投放受平台政策（如算法调整、数据隐私法规）影响极大，无媒体资源硬定价权",
+      "outsourcing_ratio": "创意制作及部分效果投放运营存在一定比例外包，核心技术可控",
+      "key_talent_dependence": "核心创意人才及出海投放优化师是核心资产，人才流失风险较高",
+      "ecosystem_dependence": "高度依赖字节跳动、Google等超级流量平台生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "温和支持",
+      "aligned_policies": [
+        "数字经济",
+        "文化出海"
+      ],
+      "policy_support_signals": [
+        "文化出口重点企业资质",
+        "地方政府文化创意产业补贴",
+        "偶尔承担国家级对外传播项目"
+      ],
+      "regulatory_risk": "高",
+      "regulatory_risk_detail": "出海业务涉及数据跨境合规、海外内容审查（如TikTok美国禁令风险）；国内互联网广告监管趋严（如算法推荐管理、用户隐私保护）"
+    },
+    "governance_analysis": {
+      "controller_stability": "一般",
+      "controller_name": "赵文权（一致行动人及核心管理层）",
+      "pledge_ratio_estimate": "较高（历史数据显示原实际控制人质押频繁）",
+      "recent_trading": "2026年6月3日披露：原实际控制人赵文权大幅减持约1550万股（占总股本0.45%），高管熊剑同步减持35.4万股，信号负面",
+      "governance_violations": [
+        "历史上曾因子公司业绩未达预期等原因进行过多次大额商誉减值"
+      ],
+      "litigation_risk": "中",
+      "strategy_stability": "频繁变动",
+      "strategic_execution": "从传统公关向数字营销、出海及元宇宙多次转型，因市场变化快且轻资产属性，战略目标达成情况波动较大"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "中",
+        "description": "过于依赖外接大模型API，若主流AI厂商收紧To B服务政策或大幅涨价，将侵蚀利润"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "高",
+        "description": "海外媒体平台（Google/Meta）单方面调整返点政策或封停账户，将直接冲击出海广告代理收入"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "中",
+        "description": "大客户预算削减会导致收入明显波动，但客户组合行业分布较广，集中度中等"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "高",
+        "description": "涉及TikTok、数据跨境、AI生成内容标识、海外业务合规等多重监管变量"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "高",
+        "description": "广告行业核心创意与媒介人才流动率极高，AIGC转型下新型人才争夺激烈"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "主要涉及广告作品版权及AIGC生成内容的潜在侵权问题，但未爆发重大纠纷"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "低",
+      "social_risk": "高",
+      "governance_risk": "高",
+      "esg_incidents": [
+        "大额商誉减值历史",
+        "近期实控人大手笔减持",
+        "劳动密集型行业员工高强度工作负荷争议"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "下跌",
+      "price_trend_detail": "近15日股价从高点18.30大幅回落至16.02，形成明显下降通道，跌幅超12%，期间虽有反抽但高点逐次降低",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比1.71表明今日下跌伴随显著放量，市场抛压情绪较重，关注度因下跌而骤升",
+      "weekly_ma7_position": "价格在7周均线下方",
+      "weekly_ma7_detail": "当前价格16.02已跌破近三周低位，远离短期周均线，中期趋势已转为偏空。若无强势阳线收回，均线将构成反压",
+      "shareholder_signal": "净减持",
+      "shareholder_detail": "前实控人赵文权及高管熊剑在6月初同步完成大幅减持，属于强烈的内部人看空/套现信号，压制市场情绪",
+      "overall_market_sentiment": "偏空",
+      "market_sentiment_basis": "下跌放量、内部人大幅减持、股价跌破近期平台且7周均线压制，筹码快速分散，短期空头占据主导"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "TikTok美国禁令预期缓和，出海广告业务恢复高速增长",
+        "timeline": "无法预测",
+        "probability": "中"
+      },
+      {
+        "catalyst": "AIGC工具大幅降低制作成本，带动毛利率结构性提升",
+        "timeline": "6-12个月",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "高风险趋势",
+      "top_advantages": [
+        "作为国内出海广告代理头部企业，卡位TikTok及Google核心生态，客户基础优质",
+        "率先全面落地AIGC应用，有望通过技术降本增效改善利润单元表现"
+      ],
+      "top_risks": [
+        "出海业务高度依赖海外平台政策，地缘政治及合规风险具有高度不确定性",
+        "核心股东大手笔减持叠加股价破位下行，内部人与市场信心均显不足"
+      ],
+      "investment_suggestion": "谨慎",
+      "suggestion_basis": "基本面受制于外部平台及政策变量，技术壁垒不足；市场面处于放量下跌且内部人大幅减持的负循环中，此时介入风险收益比不佳。建议等待治理信号企稳或出海业务出现明确政策拐点"
+    }
+  }
+}

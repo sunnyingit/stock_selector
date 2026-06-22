@@ -1,0 +1,63 @@
+{
+  "ts_code": "688981.SH",
+  "stock_name": "中芯国际",
+  "generated_at": "2026-06-21T12:39:55.842519",
+  "raw_news_count": 30,
+  "ai_analysis": {
+    "stock_name": "中芯国际",
+    "ts_code": "688981.SH",
+    "analysis_date": "2026-06-21",
+    "analysis_time": "12:38:00",
+    "total_news_count": 30,
+    "analyzed_news_count": 20,
+    "valid_news_count": 13,
+    "expired_news_count": 7,
+    "black_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "severity": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "emergency_action": null
+    },
+    "white_swan_alert": {
+      "triggered": false,
+      "event_type": null,
+      "magnitude": null,
+      "timeliness": null,
+      "signal_strength": null,
+      "expected_price_impact": null,
+      "detail": null,
+      "opportunity_action": null
+    },
+    "sentiment": "偏多",
+    "sentiment_basis": "基于T1~T3有效新闻，T1有工艺突破利好（新闻1）带来新增驱动，T2收购整合进展（新闻7）持续正面，但T3利好已大幅衰减；利空因素（氦气短缺）较弱。整体多空力量比约5.9:1，偏多情绪占优。",
+    "confidence": 0.63,
+    "bullish_count": 7,
+    "bearish_count": 2,
+    "neutral_count": 3,
+    "sentiment_score": {
+      "bullish_weighted_score": 10.7,
+      "bearish_weighted_score": 1.8,
+      "net_score": 8.9,
+      "bull_bear_ratio": "5.9:1",
+      "score_note": "T3新闻（新闻8、9、13等）因时效衰减权重系数0.4，T2新闻（新闻3、4、7等）系数0.7，T1新闻（新闻1、2）系数1.0；新闻6为重复报道不计分；新闻14-20因T4过期被排除在加权计算外。"
+    },
+    "price_impact_forecast": {
+      "direction": "上涨",
+      "signal_strength": "偏多",
+      "signal_description": "偏多信号，近48小时内工艺突破消息为主要新增驱动，但消息来源非官方且存在局限，T2收购整合利好有所衰减，整体动能中等偏正面。",
+      "upside_condition": "若工艺突破声明得到官方证实或市场积极解读，且大盘配合，短期股价有望上行。",
+      "downside_condition": "若消息被证伪或市场反应冷淡，叠加半导体板块回调，股价可能回吐近期涨幅。",
+      "time_window": "T+0~T+3短线"
+    },
+    "data_source": {
+      "cache_used": true,
+      "cache_time": null,
+      "fetch_time": "2026-06-21 12:38:07",
+      "news_time_range": "Fri, 12 Ju 至 Wed, 17 Ju"
+    }
+  }
+}

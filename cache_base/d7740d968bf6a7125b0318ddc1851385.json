@@ -8,26 +8,6 @@
     "data": [
       {
         "ts_code": "600392.SH",
-        "trade_date": "20260528",
-        "open": 22.45,
-        "high": 23.45,
-        "low": 22.18,
-        "close": 23.23,
-        "vol": 551726.74,
-        "amount": 1262997.219
-      },
-      {
-        "ts_code": "600392.SH",
-        "trade_date": "20260529",
-        "open": 23.0,
-        "high": 23.22,
-        "low": 21.79,
-        "close": 21.89,
-        "vol": 637688.32,
-        "amount": 1418461.705
-      },
-      {
-        "ts_code": "600392.SH",
         "trade_date": "20260601",
         "open": 21.75,
         "high": 22.12,
@@ -165,6 +145,16 @@
         "close": 31.66,
         "vol": 2669646.03,
         "amount": 8311378.475
+      },
+      {
+        "ts_code": "600392.SH",
+        "trade_date": "20260622",
+        "open": 32.78,
+        "high": 34.6,
+        "low": 32.2,
+        "close": 34.48,
+        "vol": 2948589.76,
+        "amount": 9900510.846
       }
     ],
     "columns": [
@@ -180,20 +170,15 @@
   },
   "latest_price": {
     "type": "other",
-    "data": 31.66
+    "data": 34.48
   },
   "volume_ratio": {
     "type": "other",
-    "data": null
+    "data": 1.39
   },
   "weekly_ma7": {
     "type": "dataframe",
     "data": [
-      {
-        "trade_date": "20260529",
-        "close": 21.89,
-        "MA7": NaN
-      },
       {
         "trade_date": "20260605",
         "close": 23.8,
@@ -247,6 +232,30 @@
   },
   "update_time": {
     "type": "other",
-    "data": "2026-06-19 21:37:35"
+    "data": "2026-06-22 17:17:17"
+  },
+  "total_mv": {
+    "type": "other",
+    "data": 6043746.1168
+  },
+  "circ_mv": {
+    "type": "other",
+    "data": 6043746.1168
+  },
+  "pe_ttm": {
+    "type": "other",
+    "data": 60.5575
+  },
+  "pb": {
+    "type": "other",
+    "data": 4.6963
+  },
+  "pct_chg": {
+    "type": "other",
+    "data": null
+  },
+  "pre_close": {
+    "type": "other",
+    "data": null
   }
 }

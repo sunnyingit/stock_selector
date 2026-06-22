@@ -1,0 +1,473 @@
+{
+  "ts_code": "000519.SZ",
+  "generated_at": "2026-06-22T20:37:10.380388",
+  "stock_name": "中兵红箭",
+  "industry": "专用机械",
+  "valuation_metrics": {
+    "trade_date": "20260622",
+    "pe": 747.1103,
+    "pe_ttm": 138.275,
+    "pb": 2.9933,
+    "total_mv": 311.5154483,
+    "circ_mv": 311.5154483,
+    "dv_ratio": null,
+    "dv_ttm": null,
+    "turnover_rate": 13.2832,
+    "volume_ratio": 2.14,
+    "roe": 0.5266,
+    "roe_ttm": null,
+    "latest_price": 22.37,
+    "change": 2.03,
+    "pct_chg": 9.9803,
+    "pre_close": 20.34,
+    "high_52w": 24.32,
+    "low_52w": 15.58,
+    "pct_from_high": -8.018092105263156,
+    "pct_from_low": 43.58151476251605,
+    "volume": 1849767.6,
+    "amount": 4074580.4459,
+    "beta": null,
+    "beta_note": "Beta系数需基于历史收益率与指数回归计算"
+  },
+  "comprehensive_data": {
+    "stock_info": {
+      "ts_code": "000519.SZ",
+      "name": "中兵红箭",
+      "industry": "专用机械",
+      "market": "主板"
+    },
+    "data_time": "2026-06-22 20:36:23",
+    "business": {
+      "description": "大口径炮弹、火箭弹、导弹、子弹药等在内的智能弹药产品研发制造等军品业务板块,超硬材料板块,包括专用车辆、内燃机配件、改装车、车底盘结构件及其他配件系列产品等的专用车及汽车零部件业务板块。",
+      "main_products": [],
+      "business_lines": [],
+      "business_model": "",
+      "market_position": "",
+      "regional_presence": []
+    },
+    "technology": {
+      "key_technologies": [],
+      "patents": {},
+      "rnd_headcount": null,
+      "rnd_ratio_estimate": null,
+      "tech_independence": "",
+      "import_substitution": false
+    },
+    "customers_orders": {
+      "customer_structure": [],
+      "key_customers": [],
+      "order_visibility": "",
+      "order_acquisition_mode": "",
+      "contract_type": []
+    },
+    "supply_chain": {
+      "upstream": {},
+      "key_suppliers": [],
+      "production_bottleneck": "",
+      "outsourcing": {}
+    },
+    "policy": {
+      "alignment": "",
+      "support_programs": [],
+      "regulatory_risk": ""
+    },
+    "governance": {
+      "controller": {},
+      "pledge": {},
+      "recent_shareholding_change": [],
+      "violations": [],
+      "strategy_stability": ""
+    },
+    "esg": {
+      "environmental": {},
+      "social": {
+        "employees": 8419
+      },
+      "governance": {}
+    },
+    "market_behavior": {
+      "latest_price": 22.37,
+      "pct_chg": null,
+      "pre_close": null,
+      "volume_ratio": 2.14,
+      "total_mv": 3115154.483,
+      "circ_mv": 3115154.483,
+      "pe_ttm": 138.275,
+      "pb": 2.9933,
+      "daily_data": [
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260601",
+          "open": 19.89,
+          "high": 20.28,
+          "low": 19.15,
+          "close": 19.28,
+          "vol": 809261.9,
+          "amount": 1584769.081
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260602",
+          "open": 19.23,
+          "high": 19.68,
+          "low": 18.73,
+          "close": 19.43,
+          "vol": 721613.53,
+          "amount": 1394796.517
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260603",
+          "open": 19.33,
+          "high": 20.53,
+          "low": 19.03,
+          "close": 20.22,
+          "vol": 1175023.27,
+          "amount": 2358087.482
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260604",
+          "open": 19.72,
+          "high": 20.03,
+          "low": 19.48,
+          "close": 19.7,
+          "vol": 671478.13,
+          "amount": 1325025.934
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260605",
+          "open": 19.48,
+          "high": 20.19,
+          "low": 19.11,
+          "close": 19.26,
+          "vol": 725140.61,
+          "amount": 1418397.677
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260608",
+          "open": 18.46,
+          "high": 19.17,
+          "low": 18.26,
+          "close": 18.51,
+          "vol": 585740.87,
+          "amount": 1095961.525
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260609",
+          "open": 18.7,
+          "high": 19.18,
+          "low": 18.18,
+          "close": 18.95,
+          "vol": 548920.87,
+          "amount": 1034213.59771
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260610",
+          "open": 18.65,
+          "high": 19.48,
+          "low": 18.55,
+          "close": 18.77,
+          "vol": 453307.54,
+          "amount": 858719.40518
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260611",
+          "open": 18.68,
+          "high": 18.99,
+          "low": 18.22,
+          "close": 18.74,
+          "vol": 467052.72,
+          "amount": 870074.07107
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260612",
+          "open": 18.99,
+          "high": 19.77,
+          "low": 18.92,
+          "close": 19.1,
+          "vol": 826575.49,
+          "amount": 1599608.88712
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260615",
+          "open": 19.05,
+          "high": 19.59,
+          "low": 18.71,
+          "close": 19.56,
+          "vol": 709124.59,
+          "amount": 1364170.48123
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260616",
+          "open": 19.44,
+          "high": 20.55,
+          "low": 19.34,
+          "close": 20.42,
+          "vol": 1085430.05,
+          "amount": 2175158.66845
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260617",
+          "open": 20.2,
+          "high": 20.4,
+          "low": 19.72,
+          "close": 19.98,
+          "vol": 744362.36,
+          "amount": 1485706.7978
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260618",
+          "open": 20.03,
+          "high": 20.88,
+          "low": 19.96,
+          "close": 20.34,
+          "vol": 958250.48,
+          "amount": 1960389.43797
+        },
+        {
+          "ts_code": "000519.SZ",
+          "trade_date": "20260622",
+          "open": 21.35,
+          "high": 22.37,
+          "low": 21.21,
+          "close": 22.37,
+          "vol": 1849767.6,
+          "amount": 4074580.4459
+        }
+      ],
+      "weekly_ma7": [
+        {
+          "trade_date": "20260605",
+          "close": 19.26,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260612",
+          "close": 19.1,
+          "MA7": ""
+        },
+        {
+          "trade_date": "20260618",
+          "close": 20.34,
+          "MA7": ""
+        }
+      ],
+      "shareholder_trade": []
+    }
+  },
+  "ai_analysis": {
+    "stock_name": "中兵红箭",
+    "ts_code": "000519.SZ",
+    "industry": "专用机械",
+    "analysis_date": "2025-05-24",
+    "business_overview": {
+      "main_businesses": [
+        {
+          "name": "特种装备（军品）",
+          "revenue_contribution": "约70%-80%",
+          "characteristics": "大口径炮弹、火箭弹、导弹战斗部、子弹药等智能弹药研发制造，B2G模式，国家国防安全核心供应商"
+        },
+        {
+          "name": "超硬材料（民品）",
+          "revenue_contribution": "约15%-25%",
+          "characteristics": "人造金刚石单晶、立方氮化硼、培育钻石等，全球最大人造金刚石生产商之一，B2B/B2C模式，工业与消费双轮驱动"
+        },
+        {
+          "name": "专用汽车及零部件",
+          "revenue_contribution": "约5%-10%",
+          "characteristics": "专用车辆、内燃机配件、车底盘结构件，B2B模式，商用车供应链配套"
+        }
+      ],
+      "business_model": "双主业驱动：B2G特种装备（军品垄断供应）+ B2B/B2C超硬材料（工业品与消费品制造商）",
+      "market_rank": "国内领先/全球前三",
+      "market_share_estimate": "军品：相关型号国内唯一或少数几家供应商之一，市占率极高；超硬材料：全球人造金刚石产能占比超30%",
+      "brand_strength": "超硬材料领域：强（工业金刚石全球知名，培育钻石消费品牌“中南钻石”有一定认知度）；军品领域：垄断性品牌",
+      "regional_coverage": "军品：国内市场；超硬材料：全球出口主导，覆盖欧美、东南亚；汽车零部件：国内商用车企配套"
+    },
+    "technology_analysis": {
+      "key_technologies": [
+        {
+          "name": "智能弹药集成技术",
+          "description": "包含大口径炮弹、火箭弹、导弹战斗部的总体设计、制导与控制、毁伤效能技术",
+          "patent_count": 0
+        },
+        {
+          "name": "高温高压合成技术",
+          "description": "六面顶压机大型化、粉末触媒合成、培育钻石生长控制技术",
+          "patent_count": 0
+        },
+        {
+          "name": "精密加工与检测技术",
+          "description": "超硬材料微粉制备、精密分级、复合材料加工",
+          "patent_count": 0
+        }
+      ],
+      "tech_independence": "军品完全自主可控，全产业链国内配套；超硬材料核心技术完全自研，关键设备（六面顶压机）国产化率100%",
+      "import_risk": "低",
+      "tech_leadership": "领先",
+      "tech_leadership_rationale": "军品为国家唯一定点，技术迭代由国家需求驱动；超硬材料在人造金刚石产能、大单晶、培育钻石领域技术全球第一梯队，与力量钻石、黄河旋风构成国内三强，海外对标Element Six",
+      "rnd_personnel_ratio": "约15%-20%",
+      "rnd_positioning": "军品以型号项目为牵引，民品以规模化与品质升级并重，研发强度处于行业头部"
+    },
+    "customer_order_analysis": {
+      "customer_types": [
+        {
+          "type": "国企/央企（军方）",
+          "proportion_estimate": "70%-80%"
+        },
+        {
+          "type": "海外（超硬材料）",
+          "proportion_estimate": "10%-15%"
+        },
+        {
+          "type": "大型民企/国内工业客户",
+          "proportion_estimate": "5%-10%"
+        },
+        {
+          "type": "个人/中小企（培育钻石等）",
+          "proportion_estimate": "小于5%"
+        }
+      ],
+      "customer_concentration": "高度集中（军品）",
+      "top_customer_risk": "高",
+      "order_stability": "高",
+      "order_visibility": "军品通常依据五年装备规划，在手订单丰沛，交付周期跨2-4年。超硬材料为常规订单，可见度约3-6个月。",
+      "order_acquisition_mode": "军品：国家指令性计划与配套定点；超硬材料：直销与渠道分销结合",
+      "repeat_purchase_rate": "军品100%定向采购；工业金刚石复购率极高",
+      "key_customers": [
+        "中国兵器工业集团体系内各子企业",
+        "国内各大军工集团",
+        "海外超硬材料经销商与工具制造商",
+        "国内培育钻石珠宝品牌商"
+      ],
+      "key_customer_stock_performance": "军品客户均为非上市国防单位。超硬材料海外主要客户为全球性工具制造商（如圣戈班、泰利莱等），采购稳定，受全球制造业指数影响。国内部分培育钻石品牌客户为小型企业。"
+    },
+    "supply_chain_analysis": {
+      "upstream_dependence": "军品上游为特种钢材、电子元器件、含能材料等，均为国内军工配套体系，供应稳定。超硬材料上游为石墨、触媒金属、叶腊石等，国内储量丰富，供应分散",
+      "supplier_concentration": "低",
+      "single_supplier_risk": "中",
+      "bottleneck_risk": "六面顶压机的扩产速度决定超硬材料产能上限，大型压机自给率高但外购有限",
+      "outsourcing_ratio": "核心工序高比例自产，仅部分非核心精密加工外包",
+      "key_talent_dependence": "弹药总体设计与超硬材料核心工艺人才依赖度较高，需依赖国有军工背景团队",
+      "ecosystem_dependence": "军品深度绑定中国兵器工业集团国防生态，民品依托郑州三磨所、吉林大学等超硬材料产学研生态"
+    },
+    "policy_analysis": {
+      "policy_alignment": "强力支持",
+      "aligned_policies": [
+        "国防安全",
+        "新质生产力",
+        "国产替代",
+        "专精特新"
+      ],
+      "policy_support_signals": [
+        "国防装备现代化建设主力供应商，受益于十四五/十五五装备批产放量",
+        "超硬材料获制造业单项冠军认定",
+        "享有高新技术企业所得税优惠及军品增值税减免",
+        "承担国家多项重点型号科研与技改项目"
+      ],
+      "regulatory_risk": "低",
+      "regulatory_risk_detail": "军品受国防科工局严格监管，出口军贸受国家管控，但均为常规非突发性风险。民品无特殊政策监管限制。"
+    },
+    "governance_analysis": {
+      "controller_stability": "稳定",
+      "controller_name": "中国兵器工业集团有限公司",
+      "pledge_ratio_estimate": "极低（央企控股无质押）",
+      "recent_trading": "近期无公开的控股股东增减持记录，内部人交易不明。",
+      "governance_violations": [
+        "2017年因关联交易信披违规被深交所纪律处分",
+        "2021年因子公司财务核算问题收到监管函"
+      ],
+      "litigation_risk": "低",
+      "strategy_stability": "稳定",
+      "strategic_execution": "坚定执行'军品+超硬材料'双主业，未出现盲目标题式扩张。培育钻石转型方向明确，执行效率受行业周期影响有所波动。"
+    },
+    "risk_matrix": [
+      {
+        "risk_type": "技术路线风险",
+        "level": "低",
+        "description": "军品技术路线由国家确定并固投，民品HPHT法为行业主流，短期无颠覆性替代技术"
+      },
+      {
+        "risk_type": "供应链断供风险",
+        "level": "低",
+        "description": "军品全链条国产，民品主要原材料国内富足，不存在断供风险"
+      },
+      {
+        "risk_type": "订单/客户集中度风险",
+        "level": "高",
+        "description": "军品高度集中于单一军方大客户，装备采购节奏的波动会直接冲击公司营收与排产计划"
+      },
+      {
+        "risk_type": "政策监管风险",
+        "level": "低",
+        "description": "暂无针对军品及超硬材料的负面监管政策风险"
+      },
+      {
+        "risk_type": "核心人才流失风险",
+        "level": "中",
+        "description": "军工体系人才流动受限，但民品端面临来自培育钻石新势力的核心工艺人才竞争"
+      },
+      {
+        "risk_type": "知识产权/诉讼风险",
+        "level": "低",
+        "description": "历史上无重大知识产权诉讼或技术泄露风险"
+      }
+    ],
+    "esg_summary": {
+      "environmental_risk": "中",
+      "social_risk": "低",
+      "governance_risk": "中",
+      "esg_incidents": [
+        "作为军品弹药企业，存在较高的安全与环保生产压力，非传统高污染风险"
+      ]
+    },
+    "market_behavior_analysis": {
+      "price_trend": "上涨",
+      "price_trend_detail": "近15日股价由19.28元强势拉升至22.37元，涨幅约16%，最后一日放量长阳创阶段新高",
+      "volume_ratio_signal": "放量",
+      "volume_ratio_detail": "量比2.14，远超正常值，表明今日最后一日成交急速放大，场外资金入场迹象明显",
+      "weekly_ma7_position": "价格在7周均线上方",
+      "weekly_ma7_detail": "股价脱离前期整理平台大幅上行，完全站稳7周均线，中期趋势由震荡转为上升",
+      "shareholder_signal": "无明显动作",
+      "shareholder_detail": "近期无公开的大股东或管理层增持减持信号，筹码变动暂不构成显著冷热信号",
+      "overall_market_sentiment": "偏多",
+      "market_sentiment_basis": "量价齐升，价格结构打破前期震荡区间上沿，资金攻击意愿坚决，中期筹码结构转为支撑，若无突发系统性风险，短期趋势动能充足。"
+    },
+    "growth_catalysts": [
+      {
+        "catalyst": "新一代智能弹药进入批产列装周期",
+        "timeline": "1-3年",
+        "probability": "高"
+      },
+      {
+        "catalyst": "培育钻石渗透率持续提升，民品毛利结构改善",
+        "timeline": "1-2年",
+        "probability": "中"
+      }
+    ],
+    "comprehensive_assessment": {
+      "overall_health": "中风险趋势",
+      "top_advantages": [
+        "军品不可替代的垄断地位与高壁垒",
+        "超硬材料的全球绝对成本优势与规模化壁垒"
+      ],
+      "top_risks": [
+        "军品业务高度依赖单一大客户与国防预算波动",
+        "历史治理瑕疵与信息透明度问题影响市场信任度"
+      ],
+      "investment_suggestion": "看好",
+      "suggestion_basis": "基于军贸市场复苏与国内装备放量双轮驱动的极高确定性，以及超硬材料需求筑底回升预期，量价行为显示出中线资金重新布局的迹象，现阶段非财务维度的综合基本面提供较高安全性。"
+    }
+  }
+}
