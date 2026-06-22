@@ -309,40 +309,46 @@ def _analyze_stock_worker(args: tuple) -> tuple[dict, list[str]]:
 
 
 def _flush_latest(results: list, scan_ids: list) -> None:
-    """每完成一只股票就更新 latest.json，合并历史模块数据，只覆盖本次运行的模块"""
+    """
+    更新 latest.json：并集累积——保留历史股票，更新/新增本次运行的股票。
+    这样分批/分日分析时不会把之前的结果覆盖掉（如先 0619 再 0622）。
+    """
     os.makedirs(DIAG_DIR, exist_ok=True)
     latest_path = os.path.join(DIAG_DIR, "latest.json")
 
-    # 读取现有数据，按 ts_code 建索引
-    prev_analyses: dict[str, dict] = {}
+    # 读取现有数据：保留完整 stock 记录 + 按 ts_code 建索引
+    prev_stocks: dict[str, dict] = {}
+    prev_scan_ids: list = []
     if os.path.exists(latest_path):
         try:
             with open(latest_path, "r", encoding="utf-8") as f:
                 prev = json.load(f)
             for s in prev.get("stocks", []):
-                prev_analyses[s["ts_code"]] = s.get("analyses", {})
+                prev_stocks[s["ts_code"]] = s
+            prev_scan_ids = prev.get("scan_ids", []) or []
         except Exception:
             pass
 
-    # 合并：先从本地缓存文件补全所有模块，再用本次结果覆盖同名字段
-    merged = []
+    # 本次结果：合并本地缓存补全所有模块，再用本次结论覆盖同名字段
     for r in results:
-        base = {**prev_analyses.get(r["ts_code"], {})}
-        # 对本次未运行的模块，尝试从本地缓存文件读取结论
+        base = {**(prev_stocks.get(r["ts_code"], {}).get("analyses", {}))}
         for mod in _CACHE_META:
             if mod not in r["analyses"] and mod not in base:
                 cc = _read_cached_conclusion(mod, r["ts_code"])
-                if len(cc) > 1:  # 有实际字段（不止 status）
+                if len(cc) > 1:
                     base[mod] = cc
         merged_analyses = {**base, **r["analyses"]}
-        merged.append({**r, "analyses": merged_analyses})
+        prev_stocks[r["ts_code"]] = {**r, "analyses": merged_analyses}
+
+    all_stocks = list(prev_stocks.values())
+    all_scan_ids = list(dict.fromkeys(prev_scan_ids + scan_ids))  # 去重保序
 
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump({
             "generated_at": datetime.now().isoformat(),
-            "scan_ids":     scan_ids,
-            "total":        len(merged),
-            "stocks":       merged,
+            "scan_ids":     all_scan_ids,
+            "total":        len(all_stocks),
+            "stocks":       all_stocks,
         }, f, ensure_ascii=False, indent=2)
 
 
