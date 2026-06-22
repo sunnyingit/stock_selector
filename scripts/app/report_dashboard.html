@@ -1103,6 +1103,14 @@ async function loadReport(name, isInit = false) {
     const text = await res.text();
     allRows = parseCSV(text);
 
+    // 列名归一化：报告用「最新累计盈亏 / DN累计盈亏」，前端按「最新盈亏 / DN盈亏」读取，做别名映射
+    allRows.forEach(r => {
+      if (r['最新盈亏'] == null && r['最新累计盈亏'] != null) r['最新盈亏'] = r['最新累计盈亏'];
+      ['D1','D2','D3','D4','D5','D6','D7'].forEach(d => {
+        if (r[d+'盈亏'] == null && r[d+'累计盈亏'] != null) r[d+'盈亏'] = r[d+'累计盈亏'];
+      });
+    });
+
     availDDays = ['D1','D2','D3','D4','D5','D6','D7'].filter(d =>
       allRows.some(r => (r[d+'盈亏']||'').trim() !== ''));
     hasScanPrice  = allRows.length > 0 && '扫描价'  in allRows[0];
