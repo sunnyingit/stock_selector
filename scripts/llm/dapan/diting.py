@@ -381,6 +381,35 @@ SYSTEM_PROMPT = """你是一位专业的A股量化分析师，擅长从资金流
 
 
 # ─────────────────────────────────────────────────────────────
+# 自动采集（数据陈旧时）
+# ─────────────────────────────────────────────────────────────
+
+def _latest_context_date() -> str | None:
+    """返回本地最新 context 文件的日期字符串，无则 None。"""
+    files = sorted(glob.glob(os.path.join(CONTEXT_DIR, "context_*.json")), reverse=True)
+    if not files:
+        return None
+    return os.path.basename(files[0]).replace("context_", "").replace(".json", "")
+
+
+def ensure_fresh_context() -> str:
+    """
+    确保本地 context 是最新交易日的；若陈旧（或不存在）则自动采集。
+    返回最新 context 日期字符串。
+    供前端"点击即最新"调用，无需手动跑 diting.py。
+    """
+    from dapan.diting import get_today, run_daily  # noqa: E402
+
+    target = get_today().strftime("%Y%m%d")
+    latest = _latest_context_date()
+    if latest is None or latest < target:
+        print(f"[大盘分析] context 陈旧（当前 {latest}，目标 {target}），自动采集最新数据...")
+        run_daily()
+        latest = _latest_context_date()
+    return latest or target
+
+
+# ─────────────────────────────────────────────────────────────
 # 文件查找
 # ─────────────────────────────────────────────────────────────
 
@@ -438,6 +467,13 @@ def analyze_dapan(trade_date: str | None = None) -> dict:
     :param trade_date: 日期字符串，如 '20260619'；None 时取最新文件
     :return: {"trade_date", "analysis", "raw_context", "save_path"}
     """
+    # 未指定日期时，确保拿到最新交易日数据（陈旧则自动采集）
+    if trade_date is None:
+        try:
+            ensure_fresh_context()
+        except Exception as e:
+            print(f"[大盘分析] 自动采集失败（用现有数据）: {e}")
+
     try:
         ctx_path, trade_date = _find_context_file(trade_date)
     except FileNotFoundError:

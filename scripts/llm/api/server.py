@@ -672,13 +672,21 @@ def dapan():
 
     trade_date = (trade_date or "").strip() or None
 
+    # 未指定日期时：自动确保最新交易日数据（陈旧则后台采集），无需手动跑脚本
+    if not trade_date:
+        try:
+            from llm.dapan.diting import ensure_fresh_context  # noqa: E402
+            ensure_fresh_context()
+        except Exception as exc:
+            print(f"[/api/dapan] 自动采集失败（用现有数据）: {exc}")
+
     # 检查 context 文件是否存在
     if trade_date:
         ctx_path = os.path.join(CONTEXT_DIR, f"context_{trade_date}.json")
         if not os.path.exists(ctx_path):
             return jsonify({
                 "status": "error",
-                "error": f"context 文件不存在: context_{trade_date}.json，请先运行 dapan/diting.py 采集数据",
+                "error": f"context 文件不存在: context_{trade_date}.json",
             }), 404
     else:
         import glob as _glob
@@ -686,7 +694,7 @@ def dapan():
         if not ctx_files:
             return jsonify({
                 "status": "error",
-                "error": "未找到任何 context_*.json 文件，请先运行 dapan/diting.py 采集数据",
+                "error": "数据采集失败，未生成 context 文件，请检查 tushare token/网络",
             }), 404
 
     # 优先返回缓存
@@ -769,6 +777,13 @@ def dapan_etf():
     if request.method == "POST":
         body  = request.get_json(silent=True) or {}
         force = bool(body.get("force", force))
+
+    # 自动确保最新交易日数据（陈旧则采集），无需手动跑脚本
+    try:
+        from llm.dapan.etf import ensure_fresh_plates  # noqa: E402
+        ensure_fresh_plates()
+    except Exception as exc:
+        print(f"[/api/dapan/etf] 自动采集失败（用现有数据）: {exc}")
 
     if not force:
         cache = _latest_etf_cache()

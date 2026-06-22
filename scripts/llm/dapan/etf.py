@@ -379,23 +379,62 @@ def _aggregate_hs300(hs300: dict) -> dict:
 # 数据加载（自动采集兜底）
 # ─────────────────────────────────────────────────────────────
 
+def _plates_latest_date(data: dict) -> str | None:
+    """plates_data 里基准(上证)最新交易日。"""
+    bench = (data.get("_benchmark", {}) or {}).get("data", [])
+    if not bench:
+        return None
+    try:
+        return max(str(r.get("trade_date", "")) for r in bench)
+    except ValueError:
+        return None
+
+
+def _collect_plates() -> dict:
+    """采集最新板块 ETF 数据并落盘。"""
+    from dapan.etf import fetch_plates_data  # noqa: E402
+    from dapan.diting import get_today        # noqa: E402
+    target = get_today().strftime("%Y%m%d")
+    data   = fetch_plates_data(target)
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(PLATES_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"[ETF分析] 采集完成 → {PLATES_FILE}")
+    return data
+
+
+def ensure_fresh_plates() -> None:
+    """供接口在分析前调用：确保 plates_data 是最新交易日（陈旧则采集）。"""
+    try:
+        _load_plates_data()
+    except Exception as e:
+        print(f"[ETF分析] ensure_fresh_plates 失败: {e}")
+
+
 def _load_plates_data() -> dict:
-    """加载 plates_data.json；文件不存在时自动调用 dapan/etf.py 采集。"""
+    """加载 plates_data.json；不存在或陈旧（非最新交易日）则自动采集。"""
+    from dapan.diting import get_today  # noqa: E402
+    target = get_today().strftime("%Y%m%d")
+
     if not os.path.exists(PLATES_FILE):
-        print("[ETF分析] 未找到 plates_data.json，自动采集数据...")
+        print("[ETF分析] 未找到 plates_data.json，自动采集...")
         try:
-            from dapan.etf import fetch_plates_data  # noqa: E402
-            today = datetime.today().strftime("%Y%m%d")
-            data  = fetch_plates_data(today)
-            os.makedirs(DATA_DIR, exist_ok=True)
-            with open(PLATES_FILE, "w", encoding="utf-8") as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-            print(f"[ETF分析] 采集完成，已保存至 {PLATES_FILE}")
+            return _collect_plates()
         except Exception as e:
             raise RuntimeError(f"ETF数据采集失败: {e}") from e
 
     with open(PLATES_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+        data = json.load(f)
+
+    # 陈旧则重采（基准最新日期 < 目标交易日）
+    latest = _plates_latest_date(data)
+    if latest is None or latest < target:
+        print(f"[ETF分析] plates_data 陈旧（当前 {latest}，目标 {target}），自动采集...")
+        try:
+            data = _collect_plates()
+        except Exception as e:
+            print(f"[ETF分析] 自动采集失败（用现有数据）: {e}")
+    return data
 
 
 # ─────────────────────────────────────────────────────────────
