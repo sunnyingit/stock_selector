@@ -165,10 +165,12 @@ run_step "Step 3/4  verify_returns.py --report-all（生成报告）" \
       --report-all || true   # 报告生成失败不影响整体退出码
 
 # ── Step 4: AI 批量诊断 ───────────────────────────────────────
-# --all：分析所有批次股票（去重），确保仍在跟踪的历史信号也有 AI 诊断
+# --all 覆盖所有在跟踪批次；--only-new 只诊断新股票，已诊断的在跟踪期内冻结
+# （收益/最新价由 Step 2 每天更新，AI 分析结论只在首次扫描时生成一次）
 run_step "Step 4/4  ai_batch_analyze.py（AI 批量诊断）" \
     "$PYTHON" ai_batch_analyze.py \
       --all \
+      --only-new \
       --modules fund fin flow news ind \
       --workers 3 || true   # AI 分析失败不影响整体退出码
 

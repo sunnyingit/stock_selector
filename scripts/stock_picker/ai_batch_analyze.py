@@ -352,18 +352,49 @@ def _flush_latest(results: list, scan_ids: list) -> None:
         }, f, ensure_ascii=False, indent=2)
 
 
+def _already_diagnosed(modules: list) -> set:
+    """返回 latest.json 中已完成全部所需模块诊断的 ts_code 集合。"""
+    latest_path = os.path.join(DIAG_DIR, "latest.json")
+    done: set = set()
+    if not os.path.exists(latest_path):
+        return done
+    try:
+        with open(latest_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for s in data.get("stocks", []):
+            an = s.get("analyses", {})
+            # 所有请求的模块都有有效结论（status 非 error）才算"已诊断"
+            if all((an.get(m) or {}).get("status") in ("ok", "cached") for m in modules):
+                done.add(s["ts_code"])
+    except Exception:
+        pass
+    return done
+
+
 def batch_analyze(
     scan_metas: list,
     modules: list,
     delay: float = 1.5,
     force: bool = False,
     workers: int = 3,
+    only_new: bool = False,
 ) -> list:
     scan_ids = [s["scan_id"] for s in scan_metas]
     stocks   = _collect_stocks(scan_metas)
     if not stocks:
         print("⚠️  没有找到需要分析的股票")
         return []
+
+    # --only-new：跳过已诊断过的股票，AI 结论在跟踪期内冻结不变
+    if only_new:
+        done = _already_diagnosed(modules)
+        before = len(stocks)
+        stocks = [s for s in stocks if s["ts_code"] not in done]
+        skipped = before - len(stocks)
+        print(f"\n[only-new] 跳过 {skipped} 只已诊断股票，仅分析 {len(stocks)} 只新股票")
+        if not stocks:
+            print("✓ 无新增股票需要诊断，AI 分析结果保持不变")
+            return []
 
     print(f"\n{'='*70}")
     print(f"🤖 AI 批量诊断  共 {len(stocks)} 只股票  模块: {' + '.join(modules)}  并发: {workers}")
@@ -473,6 +504,8 @@ def main():
                         help="并发进程数（默认 3）")
     parser.add_argument("--force",    action="store_true",
                         help="忽略缓存，强制重新分析")
+    parser.add_argument("--only-new", action="store_true",
+                        help="只分析 latest.json 中尚无诊断的新股票，已诊断的冻结不变")
     args = parser.parse_args()
 
     scans = _load_manifest()
@@ -493,7 +526,8 @@ def main():
     scan_ids = [s["scan_id"] for s in scan_metas]
     print(f"📂 扫描批次: {', '.join(scan_ids)}")
 
-    results = batch_analyze(scan_metas, args.modules, delay=args.delay, force=args.force, workers=args.workers)
+    results = batch_analyze(scan_metas, args.modules, delay=args.delay,
+                            force=args.force, workers=args.workers, only_new=args.only_new)
     if not results:
         return
 
